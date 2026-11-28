@@ -1,0 +1,151 @@
+{
+  "id": "knee-surgical-approaches",
+  "title": "Knee Surgical Approach (TKA)",
+  "shortTitle": "TKA approach",
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Medial parapatellar approach for total knee arthroplasty: incision, dissection, eversion of the patella, dangers and extensions.",
+  "tags": [
+    "medial parapatellar",
+    "TKA approach",
+    "knee exposure",
+    "patellar eversion",
+    "quadriceps split"
+  ],
+  "illustration": "illustrations/tka.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "hoppenfeld",
+      "type": "textbook",
+      "citation": "Hoppenfeld S, de Boer P, Buckley R. Surgical Exposures in Orthopaedics: The Anatomic Approach. 5th ed. Philadelphia: Wolters Kluwer; 2017.",
+      "year": 2017,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The medial parapatellar approach is the workhorse approach to the knee. With a midline longitudinal skin incision it gives enough exposure for total knee arthroplasty [ref:hoppenfeld|p.1176]."
+        },
+        {
+          "type": "bullets",
+          "title": "Uses",
+          "items": [
+            "Total knee replacement",
+            "Synovectomy",
+            "Ligament reconstructions",
+            "Patellectomy",
+            "Drainage of a septic knee",
+            "Medial plating of distal femoral fractures"
+          ],
+          "note": " [ref:hoppenfeld|p.1176]"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Approaches",
+      "kind": "technique",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Medial parapatellar approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "Supine. A sandbag supports the heel at 90° of flexion and a lateral thigh support stops the leg falling into abduction [ref:hoppenfeld|p.1177]"
+            },
+            {
+              "title": "Incision",
+              "detail": "Straight midline longitudinal, from 5 cm above the upper pole of the patella to below the tibial tubercle [ref:hoppenfeld|p.1178]"
+            },
+            {
+              "title": "Plane",
+              "detail": "No true internervous plane. The interval between vastus medialis and rectus femoris is safe because both are supplied well proximal to it [ref:hoppenfeld|p.1179]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Develop a medial skin flap. Open the capsule medial to the patella leaving a cuff for closure, split the quadriceps tendon in the midline, finish along the medial edge of the patellar tendon [ref:hoppenfeld|p.1180]"
+            },
+            {
+              "title": "Fat pad and meniscus",
+              "detail": "Retract or excise the fat pad; protect the anterior meniscal insertion unless doing a replacement [ref:hoppenfeld|p.1180]"
+            },
+            {
+              "title": "Deep (for TKA)",
+              "detail": "Dislocate the patella laterally, rotate it 180° and flex to 90°. Avoid avulsing the patellar ligament from the tibia [ref:hoppenfeld|p.1181]"
+            },
+            {
+              "title": "If the patella will not evert",
+              "detail": "Extend the incision proximally and split the quadriceps tendon further; in revision, release scar from the pouch; as a last resort take the ligament with a block of bone [ref:hoppenfeld|p.1181/1184]"
+            },
+            {
+              "title": "Extension",
+              "detail": "Proximally between rectus femoris and vastus medialis, staying in the distal third of the thigh; distally by releasing the patellar ligament, with or without bone [ref:hoppenfeld|p.1188]"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Minimally invasive TKA",
+          "text": "Approaches that avoid everting the patella reduce damage to the extensor mechanism and scarring but limit view of the distal femur, making implant positioning harder. Extra imaging or computer assistance may help [ref:hoppenfeld|p.1176]."
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Dangers",
+      "kind": "complications",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Risk",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Infrapatellar branch of the saphenous nerve",
+              "Often cut. Painful neuroma is the main concern [ref:hoppenfeld|p.1185]",
+              "Do not repair: resect and bury the end in fat [ref:hoppenfeld|p.1185]"
+            ],
+            [
+              "Patellar ligament",
+              "Avulsion from the tibia is hard to repair; stiffness is common [ref:hoppenfeld|p.1187]",
+              "Release a bone block early if the patella will not evert; staple fixation if a central peg blocks a screw [ref:hoppenfeld|p.1184]"
+            ]
+          ],
+          "caption": "Dangers of the medial parapatellar approach"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Related",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka",
+            "revision-tka"
+          ]
+        }
+      ]
+    }
+  ]
+}

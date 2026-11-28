@@ -1,0 +1,237 @@
+{
+  "id": "hip-surgical-approaches",
+  "title": "Hip Surgical Approaches",
+  "shortTitle": "Hip approaches",
+  "category": "arthroplasty",
+  "joint": "hip",
+  "group": "Hip",
+  "description": "Posterior, anterior, minimally invasive anterior and anterolateral approaches to the hip: planes, incision, dissection and dangers.",
+  "tags": [
+    "hip approach",
+    "posterior approach",
+    "Smith-Petersen",
+    "anterolateral",
+    "Watson-Jones",
+    "Hardinge",
+    "DAA",
+    "Moore",
+    "Southern"
+  ],
+  "illustration": "illustrations/tha.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "hoppenfeld",
+      "type": "textbook",
+      "citation": "Hoppenfeld S, de Boer P, Buckley R. Surgical Exposures in Orthopaedics: The Anatomic Approach. 5th ed. Philadelphia: Wolters Kluwer; 2017.",
+      "year": 2017,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Four approaches cover most hip replacements. They differ in the muscle plane used, what they put at risk and how much exposure they give."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Approach",
+            "Plane",
+            "Main advantage",
+            "Main trade-off"
+          ],
+          "rows": [
+            [
+              "Posterior (Moore / Southern)",
+              "Splits gluteus maximus in line with its fibres; no true internervous plane [ref:hoppenfeld|p.1025]",
+              "Quick, safe, one assistant; leaves the abductors alone; excellent femoral shaft view, good for revision [ref:hoppenfeld|p.1022]",
+              "Posterior capsule divided: dislocation is by flexion and internal rotation, so higher dislocation risk in some patients [ref:hoppenfeld|p.1022]"
+            ],
+            [
+              "Anterior (Smith-Petersen)",
+              "Sartorius (femoral nerve) and tensor fasciae latae (superior gluteal nerve); deep: rectus femoris and gluteus medius [ref:hoppenfeld|p.946]",
+              "True internervous plane [ref:hoppenfeld|p.942]",
+              "Does not expose the acetabulum fully unless muscles are stripped off the pelvis [ref:hoppenfeld|p.942]"
+            ],
+            [
+              "Minimally invasive anterior",
+              "Same planes, 8 cm incision from 1 cm below and 1 cm lateral to the ASIS, aimed at the fibular head [ref:hoppenfeld|p.967/968]",
+              "Muscle preserving; supine on a radiolucent table [ref:hoppenfeld|p.964]",
+              "Less exposure, so many surgeons use an image intensifier to check neck cut and cup position [ref:hoppenfeld|p.964]"
+            ],
+            [
+              "Anterolateral (Watson-Jones family)",
+              "Between tensor fasciae latae and gluteus medius; no true internervous plane [ref:hoppenfeld|p.984]",
+              "Excellent acetabular view with safe femoral reaming; most commonly used for total joint replacement in this book [ref:hoppenfeld|p.979]",
+              "Needs partial or full release of the abductor mechanism [ref:hoppenfeld|p.979]"
+            ]
+          ],
+          "caption": "Hip approaches compared [ref:hoppenfeld|p.979/1022]"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Approaches",
+      "kind": "technique",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Posterior approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "True lateral, operative side up. Pad the bony prominences, pillow between the knees, drape the limb free [ref:hoppenfeld|p.1023]"
+            },
+            {
+              "title": "Incision",
+              "detail": "Curved, 10–15 cm, centred on the back of the greater trochanter, starting 6–8 cm above and behind it in line with gluteus maximus [ref:hoppenfeld|p.1024]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Incise the fascia lata, split gluteus maximus bluntly along its fibres and coagulate crossing vessels before they avulse [ref:hoppenfeld|p.1026]"
+            },
+            {
+              "title": "Deep",
+              "detail": "Internally rotate the hip. Stay-suture piriformis and obturator internus, detach about 1 cm from the femur and lay them back over the sciatic nerve. Do not dissect to find the nerve [ref:hoppenfeld|p.1028]"
+            },
+            {
+              "title": "Capsule",
+              "detail": "Longitudinal or T-shaped capsulotomy; dislocate by internal rotation [ref:hoppenfeld|p.1028]"
+            },
+            {
+              "title": "Enlarging",
+              "detail": "Lengthen incision or fascia, detach the upper half of quadratus femoris about 1 cm from its insertion, or release the gluteus maximus tendon [ref:hoppenfeld|p.1034]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Anterior (Smith-Petersen) approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "Supine [ref:hoppenfeld|p.943]"
+            },
+            {
+              "title": "Incision",
+              "detail": "8–10 cm along the front half of the iliac crest to the ASIS, then 8–10 cm down towards the lateral border of the patella [ref:hoppenfeld|p.944]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Find the sartorius and tensor interval 4–5 cm below the ASIS. Protect the lateral femoral cutaneous nerve. Ligate the ascending branch of the lateral circumflex femoral artery [ref:hoppenfeld|p.947/951]"
+            },
+            {
+              "title": "Deep",
+              "detail": "Detach the rectus femoris origins and retract medially; retract gluteus medius laterally; release iliocapsularis from the capsule [ref:hoppenfeld|p.952]"
+            },
+            {
+              "title": "Capsule",
+              "detail": "Adduct and externally rotate, incise capsule, dislocate by external rotation [ref:hoppenfeld|p.952]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Anterolateral approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "Supine, near the table edge so the buttock overhangs; tilt the table away. Remember the tilt when positioning the cup [ref:hoppenfeld|p.980]"
+            },
+            {
+              "title": "Incision",
+              "detail": "8–15 cm straight, centred on the tip of the greater trochanter, crossing its posterior third [ref:hoppenfeld|p.983]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Incise the fascia lata at the back of the trochanter, find the tensor and gluteus medius interval, ligate the crossing vessels, retract medius and minimus [ref:hoppenfeld|p.985]"
+            },
+            {
+              "title": "Capsule",
+              "detail": "Externally rotate; preserve the fat pad over the anterior capsule [ref:hoppenfeld|p.987]"
+            },
+            {
+              "title": "Deep",
+              "detail": "Partial or full release of the abductor mechanism to allow adduction for femoral reaming and a fuller acetabular view [ref:hoppenfeld|p.979]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Dangers",
+      "kind": "complications",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Approach",
+            "Danger",
+            "How to avoid"
+          ],
+          "rows": [
+            [
+              "Posterior",
+              "Sciatic nerve: compression by the posterior blade of a self-retaining retractor; it may divide high into two trunks [ref:hoppenfeld|p.1032]",
+              "Keep retractors on the cut rotators, not on the nerve; look for a second trunk if the nerve looks small [ref:hoppenfeld|p.1032]"
+            ],
+            [
+              "Posterior",
+              "Inferior gluteal artery [ref:hoppenfeld|p.1032/1033]",
+              "Coagulate branches while splitting gluteus maximus [ref:hoppenfeld|p.1033]"
+            ],
+            [
+              "Anterior",
+              "Lateral femoral cutaneous nerve: neuroma and numbness [ref:hoppenfeld|p.953]",
+              "Stay in the fascial sheath of the tensor; protect it [ref:hoppenfeld|p.947/953]"
+            ],
+            [
+              "Anterior",
+              "Ascending branch of the lateral circumflex femoral artery [ref:hoppenfeld|p.954]",
+              "Ligate or coagulate in the interval [ref:hoppenfeld|p.954]"
+            ],
+            [
+              "Anterior",
+              "Femoral pulse lies well medial to the interval [ref:hoppenfeld|p.952]",
+              "If you feel it near your dissection you are out of plane [ref:hoppenfeld|p.952]"
+            ],
+            [
+              "Anterolateral",
+              "Superior gluteal nerve: enters the tensor close to its origin [ref:hoppenfeld|p.984]",
+              "Do not develop the plane up to the iliac origins of both muscles [ref:hoppenfeld|p.984]"
+            ]
+          ],
+          "caption": "Dangers by approach"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Related",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tha",
+            "revision-tha"
+          ]
+        }
+      ]
+    }
+  ]
+}

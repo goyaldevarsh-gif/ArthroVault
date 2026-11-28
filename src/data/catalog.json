@@ -15,6 +15,18 @@
           ]
         },
         {
+          "id": "hip-surgical-approaches",
+          "title": "Hip Surgical Approaches",
+          "shortTitle": "Hip approaches",
+          "tags": [
+            "hip approach",
+            "posterior approach",
+            "Smith-Petersen",
+            "anterolateral",
+            "Watson-Jones"
+          ]
+        },
+        {
           "id": "revision-tha",
           "title": "Revision Total Hip Arthroplasty",
           "shortTitle": "Revision THA",
@@ -88,6 +100,18 @@
             "TKA",
             "TKR",
             "knee replacement"
+          ]
+        },
+        {
+          "id": "knee-surgical-approaches",
+          "title": "Knee Surgical Approach (TKA)",
+          "shortTitle": "TKA approach",
+          "tags": [
+            "medial parapatellar",
+            "TKA approach",
+            "knee exposure",
+            "patellar eversion",
+            "quadriceps split"
           ]
         },
         {
