@@ -176,8 +176,39 @@
      "caption": "Matching the repair to the tear"
     },
     {
-     "type": "pending",
-     "note": "Double-row and suture-bridge steps, and mobilisation techniques, have not yet been summarised."
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Prepare",
+       "detail": "Complete bursectomy to see the whole tear margin and the musculotendinous junction; clear bursal leaders; light burr 'dusting' of the tuberosity, because most healing blood supply comes from bone [ref:aana-shoulder|p.138]"
+      },
+      {
+       "title": "Medial anchors",
+       "detail": "Spinal needle to find the angle from the lateral acromion; bone socket just lateral to the articular margin and about 5 mm posterior to the bicipital groove; anchor at or just below bone surface [ref:aana-shoulder|p.138]"
+      },
+      {
+       "title": "Pass medial sutures",
+       "detail": "Place 2–3 mm lateral to the musculotendinous junction. Too medial overtensions the repair and may cause medial failure; too lateral undertensions it [ref:aana-shoulder|p.138-139]"
+      },
+      {
+       "title": "Medial mattress",
+       "detail": "A double-pulley medial mattress stitch seals the joint and supports the knotless repair; use a six-throw surgeon's knot, second knot static [ref:aana-shoulder|p.140]"
+      },
+      {
+       "title": "Rotator cable and dog ears",
+       "detail": "Cinch-loop sutures at the anterior and posterior margins reduce dog ears and reinforce the cable attachments [ref:aana-shoulder|p.140]"
+      },
+      {
+       "title": "Lateral row",
+       "detail": "Cross the tape limbs and fix with two lateral anchors, at least 5 mm distal to the lateral corner of the greater tuberosity; use a 70° scope to see the lateral gutter; remove all slack before seating [ref:aana-shoulder|p.141/143-144]"
+      }
+     ],
+     "title": "Linked double-row (suture-bridge) repair (AANA Ch. 12)"
+    },
+    {
+     "type": "warning",
+     "text": "If tendon mobility or length does not allow a reasonably tension-free repair, the authors do not reconstruct the footprint [ref:aana-shoulder|p.137].",
+     "title": "Do not force it"
     }
    ]
   },
@@ -279,8 +310,108 @@
    "order": 7,
    "blocks": [
     {
-     "type": "paragraph",
-     "text": "Landmark trials and guideline summaries for rotator cuff repair are under development."
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "AANA Shoulder, Ch. 12",
+     "text": "Re-tear rates fall with double-row repair in pooled data. The chapter also cites Denard et al.: a traditional double-row repair of a massive tear was 4.9 times more likely to give a good or excellent result than single-row at a mean of 99 months. Original papers not yet checked [ref:aana-shoulder|p.135].",
+     "refIds": [
+      "aana-shoulder"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Item",
+      "Chapter figure"
+     ],
+     "rows": [
+      [
+       "Healing after suture-bridge (Frank et al.)",
+       "88% of 25 tears [ref:aana-shoulder|p.135]"
+      ],
+      [
+       "Healing after suture-bridge (Toussaint et al.)",
+       "92% small tears, 84% massive tears, 154 repairs [ref:aana-shoulder|p.135]"
+      ],
+      [
+       "Medial failure when MT junction visualised (Neyton et al.)",
+       "1 in 107 [ref:aana-shoulder|p.143]"
+      ]
+     ],
+     "caption": "Figures as quoted in the chapter"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Single-row or Double-row? Choosing the Repair",
+   "kind": "management",
+   "order": 3.5,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Full-thickness cuff tear: planning the repair",
+     "root": {
+      "label": "Symptomatic full-thickness tear, MRI reviewed",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Tendon reaches within 3–4 mm of the lateral tuberosity edge",
+        "node": {
+         "label": "Repair with a double-row suture bridge",
+         "tone": "action",
+         "note": "Adequate length and mobility is the indication [ref:aana-shoulder|p.135]"
+        }
+       },
+       {
+        "label": "Tendon retracted or tight",
+        "node": {
+         "label": "Release first",
+         "tone": "action",
+         "note": "Bursal, intra-articular, posterior interval slide, then anterior slide, then re-assess [ref:aana-shoulder|p.49-58]"
+        }
+       },
+       {
+        "label": "No reasonably tension-free repair",
+        "node": {
+         "label": "Do not force a footprint repair",
+         "tone": "stop",
+         "note": "[ref:aana-shoulder|p.137]"
+        }
+       }
+      ]
+     },
+     "source": "AANA Shoulder, Ch. 5 and 12"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Single-row",
+      "Linked double-row"
+     ],
+     "rows": [
+      [
+       "Re-tear, tears under 3 cm",
+       "19%",
+       "7%"
+      ],
+      [
+       "Re-tear, tears over 3 cm",
+       "45%",
+       "26%"
+      ]
+     ],
+     "caption": "Pooled re-tear rates, Duquin et al., 23 articles, 1252 repairs (as cited in the chapter) [ref:aana-shoulder|p.135]"
+    },
+    {
+     "type": "pearl",
+     "text": "The chapter authors regard suture-bridging double-row as the current standard of care. A healed repair is linked to better mid- and long-term function [ref:aana-shoulder|p.135]. This is the chapter's view and the cited data are not yet checked against the original papers.",
+     "title": "What the book says"
+    },
+    {
+     "type": "pending",
+     "note": "Partial-thickness transtendon repair (Ch. 20) and the extra-articular subscapularis repair (Ch. 19) are not yet summarised."
     }
    ]
   }
