@@ -1,1131 +1,1162 @@
 {
- "id": "primary-tka",
- "title": "Primary Total Knee Arthroplasty",
- "shortTitle": "Primary TKA",
- "category": "arthroplasty",
- "joint": "knee",
- "group": "Knee",
- "description": "Indications, optimisation, alignment, exposure, bone cuts, gap balancing, deformity correction and early rehabilitation for primary TKA.",
- "tags": [
-  "TKA",
-  "TKR",
-  "total knee replacement",
-  "knee arthroplasty",
-  "gap balancing",
-  "alignment",
-  "varus knee",
-  "valgus knee"
- ],
- "illustration": "illustrations/tka.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-knee",
-   "type": "textbook",
-   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "cora-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
-  },
-  {
-   "id": "cristal",
-   "type": "paper",
-   "citation": "CRISTAL Study Group (Sidhu VS, et al.). Effect of aspirin vs enoxaparin on symptomatic venous thromboembolism in patients undergoing hip or knee arthroplasty: the CRISTAL randomized trial. JAMA. 2022;328(8):719-727.",
-   "year": 2022,
-   "doi": "10.1001/jama.2022.13416",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399863",
-   "verified": true
-  },
-  {
-   "id": "aaos-smoak",
-   "type": "guideline",
-   "citation": "American Academy of Orthopaedic Surgeons. Surgical Management of Osteoarthritis of the Knee: Evidence-Based Clinical Practice Guideline. Published 2 December 2022.",
-   "year": 2022,
-   "url": "https://www.aaos.org/quality/quality-programs/surgical-management-of-osteoarthritis-of-the-knee",
-   "verified": true,
-   "note": "Publication date checked on the AAOS page. Individual recommendations not yet summarised here."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "primary-tka",
+  "title": "Primary Total Knee Arthroplasty",
+  "shortTitle": "Primary TKA",
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Indications, optimisation, alignment, exposure, bone cuts, gap balancing, deformity correction and early rehabilitation for primary TKA.",
+  "tags": [
+    "TKA",
+    "TKR",
+    "total knee replacement",
+    "knee arthroplasty",
+    "gap balancing",
+    "alignment",
+    "varus knee",
+    "valgus knee"
+  ],
+  "illustration": "illustrations/tka.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "TKA aims for a **pain-free, functional knee — not a normal one**. Counsel accordingly: roughly 15–20% of patients remain dissatisfied and 10–20% have persistent pain [ref:cora-notes]."
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Disabling pain with radiographic arthritis after failed non-operative care is the indication [ref:campbell-knee|p.434]. A limp, stiffness or a short leg alone is not.",
-      "Use the **least constraint that gives a stable knee**, decided before surgery, with the next level of implant ready [ref:cora-notes][ref:campbell-knee|p.409-412].",
-      "Balance = **rectangular, equal extension and flexion gaps**. Osteophytes first, then small releases, re-checking after each step [ref:cora-notes][ref:campbell-knee|p.444].",
-      "Early revision (<2 years) is infection until proven otherwise; late revision is usually aseptic loosening [ref:campbell-knee|p.432]."
-     ],
-     "title": "Key points"
+      "id": "cora-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
     },
     {
-     "type": "flowchart",
-     "title": "TKA on one page",
-     "root": {
-      "label": "Pre-op: indication → red flags → optimise → imaging (standing AP, lateral, skyline, long-leg) → template → consent",
-      "tone": "action",
-      "branches": [
-       {
-        "label": "then",
-        "node": {
-         "label": "OT set-up: antibiotic + TXA, positioning, implant and next-level constraint ready",
-         "branches": [
-          {
-           "label": "then",
-           "node": {
-            "label": "Exposure → bone cuts → balance → trials and patellar tracking",
+      "id": "cristal",
+      "type": "paper",
+      "citation": "CRISTAL Study Group (Sidhu VS, et al.). Effect of aspirin vs enoxaparin on symptomatic venous thromboembolism in patients undergoing hip or knee arthroplasty: the CRISTAL randomized trial. JAMA. 2022;328(8):719-727.",
+      "year": 2022,
+      "doi": "10.1001/jama.2022.13416",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399863",
+      "verified": true
+    },
+    {
+      "id": "aaos-smoak",
+      "type": "guideline",
+      "citation": "American Academy of Orthopaedic Surgeons. Surgical Management of Osteoarthritis of the Knee: Evidence-Based Clinical Practice Guideline. Published 2 December 2022.",
+      "year": 2022,
+      "url": "https://www.aaos.org/quality/quality-programs/surgical-management-of-osteoarthritis-of-the-knee",
+      "verified": true,
+      "note": "Publication date checked on the AAOS page. Individual recommendations not yet summarised here."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "TKA aims for a **pain-free, functional knee — not a normal one**. Counsel accordingly: roughly 15–20% of patients remain dissatisfied and 10–20% have persistent pain [ref:cora-notes]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Disabling pain with radiographic arthritis after failed non-operative care is the indication [ref:campbell-knee|p.434]. A limp, stiffness or a short leg alone is not.",
+            "Use the **least constraint that gives a stable knee**, decided before surgery, with the next level of implant ready [ref:cora-notes][ref:campbell-knee|p.409-412].",
+            "Balance = **rectangular, equal extension and flexion gaps**. Osteophytes first, then small releases, re-checking after each step [ref:cora-notes][ref:campbell-knee|p.444].",
+            "Early revision (<2 years) is infection until proven otherwise; late revision is usually aseptic loosening [ref:campbell-knee|p.432]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "flowchart",
+          "title": "TKA on one page",
+          "root": {
+            "label": "Pre-op: indication → red flags → optimise → imaging (standing AP, lateral, skyline, long-leg) → template → consent",
+            "tone": "action",
             "branches": [
-             {
-              "label": "then",
-              "node": {
-               "label": "Cement, patella, close at ~40° flexion → mobilise day 0",
-               "tone": "action"
+              {
+                "label": "then",
+                "node": {
+                  "label": "OT set-up: antibiotic + TXA, positioning, implant and next-level constraint ready",
+                  "branches": [
+                    {
+                      "label": "then",
+                      "node": {
+                        "label": "Exposure → bone cuts → balance → trials and patellar tracking",
+                        "branches": [
+                          {
+                            "label": "then",
+                            "node": {
+                              "label": "Cement, patella, close at ~40° flexion → mobilise day 0",
+                              "tone": "action"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
               }
-             }
             ]
-           }
-          }
-         ]
+          },
+          "source": "Source: personal course notes merged with Campbell 14th ed. [ref:cora-notes]"
+        },
+        {
+          "type": "image",
+          "src": "brand/onboarding-arthroplasty.webp",
+          "alt": "Illustration of a total knee arthroplasty",
+          "caption": "Components of a TKA: femoral component, polyethylene insert and tibial tray.",
+          "kind": "illustrative"
         }
-       }
       ]
-     },
-     "source": "Source: personal course notes merged with Campbell 14th ed. [ref:cora-notes]"
     },
     {
-     "type": "image",
-     "src": "brand/onboarding-arthroplasty.webp",
-     "alt": "Illustration of a total knee arthroplasty",
-     "caption": "Components of a TKA: femoral component, polyethylene insert and tibial tray.",
-     "kind": "illustrative"
-    }
-   ]
-  },
-  {
-   "id": "anatomy",
-   "title": "Anatomy & Biomechanics",
-   "kind": "anatomy",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "heading",
-     "text": "Alignment numbers"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Item",
-      "Value",
-      "Source"
-     ],
-     "rows": [
-      [
-       "mLDFA / MPTA",
-       "~87° (normal 85–90°); each joint line ~3° varus to its mechanical axis",
-       "Course notes [ref:cora-notes]"
-      ],
-      [
-       "HKA",
-       "~180° (neutral); joint line parallel to the floor in stance",
-       "Course notes [ref:cora-notes]"
-      ],
-      [
-       "Femoral anatomic axis",
-       "6 ± 2° valgus",
-       "Campbell [ref:campbell-knee|p.417]"
-      ],
-      [
-       "Femoral component target",
-       "5–7° valgus to the anatomic axis; cut perpendicular to the mechanical axis",
-       "Campbell [ref:campbell-knee|p.417-418]"
-      ],
-      [
-       "Tibial component",
-       "Perpendicular to the mechanical axis; >5° varus tends to subside further",
-       "Campbell [ref:campbell-knee|p.417]"
-      ],
-      [
-       "Femoral rotation",
-       "~3° external rotation to the posterior condylar axis",
-       "Campbell [ref:campbell-knee|p.418]"
+      "id": "anatomy",
+      "title": "Anatomy & Biomechanics",
+      "kind": "anatomy",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Alignment numbers"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "mLDFA / MPTA",
+              "~87° (normal 85–90°); each joint line ~3° varus to its mechanical axis",
+              "Course notes [ref:cora-notes]"
+            ],
+            [
+              "HKA",
+              "~180° (neutral); joint line parallel to the floor in stance",
+              "Course notes [ref:cora-notes]"
+            ],
+            [
+              "Femoral anatomic axis",
+              "6 ± 2° valgus",
+              "Campbell [ref:campbell-knee|p.417]"
+            ],
+            [
+              "Femoral component target",
+              "5–7° valgus to the anatomic axis; cut perpendicular to the mechanical axis",
+              "Campbell [ref:campbell-knee|p.417-418]"
+            ],
+            [
+              "Tibial component",
+              "Perpendicular to the mechanical axis; >5° varus tends to subside further",
+              "Campbell [ref:campbell-knee|p.417]"
+            ],
+            [
+              "Femoral rotation",
+              "~3° external rotation to the posterior condylar axis",
+              "Campbell [ref:campbell-knee|p.418]"
+            ]
+          ],
+          "caption": "Coronal and rotational alignment"
+        },
+        {
+          "type": "pearl",
+          "text": "Valgus cut angle (VCA) = femoral anatomic axis minus mechanical axis, measured on a **full-length standing AP** with the patella forward. The normal range is wide (~2–9°), so do not set 5° blindly — every degree of error appears in component alignment [ref:cora-notes]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Long-leg film is essential with femoral bowing, extra-articular deformity, hip pathology or hardware, severe deformity (>~15°) or FFD [ref:cora-notes][ref:campbell-knee|p.434].",
+            "IM entry: roof of the notch just anterior to the PCL origin, slightly medial. Too medial = varus cut, too lateral = valgus cut [ref:cora-notes].",
+            "Vent the canal (larger entry hole + fluted rod) to reduce fat embolism [ref:campbell-knee|p.437]."
+          ],
+          "title": "Distal femoral cut"
+        },
+        {
+          "type": "heading",
+          "text": "Kinematics"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Medial pivot: the medial condyle moves ~2 mm and the lateral ~21 mm posteriorly in flexion, so the tibia internally rotates [ref:campbell-knee|p.413].",
+            "Flexion needed for ADL: swing 67°, stairs up 83°, stairs down 90°, rising from a chair 93° [ref:campbell-knee|p.414].",
+            "The patella increases the extensor lever arm, most at 20–30° flexion. PF joint reaction force is 2–5× body weight in ADL and 7–8× in deep squat [ref:campbell-knee|p.419-420].",
+            "Patellar contact moves from inferior (~20°) to superior (~90°); beyond 120° only the edges contact [ref:campbell-knee|p.420]."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Joint line"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Resection thickness = implant thickness (~8–10 mm) keeps the joint line unchanged. Under-resection = tight and lower; over-resection = loose and higher [ref:cora-notes].",
+            "Tolerate about **4 mm** change. Even when cutting extra distal femur for an FFD, do not raise the joint line more than 4 mm or mid-flexion instability follows [ref:campbell-knee|p.439][ref:campbell-knee|p.447]."
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "knee-alignment",
+            "gap-balancing"
+          ]
+        }
       ]
-     ],
-     "caption": "Coronal and rotational alignment"
     },
     {
-     "type": "pearl",
-     "text": "Valgus cut angle (VCA) = femoral anatomic axis minus mechanical axis, measured on a **full-length standing AP** with the patella forward. The normal range is wide (~2–9°), so do not set 5° blindly — every degree of error appears in component alignment [ref:cora-notes]."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Long-leg film is essential with femoral bowing, extra-articular deformity, hip pathology or hardware, severe deformity (>~15°) or FFD [ref:cora-notes][ref:campbell-knee|p.434].",
-      "IM entry: roof of the notch just anterior to the PCL origin, slightly medial. Too medial = varus cut, too lateral = valgus cut [ref:cora-notes].",
-      "Vent the canal (larger entry hole + fluted rod) to reduce fat embolism [ref:campbell-knee|p.437]."
-     ],
-     "title": "Distal femoral cut"
-    },
-    {
-     "type": "heading",
-     "text": "Kinematics"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Medial pivot: the medial condyle moves ~2 mm and the lateral ~21 mm posteriorly in flexion, so the tibia internally rotates [ref:campbell-knee|p.413].",
-      "Flexion needed for ADL: swing 67°, stairs up 83°, stairs down 90°, rising from a chair 93° [ref:campbell-knee|p.414].",
-      "The patella increases the extensor lever arm, most at 20–30° flexion. PF joint reaction force is 2–5× body weight in ADL and 7–8× in deep squat [ref:campbell-knee|p.419-420].",
-      "Patellar contact moves from inferior (~20°) to superior (~90°); beyond 120° only the edges contact [ref:campbell-knee|p.420]."
-     ]
-    },
-    {
-     "type": "heading",
-     "text": "Joint line"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Resection thickness = implant thickness (~8–10 mm) keeps the joint line unchanged. Under-resection = tight and lower; over-resection = loose and higher [ref:cora-notes].",
-      "Tolerate about **4 mm** change. Even when cutting extra distal femur for an FFD, do not raise the joint line more than 4 mm or mid-flexion instability follows [ref:campbell-knee|p.439][ref:campbell-knee|p.447]."
-     ]
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "knee-alignment",
-      "gap-balancing"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Pain pattern: mechanical vs **rest/night pain** — rest pain in knee OA means something else until proven otherwise (infection, crystal arthropathy, SONK/insufficiency fracture, referred pain, tumour) [ref:cora-notes].",
-      "Functional limit: walking distance, stairs, sitting cross-legged/floor-level activities (counsel early).",
-      "Previous surgery and scars, infection history (skin, dental, urinary), diabetes, anaemia, renal function, smoking, opioid use, depression and expectations [ref:cora-notes]."
-     ],
-     "title": "History"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Exclude mimics: hip and spine (buttock–thigh pain, neurological signs), referred hip pain, trochanteric pain, vascular claudication, CRPS, inflammatory arthritis [ref:cora-notes][ref:campbell-knee|p.425].",
-      "Hip and knee both arthritic: do the hip first — rehabilitation after the hip is easier [ref:campbell-knee|p.425]."
-     ],
-     "title": "Differential diagnosis"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Gait: watch 15–20 steps for lateral thrust or back-knee (recurvatum) thrust [ref:cora-notes].",
-      "Deformity: varus/valgus — is it **correctable, partially correctable or rigid**? Fixed flexion deformity, recurvatum and extensor lag.",
-      "Stability: varus/valgus stress at 0° and 30°, Lachman, posterior drawer [ref:cora-notes].",
-      "Range of motion: active vs passive; stiffness after warm-up.",
-      "Patellofemoral: tracking, crepitus, tenderness.",
-      "Neurovascular status, skin condition and previous incisions."
-     ],
-     "title": "Examination"
-    },
-    {
-     "type": "tests",
-     "tests": [
-      {
-       "name": "Varus–valgus stress at 0° and 30°",
-       "purpose": "Assess collateral integrity and whether the deformity is correctable before planning constraint.",
-       "howTo": "Apply varus then valgus stress with the knee in full extension and at 20–30° flexion.",
-       "positive": "Opening that does not correct to neutral (rigid) or excessive opening on the convex side (attenuated collateral).",
-       "significance": "Pliable <10° → routine TKA. Rigid >15° → extended release ± reduction osteotomy. Incompetent MCL → VVC/CCK with stems [ref:cora-notes].",
-       "limitations": "Pain and guarding limit assessment; examination under anaesthesia is more reliable in valgus knees."
-      },
-      {
-       "name": "Gait thrust observation",
-       "purpose": "Detect dynamic coronal instability.",
-       "howTo": "Observe the patient walking 15–20 steps from front and side.",
-       "positive": "Lateral thrust in stance (varus knee) or back-knee thrust (recurvatum).",
-       "significance": "Suggests collateral laxity or quadriceps weakness; influences constraint choice (recurvatum with weak quads → hinge or VVC with extension stop) [ref:cora-notes].",
-       "limitations": "Qualitative; may be masked by antalgic gait."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Investigations & Imaging",
-   "kind": "investigations",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Weight-bearing AP, lateral and skyline views; Rosenberg (PA flexion) view for joint-space narrowing [ref:cora-notes].",
-      "**Full-length standing AP** for mechanical axis, VCA, femoral/tibial bowing and extra-articular deformity [ref:campbell-knee|p.434].",
-      "Skyline is essential in valgus knees: lateral condyle hypoplasia, flat trochlea, patellar tilt [ref:cora-notes]."
-     ],
-     "title": "Radiographs"
-    },
-    {
-     "type": "image",
-     "alt": "Example standing AP, lateral and skyline views — licensed image to be added",
-     "caption": "Example standing AP, lateral and skyline views — licensed image to be added",
-     "kind": "placeholder"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Five features to read on a severe-deformity film: mechanical deformity (HKA); joint divergence angle and lateral translation; extra-articular deformity (bowing); depth of medial bone defect; osteophyte burden [ref:cora-notes]."
-     ],
-     "title": "Pre-operative templating"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Test",
-      "Target / threshold",
-      "Source"
-     ],
-     "rows": [
-      [
-       "HbA1c",
-       "Aim <7.5%, accept <8%; above this optimise or individualise",
-       "Campbell [ref:campbell-knee|p.435]; course notes [ref:cora-notes]"
-      ],
-      [
-       "Fructosamine",
-       "~>292–293 µmol/L = higher risk (use when HbA1c is unreliable)",
-       "Campbell [ref:campbell-knee|p.435]; course notes [ref:cora-notes]"
-      ],
-      [
-       "Haemoglobin",
-       "Screen ≥4 weeks ahead; course used ≥13 g/dL for both sexes",
-       "Course notes [ref:cora-notes]"
-      ],
-      [
-       "Albumin / lymphocyte count",
-       "Albumin <3.5 g/dL, TLC <1200 = malnutrition risk",
-       "Campbell [ref:campbell-knee|p.435]"
-      ],
-      [
-       "Renal function",
-       "eGFR (not creatinine alone) and trend",
-       "Course notes [ref:cora-notes]"
-      ],
-      [
-       "Blood",
-       "Cross-match for 1000–1500 mL expected loss; ECG; coagulation only with a bleeding history",
-       "Campbell [ref:campbell-knee|p.434]"
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Pain pattern: mechanical vs **rest/night pain** — rest pain in knee OA means something else until proven otherwise (infection, crystal arthropathy, SONK/insufficiency fracture, referred pain, tumour) [ref:cora-notes].",
+            "Functional limit: walking distance, stairs, sitting cross-legged/floor-level activities (counsel early).",
+            "Previous surgery and scars, infection history (skin, dental, urinary), diabetes, anaemia, renal function, smoking, opioid use, depression and expectations [ref:cora-notes]."
+          ],
+          "title": "History"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Exclude mimics: hip and spine (buttock–thigh pain, neurological signs), referred hip pain, trochanteric pain, vascular claudication, CRPS, inflammatory arthritis [ref:cora-notes][ref:campbell-knee|p.425].",
+            "Hip and knee both arthritic: do the hip first — rehabilitation after the hip is easier [ref:campbell-knee|p.425]."
+          ],
+          "title": "Differential diagnosis"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gait: watch 15–20 steps for lateral thrust or back-knee (recurvatum) thrust [ref:cora-notes].",
+            "Deformity: varus/valgus — is it **correctable, partially correctable or rigid**? Fixed flexion deformity, recurvatum and extensor lag.",
+            "Stability: varus/valgus stress at 0° and 30°, Lachman, posterior drawer [ref:cora-notes].",
+            "Range of motion: active vs passive; stiffness after warm-up.",
+            "Patellofemoral: tracking, crepitus, tenderness.",
+            "Neurovascular status, skin condition and previous incisions."
+          ],
+          "title": "Examination"
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Varus–valgus stress at 0° and 30°",
+              "purpose": "Assess collateral integrity and whether the deformity is correctable before planning constraint.",
+              "howTo": "Apply varus then valgus stress with the knee in full extension and at 20–30° flexion.",
+              "positive": "Opening that does not correct to neutral (rigid) or excessive opening on the convex side (attenuated collateral).",
+              "significance": "Pliable <10° → routine TKA. Rigid >15° → extended release ± reduction osteotomy. Incompetent MCL → VVC/CCK with stems [ref:cora-notes].",
+              "limitations": "Pain and guarding limit assessment; examination under anaesthesia is more reliable in valgus knees."
+            },
+            {
+              "name": "Gait thrust observation",
+              "purpose": "Detect dynamic coronal instability.",
+              "howTo": "Observe the patient walking 15–20 steps from front and side.",
+              "positive": "Lateral thrust in stance (varus knee) or back-knee thrust (recurvatum).",
+              "significance": "Suggests collateral laxity or quadriceps weakness; influences constraint choice (recurvatum with weak quads → hinge or VVC with extension stop) [ref:cora-notes].",
+              "limitations": "Qualitative; may be masked by antalgic gait."
+            }
+          ]
+        }
       ]
-     ],
-     "caption": "Pre-operative laboratory work-up",
-     "note": "Hb for women: the Campbell hip chapter uses <12 g/dL; the course used 13 g/dL. Thresholds trigger optimisation; they are not reasons to refuse surgery."
     },
     {
-     "type": "warning",
-     "text": "HbA1c is unreliable in iron-deficiency anaemia (falsely high), haemolysis/transfusion (falsely low), haemoglobinopathies and CKD. Use fructosamine or glucose monitoring instead [ref:cora-notes].",
-     "title": "HbA1c pitfalls"
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "pji"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "classification",
-   "title": "Classification & Grading",
-   "kind": "classification",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Grade the arthritis radiographically and classify deformity and bone loss for planning:"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kellgren–Lawrence and Ahlbäck grades for radiographic OA (see Classifications).",
-      "Deformity: correctable vs rigid; MCL competent vs incompetent; recurvatum with weak quadriceps [ref:cora-notes].",
-      "Bone defects: <5 mm, contained, large non-contained, revision-level (AORI F/T 1–3) [ref:campbell-knee|p.449-450]."
-     ]
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Exam finding",
-      "Soft-tissue strategy",
-      "Implant"
-     ],
-     "rows": [
-      [
-       "Pliable varus/valgus <10°",
-       "Routine + osteophyte clearance",
-       "Unconstrained / PS"
-      ],
-      [
-       "Rigid >15°",
-       "Extended release + reduction osteotomy",
-       "PS, stems/augments ready"
-      ],
-      [
-       "Severe thrust / incompetent MCL",
-       "Do not chase the attenuated sleeve; balance to neutral",
-       "VVC / CCK + stems"
-      ],
-      [
-       "Recurvatum, quadriceps ≤3/5",
-       "Under-resect bone, no capsular release",
-       "Rotating hinge or VVC with extension stop"
+      "id": "investigations",
+      "title": "Investigations & Imaging",
+      "kind": "investigations",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Weight-bearing AP, lateral and skyline views; Rosenberg (PA flexion) view for joint-space narrowing [ref:cora-notes].",
+            "**Full-length standing AP** for mechanical axis, VCA, femoral/tibial bowing and extra-articular deformity [ref:campbell-knee|p.434].",
+            "Skyline is essential in valgus knees: lateral condyle hypoplasia, flat trochlea, patellar tilt [ref:cora-notes]."
+          ],
+          "title": "Radiographs"
+        },
+        {
+          "type": "image",
+          "alt": "Example standing AP, lateral and skyline views — licensed image to be added",
+          "caption": "Example standing AP, lateral and skyline views — licensed image to be added",
+          "kind": "placeholder"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Five features to read on a severe-deformity film: mechanical deformity (HKA); joint divergence angle and lateral translation; extra-articular deformity (bowing); depth of medial bone defect; osteophyte burden [ref:cora-notes]."
+          ],
+          "title": "Pre-operative templating"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "Target / threshold",
+            "Source"
+          ],
+          "rows": [
+            [
+              "HbA1c",
+              "Aim <7.5%, accept <8%; above this optimise or individualise",
+              "Campbell [ref:campbell-knee|p.435]; course notes [ref:cora-notes]"
+            ],
+            [
+              "Fructosamine",
+              "~>292–293 µmol/L = higher risk (use when HbA1c is unreliable)",
+              "Campbell [ref:campbell-knee|p.435]; course notes [ref:cora-notes]"
+            ],
+            [
+              "Haemoglobin",
+              "Screen ≥4 weeks ahead; course used ≥13 g/dL for both sexes",
+              "Course notes [ref:cora-notes]"
+            ],
+            [
+              "Albumin / lymphocyte count",
+              "Albumin <3.5 g/dL, TLC <1200 = malnutrition risk",
+              "Campbell [ref:campbell-knee|p.435]"
+            ],
+            [
+              "Renal function",
+              "eGFR (not creatinine alone) and trend",
+              "Course notes [ref:cora-notes]"
+            ],
+            [
+              "Blood",
+              "Cross-match for 1000–1500 mL expected loss; ECG; coagulation only with a bleeding history",
+              "Campbell [ref:campbell-knee|p.434]"
+            ]
+          ],
+          "caption": "Pre-operative laboratory work-up",
+          "note": "Hb for women: the Campbell hip chapter uses <12 g/dL; the course used 13 g/dL. Thresholds trigger optimisation; they are not reasons to refuse surgery."
+        },
+        {
+          "type": "warning",
+          "text": "HbA1c is unreliable in iron-deficiency anaemia (falsely high), haemolysis/transfusion (falsely low), haemoglobinopathies and CKD. Use fructosamine or glucose monitoring instead [ref:cora-notes].",
+          "title": "HbA1c pitfalls"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "pji"
+          ]
+        }
       ]
-     ],
-     "caption": "Clinical-to-OR translation (course notes [ref:cora-notes])"
     },
     {
-     "type": "link",
-     "label": "Kellgren–Lawrence grading",
-     "url": "#/classifications/kellgren-lawrence"
-    },
-    {
-     "type": "link",
-     "label": "AORI bone defect classification",
-     "url": "#/classifications/aori"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Management",
-   "kind": "management",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Indication: disabling pain from severe arthritis correlating with imaging after failed conservative care [ref:campbell-knee|p.425].",
-      "Younger patients only with major disability (systemic arthritis, osteonecrosis with collapse) [ref:campbell-knee|p.425].",
-      "Fixed flexion contracture >20° or severe laxity favours earlier surgery [ref:campbell-knee|p.425]."
-     ],
-     "title": "Indications"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Type",
-      "Contraindications"
-     ],
-     "rows": [
-      [
-       "Absolute",
-       "Recent or current knee sepsis; a remote active infection source; extensor mechanism discontinuity; neuromuscular recurvatum; a painless, functioning arthrodesis [ref:campbell-knee|p.425]"
-      ],
-      [
-       "Relative",
-       "Poor medical status, immunodeficiency, severe ipsilateral hip OA (do the hip first), vascular disease, psoriasis in the field, venous stasis, neuropathic joint, BMI ≥45, recurrent UTI, nearby osteomyelitis [ref:campbell-knee|p.425]"
+      "id": "classification",
+      "title": "Classification & Grading",
+      "kind": "classification",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Grade the arthritis radiographically and classify deformity and bone loss for planning:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Kellgren–Lawrence and Ahlbäck grades for radiographic OA (see Classifications).",
+            "Deformity: correctable vs rigid; MCL competent vs incompetent; recurvatum with weak quadriceps [ref:cora-notes].",
+            "Bone defects: <5 mm, contained, large non-contained, revision-level (AORI F/T 1–3) [ref:campbell-knee|p.449-450]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Exam finding",
+            "Soft-tissue strategy",
+            "Implant"
+          ],
+          "rows": [
+            [
+              "Pliable varus/valgus <10°",
+              "Routine + osteophyte clearance",
+              "Unconstrained / PS"
+            ],
+            [
+              "Rigid >15°",
+              "Extended release + reduction osteotomy",
+              "PS, stems/augments ready"
+            ],
+            [
+              "Severe thrust / incompetent MCL",
+              "Do not chase the attenuated sleeve; balance to neutral",
+              "VVC / CCK + stems"
+            ],
+            [
+              "Recurvatum, quadriceps ≤3/5",
+              "Under-resect bone, no capsular release",
+              "Rotating hinge or VVC with extension stop"
+            ]
+          ],
+          "caption": "Clinical-to-OR translation (course notes [ref:cora-notes])"
+        },
+        {
+          "type": "link",
+          "label": "Kellgren–Lawrence grading",
+          "url": "#/classifications/kellgren-lawrence"
+        },
+        {
+          "type": "link",
+          "label": "AORI bone defect classification",
+          "url": "#/classifications/aori"
+        }
       ]
-     ],
-     "caption": "Contraindications (Campbell)"
     },
     {
-     "type": "flowchart",
-     "title": "Pre-operative decision pathway",
-     "root": {
-      "label": "1. Confirm the indication",
-      "tone": "action",
-      "note": "Do symptoms, examination and X-ray all match?",
-      "branches": [
-       {
-        "label": "then",
-        "node": {
-         "label": "2. Screen red flags",
-         "note": "Unexplained night pain, active infection, severe depression/opioid use, unrealistic expectations",
-         "branches": [
-          {
-           "label": "then",
-           "node": {
-            "label": "3. Optimise",
-            "note": "Glucose, Hb/iron, kidney, nutrition, smoking, prehab education",
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Indication: disabling pain from severe arthritis correlating with imaging after failed conservative care [ref:campbell-knee|p.425].",
+            "Younger patients only with major disability (systemic arthritis, osteonecrosis with collapse) [ref:campbell-knee|p.425].",
+            "Fixed flexion contracture >20° or severe laxity favours earlier surgery [ref:campbell-knee|p.425]."
+          ],
+          "title": "Indications"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "Contraindications"
+          ],
+          "rows": [
+            [
+              "Absolute",
+              "Recent or current knee sepsis; a remote active infection source; extensor mechanism discontinuity; neuromuscular recurvatum; a painless, functioning arthrodesis [ref:campbell-knee|p.425]"
+            ],
+            [
+              "Relative",
+              "Poor medical status, immunodeficiency, severe ipsilateral hip OA (do the hip first), vascular disease, psoriasis in the field, venous stasis, neuropathic joint, BMI ≥45, recurrent UTI, nearby osteomyelitis [ref:campbell-knee|p.425]"
+            ]
+          ],
+          "caption": "Contraindications (Campbell)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Group",
+            "Who",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Medical (conservative)",
+              "Pain not yet disabling, or conservative care not yet exhausted [ref:campbell-knee|p.425]",
+              "Continue non-operative care; review at intervals"
+            ],
+            [
+              "Medical first, then reassess",
+              "Modifiable risks present (see relative contraindications). Delaying surgery up to 8 months to optimise did not worsen outcome per AAOS, as quoted in Campbell [ref:campbell-knee|p.425]",
+              "Optimise, then re-decide"
+            ],
+            [
+              "Surgical",
+              "Disabling pain from severe arthritis matching imaging after failed conservative care; flexion contracture >20° or severe laxity favours earlier surgery [ref:campbell-knee|p.425]",
+              "Plan TKA; shared decision"
+            ],
+            [
+              "Not a TKA candidate",
+              "Absolute contraindications above [ref:campbell-knee|p.425]",
+              "Treat the cause first or choose another option"
+            ]
+          ],
+          "caption": "OPD decision: who gets medical and who gets surgical care"
+        },
+        {
+          "type": "flowchart",
+          "title": "Pre-operative decision pathway",
+          "root": {
+            "label": "1. Confirm the indication",
+            "tone": "action",
+            "note": "Do symptoms, examination and X-ray all match?",
             "branches": [
-             {
-              "label": "then",
-              "node": {
-               "label": "4. Shared decision and documented plan",
-               "tone": "action"
+              {
+                "label": "then",
+                "node": {
+                  "label": "2. Screen red flags",
+                  "note": "Unexplained night pain, active infection, severe depression/opioid use, unrealistic expectations",
+                  "branches": [
+                    {
+                      "label": "then",
+                      "node": {
+                        "label": "3. Optimise",
+                        "note": "Glucose, Hb/iron, kidney, nutrition, smoking, prehab education",
+                        "branches": [
+                          {
+                            "label": "then",
+                            "node": {
+                              "label": "4. Shared decision and documented plan",
+                              "tone": "action"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
               }
-             }
             ]
-           }
-          }
-         ]
+          },
+          "source": "Personal course notes [ref:cora-notes]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Drug",
+            "Peri-operative action"
+          ],
+          "rows": [
+            [
+              "SGLT2 inhibitor",
+              "Stop ≥3 days before (ertugliflozin ≥4 days) — risk of euglycaemic DKA"
+            ],
+            [
+              "GLP-1 agonist",
+              "No blanket stop; individualise with the anaesthetist (aspiration risk)"
+            ],
+            [
+              "Metformin",
+              "Continue in selected patients; check renal function"
+            ],
+            [
+              "Insulin",
+              "Adjust basal/bolus; in type 1 never stop basal"
+            ],
+            [
+              "Sulfonylurea",
+              "Hold on the day of surgery (hypoglycaemia)"
+            ]
+          ],
+          "caption": "Diabetes medicines before surgery (course notes [ref:cora-notes])",
+          "note": "Follow your institution's anaesthesia protocol."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Regional anaesthesia preferred; spinal preferred over general [ref:campbell-knee|p.435].",
+            "Multimodal analgesia: pre-operative COX-2 inhibitor + gabapentinoid, periarticular local infiltration; femoral catheters delay mobilisation [ref:campbell-knee|p.436].",
+            "IV tranexamic acid 10–15 mg/kg or 1 g before tourniquet inflation, repeat before deflation; topical 1.5–3 g; oral 2 g pre-operatively then at 4–6 h and 12 h [ref:campbell-knee|p.436].",
+            "Avoid IV TXA with clotting disorder, SAH, recent PE/DVT, CVA, MI or coronary stent [ref:campbell-knee|p.436].",
+            "AAOS: delaying TKA up to 8 months to optimise risk factors does not worsen outcome [ref:campbell-knee|p.425]."
+          ],
+          "title": "Anaesthesia, analgesia and blood management"
+        },
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "Personal course notes (prehab)",
+          "text": "Evidence for prehabilitation is low certainty: a small short-term benefit with no clear effect on length of stay or long-term outcome. Its value is in education and medical optimisation [ref:cora-notes]."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "uka",
+            "knee-implant-designs"
+          ]
         }
-       }
       ]
-     },
-     "source": "Personal course notes [ref:cora-notes]"
     },
     {
-     "type": "table",
-     "headers": [
-      "Drug",
-      "Peri-operative action"
-     ],
-     "rows": [
-      [
-       "SGLT2 inhibitor",
-       "Stop ≥3 days before (ertugliflozin ≥4 days) — risk of euglycaemic DKA"
-      ],
-      [
-       "GLP-1 agonist",
-       "No blanket stop; individualise with the anaesthetist (aspiration risk)"
-      ],
-      [
-       "Metformin",
-       "Continue in selected patients; check renal function"
-      ],
-      [
-       "Insulin",
-       "Adjust basal/bolus; in type 1 never stop basal"
-      ],
-      [
-       "Sulfonylurea",
-       "Hold on the day of surgery (hypoglycaemia)"
+      "id": "technique",
+      "title": "Surgical Technique",
+      "kind": "technique",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Positioning and set-up"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Supine; prophylactic antibiotic and TXA timed before tourniquet; thigh tourniquet per surgeon preference.",
+            "Implant of the planned constraint **plus the next level** available in theatre [ref:cora-notes]."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Approach"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Skin: use the most lateral usable old scar (blood supply runs medial to lateral); keep a ≥5 cm skin bridge; cross a transverse scar at 90° (never <60°); raise flaps deep to the deep fascia [ref:cora-notes][ref:campbell-knee|p.436].",
+            "Medial parapatellar arthrotomy is the workhorse (Technique 7.1) [ref:campbell-knee|p.436]. Midvastus or subvastus give slightly better early recovery but limited exposure — avoid in obesity, bulky VMO, patella baja, prior HTO; midvastus also with FFD or flexion <80° [ref:cora-notes][ref:campbell-knee|p.436].",
+            "Rigid valgus >20°: anterolateral approach with coronal Z-plasty of the lateral retinaculum [ref:cora-notes].",
+            "Difficult exposure ladder: **quad snip → V-Y turndown → tibial tubercle osteotomy**. Use the snip early; never force eversion [ref:cora-notes][ref:campbell-knee|p.471]."
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Release the lateral plica in extension",
+              "detail": "Reduces tension at the patellar tendon insertion before eversion [ref:cora-notes]."
+            },
+            {
+              "title": "Evert or sublux the patella",
+              "detail": "First in extension, then flex the knee."
+            },
+            {
+              "title": "Subperiosteal anteromedial capsule and deep MCL release",
+              "detail": "To the posteromedial corner — also the first step of medial balancing in varus."
+            },
+            {
+              "title": "Excise fat pad (partially, by preference)",
+              "detail": "Protect the patellar blood supply."
+            },
+            {
+              "title": "Protect the patellar tendon",
+              "detail": "Pin the tubercle with a headed pin, or escalate to snip/V-Y/TTO if it starts to peel."
+            },
+            {
+              "title": "Flex the knee; excise menisci and ACL",
+              "detail": "Retain or sacrifice the PCL depending on design."
+            }
+          ],
+          "title": "Exposure sequence (medial parapatellar) [ref:cora-notes]"
+        },
+        {
+          "type": "heading",
+          "text": "Bone cuts"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cut",
+            "What it controls",
+            "Key points"
+          ],
+          "rows": [
+            [
+              "Distal femur",
+              "Extension gap and joint line",
+              "Angle from the VCA; thickness = implant thickness (~8–10 mm); ~2 mm extra for PS [ref:campbell-knee|p.439]"
+            ],
+            [
+              "Proximal tibia",
+              "Both gaps equally",
+              "Perpendicular to the mechanical axis; ~8–10 mm from the good side, ≤2 mm from the worse side; extramedullary guide preferred [ref:campbell-knee|p.438-439]"
+            ],
+            [
+              "Femoral size and rotation",
+              "Flexion gap; patellar tracking",
+              "Use more than one reference: TEA, Whiteside (AP) axis, posterior condyles + 3° ER [ref:campbell-knee|p.440]"
+            ],
+            [
+              "Posterior cut, chamfers, box",
+              "Flexion gap",
+              "Posterior thickness = implant thickness; check notching and overstuffing"
+            ]
+          ],
+          "caption": "Cut sequence"
+        },
+        {
+          "type": "pearl",
+          "text": "**Posterior referencing:** the flexion gap is protected — sizing error shows in front (notch if small, overstuffing if large). **Anterior referencing:** the anterior cortex is protected — sizing error shows in the flexion gap [ref:cora-notes].",
+          "title": "Referencing in one line"
+        },
+        {
+          "type": "warning",
+          "text": "A hypoplastic lateral condyle (valgus knee) makes the posterior condylar axis internally rotated — use the TEA or Whiteside line. Internal rotation of either component causes patellar maltracking [ref:campbell-knee|p.440].",
+          "title": "Femoral rotation"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tibial tray rotation: junction of the medial and middle thirds of the tibial tubercle; check with trials through the range [ref:campbell-knee|p.418][ref:cora-notes].",
+            "Lateralise components; do not medialise them [ref:cora-notes].",
+            "Notching (anterior cortex breached) is a stress riser for supracondylar fracture; overstuffing raises PF force and limits flexion [ref:cora-notes][ref:campbell-knee|p.468]."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Gap balancing"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Remove **osteophytes first** — they tent the capsule and sMCL and mimic tightness [ref:cora-notes][ref:campbell-knee|p.444].",
+            "Target: 1–2 mm balanced varus–valgus opening; stable in extension and at 90° [ref:campbell-knee|p.444].",
+            "Do not cut the central sMCL (isometric) in primary TKA. Release in small steps and re-check; release is irreversible [ref:cora-notes].",
+            "Stop and increase constraint after a long release series, >~3–5 mm opening or mid-flexion instability [ref:cora-notes]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "Fix"
+          ],
+          "rows": [
+            [
+              "Tight extension, flexion OK",
+              "Clear posterior osteophytes, release posterior capsule, then recut distal femur 2 mm at a time [ref:campbell-knee|p.447]"
+            ],
+            [
+              "Tight flexion, extension OK",
+              "Smaller femur with anterior referencing, increase slope, PCL recession (CR) or convert to PS [ref:campbell-knee|p.441][ref:campbell-knee|p.449]"
+            ],
+            [
+              "Both tight",
+              "Resect more proximal tibia or use a thinner insert [ref:campbell-knee|p.442]"
+            ],
+            [
+              "Loose flexion, extension OK",
+              "Upsize femur or posterior augment [ref:cora-notes]"
+            ],
+            [
+              "Loose extension, flexion OK",
+              "Distal femoral augment [ref:cora-notes]"
+            ],
+            [
+              "Both loose",
+              "Thicker insert [ref:cora-notes]"
+            ]
+          ],
+          "caption": "Fix by gap"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Side",
+            "Tight in extension",
+            "Tight in flexion"
+          ],
+          "rows": [
+            [
+              "Medial",
+              "Posterior sMCL, POL, posteromedial capsule, semimembranosus",
+              "Anterior sMCL, deep MCL, pes anserinus"
+            ],
+            [
+              "Lateral",
+              "ITB, posterolateral capsule, lateral gastrocnemius",
+              "Popliteus; LCL tight in both"
+            ]
+          ],
+          "caption": "Which structure to release [ref:cora-notes][ref:campbell-knee|p.444]"
+        },
+        {
+          "type": "heading",
+          "text": "Deformity"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "**Varus ladder** (no skipping): osteophytes → deep MCL → posteromedial capsule ± semimembranosus → medial reduction osteotomy → medial epicondylar sliding osteotomy [ref:cora-notes].",
+            "**Valgus:** skyline + EUA. Correctable → medial approach. Rigid → lateral approach with graduated release: ITB (pie-crust) / PLC for extension tightness; popliteus / LCL for flexion tightness; then posterior capsule and lateral gastrocnemius [ref:cora-notes][ref:campbell-knee|p.445-447].",
+            "Incompetent MCL: Campbell lists MCL advancement or CCK [ref:campbell-knee|p.447]; the course advised not to chase the sleeve and to use VVC/CCK with stems [ref:cora-notes].",
+            "**FFD:** posterior osteophytes, posterior capsule, gastrocnemius origin, then +2 mm and +2 mm distal femur (4 mm maximum) [ref:campbell-knee|p.447].",
+            "Tight PCL in CR: poly lifts off anteriorly in flexion → check slope, smaller femur, PCL recession 1–2 mm, or convert to PS (Technique 7.9) [ref:campbell-knee|p.449]."
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Correcting severe valgus with FFD risks **peroneal nerve palsy**. The nerve lies within 1.5 cm of the posterolateral corner. Post-operatively keep the knee flexed and the dressing loose if symptoms appear [ref:campbell-knee|p.445][ref:campbell-knee|p.468].",
+          "title": "Peroneal nerve"
+        },
+        {
+          "type": "heading",
+          "text": "Patellar tracking"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Causes of maltracking: internally rotated tibial or femoral component, medialised femur, central button, overstuffing [ref:campbell-knee|p.450-452].",
+            "Do the **no-thumb test after tourniquet release** — about half maltrack with the tourniquet up [ref:campbell-knee|p.450].",
+            "Order of correction: rotation, button position (medialise) and thickness first; lateral release last, outside-in to preserve the superior lateral genicular artery [ref:campbell-knee|p.452]."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Cementing and closure"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Confirm defects treated, balance and tracking",
+              "detail": "[ref:campbell-knee|p.453]"
+            },
+            {
+              "title": "Plug the IM canal, perforate sclerotic bone, pulsatile lavage and dry"
+            },
+            {
+              "title": "Cement tibia, then femur, then patella in the dough phase; pressurise",
+              "detail": "Cement penetration of 2–5 mm is enough; use little cement posteriorly [ref:campbell-knee|p.453]."
+            },
+            {
+              "title": "Hold with a trial spacer thick enough for full extension; remove all debris",
+              "detail": "Third-body wear."
+            },
+            {
+              "title": "Close at ~40° flexion after checking tracking beyond 90°",
+              "detail": "Drains are not routine for the authors [ref:campbell-knee|p.454]."
+            }
+          ],
+          "title": "Implantation (Technique 7.11)"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "gap-balancing",
+            "knee-alignment",
+            "stiff-tka"
+          ]
+        }
       ]
-     ],
-     "caption": "Diabetes medicines before surgery (course notes [ref:cora-notes])",
-     "note": "Follow your institution's anaesthesia protocol."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Regional anaesthesia preferred; spinal preferred over general [ref:campbell-knee|p.435].",
-      "Multimodal analgesia: pre-operative COX-2 inhibitor + gabapentinoid, periarticular local infiltration; femoral catheters delay mobilisation [ref:campbell-knee|p.436].",
-      "IV tranexamic acid 10–15 mg/kg or 1 g before tourniquet inflation, repeat before deflation; topical 1.5–3 g; oral 2 g pre-operatively then at 4–6 h and 12 h [ref:campbell-knee|p.436].",
-      "Avoid IV TXA with clotting disorder, SAH, recent PE/DVT, CVA, MI or coronary stent [ref:campbell-knee|p.436].",
-      "AAOS: delaying TKA up to 8 months to optimise risk factors does not worsen outcome [ref:campbell-knee|p.425]."
-     ],
-     "title": "Anaesthesia, analgesia and blood management"
+      "id": "implants",
+      "title": "Implants & Instruments",
+      "kind": "implants",
+      "order": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Design",
+            "Use",
+            "Watch for"
+          ],
+          "rows": [
+            [
+              "Cruciate-retaining (CR)",
+              "Functional PCL, balanced flexion gap",
+              "Tight PCL (poor flexion, posterior wear) or laxity; medial roll-forward [ref:campbell-knee|p.409/414]"
+            ],
+            [
+              "Posterior-stabilised (PS)",
+              "Deformity, inflammatory arthritis, post-patellectomy; easier balancing",
+              "Patellar clunk, post wear, box bone loss; cam engages ~70° [ref:campbell-knee|p.407-410/415]"
+            ],
+            [
+              "Condylar constrained (CCK/VVC)",
+              "MCL insufficiency, large gap mismatch, severe valgus, revision",
+              "More interface stress; use stems [ref:campbell-knee|p.410]"
+            ],
+            [
+              "Rotating hinge",
+              "Global instability, bone/ligament loss, recurvatum",
+              "Salvage only [ref:campbell-knee|p.412]"
+            ],
+            [
+              "Mobile bearing",
+              "—",
+              "Not proven better than fixed; higher revision in some studies [ref:campbell-knee|p.411]"
+            ]
+          ],
+          "caption": "Constraint ladder — use the least that is stable"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "CR vs PS: no consistent survival difference in RCTs; Campbell cites similar results at 10–15 years [ref:campbell-knee|p.414-416].",
+            "PCL release increases the flexion gap by 4–6 mm and the extension gap by <2 mm (cadaver) [ref:campbell-knee|p.415].",
+            "Minimum polyethylene thickness 8 mm [ref:campbell-knee|p.421]. Gamma-in-air sterilised poly oxidises (subsurface white band) [ref:campbell-knee|p.421].",
+            "Cement remains the durable standard; cementless fixation needs perfect apposition (gaps >0.5 mm fill with fibrous tissue) [ref:campbell-knee|p.454][ref:campbell-knee|p.424].",
+            "Metal-backed vs all-poly tibia: data mixed; thick all-poly acceptable over 80 years [ref:campbell-knee|p.423]."
+          ],
+          "title": "Design and fixation"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Campbell"
+          ],
+          "rows": [
+            [
+              "Anterior knee pain at 5 years (RCT)",
+              "25% unresurfaced vs 5% resurfaced [ref:campbell-knee|p.427]"
+            ],
+            [
+              "Secondary resurfacing",
+              "Inferior pain relief, more complications [ref:campbell-knee|p.427]"
+            ],
+            [
+              "May leave unresurfaced",
+              "Primary OA, good cartilage, no eburnation, congruent tracking, normal shape, no inflammatory disease, lighter patients [ref:campbell-knee|p.430]"
+            ]
+          ],
+          "caption": "Patellar resurfacing"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Navigation/robotics improve alignment and reduce outliers, but better function or survivorship is not proven (22-study meta-analysis) [ref:campbell-knee|p.443].",
+            "Useful when the IM guide is unreliable: bowed femur/tibia, retained hardware, extra-articular deformity [ref:cora-notes][ref:campbell-knee|p.437-438]."
+          ],
+          "title": "Technology"
+        },
+        {
+          "type": "paragraph",
+          "text": "Implant designs are described by principle only. No commercial brand is endorsed."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "knee-implant-designs"
+          ]
+        }
+      ]
     },
     {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "Personal course notes (prehab)",
-     "text": "Evidence for prehabilitation is low certainty: a small short-term benefit with no clear effect on length of stay or long-term outcome. Its value is in education and medical optimisation [ref:cora-notes]."
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 9,
+      "blocks": [
+        {
+          "type": "complications",
+          "items": [
+            {
+              "name": "Venous thromboembolism",
+              "definition": "DVT or PE after TKA.",
+              "riskFactors": [
+                "Without prophylaxis: DVT 1–84%, proximal DVT 0–16%; symptomatic PE 0–1% [ref:campbell-knee|p.458]"
+              ],
+              "diagnosis": [
+                "Venography is the reference standard; duplex is operator-dependent [ref:campbell-knee|p.458]"
+              ],
+              "prevention": [
+                "Mechanical prophylaxis (safe, compliance limited)",
+                "LMWH, fondaparinux or factor Xa inhibitors: trade-off between DVT reduction and wound/bleeding problems [ref:campbell-knee|p.458]"
+              ],
+              "evidence": "CRISTAL (2022): aspirin had a higher 90-day symptomatic VTE rate than enoxaparin after THA/TKA (3.45% vs 1.82%) [ref:cristal]. Follow your institution's protocol."
+            },
+            {
+              "name": "Periprosthetic joint infection",
+              "definition": "Infection of the prosthetic joint.",
+              "riskFactors": [
+                "RA, skin ulcer, previous surgery, hinged implant, obesity, UTI, steroids, diabetes, malnutrition, psoriasis [ref:campbell-knee|p.459]"
+              ],
+              "diagnosis": [
+                "CRP more reliable than ESR/WBC; aspirate after stopping antibiotics 2 weeks: WBC >2500, PMN ≥60% [ref:campbell-knee|p.460]"
+              ],
+              "prevention": [
+                "Optimise; cefazolin prophylaxis; vertical laminar flow [ref:campbell-knee|p.460]"
+              ],
+              "management": [
+                "See Periprosthetic Joint Infection topic"
+              ]
+            },
+            {
+              "name": "Patellar instability",
+              "riskFactors": [
+                "Tight lateral retinaculum; malpositioned components [ref:campbell-knee|p.465]"
+              ],
+              "management": [
+                "Correct components, lateral release, proximal realignment; distal realignment only with extreme caution [ref:campbell-knee|p.466]"
+              ]
+            },
+            {
+              "name": "Patellar fracture (<1%)",
+              "management": [
+                "Type I (extensor intact, implant stable): immobilise 6 weeks",
+                "Type II (extensor discontinuity): tension band or partial patellectomy",
+                "Type III (loose component): remove component, do not replace [ref:campbell-knee|p.466]"
+              ]
+            },
+            {
+              "name": "Patellar clunk",
+              "definition": "Synovial nodule on the posterior quadriceps tendon catches in the femoral box in flexion and pops out at 30–45° on extension (PS designs).",
+              "management": [
+                "Arthroscopic debridement [ref:campbell-knee|p.467]"
+              ]
+            },
+            {
+              "name": "Extensor mechanism rupture (0.1–0.55%)",
+              "management": [
+                "Partial: non-operative",
+                "Complete: repair has poor results; options include augmentation, extensor allograft, gastrocnemius flap [ref:campbell-knee|p.467]"
+              ]
+            },
+            {
+              "name": "Supracondylar periprosthetic femoral fracture (0.3–2%)",
+              "riskFactors": [
+                "Notching, osteoporosis, RA, steroids [ref:campbell-knee|p.468]"
+              ],
+              "management": [
+                "Rorabeck I (undisplaced, stable): non-operative",
+                "II (displaced, stable): locked plate or retrograde nail",
+                "III (loose prosthesis): revision with long stem [ref:campbell-knee|p.468]"
+              ]
+            },
+            {
+              "name": "Peroneal nerve palsy (<1–2%)",
+              "riskFactors": [
+                "Correction of fixed valgus with flexion contracture [ref:campbell-knee|p.468]"
+              ],
+              "management": [
+                "Release the dressing and flex the knee"
+              ]
+            },
+            {
+              "name": "Arterial injury (0.03–0.2%)",
+              "definition": "Rare; about a quarter end in amputation [ref:campbell-knee|p.468].",
+              "management": [
+                "Urgent vascular assessment"
+              ]
+            },
+            {
+              "name": "Stiffness / arthrofibrosis",
+              "management": [
+                "Flexion <90° at 6 weeks: intensify physiotherapy; consider manipulation under anaesthesia (usually 6–12 weeks) [ref:cora-notes]"
+              ],
+              "revision": [
+                "See Stiff TKA"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "pji",
+            "stiff-tka",
+            "periprosthetic-fractures-knee",
+            "revision-tka"
+          ]
+        }
+      ]
     },
     {
-     "type": "related",
-     "topicIds": [
-      "uka",
-      "knee-implant-designs"
-     ]
+      "id": "rehabilitation",
+      "title": "Rehabilitation & Follow-up",
+      "kind": "rehabilitation",
+      "order": 10,
+      "blocks": [
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Immediate",
+              "timing": "Day 0",
+              "goals": [
+                "Mobilise",
+                "DVT prophylaxis"
+              ],
+              "exercises": [
+                "Ankle pumps",
+                "Quadriceps, hamstring and gluteal isometrics"
+              ],
+              "weightBearing": "As tolerated with aids, unless the surgeon specifies otherwise."
+            },
+            {
+              "phase": "Early",
+              "timing": "Day 1–2 to discharge",
+              "goals": [
+                "Safe transfers and walking",
+                "Flexion enough for stairs and chair (83–93°) [ref:campbell-knee|p.414]"
+              ],
+              "exercises": [
+                "Heel slides",
+                "Active seated quadriceps",
+                "Stair training: up with the good leg, down with the operated leg"
+              ],
+              "rom": "Extension: foot on a pillow. Flexion: legs dangling [ref:campbell-knee|p.456]."
+            },
+            {
+              "phase": "Intermediate",
+              "timing": "2–6 weeks",
+              "goals": [
+                "Wound check at 2 weeks",
+                "Watch for extensor lag",
+                "Wean walking aids by ~6 weeks"
+              ],
+              "criteria": [
+                "Flexion <90° at 6 weeks → consider MUA/arthrolysis [ref:cora-notes]"
+              ]
+            },
+            {
+              "phase": "Advanced",
+              "timing": "6–12 weeks",
+              "goals": [
+                "Full ADL",
+                "Return to desk work around 6 weeks [ref:cora-notes]"
+              ],
+              "exercises": [
+                "Progressive strengthening"
+              ]
+            },
+            {
+              "phase": "Follow-up",
+              "timing": "1 year",
+              "goals": [
+                "X-ray: alignment, radiolucent lines",
+                "Outcome score"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Avoid cross-legged sitting: deep flexion + rotation + varus/valgus torque exceed the design (~120–135°). Counsel about a raised commode and chair [ref:cora-notes].",
+            "No routine brace. Use selectively for extensor lag, intra-operative MCL injury, instability or a hinged implant [ref:cora-notes].",
+            "CPM gives earlier flexion but no proven effect on DVT, long-term ROM or function [ref:campbell-knee|p.456].",
+            "Cane in the hand opposite the operated side [ref:cora-notes]."
+          ],
+          "title": "Practical advice"
+        },
+        {
+          "type": "warning",
+          "text": "Persistent wound drainage, fever, rising CRP beyond the expected curve, calf swelling or chest symptoms, new extensor lag, or flexion stuck below 90° at 6 weeks need prompt review [ref:cora-notes].",
+          "title": "Early red flags"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 11,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "CRISTAL randomized trial, JAMA 2022",
+          "text": "In 9711 patients having primary THA or TKA, aspirin 100 mg daily resulted in a significantly higher rate of symptomatic VTE within 90 days than enoxaparin 40 mg daily (3.45% vs 1.82%); noninferiority was not shown.",
+          "refIds": [
+            "cristal"
+          ]
+        },
+        {
+          "type": "evidence",
+          "kind": "guideline",
+          "source": "AAOS — Surgical Management of Osteoarthritis of the Knee (2022)",
+          "text": "Official guideline covering surgical treatment of knee OA including arthroplasty. Individual recommendations are not yet summarised in ArthroVault — open the guideline for current recommendations and strength ratings.",
+          "refIds": [
+            "aaos-smoak"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Survival and revision data from Campbell: total condylar 95% at 15 years and 91% at 21–23 years; contemporary CR/PS designs ≥95% at 10 years. Reasons for revision (Sharkey): loosening 39.9%, infection 27.4%, instability 7.5%, fracture 4.7%, arthrofibrosis 4.5% [ref:campbell-knee|p.432]."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Surgical Technique",
-   "kind": "technique",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "heading",
-     "text": "Positioning and set-up"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Supine; prophylactic antibiotic and TXA timed before tourniquet; thigh tourniquet per surgeon preference.",
-      "Implant of the planned constraint **plus the next level** available in theatre [ref:cora-notes]."
-     ]
-    },
-    {
-     "type": "heading",
-     "text": "Approach"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Skin: use the most lateral usable old scar (blood supply runs medial to lateral); keep a ≥5 cm skin bridge; cross a transverse scar at 90° (never <60°); raise flaps deep to the deep fascia [ref:cora-notes][ref:campbell-knee|p.436].",
-      "Medial parapatellar arthrotomy is the workhorse (Technique 7.1) [ref:campbell-knee|p.436]. Midvastus or subvastus give slightly better early recovery but limited exposure — avoid in obesity, bulky VMO, patella baja, prior HTO; midvastus also with FFD or flexion <80° [ref:cora-notes][ref:campbell-knee|p.436].",
-      "Rigid valgus >20°: anterolateral approach with coronal Z-plasty of the lateral retinaculum [ref:cora-notes].",
-      "Difficult exposure ladder: **quad snip → V-Y turndown → tibial tubercle osteotomy**. Use the snip early; never force eversion [ref:cora-notes][ref:campbell-knee|p.471]."
-     ]
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Release the lateral plica in extension",
-       "detail": "Reduces tension at the patellar tendon insertion before eversion [ref:cora-notes]."
-      },
-      {
-       "title": "Evert or sublux the patella",
-       "detail": "First in extension, then flex the knee."
-      },
-      {
-       "title": "Subperiosteal anteromedial capsule and deep MCL release",
-       "detail": "To the posteromedial corner — also the first step of medial balancing in varus."
-      },
-      {
-       "title": "Excise fat pad (partially, by preference)",
-       "detail": "Protect the patellar blood supply."
-      },
-      {
-       "title": "Protect the patellar tendon",
-       "detail": "Pin the tubercle with a headed pin, or escalate to snip/V-Y/TTO if it starts to peel."
-      },
-      {
-       "title": "Flex the knee; excise menisci and ACL",
-       "detail": "Retain or sacrifice the PCL depending on design."
-      }
-     ],
-     "title": "Exposure sequence (medial parapatellar) [ref:cora-notes]"
-    },
-    {
-     "type": "heading",
-     "text": "Bone cuts"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Cut",
-      "What it controls",
-      "Key points"
-     ],
-     "rows": [
-      [
-       "Distal femur",
-       "Extension gap and joint line",
-       "Angle from the VCA; thickness = implant thickness (~8–10 mm); ~2 mm extra for PS [ref:campbell-knee|p.439]"
-      ],
-      [
-       "Proximal tibia",
-       "Both gaps equally",
-       "Perpendicular to the mechanical axis; ~8–10 mm from the good side, ≤2 mm from the worse side; extramedullary guide preferred [ref:campbell-knee|p.438-439]"
-      ],
-      [
-       "Femoral size and rotation",
-       "Flexion gap; patellar tracking",
-       "Use more than one reference: TEA, Whiteside (AP) axis, posterior condyles + 3° ER [ref:campbell-knee|p.440]"
-      ],
-      [
-       "Posterior cut, chamfers, box",
-       "Flexion gap",
-       "Posterior thickness = implant thickness; check notching and overstuffing"
-      ]
-     ],
-     "caption": "Cut sequence"
-    },
-    {
-     "type": "pearl",
-     "text": "**Posterior referencing:** the flexion gap is protected — sizing error shows in front (notch if small, overstuffing if large). **Anterior referencing:** the anterior cortex is protected — sizing error shows in the flexion gap [ref:cora-notes].",
-     "title": "Referencing in one line"
-    },
-    {
-     "type": "warning",
-     "text": "A hypoplastic lateral condyle (valgus knee) makes the posterior condylar axis internally rotated — use the TEA or Whiteside line. Internal rotation of either component causes patellar maltracking [ref:campbell-knee|p.440].",
-     "title": "Femoral rotation"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Tibial tray rotation: junction of the medial and middle thirds of the tibial tubercle; check with trials through the range [ref:campbell-knee|p.418][ref:cora-notes].",
-      "Lateralise components; do not medialise them [ref:cora-notes].",
-      "Notching (anterior cortex breached) is a stress riser for supracondylar fracture; overstuffing raises PF force and limits flexion [ref:cora-notes][ref:campbell-knee|p.468]."
-     ]
-    },
-    {
-     "type": "heading",
-     "text": "Gap balancing"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Remove **osteophytes first** — they tent the capsule and sMCL and mimic tightness [ref:cora-notes][ref:campbell-knee|p.444].",
-      "Target: 1–2 mm balanced varus–valgus opening; stable in extension and at 90° [ref:campbell-knee|p.444].",
-      "Do not cut the central sMCL (isometric) in primary TKA. Release in small steps and re-check; release is irreversible [ref:cora-notes].",
-      "Stop and increase constraint after a long release series, >~3–5 mm opening or mid-flexion instability [ref:cora-notes]."
-     ]
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Problem",
-      "Fix"
-     ],
-     "rows": [
-      [
-       "Tight extension, flexion OK",
-       "Clear posterior osteophytes, release posterior capsule, then recut distal femur 2 mm at a time [ref:campbell-knee|p.447]"
-      ],
-      [
-       "Tight flexion, extension OK",
-       "Smaller femur with anterior referencing, increase slope, PCL recession (CR) or convert to PS [ref:campbell-knee|p.441][ref:campbell-knee|p.449]"
-      ],
-      [
-       "Both tight",
-       "Resect more proximal tibia or use a thinner insert [ref:campbell-knee|p.442]"
-      ],
-      [
-       "Loose flexion, extension OK",
-       "Upsize femur or posterior augment [ref:cora-notes]"
-      ],
-      [
-       "Loose extension, flexion OK",
-       "Distal femoral augment [ref:cora-notes]"
-      ],
-      [
-       "Both loose",
-       "Thicker insert [ref:cora-notes]"
-      ]
-     ],
-     "caption": "Fix by gap"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Side",
-      "Tight in extension",
-      "Tight in flexion"
-     ],
-     "rows": [
-      [
-       "Medial",
-       "Posterior sMCL, POL, posteromedial capsule, semimembranosus",
-       "Anterior sMCL, deep MCL, pes anserinus"
-      ],
-      [
-       "Lateral",
-       "ITB, posterolateral capsule, lateral gastrocnemius",
-       "Popliteus; LCL tight in both"
-      ]
-     ],
-     "caption": "Which structure to release [ref:cora-notes][ref:campbell-knee|p.444]"
-    },
-    {
-     "type": "heading",
-     "text": "Deformity"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "**Varus ladder** (no skipping): osteophytes → deep MCL → posteromedial capsule ± semimembranosus → medial reduction osteotomy → medial epicondylar sliding osteotomy [ref:cora-notes].",
-      "**Valgus:** skyline + EUA. Correctable → medial approach. Rigid → lateral approach with graduated release: ITB (pie-crust) / PLC for extension tightness; popliteus / LCL for flexion tightness; then posterior capsule and lateral gastrocnemius [ref:cora-notes][ref:campbell-knee|p.445-447].",
-      "Incompetent MCL: Campbell lists MCL advancement or CCK [ref:campbell-knee|p.447]; the course advised not to chase the sleeve and to use VVC/CCK with stems [ref:cora-notes].",
-      "**FFD:** posterior osteophytes, posterior capsule, gastrocnemius origin, then +2 mm and +2 mm distal femur (4 mm maximum) [ref:campbell-knee|p.447].",
-      "Tight PCL in CR: poly lifts off anteriorly in flexion → check slope, smaller femur, PCL recession 1–2 mm, or convert to PS (Technique 7.9) [ref:campbell-knee|p.449]."
-     ]
-    },
-    {
-     "type": "warning",
-     "text": "Correcting severe valgus with FFD risks **peroneal nerve palsy**. The nerve lies within 1.5 cm of the posterolateral corner. Post-operatively keep the knee flexed and the dressing loose if symptoms appear [ref:campbell-knee|p.445][ref:campbell-knee|p.468].",
-     "title": "Peroneal nerve"
-    },
-    {
-     "type": "heading",
-     "text": "Patellar tracking"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Causes of maltracking: internally rotated tibial or femoral component, medialised femur, central button, overstuffing [ref:campbell-knee|p.450-452].",
-      "Do the **no-thumb test after tourniquet release** — about half maltrack with the tourniquet up [ref:campbell-knee|p.450].",
-      "Order of correction: rotation, button position (medialise) and thickness first; lateral release last, outside-in to preserve the superior lateral genicular artery [ref:campbell-knee|p.452]."
-     ]
-    },
-    {
-     "type": "heading",
-     "text": "Cementing and closure"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Confirm defects treated, balance and tracking",
-       "detail": "[ref:campbell-knee|p.453]"
-      },
-      {
-       "title": "Plug the IM canal, perforate sclerotic bone, pulsatile lavage and dry"
-      },
-      {
-       "title": "Cement tibia, then femur, then patella in the dough phase; pressurise",
-       "detail": "Cement penetration of 2–5 mm is enough; use little cement posteriorly [ref:campbell-knee|p.453]."
-      },
-      {
-       "title": "Hold with a trial spacer thick enough for full extension; remove all debris",
-       "detail": "Third-body wear."
-      },
-      {
-       "title": "Close at ~40° flexion after checking tracking beyond 90°",
-       "detail": "Drains are not routine for the authors [ref:campbell-knee|p.454]."
-      }
-     ],
-     "title": "Implantation (Technique 7.11)"
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "gap-balancing",
-      "knee-alignment",
-      "stiff-tka"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "implants",
-   "title": "Implants & Instruments",
-   "kind": "implants",
-   "order": 8,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Design",
-      "Use",
-      "Watch for"
-     ],
-     "rows": [
-      [
-       "Cruciate-retaining (CR)",
-       "Functional PCL, balanced flexion gap",
-       "Tight PCL (poor flexion, posterior wear) or laxity; medial roll-forward [ref:campbell-knee|p.409/414]"
-      ],
-      [
-       "Posterior-stabilised (PS)",
-       "Deformity, inflammatory arthritis, post-patellectomy; easier balancing",
-       "Patellar clunk, post wear, box bone loss; cam engages ~70° [ref:campbell-knee|p.407-410/415]"
-      ],
-      [
-       "Condylar constrained (CCK/VVC)",
-       "MCL insufficiency, large gap mismatch, severe valgus, revision",
-       "More interface stress; use stems [ref:campbell-knee|p.410]"
-      ],
-      [
-       "Rotating hinge",
-       "Global instability, bone/ligament loss, recurvatum",
-       "Salvage only [ref:campbell-knee|p.412]"
-      ],
-      [
-       "Mobile bearing",
-       "—",
-       "Not proven better than fixed; higher revision in some studies [ref:campbell-knee|p.411]"
-      ]
-     ],
-     "caption": "Constraint ladder — use the least that is stable"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "CR vs PS: no consistent survival difference in RCTs; Campbell cites similar results at 10–15 years [ref:campbell-knee|p.414-416].",
-      "PCL release increases the flexion gap by 4–6 mm and the extension gap by <2 mm (cadaver) [ref:campbell-knee|p.415].",
-      "Minimum polyethylene thickness 8 mm [ref:campbell-knee|p.421]. Gamma-in-air sterilised poly oxidises (subsurface white band) [ref:campbell-knee|p.421].",
-      "Cement remains the durable standard; cementless fixation needs perfect apposition (gaps >0.5 mm fill with fibrous tissue) [ref:campbell-knee|p.454][ref:campbell-knee|p.424].",
-      "Metal-backed vs all-poly tibia: data mixed; thick all-poly acceptable over 80 years [ref:campbell-knee|p.423]."
-     ],
-     "title": "Design and fixation"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Question",
-      "Campbell"
-     ],
-     "rows": [
-      [
-       "Anterior knee pain at 5 years (RCT)",
-       "25% unresurfaced vs 5% resurfaced [ref:campbell-knee|p.427]"
-      ],
-      [
-       "Secondary resurfacing",
-       "Inferior pain relief, more complications [ref:campbell-knee|p.427]"
-      ],
-      [
-       "May leave unresurfaced",
-       "Primary OA, good cartilage, no eburnation, congruent tracking, normal shape, no inflammatory disease, lighter patients [ref:campbell-knee|p.430]"
-      ]
-     ],
-     "caption": "Patellar resurfacing"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Navigation/robotics improve alignment and reduce outliers, but better function or survivorship is not proven (22-study meta-analysis) [ref:campbell-knee|p.443].",
-      "Useful when the IM guide is unreliable: bowed femur/tibia, retained hardware, extra-articular deformity [ref:cora-notes][ref:campbell-knee|p.437-438]."
-     ],
-     "title": "Technology"
-    },
-    {
-     "type": "paragraph",
-     "text": "Implant designs are described by principle only. No commercial brand is endorsed."
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "knee-implant-designs"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 9,
-   "blocks": [
-    {
-     "type": "complications",
-     "items": [
-      {
-       "name": "Venous thromboembolism",
-       "definition": "DVT or PE after TKA.",
-       "riskFactors": [
-        "Without prophylaxis: DVT 1–84%, proximal DVT 0–16%; symptomatic PE 0–1% [ref:campbell-knee|p.458]"
-       ],
-       "diagnosis": [
-        "Venography is the reference standard; duplex is operator-dependent [ref:campbell-knee|p.458]"
-       ],
-       "prevention": [
-        "Mechanical prophylaxis (safe, compliance limited)",
-        "LMWH, fondaparinux or factor Xa inhibitors: trade-off between DVT reduction and wound/bleeding problems [ref:campbell-knee|p.458]"
-       ],
-       "evidence": "CRISTAL (2022): aspirin had a higher 90-day symptomatic VTE rate than enoxaparin after THA/TKA (3.45% vs 1.82%) [ref:cristal]. Follow your institution's protocol."
-      },
-      {
-       "name": "Periprosthetic joint infection",
-       "definition": "Infection of the prosthetic joint.",
-       "riskFactors": [
-        "RA, skin ulcer, previous surgery, hinged implant, obesity, UTI, steroids, diabetes, malnutrition, psoriasis [ref:campbell-knee|p.459]"
-       ],
-       "diagnosis": [
-        "CRP more reliable than ESR/WBC; aspirate after stopping antibiotics 2 weeks: WBC >2500, PMN ≥60% [ref:campbell-knee|p.460]"
-       ],
-       "prevention": [
-        "Optimise; cefazolin prophylaxis; vertical laminar flow [ref:campbell-knee|p.460]"
-       ],
-       "management": [
-        "See Periprosthetic Joint Infection topic"
-       ]
-      },
-      {
-       "name": "Patellar instability",
-       "riskFactors": [
-        "Tight lateral retinaculum; malpositioned components [ref:campbell-knee|p.465]"
-       ],
-       "management": [
-        "Correct components, lateral release, proximal realignment; distal realignment only with extreme caution [ref:campbell-knee|p.466]"
-       ]
-      },
-      {
-       "name": "Patellar fracture (<1%)",
-       "management": [
-        "Type I (extensor intact, implant stable): immobilise 6 weeks",
-        "Type II (extensor discontinuity): tension band or partial patellectomy",
-        "Type III (loose component): remove component, do not replace [ref:campbell-knee|p.466]"
-       ]
-      },
-      {
-       "name": "Patellar clunk",
-       "definition": "Synovial nodule on the posterior quadriceps tendon catches in the femoral box in flexion and pops out at 30–45° on extension (PS designs).",
-       "management": [
-        "Arthroscopic debridement [ref:campbell-knee|p.467]"
-       ]
-      },
-      {
-       "name": "Extensor mechanism rupture (0.1–0.55%)",
-       "management": [
-        "Partial: non-operative",
-        "Complete: repair has poor results; options include augmentation, extensor allograft, gastrocnemius flap [ref:campbell-knee|p.467]"
-       ]
-      },
-      {
-       "name": "Supracondylar periprosthetic femoral fracture (0.3–2%)",
-       "riskFactors": [
-        "Notching, osteoporosis, RA, steroids [ref:campbell-knee|p.468]"
-       ],
-       "management": [
-        "Rorabeck I (undisplaced, stable): non-operative",
-        "II (displaced, stable): locked plate or retrograde nail",
-        "III (loose prosthesis): revision with long stem [ref:campbell-knee|p.468]"
-       ]
-      },
-      {
-       "name": "Peroneal nerve palsy (<1–2%)",
-       "riskFactors": [
-        "Correction of fixed valgus with flexion contracture [ref:campbell-knee|p.468]"
-       ],
-       "management": [
-        "Release the dressing and flex the knee"
-       ]
-      },
-      {
-       "name": "Arterial injury (0.03–0.2%)",
-       "definition": "Rare; about a quarter end in amputation [ref:campbell-knee|p.468].",
-       "management": [
-        "Urgent vascular assessment"
-       ]
-      },
-      {
-       "name": "Stiffness / arthrofibrosis",
-       "management": [
-        "Flexion <90° at 6 weeks: intensify physiotherapy; consider manipulation under anaesthesia (usually 6–12 weeks) [ref:cora-notes]"
-       ],
-       "revision": [
-        "See Stiff TKA"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "pji",
-      "stiff-tka",
-      "periprosthetic-fractures-knee",
-      "revision-tka"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation & Follow-up",
-   "kind": "rehabilitation",
-   "order": 10,
-   "blocks": [
-    {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Immediate",
-       "timing": "Day 0",
-       "goals": [
-        "Mobilise",
-        "DVT prophylaxis"
-       ],
-       "exercises": [
-        "Ankle pumps",
-        "Quadriceps, hamstring and gluteal isometrics"
-       ],
-       "weightBearing": "As tolerated with aids, unless the surgeon specifies otherwise."
-      },
-      {
-       "phase": "Early",
-       "timing": "Day 1–2 to discharge",
-       "goals": [
-        "Safe transfers and walking",
-        "Flexion enough for stairs and chair (83–93°) [ref:campbell-knee|p.414]"
-       ],
-       "exercises": [
-        "Heel slides",
-        "Active seated quadriceps",
-        "Stair training: up with the good leg, down with the operated leg"
-       ],
-       "rom": "Extension: foot on a pillow. Flexion: legs dangling [ref:campbell-knee|p.456]."
-      },
-      {
-       "phase": "Intermediate",
-       "timing": "2–6 weeks",
-       "goals": [
-        "Wound check at 2 weeks",
-        "Watch for extensor lag",
-        "Wean walking aids by ~6 weeks"
-       ],
-       "criteria": [
-        "Flexion <90° at 6 weeks → consider MUA/arthrolysis [ref:cora-notes]"
-       ]
-      },
-      {
-       "phase": "Advanced",
-       "timing": "6–12 weeks",
-       "goals": [
-        "Full ADL",
-        "Return to desk work around 6 weeks [ref:cora-notes]"
-       ],
-       "exercises": [
-        "Progressive strengthening"
-       ]
-      },
-      {
-       "phase": "Follow-up",
-       "timing": "1 year",
-       "goals": [
-        "X-ray: alignment, radiolucent lines",
-        "Outcome score"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Avoid cross-legged sitting: deep flexion + rotation + varus/valgus torque exceed the design (~120–135°). Counsel about a raised commode and chair [ref:cora-notes].",
-      "No routine brace. Use selectively for extensor lag, intra-operative MCL injury, instability or a hinged implant [ref:cora-notes].",
-      "CPM gives earlier flexion but no proven effect on DVT, long-term ROM or function [ref:campbell-knee|p.456].",
-      "Cane in the hand opposite the operated side [ref:cora-notes]."
-     ],
-     "title": "Practical advice"
-    },
-    {
-     "type": "warning",
-     "text": "Persistent wound drainage, fever, rising CRP beyond the expected curve, calf swelling or chest symptoms, new extensor lag, or flexion stuck below 90° at 6 weeks need prompt review [ref:cora-notes].",
-     "title": "Early red flags"
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 11,
-   "blocks": [
-    {
-     "type": "evidence",
-     "kind": "evidence",
-     "source": "CRISTAL randomized trial, JAMA 2022",
-     "text": "In 9711 patients having primary THA or TKA, aspirin 100 mg daily resulted in a significantly higher rate of symptomatic VTE within 90 days than enoxaparin 40 mg daily (3.45% vs 1.82%); noninferiority was not shown.",
-     "refIds": [
-      "cristal"
-     ]
-    },
-    {
-     "type": "evidence",
-     "kind": "guideline",
-     "source": "AAOS — Surgical Management of Osteoarthritis of the Knee (2022)",
-     "text": "Official guideline covering surgical treatment of knee OA including arthroplasty. Individual recommendations are not yet summarised in ArthroVault — open the guideline for current recommendations and strength ratings.",
-     "refIds": [
-      "aaos-smoak"
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "Survival and revision data from Campbell: total condylar 95% at 15 years and 91% at 21–23 years; contemporary CR/PS designs ≥95% at 10 years. Reasons for revision (Sharkey): loosening 39.9%, infection 27.4%, instability 7.5%, fracture 4.7%, arthrofibrosis 4.5% [ref:campbell-knee|p.432]."
-    }
-   ]
-  }
- ]
+  ]
 }

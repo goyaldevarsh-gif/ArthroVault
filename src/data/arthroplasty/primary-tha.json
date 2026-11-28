@@ -1,1067 +1,1098 @@
 {
- "id": "primary-tha",
- "title": "Primary Total Hip Arthroplasty",
- "shortTitle": "Primary THA",
- "category": "arthroplasty",
- "joint": "hip",
- "group": "Hip",
- "description": "Indications, optimisation, templating, cup and stem choice, approaches, intra-op checks, complications and rehabilitation for primary THA.",
- "tags": [
-  "THA",
-  "THR",
-  "total hip replacement",
-  "hip arthroplasty",
-  "templating",
-  "offset",
-  "leg length",
-  "cup position",
-  "dislocation",
-  "Dorr"
- ],
- "illustration": "illustrations/tha.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-hip",
-   "type": "textbook",
-   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "hip-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal notes. Not peer-reviewed; confirm before citing."
-  },
-  {
-   "id": "cristal",
-   "type": "paper",
-   "citation": "CRISTAL Study Group (Sidhu VS, et al.). Effect of aspirin vs enoxaparin on symptomatic venous thromboembolism in patients undergoing hip or knee arthroplasty: the CRISTAL randomized trial. JAMA. 2022;328(8):719-727.",
-   "year": 2022,
-   "doi": "10.1001/jama.2022.13416",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399863",
-   "verified": true
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "primary-tha",
+  "title": "Primary Total Hip Arthroplasty",
+  "shortTitle": "Primary THA",
+  "category": "arthroplasty",
+  "joint": "hip",
+  "group": "Hip",
+  "description": "Indications, optimisation, templating, cup and stem choice, approaches, intra-op checks, complications and rehabilitation for primary THA.",
+  "tags": [
+    "THA",
+    "THR",
+    "total hip replacement",
+    "hip arthroplasty",
+    "templating",
+    "offset",
+    "leg length",
+    "cup position",
+    "dislocation",
+    "Dorr"
+  ],
+  "illustration": "illustrations/tha.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "THA relieves pain from end-stage hip disease. The operation succeeds or fails on four things you control: **cup position, stem fixation, offset and leg length**, plus the soft-tissue repair [ref:hip-notes]."
+      "id": "campbell-hip",
+      "type": "textbook",
+      "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Indication: pain and loss of function from hip disease seen on imaging, after failed conservative care. A limp, stiffness or short leg with little pain is not an indication [ref:campbell-hip|p.200].",
-      "Groin pain = hip; buttock pain = look at the spine and SI joint first [ref:campbell-hip|p.202].",
-      "**Offset first, then length.** Never lengthen the leg to buy stability [ref:hip-notes].",
-      "Cup target ~40–45° inclination and ~15–20° anteversion, adjusted for spinopelvic mobility [ref:campbell-hip|p.210-212/260].",
-      "Over 75 years or Dorr C bone: registries favour a cemented stem (fewer periprosthetic fractures) [ref:campbell-hip|p.186]."
-     ],
-     "title": "Key points"
+      "id": "hip-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal notes. Not peer-reviewed; confirm before citing."
     },
     {
-     "type": "flowchart",
-     "title": "THA on one page",
-     "root": {
-      "label": "Pre-op: indication → optimise (Hb, HbA1c, smoking, S. aureus, skin/dental/urine) → true AP pelvis + lateral → template → consent",
-      "tone": "action",
-      "branches": [
-       {
-        "label": "then",
-        "node": {
-         "label": "OT set-up: cefazolin, pelvis fixed in neutral, implants and options ready",
-         "branches": [
-          {
-           "label": "then",
-           "node": {
-            "label": "Exposure → neck cut at templated level → ream and seat cup → prepare femur → trial",
+      "id": "cristal",
+      "type": "paper",
+      "citation": "CRISTAL Study Group (Sidhu VS, et al.). Effect of aspirin vs enoxaparin on symptomatic venous thromboembolism in patients undergoing hip or knee arthroplasty: the CRISTAL randomized trial. JAMA. 2022;328(8):719-727.",
+      "year": 2022,
+      "doi": "10.1001/jama.2022.13416",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399863",
+      "verified": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "THA relieves pain from end-stage hip disease. The operation succeeds or fails on four things you control: **cup position, stem fixation, offset and leg length**, plus the soft-tissue repair [ref:hip-notes]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Indication: pain and loss of function from hip disease seen on imaging, after failed conservative care. A limp, stiffness or short leg with little pain is not an indication [ref:campbell-hip|p.200].",
+            "Groin pain = hip; buttock pain = look at the spine and SI joint first [ref:campbell-hip|p.202].",
+            "**Offset first, then length.** Never lengthen the leg to buy stability [ref:hip-notes].",
+            "Cup target ~40–45° inclination and ~15–20° anteversion, adjusted for spinopelvic mobility [ref:campbell-hip|p.210-212/260].",
+            "Over 75 years or Dorr C bone: registries favour a cemented stem (fewer periprosthetic fractures) [ref:campbell-hip|p.186]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "flowchart",
+          "title": "THA on one page",
+          "root": {
+            "label": "Pre-op: indication → optimise (Hb, HbA1c, smoking, S. aureus, skin/dental/urine) → true AP pelvis + lateral → template → consent",
+            "tone": "action",
             "branches": [
-             {
-              "label": "then",
-              "node": {
-               "label": "Check offset, length, shuck, stability → final implants → repair capsule/rotators → mobilise day 0",
-               "tone": "action"
+              {
+                "label": "then",
+                "node": {
+                  "label": "OT set-up: cefazolin, pelvis fixed in neutral, implants and options ready",
+                  "branches": [
+                    {
+                      "label": "then",
+                      "node": {
+                        "label": "Exposure → neck cut at templated level → ream and seat cup → prepare femur → trial",
+                        "branches": [
+                          {
+                            "label": "then",
+                            "node": {
+                              "label": "Check offset, length, shuck, stability → final implants → repair capsule/rotators → mobilise day 0",
+                              "tone": "action"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
               }
-             }
             ]
-           }
-          }
-         ]
+          },
+          "source": "Source: personal notes merged with Campbell 14th ed. [ref:hip-notes]"
+        },
+        {
+          "type": "image",
+          "src": "illustrations/tha.svg",
+          "alt": "Illustration of a total hip arthroplasty",
+          "caption": "Components of a THA: acetabular shell and liner, femoral head and stem.",
+          "kind": "illustrative"
         }
-       }
       ]
-     },
-     "source": "Source: personal notes merged with Campbell 14th ed. [ref:hip-notes]"
     },
     {
-     "type": "image",
-     "src": "illustrations/tha.svg",
-     "alt": "Illustration of a total hip arthroplasty",
-     "caption": "Components of a THA: acetabular shell and liner, femoral head and stem.",
-     "kind": "illustrative"
-    }
-   ]
-  },
-  {
-   "id": "anatomy",
-   "title": "Anatomy & Biomechanics",
-   "kind": "anatomy",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "heading",
-     "text": "Lever arms"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Body weight acts on a long lever arm and the abductors on a short one (~2.5:1), so in single-leg stance the abductors pull ~2.5× body weight. In an arthritic hip the ratio is nearer 4:1 [ref:campbell-hip|p.179-180].",
-      "Joint reaction force is ~2.6–3× body weight in stance and up to ~10× with lifting, running or jumping [ref:campbell-hip|p.180].",
-      "Forces also act in the sagittal plane, so the stem is twisted posteriorly (chair, stairs). A cementless stem needs **immediate rotational stability** [ref:campbell-hip|p.180].",
-      "An anatomic hip centre gives the lowest joint force; a non-anatomic centre shows more lucency and migration [ref:campbell-hip|p.180]."
-     ]
-    },
-    {
-     "type": "heading",
-     "text": "Offset"
-    },
-    {
-     "type": "paragraph",
-     "text": "Femoral offset is the perpendicular distance from the femoral shaft axis to the head centre. Global offset adds acetabular offset (cup medialisation) [ref:hip-notes]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Method",
-      "Effect",
-      "Caution"
-     ],
-     "rows": [
-      [
-       "High-offset stem (neck–shaft ~127–132°)",
-       "Offset up, length about the same",
-       "First choice; higher bending moment on the stem [ref:campbell-hip|p.184]"
-      ],
-      [
-       "Longer head/neck (+3.5, +7)",
-       "Offset up, but length up more",
-       "Avoid if the leg is already long"
-      ],
-      [
-       "Lateralised / offset liner",
-       "Global offset up",
-       "Cup edge loading, impingement"
-      ],
-      [
-       "Stem seating depth",
-       "Controls length",
-       "Does not fix offset"
-      ]
-     ],
-     "caption": "Ways to change offset (personal notes [ref:hip-notes])",
-     "note": "Goal: within ~5 mm of native or contralateral offset. Too much = trochanteric pain and tight abductors; too little = limp, impingement and instability."
-    },
-    {
-     "type": "heading",
-     "text": "Femoral bone"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Dorr type",
-      "Appearance",
-      "Stem implication"
-     ],
-     "rows": [
-      [
-       "A",
-       "Champagne flute, thick cortices (younger, men)",
-       "Cemented or cementless"
-      ],
-      [
-       "B",
-       "Medial/posterior cortical thinning",
-       "No fixation problem"
-      ],
-      [
-       "C",
-       "Stovepipe, very wide canal (older women)",
-       "Unfavourable for cementless; consider cemented"
-      ]
-     ],
-     "caption": "Dorr classification [ref:campbell-hip|p.181]"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Stem bending stiffness rises with diameter to the fourth power. Stress shielding is mostly with stems ≥13.5 mm, CoCr stems and extensively coated stems [ref:campbell-hip|p.181-182].",
-      "Shielding alone does not predict loosening, but costs bone stock at revision [ref:campbell-hip|p.182]."
-     ],
-     "title": "Stress shielding"
-    },
-    {
-     "type": "link",
-     "label": "Dorr classification",
-     "url": "#/classifications/dorr"
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "revision-tha",
-      "pji"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Pain site and pattern: groin and anterior thigh point to the hip; buttock pain needs spine/SI assessment first [ref:campbell-hip|p.202].",
-      "Function: walking distance, stairs, footwear, sitting, floor-level activity.",
-      "Risk history: infection sources (skin, dental, urinary), diabetes, anaemia, smoking, anticoagulants, prior hip surgery, spinal fusion [ref:campbell-hip|p.201-202/204].",
-      "Hip and knee both arthritic: do the hip first [ref:campbell-hip|p.202]."
-     ],
-     "title": "History"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Gait and Trendelenburg sign.",
-      "True and apparent limb length: adduction contracture causes apparent shortening; abduction contracture apparent lengthening [ref:campbell-hip|p.258].",
-      "Fixed flexion deformity can hide in lumbar lordosis [ref:campbell-hip|p.202].",
-      "Range of motion, neurovascular status, skin and previous incisions."
-     ],
-     "title": "Examination"
-    },
-    {
-     "type": "tests",
-     "tests": [
-      {
-       "name": "Trendelenburg sign",
-       "purpose": "Assess abductor function before surgery.",
-       "howTo": "Patient stands on the affected leg and lifts the other foot.",
-       "positive": "The pelvis drops on the unsupported side, or the trunk lurches over the stance hip.",
-       "significance": "Abductor weakness or reduced lever arm. Relevant to offset planning and post-op expectations; abductor strength may take up to a year to recover [ref:campbell-hip|p.323].",
-       "limitations": "Pain, poor balance and knee or spine problems confound it."
-      },
-      {
-       "name": "True vs apparent limb length",
-       "purpose": "Separate structural length difference from pelvic obliquity and contracture.",
-       "howTo": "Measure ASIS to medial malleolus (true) and umbilicus to medial malleolus (apparent), with the pelvis square.",
-       "positive": "A difference between limbs; true and apparent values that disagree point to contracture or pelvic obliquity.",
-       "significance": "Clinical length matches the radiograph within 1 cm in only about half of patients, so template on the film [ref:campbell-hip|p.257].",
-       "limitations": "Tape measurement is imprecise; contractures distort it."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Investigations & Templating",
-   "kind": "investigations",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "**True AP pelvis**, hips in ~15° internal rotation, with a calibration marker, plus a lateral of the hip [ref:campbell-hip|p.203][ref:hip-notes].",
-      "Signs of a true AP: symmetrical obturator foramina and iliac wings; coccyx tip in line with, and ~1–3 cm above, the symphysis [ref:hip-notes].",
-      "External rotation underestimates offset: cross-check against the normal side [ref:campbell-hip|p.203-204].",
-      "Do not template on inlet/outlet views [ref:hip-notes].",
-      "Spinal fusion or stiff spine: add standing and sitting lateral spine–pelvis films [ref:campbell-hip|p.205]."
-     ],
-     "title": "Imaging"
-    },
-    {
-     "type": "image",
-     "alt": "Example templated AP pelvis — licensed image to be added",
-     "caption": "Example templated AP pelvis — licensed image to be added",
-     "kind": "placeholder"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Calibrate",
-       "detail": "Marker on the film (about 20% magnification). True size = measured ÷ 1.2 [ref:campbell-hip|p.203]"
-      },
-      {
-       "title": "Leg length",
-       "detail": "Line through the ischial tuberosities or teardrops to the lesser trochanters [ref:campbell-hip|p.203-204]"
-      },
-      {
-       "title": "Cup",
-       "detail": "Medial edge at the teardrop, inferior edge at the level of the obturator foramen: this sets the new centre of rotation [ref:campbell-hip|p.203-204]"
-      },
-      {
-       "title": "Stem",
-       "detail": "Best canal fill, cement mantle if cemented, and neck length to restore length and offset"
-      },
-      {
-       "title": "Neck cut",
-       "detail": "Mark its height above the lesser trochanter as the intra-op reference"
-      }
-     ],
-     "title": "Templating (Campbell Technique 3.1)"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Item",
-      "Target",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Haemoglobin",
-       "Treat <13 g/dL (men), <12 g/dL (women)",
-       "Campbell [ref:campbell-hip|p.201-202]"
-      ],
-      [
-       "HbA1c",
-       ">7.5% raises risk; 7.5–8% upper limit",
-       "Campbell [ref:campbell-hip|p.201-202]"
-      ],
-      [
-       "Smoking",
-       "Stop ≥6 weeks (cotinine test)",
-       "Campbell [ref:campbell-hip|p.201-202]"
-      ],
-      [
-       "BMI",
-       "40 used as a cut-off; infection rises with BMI; BMI <18.5 also a risk",
-       "Campbell [ref:campbell-hip|p.201-202]"
-      ],
-      [
-       "Nasal S. aureus",
-       "Decolonise",
-       "Campbell [ref:campbell-hip|p.201-202]"
-      ],
-      [
-       "Antiplatelets",
-       "Stop 7–10 days; keep aspirin with a coronary stent after cardiology advice",
-       "Campbell [ref:campbell-hip|p.202]"
-      ]
-     ],
-     "caption": "Pre-operative optimisation",
-     "note": "Thresholds trigger optimisation; they are not on their own reasons to refuse surgery. Asymptomatic bacteriuria is not a contraindication [ref:campbell-hip|p.200]."
-    }
-   ]
-  },
-  {
-   "id": "classification",
-   "title": "Classification & Grading",
-   "kind": "classification",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Classifications used when planning and following a primary THA:"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Dorr femoral canal type (A, B, C) for stem fixation choice [ref:campbell-hip|p.181].",
-      "Khanuja cementless stem types 1–6 (see Implants) [ref:campbell-hip|p.189-191].",
-      "Brooker grade for heterotopic ossification [ref:campbell-hip|p.254].",
-      "Gruen (femur, 7 zones) and DeLee–Charnley (acetabulum, 3 zones) for loosening on follow-up films [ref:campbell-hip|p.278].",
-      "Vancouver for periprosthetic femoral fracture [ref:campbell-hip|p.264-267]."
-     ]
-    },
-    {
-     "type": "link",
-     "label": "Dorr classification",
-     "url": "#/classifications/dorr"
-    },
-    {
-     "type": "link",
-     "label": "Brooker heterotopic ossification",
-     "url": "#/classifications/brooker"
-    },
-    {
-     "type": "link",
-     "label": "Vancouver periprosthetic fracture",
-     "url": "#/classifications/vancouver"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Management",
-   "kind": "management",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Main indication: pain from degenerative or destructive hip disease on imaging after failed conservative care (weight loss, analgesics, activity change, low-impact exercise, walking aids) [ref:campbell-hip|p.200].",
-      "Young patients: consider joint-preserving options first (femoral or periacetabular osteotomy, core decompression, FAI surgery, arthrodesis, resurfacing) [ref:campbell-hip|p.200]."
-     ],
-     "title": "Indications"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Active infection in the hip or elsewhere.",
-      "Unstable medical illness."
-     ],
-     "title": "Absolute contraindications [ref:campbell-hip|p.200]"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Antibiotic",
-      "Dose",
-      "Redose"
-     ],
-     "rows": [
-      [
-       "Cefazolin",
-       "2 g (consider 3 g if ≥129 kg)",
-       "4 h"
-      ],
-      [
-       "Vancomycin",
-       "15–20 mg/kg",
-       "—"
-      ],
-      [
-       "Clindamycin",
-       "600–900 mg",
-       "6 h"
-      ]
-     ],
-     "caption": "Antibiotic prophylaxis [ref:campbell-hip|p.202]",
-     "note": "Weight-adjusted doses from the International Consensus Meeting as reproduced in Campbell. Follow your hospital's protocol."
-    },
-    {
-     "type": "flowchart",
-     "title": "Which stem?",
-     "root": {
-      "label": "Age and bone quality",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "> 75 years or Dorr C",
-        "node": {
-         "label": "Cemented stem: fewer periprosthetic fractures in registries [ref:campbell-hip|p.186]",
-         "tone": "action"
+      "id": "anatomy",
+      "title": "Anatomy & Biomechanics",
+      "kind": "anatomy",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Lever arms"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Body weight acts on a long lever arm and the abductors on a short one (~2.5:1), so in single-leg stance the abductors pull ~2.5× body weight. In an arthritic hip the ratio is nearer 4:1 [ref:campbell-hip|p.179-180].",
+            "Joint reaction force is ~2.6–3× body weight in stance and up to ~10× with lifting, running or jumping [ref:campbell-hip|p.180].",
+            "Forces also act in the sagittal plane, so the stem is twisted posteriorly (chair, stairs). A cementless stem needs **immediate rotational stability** [ref:campbell-hip|p.180].",
+            "An anatomic hip centre gives the lowest joint force; a non-anatomic centre shows more lucency and migration [ref:campbell-hip|p.180]."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Offset"
+        },
+        {
+          "type": "paragraph",
+          "text": "Femoral offset is the perpendicular distance from the femoral shaft axis to the head centre. Global offset adds acetabular offset (cup medialisation) [ref:hip-notes]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Method",
+            "Effect",
+            "Caution"
+          ],
+          "rows": [
+            [
+              "High-offset stem (neck–shaft ~127–132°)",
+              "Offset up, length about the same",
+              "First choice; higher bending moment on the stem [ref:campbell-hip|p.184]"
+            ],
+            [
+              "Longer head/neck (+3.5, +7)",
+              "Offset up, but length up more",
+              "Avoid if the leg is already long"
+            ],
+            [
+              "Lateralised / offset liner",
+              "Global offset up",
+              "Cup edge loading, impingement"
+            ],
+            [
+              "Stem seating depth",
+              "Controls length",
+              "Does not fix offset"
+            ]
+          ],
+          "caption": "Ways to change offset (personal notes [ref:hip-notes])",
+          "note": "Goal: within ~5 mm of native or contralateral offset. Too much = trochanteric pain and tight abductors; too little = limp, impingement and instability."
+        },
+        {
+          "type": "heading",
+          "text": "Femoral bone"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dorr type",
+            "Appearance",
+            "Stem implication"
+          ],
+          "rows": [
+            [
+              "A",
+              "Champagne flute, thick cortices (younger, men)",
+              "Cemented or cementless"
+            ],
+            [
+              "B",
+              "Medial/posterior cortical thinning",
+              "No fixation problem"
+            ],
+            [
+              "C",
+              "Stovepipe, very wide canal (older women)",
+              "Unfavourable for cementless; consider cemented"
+            ]
+          ],
+          "caption": "Dorr classification [ref:campbell-hip|p.181]"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Stem bending stiffness rises with diameter to the fourth power. Stress shielding is mostly with stems ≥13.5 mm, CoCr stems and extensively coated stems [ref:campbell-hip|p.181-182].",
+            "Shielding alone does not predict loosening, but costs bone stock at revision [ref:campbell-hip|p.182]."
+          ],
+          "title": "Stress shielding"
+        },
+        {
+          "type": "link",
+          "label": "Dorr classification",
+          "url": "#/classifications/dorr"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "revision-tha",
+            "pji"
+          ]
         }
-       },
-       {
-        "label": "Younger, good bone",
-        "node": {
-         "label": "Cementless press-fit with immediate rotational stability; match the Khanuja type to the canal [ref:campbell-hip|p.189-192]",
-         "tone": "action"
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Pain site and pattern: groin and anterior thigh point to the hip; buttock pain needs spine/SI assessment first [ref:campbell-hip|p.202].",
+            "Function: walking distance, stairs, footwear, sitting, floor-level activity.",
+            "Risk history: infection sources (skin, dental, urinary), diabetes, anaemia, smoking, anticoagulants, prior hip surgery, spinal fusion [ref:campbell-hip|p.201-202/204].",
+            "Hip and knee both arthritic: do the hip first [ref:campbell-hip|p.202]."
+          ],
+          "title": "History"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gait and Trendelenburg sign.",
+            "True and apparent limb length: adduction contracture causes apparent shortening; abduction contracture apparent lengthening [ref:campbell-hip|p.258].",
+            "Fixed flexion deformity can hide in lumbar lordosis [ref:campbell-hip|p.202].",
+            "Range of motion, neurovascular status, skin and previous incisions."
+          ],
+          "title": "Examination"
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Trendelenburg sign",
+              "purpose": "Assess abductor function before surgery.",
+              "howTo": "Patient stands on the affected leg and lifts the other foot.",
+              "positive": "The pelvis drops on the unsupported side, or the trunk lurches over the stance hip.",
+              "significance": "Abductor weakness or reduced lever arm. Relevant to offset planning and post-op expectations; abductor strength may take up to a year to recover [ref:campbell-hip|p.323].",
+              "limitations": "Pain, poor balance and knee or spine problems confound it."
+            },
+            {
+              "name": "True vs apparent limb length",
+              "purpose": "Separate structural length difference from pelvic obliquity and contracture.",
+              "howTo": "Measure ASIS to medial malleolus (true) and umbilicus to medial malleolus (apparent), with the pelvis square.",
+              "positive": "A difference between limbs; true and apparent values that disagree point to contracture or pelvic obliquity.",
+              "significance": "Clinical length matches the radiograph within 1 cm in only about half of patients, so template on the film [ref:campbell-hip|p.257].",
+              "limitations": "Tape measurement is imprecise; contractures distort it."
+            }
+          ]
         }
-       }
       ]
-     },
-     "source": "Personal notes merged with Campbell [ref:hip-notes]"
     },
     {
-     "type": "bullets",
-     "items": [
-      "Bilateral THA at one sitting only in a fit patient with bilateral severe disease and stiffness/FFD [ref:campbell-hip|p.200].",
-      "Remove old fibular grafts fully in osteonecrosis; up to 75% of osteonecrosis is bilateral [ref:campbell-hip|p.233].",
-      "Inflammatory arthritis: steroid-related fracture and infection risk; cervical spine films before intubation [ref:campbell-hip|p.231]."
-     ],
-     "title": "Special situations"
+      "id": "investigations",
+      "title": "Investigations & Templating",
+      "kind": "investigations",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "**True AP pelvis**, hips in ~15° internal rotation, with a calibration marker, plus a lateral of the hip [ref:campbell-hip|p.203][ref:hip-notes].",
+            "Signs of a true AP: symmetrical obturator foramina and iliac wings; coccyx tip in line with, and ~1–3 cm above, the symphysis [ref:hip-notes].",
+            "External rotation underestimates offset: cross-check against the normal side [ref:campbell-hip|p.203-204].",
+            "Do not template on inlet/outlet views [ref:hip-notes].",
+            "Spinal fusion or stiff spine: add standing and sitting lateral spine–pelvis films [ref:campbell-hip|p.205]."
+          ],
+          "title": "Imaging"
+        },
+        {
+          "type": "image",
+          "alt": "Example templated AP pelvis — licensed image to be added",
+          "caption": "Example templated AP pelvis — licensed image to be added",
+          "kind": "placeholder"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Calibrate",
+              "detail": "Marker on the film (about 20% magnification). True size = measured ÷ 1.2 [ref:campbell-hip|p.203]"
+            },
+            {
+              "title": "Leg length",
+              "detail": "Line through the ischial tuberosities or teardrops to the lesser trochanters [ref:campbell-hip|p.203-204]"
+            },
+            {
+              "title": "Cup",
+              "detail": "Medial edge at the teardrop, inferior edge at the level of the obturator foramen: this sets the new centre of rotation [ref:campbell-hip|p.203-204]"
+            },
+            {
+              "title": "Stem",
+              "detail": "Best canal fill, cement mantle if cemented, and neck length to restore length and offset"
+            },
+            {
+              "title": "Neck cut",
+              "detail": "Mark its height above the lesser trochanter as the intra-op reference"
+            }
+          ],
+          "title": "Templating (Campbell Technique 3.1)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Target",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Haemoglobin",
+              "Treat <13 g/dL (men), <12 g/dL (women)",
+              "Campbell [ref:campbell-hip|p.201-202]"
+            ],
+            [
+              "HbA1c",
+              ">7.5% raises risk; 7.5–8% upper limit",
+              "Campbell [ref:campbell-hip|p.201-202]"
+            ],
+            [
+              "Smoking",
+              "Stop ≥6 weeks (cotinine test)",
+              "Campbell [ref:campbell-hip|p.201-202]"
+            ],
+            [
+              "BMI",
+              "40 used as a cut-off; infection rises with BMI; BMI <18.5 also a risk",
+              "Campbell [ref:campbell-hip|p.201-202]"
+            ],
+            [
+              "Nasal S. aureus",
+              "Decolonise",
+              "Campbell [ref:campbell-hip|p.201-202]"
+            ],
+            [
+              "Antiplatelets",
+              "Stop 7–10 days; keep aspirin with a coronary stent after cardiology advice",
+              "Campbell [ref:campbell-hip|p.202]"
+            ]
+          ],
+          "caption": "Pre-operative optimisation",
+          "note": "Thresholds trigger optimisation; they are not on their own reasons to refuse surgery. Asymptomatic bacteriuria is not a contraindication [ref:campbell-hip|p.200]."
+        }
+      ]
     },
     {
-     "type": "related",
-     "topicIds": [
-      "revision-tha"
-     ]
+      "id": "classification",
+      "title": "Classification & Grading",
+      "kind": "classification",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Classifications used when planning and following a primary THA:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Dorr femoral canal type (A, B, C) for stem fixation choice [ref:campbell-hip|p.181].",
+            "Khanuja cementless stem types 1–6 (see Implants) [ref:campbell-hip|p.189-191].",
+            "Brooker grade for heterotopic ossification [ref:campbell-hip|p.254].",
+            "Gruen (femur, 7 zones) and DeLee–Charnley (acetabulum, 3 zones) for loosening on follow-up films [ref:campbell-hip|p.278].",
+            "Vancouver for periprosthetic femoral fracture [ref:campbell-hip|p.264-267]."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Dorr classification",
+          "url": "#/classifications/dorr"
+        },
+        {
+          "type": "link",
+          "label": "Brooker heterotopic ossification",
+          "url": "#/classifications/brooker"
+        },
+        {
+          "type": "link",
+          "label": "Vancouver periprosthetic fracture",
+          "url": "#/classifications/vancouver"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Main indication: pain from degenerative or destructive hip disease on imaging after failed conservative care (weight loss, analgesics, activity change, low-impact exercise, walking aids) [ref:campbell-hip|p.200].",
+            "Young patients: consider joint-preserving options first (femoral or periacetabular osteotomy, core decompression, FAI surgery, arthrodesis, resurfacing) [ref:campbell-hip|p.200]."
+          ],
+          "title": "Indications"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Active infection in the hip or elsewhere.",
+            "Unstable medical illness."
+          ],
+          "title": "Absolute contraindications [ref:campbell-hip|p.200]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Group",
+            "Who",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Medical (conservative)",
+              "Pain not yet failing conservative care: weight loss, analgesics, activity change, low-impact exercise, walking aids [ref:campbell-hip|p.200]",
+              "Continue and review"
+            ],
+            [
+              "Joint-preserving surgery",
+              "Young patients with suitable disease: osteotomy, core decompression, FAI surgery, arthrodesis, resurfacing [ref:campbell-hip|p.200]",
+              "Consider before THA"
+            ],
+            [
+              "Surgical (THA)",
+              "Pain from degenerative or destructive hip disease on imaging after failed conservative care [ref:campbell-hip|p.200]",
+              "Plan THA"
+            ],
+            [
+              "Not now",
+              "Active infection anywhere or unstable medical illness [ref:campbell-hip|p.200]",
+              "Treat and optimise first"
+            ]
+          ],
+          "caption": "OPD decision: who gets medical and who gets surgical care"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Antibiotic",
+            "Dose",
+            "Redose"
+          ],
+          "rows": [
+            [
+              "Cefazolin",
+              "2 g (consider 3 g if ≥129 kg)",
+              "4 h"
+            ],
+            [
+              "Vancomycin",
+              "15–20 mg/kg",
+              "—"
+            ],
+            [
+              "Clindamycin",
+              "600–900 mg",
+              "6 h"
+            ]
+          ],
+          "caption": "Antibiotic prophylaxis [ref:campbell-hip|p.202]",
+          "note": "Weight-adjusted doses from the International Consensus Meeting as reproduced in Campbell. Follow your hospital's protocol."
+        },
+        {
+          "type": "flowchart",
+          "title": "Which stem?",
+          "root": {
+            "label": "Age and bone quality",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "> 75 years or Dorr C",
+                "node": {
+                  "label": "Cemented stem: fewer periprosthetic fractures in registries [ref:campbell-hip|p.186]",
+                  "tone": "action"
+                }
+              },
+              {
+                "label": "Younger, good bone",
+                "node": {
+                  "label": "Cementless press-fit with immediate rotational stability; match the Khanuja type to the canal [ref:campbell-hip|p.189-192]",
+                  "tone": "action"
+                }
+              }
+            ]
+          },
+          "source": "Personal notes merged with Campbell [ref:hip-notes]"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bilateral THA at one sitting only in a fit patient with bilateral severe disease and stiffness/FFD [ref:campbell-hip|p.200].",
+            "Remove old fibular grafts fully in osteonecrosis; up to 75% of osteonecrosis is bilateral [ref:campbell-hip|p.233].",
+            "Inflammatory arthritis: steroid-related fracture and infection risk; cervical spine films before intubation [ref:campbell-hip|p.231]."
+          ],
+          "title": "Special situations"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "revision-tha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Surgical Technique",
+      "kind": "technique",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Positioning"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Secure positioners on the pubis and ASIS, never the femoral triangle; pad the peroneal nerve [ref:campbell-hip|p.205/256].",
+            "In the lateral position the pelvis can flex ~35°; forceful femoral retraction rolls it forward and the cup ends up retroverted [ref:campbell-hip|p.260]."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Approaches"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Approach",
+            "Key points",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Posterolateral",
+              "Split gluteus maximus; detach and tag short external rotators and posterior capsule; **repair them at closure**. Repair lowered dislocation from 4.46% to 0.4% in a meta-analysis",
+              "Campbell [ref:campbell-hip|p.206-209/259]"
+            ],
+            [
+              "Direct anterior",
+              "Interval between TFL and sartorius, supine. Incision lateral to the interval to spare the LFCN. Femoral elevation is the hard step. Cup tends to go into too much abduction and anteversion",
+              "Campbell [ref:campbell-hip|p.221-225]"
+            ],
+            [
+              "Minimally invasive",
+              "Incision ≤10 cm. Not for BMI >30, muscular men, revision, dysplasia or stiff hips. Lengthen the incision without hesitation",
+              "Campbell [ref:campbell-hip|p.225-227]"
+            ]
+          ],
+          "caption": "Choice of approach"
+        },
+        {
+          "type": "paragraph",
+          "text": "Direct anterior vs posterior: early recovery is faster after DAA, with few differences after 6 weeks; level I studies show no difference in dislocation [ref:campbell-hip|p.224/259]."
+        },
+        {
+          "type": "heading",
+          "text": "Acetabulum"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Ream",
+              "detail": "To the medial wall without breaching the teardrop, then in the planned inclination and anteversion so the bed is not eccentric [ref:hip-notes]"
+            },
+            {
+              "title": "Seat the cup",
+              "detail": "Cementless shell 1–2 mm oversize press-fit. Target inclination 40–45° and anteversion ~20°; plan combined (cup + stem) anteversion 25–40° [ref:campbell-hip|p.194/210-212]"
+            },
+            {
+              "title": "Check seating",
+              "detail": "Look through the holes for contact with subchondral bone [ref:campbell-hip|p.211]"
+            },
+            {
+              "title": "Screws if needed",
+              "detail": "Only for doubtful press-fit, poor bone, dysplasia or revision, and only in the posterosuperior quadrant [ref:campbell-hip|p.211/256][ref:hip-notes]"
+            }
+          ],
+          "title": "Cup (Campbell Technique 3.3)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quadrant",
+            "Structures at risk",
+            "Screw"
+          ],
+          "rows": [
+            [
+              "Posterosuperior",
+              "Sciatic notch: superior gluteal vessels, sciatic nerve",
+              "Safe; best bone; palpate the drill tip"
+            ],
+            [
+              "Posteroinferior",
+              "Sciatic nerve, inferior gluteal and pudendal vessels",
+              "Short screws only"
+            ],
+            [
+              "Anterosuperior",
+              "External iliac artery and vein",
+              "Danger"
+            ],
+            [
+              "Anteroinferior",
+              "Obturator nerve and vessels",
+              "Danger"
+            ]
+          ],
+          "caption": "Acetabular screw quadrants (Wasielewski) [ref:campbell-hip|p.256]",
+          "note": "Vascular injury: 0.04% in primary, 0.2% in revision THA, with 7–9% mortality."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Spinopelvic pattern",
+            "Inclination",
+            "Anteversion",
+            "Combined anteversion"
+          ],
+          "rows": [
+            [
+              "Normal",
+              "35–45°",
+              "15–25°",
+              "25–45°"
+            ],
+            [
+              "Stiff",
+              "45–50° (50° only in the elderly)",
+              "20–25°",
+              "35–45°"
+            ],
+            [
+              "Kyphotic",
+              "35–40°",
+              "15–20°",
+              "25–35°"
+            ],
+            [
+              "Hypermobile",
+              "35–40°",
+              "12–20°",
+              "25–35°"
+            ]
+          ],
+          "caption": "Ideal cup position by spinopelvic mobility (Campbell Table 3.1) [ref:campbell-hip|p.260]",
+          "note": "Spinal fusion doubles early dislocation and triples revision risk; most early dislocations occur with cups inside the Lewinnek zone (40 ± 10° inclination, 15 ± 10° anteversion) [ref:campbell-hip|p.204/260]."
+        },
+        {
+          "type": "heading",
+          "text": "Femur"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cementless (Technique 3.5): ream and broach; broaching compacts cancellous bone and a proximal wedge creates hoop stress, so intra-op fracture is the main risk. Consider a prophylactic cerclage [ref:campbell-hip|p.182/214-218].",
+            "Femoral version check: knee at 90°, the neck perpendicular to the tibia is neutral; aim 5–15° stem anteversion [ref:campbell-hip|p.261]."
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Prepare the canal",
+              "detail": "Cement restrictor, pulsatile lavage, dry"
+            },
+            {
+              "title": "Mix",
+              "detail": "Vacuum mix; change gloves"
+            },
+            {
+              "title": "Inject",
+              "detail": "Retrograde with a gun at dough phase (~4 min for Simplex)"
+            },
+            {
+              "title": "Pressurise",
+              "detail": "Occlusive nozzle ~30 s"
+            },
+            {
+              "title": "Insert the stem",
+              "detail": "~6 min; hold still until set; do not rigidly attach the inserter. Mantle 2–4 mm proximal, 2 mm distal"
+            }
+          ],
+          "title": "Cemented stem (Campbell Technique 3.6) [ref:campbell-hip|p.218-221]"
+        },
+        {
+          "type": "warning",
+          "text": "Cement timings vary with brand, temperature and humidity. Too runny gives a weak mantle; too late and the stem will not seat [ref:campbell-hip|p.220].",
+          "title": "Cement timing"
+        },
+        {
+          "type": "heading",
+          "text": "Intra-op checks"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Offset",
+              "detail": "Compare with the other hip; within ~5 mm [ref:hip-notes]"
+            },
+            {
+              "title": "Leg length",
+              "detail": "Pin and caliper, or compare limbs. LLD ≤10 mm is usually tolerated [ref:hip-notes]"
+            },
+            {
+              "title": "Shuck test",
+              "detail": "Traction in extension gives ~2–4 mm distraction; none = tight/long, too much = lax. Not reliable on its own [ref:campbell-hip|p.258]"
+            },
+            {
+              "title": "Stability",
+              "detail": "Flexion ~90° + internal rotation (posterior) and extension + external rotation (anterior); look for impingement [ref:hip-notes]"
+            },
+            {
+              "title": "Never lengthen for stability",
+              "detail": "Fix offset, version or soft tissue instead. Lengthening of ~1.9–3.7 cm has been associated with peroneal-division palsy [ref:campbell-hip|p.255]"
+            }
+          ],
+          "title": "Order of checks"
+        },
+        {
+          "type": "pearl",
+          "text": "Priorities are pain relief, stability, mobility, then equal leg length. A slightly long but stable hip is better than a short unstable one [ref:campbell-hip|p.259].",
+          "title": "Leg length"
+        }
+      ]
+    },
+    {
+      "id": "implants",
+      "title": "Implants & Bearings",
+      "kind": "implants",
+      "order": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Composite beam",
+            "Taper-slip"
+          ],
+          "rows": [
+            [
+              "Surface",
+              "Rough / matt",
+              "Polished"
+            ],
+            [
+              "Bond",
+              "Bonded to cement",
+              "Debonded by design"
+            ],
+            [
+              "Subsidence",
+              "Should not occur",
+              "1–2 mm intended"
+            ],
+            [
+              "Collar",
+              "Often",
+              "None"
+            ],
+            [
+              "Failure",
+              "Debonding → micromotion → osteolysis",
+              "Poor mantle, malalignment"
+            ]
+          ],
+          "caption": "Cemented stems [ref:campbell-hip|p.186-188][ref:hip-notes]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Khanuja type",
+            "Design",
+            "Fixation zone"
+          ],
+          "rows": [
+            [
+              "1",
+              "Single wedge (flat AP, tapered ML)",
+              "Metaphysis"
+            ],
+            [
+              "2",
+              "Dual wedge",
+              "Metaphysis"
+            ],
+            [
+              "3",
+              "Tapered (conical, fluted, rectangular)",
+              "Metaphyseal–diaphyseal junction"
+            ],
+            [
+              "4",
+              "Cylindrical, extensively coated",
+              "Diaphysis"
+            ],
+            [
+              "5",
+              "Modular",
+              "Variable"
+            ],
+            [
+              "6",
+              "Anatomic",
+              "Metaphysis"
+            ]
+          ],
+          "caption": "Cementless stems [ref:campbell-hip|p.189-191]"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cementless shell 1–2 mm oversize; undersized = rim gaps, oversized = rim fracture [ref:campbell-hip|p.182/194].",
+            "Cemented all-poly cup: acceptable in older, low-demand patients [ref:campbell-hip|p.193].",
+            "Polyethylene ≥5 mm thick; use a smaller head in a small cup [ref:campbell-hip|p.182/194].",
+            "Heads ≥36 mm: dislocation 0.05% in one series; a larger head increases jump distance [ref:campbell-hip|p.185]."
+          ],
+          "title": "Cups and heads"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Bearing",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "Highly cross-linked PE",
+              "Simulator wear down 80–90%; registry 16-year revision 6.2% vs 11.7% for conventional PE [ref:campbell-hip|p.197-199]"
+            ],
+            [
+              "Ceramic-on-ceramic",
+              "Lowest wear; delta head fracture ~1 in 100,000; squeaking, chipping and edge loading with vertical cups [ref:campbell-hip|p.199]"
+            ],
+            [
+              "Oxidised zirconium",
+              "Ceramic surface on metal, no nickel; heads only, with PE [ref:campbell-hip|p.199-200]"
+            ],
+            [
+              "Metal-on-metal (large head)",
+              "Largely abandoned because of adverse local tissue reactions [ref:campbell-hip|p.197]"
+            ]
+          ],
+          "caption": "Bearings"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Liner",
+            "Use and catch"
+          ],
+          "rows": [
+            [
+              "Dual mobility",
+              "Large effective head with ROM preserved; dislocation ~0.9% primary; intraprosthetic dislocation risk [ref:campbell-hip|p.195/262]"
+            ],
+            [
+              "Constrained",
+              "Deficient abductors or recurrent dislocation; less ROM; does not rescue a malpositioned shell; ~10% recurrent dislocation [ref:campbell-hip|p.195-196/263]"
+            ]
+          ],
+          "caption": "Special liners"
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 9,
+      "blocks": [
+        {
+          "type": "complications",
+          "items": [
+            {
+              "name": "Dislocation",
+              "definition": "Historical rate ~3%; most occur within 3 months [ref:campbell-hip|p.259].",
+              "riskFactors": [
+                "Cup or stem malposition, impingement, small head, poor soft-tissue repair",
+                "Weak abductors, trochanteric nonunion, prior hip surgery, spinopelvic stiffness, neuromuscular disease, dementia [ref:campbell-hip|p.259]"
+              ],
+              "diagnosis": [
+                "Direction tells the cause: anterior = too much anteversion; posterior = retroversion or failed posterior repair [ref:campbell-hip|p.261]"
+              ],
+              "management": [
+                "Gentle closed reduction under sedation or GA, then X-ray; look for liner dissociation [ref:campbell-hip|p.262]",
+                "Abduction brace is of questionable benefit [ref:campbell-hip|p.262]",
+                "Recurrent: classify by cause (Wera I–VI) and treat the cause: revise the malpositioned component, remove impingement, larger head, dual mobility or constrained liner [ref:campbell-hip|p.263]"
+              ]
+            },
+            {
+              "name": "Leg-length discrepancy",
+              "riskFactors": [
+                "Neck cut too high, long neck, inferior cup, offset not restored [ref:campbell-hip|p.257]"
+              ],
+              "prevention": [
+                "Template plus intra-op measurement [ref:campbell-hip|p.258]"
+              ],
+              "management": [
+                "<1 cm is well tolerated and perception fades. Unacceptable LLD: look for a malpositioned cup [ref:campbell-hip|p.259]"
+              ]
+            },
+            {
+              "name": "Nerve injury",
+              "definition": "0.5% in primary OA, 2.3% in DDH, 3.5% in revision [ref:campbell-hip|p.255].",
+              "riskFactors": [
+                "Sciatic: traction, retractors, lengthening, cement, haematoma",
+                "Femoral: anterior retractors, anterior approaches",
+                "Superior gluteal: splitting gluteus medius more than 5 cm above the trochanter",
+                "LFCN: direct anterior approach [ref:campbell-hip|p.255-256]"
+              ],
+              "management": [
+                "Document nerve function. If sciatic palsy follows lengthening, consider shortening or decompressing a haematoma [ref:campbell-hip|p.255]"
+              ]
+            },
+            {
+              "name": "Venous thromboembolism",
+              "definition": "Most clots are in the operated limb; many events occur after discharge [ref:campbell-hip|p.254].",
+              "prevention": [
+                "Options include LMWH, factor Xa inhibitors, aspirin and mechanical devices for 10–35 days, chosen by bleeding and VTE risk [ref:campbell-hip|p.254-255]"
+              ],
+              "evidence": "See CRISTAL in Evidence."
+            },
+            {
+              "name": "Heterotopic ossification",
+              "riskFactors": [
+                "Prior HO, hypertrophic OA, ankylosing spondylitis, DISH, Paget disease, male sex [ref:campbell-hip|p.254]"
+              ],
+              "prevention": [
+                "High-risk patients only: radiation 500 cGy or NSAIDs [ref:campbell-hip|p.254]"
+              ],
+              "management": [
+                "Symptomatic mainly at Brooker III/IV; excise only mature bone, then repeat prophylaxis [ref:campbell-hip|p.254]"
+              ]
+            },
+            {
+              "name": "Periprosthetic fracture",
+              "definition": "Intra-op 1.7% primary; more with cementless stems [ref:campbell-hip|p.263].",
+              "management": [
+                "Classify with Vancouver. The key question is whether the stem is loose [ref:campbell-hip|p.264-267]",
+                "About half of fractures labelled B1 on X-ray are found loose (B2) at surgery: test the stem and have a revision stem ready [ref:hip-notes]"
+              ]
+            },
+            {
+              "name": "Periprosthetic joint infection",
+              "definition": "Current infection rate 1–2% [ref:campbell-hip|p.270].",
+              "management": [
+                "See the PJI topic for diagnosis and DAIR vs staged exchange."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "pji",
+            "revision-tha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation & Follow-up",
+      "kind": "rehabilitation",
+      "order": 10,
+      "blocks": [
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Immediate",
+              "timing": "Day 0",
+              "goals": [
+                "Mobilise",
+                "DVT prophylaxis"
+              ],
+              "exercises": [
+                "Ankle pumps",
+                "Quadriceps and gluteal isometrics",
+                "Gait training"
+              ],
+              "weightBearing": "Cemented: as tolerated. Cementless: varies; some surgeons limit for 6–8 weeks [ref:campbell-hip|p.321-322]."
+            },
+            {
+              "phase": "Early",
+              "timing": "Day 1–2 to discharge",
+              "goals": [
+                "Bed transfers, level walking, a few stairs [ref:campbell-hip|p.322]"
+              ],
+              "exercises": [
+                "Heel slides with hip flexion <90° (posterior approach)",
+                "Gravity-eliminated abduction without crossing the midline [ref:hip-notes]"
+              ],
+              "rom": "Avoid straight-leg raises: they load the stem in rotation and cause groin pain [ref:campbell-hip|p.321]."
+            },
+            {
+              "phase": "First 6 weeks",
+              "timing": "Weeks 1–6",
+              "goals": [
+                "Safe ADLs, limp resolving"
+              ],
+              "exercises": [
+                "Walking programme with a cane in the hand opposite the operated hip [ref:hip-notes]"
+              ],
+              "criteria": [
+                "Raised toilet seat, pillow between the knees, shower rather than bath [ref:campbell-hip|p.322]",
+                "Driving at about 2–4 weeks [ref:campbell-hip|p.323]"
+              ]
+            },
+            {
+              "phase": "Return to activity",
+              "timing": "6 weeks–1 year",
+              "goals": [
+                "Sedentary work ~4 weeks; lifting at 2–3 months [ref:campbell-hip|p.323]"
+              ],
+              "exercises": [
+                "Swimming, cycling, golf are fine; avoid jogging and racquet sports [ref:campbell-hip|p.323]"
+              ],
+              "criteria": [
+                "Abductor weakness can persist up to a year [ref:campbell-hip|p.323]"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Stairs: up with the good leg, down with the operated leg [ref:hip-notes].",
+            "Precautions depend on the approach: strict for posterior, fewer after anterior or lateral. A meta-analysis of 1122 patients found unrestricted patients more satisfied with no rise in dislocation [ref:campbell-hip|p.321-323].",
+            "Follow-up at 2 weeks, 6 weeks, 3 months, 1 year, then radiographs about every 2 years [ref:campbell-hip|p.323]."
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Red flags in the first weeks: dislocation, calf swelling or chest symptoms, wound drainage or fever, new thigh pain (loose stem or fracture), and foot drop [ref:hip-notes].",
+          "title": "When to see the patient early"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 11,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "CRISTAL randomized trial, JAMA 2022",
+          "text": "In 9711 patients having primary THA or TKA, aspirin 100 mg daily resulted in a significantly higher rate of symptomatic VTE within 90 days than enoxaparin 40 mg daily (3.45% vs 1.82%); noninferiority was not shown.",
+          "refIds": [
+            "cristal"
+          ]
+        },
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "Campbell 14th ed. (author practice)",
+          "text": "Low-risk patients: aspirin plus compression for up to 5 weeks. High-risk: LMWH or apixaban for up to 5 weeks [ref:campbell-hip|p.255]. This is the chapter authors' practice, not a guideline.",
+          "refIds": [
+            "campbell-hip"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Guideline summaries for hip arthroplasty (AAOS, AAHKS, ICM) are under development. Open the Guidelines tab for the official portals."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Surgical Technique",
-   "kind": "technique",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "heading",
-     "text": "Positioning"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Secure positioners on the pubis and ASIS, never the femoral triangle; pad the peroneal nerve [ref:campbell-hip|p.205/256].",
-      "In the lateral position the pelvis can flex ~35°; forceful femoral retraction rolls it forward and the cup ends up retroverted [ref:campbell-hip|p.260]."
-     ]
-    },
-    {
-     "type": "heading",
-     "text": "Approaches"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Approach",
-      "Key points",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Posterolateral",
-       "Split gluteus maximus; detach and tag short external rotators and posterior capsule; **repair them at closure**. Repair lowered dislocation from 4.46% to 0.4% in a meta-analysis",
-       "Campbell [ref:campbell-hip|p.206-209/259]"
-      ],
-      [
-       "Direct anterior",
-       "Interval between TFL and sartorius, supine. Incision lateral to the interval to spare the LFCN. Femoral elevation is the hard step. Cup tends to go into too much abduction and anteversion",
-       "Campbell [ref:campbell-hip|p.221-225]"
-      ],
-      [
-       "Minimally invasive",
-       "Incision ≤10 cm. Not for BMI >30, muscular men, revision, dysplasia or stiff hips. Lengthen the incision without hesitation",
-       "Campbell [ref:campbell-hip|p.225-227]"
-      ]
-     ],
-     "caption": "Choice of approach"
-    },
-    {
-     "type": "paragraph",
-     "text": "Direct anterior vs posterior: early recovery is faster after DAA, with few differences after 6 weeks; level I studies show no difference in dislocation [ref:campbell-hip|p.224/259]."
-    },
-    {
-     "type": "heading",
-     "text": "Acetabulum"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Ream",
-       "detail": "To the medial wall without breaching the teardrop, then in the planned inclination and anteversion so the bed is not eccentric [ref:hip-notes]"
-      },
-      {
-       "title": "Seat the cup",
-       "detail": "Cementless shell 1–2 mm oversize press-fit. Target inclination 40–45° and anteversion ~20°; plan combined (cup + stem) anteversion 25–40° [ref:campbell-hip|p.194/210-212]"
-      },
-      {
-       "title": "Check seating",
-       "detail": "Look through the holes for contact with subchondral bone [ref:campbell-hip|p.211]"
-      },
-      {
-       "title": "Screws if needed",
-       "detail": "Only for doubtful press-fit, poor bone, dysplasia or revision, and only in the posterosuperior quadrant [ref:campbell-hip|p.211/256][ref:hip-notes]"
-      }
-     ],
-     "title": "Cup (Campbell Technique 3.3)"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Quadrant",
-      "Structures at risk",
-      "Screw"
-     ],
-     "rows": [
-      [
-       "Posterosuperior",
-       "Sciatic notch: superior gluteal vessels, sciatic nerve",
-       "Safe; best bone; palpate the drill tip"
-      ],
-      [
-       "Posteroinferior",
-       "Sciatic nerve, inferior gluteal and pudendal vessels",
-       "Short screws only"
-      ],
-      [
-       "Anterosuperior",
-       "External iliac artery and vein",
-       "Danger"
-      ],
-      [
-       "Anteroinferior",
-       "Obturator nerve and vessels",
-       "Danger"
-      ]
-     ],
-     "caption": "Acetabular screw quadrants (Wasielewski) [ref:campbell-hip|p.256]",
-     "note": "Vascular injury: 0.04% in primary, 0.2% in revision THA, with 7–9% mortality."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Spinopelvic pattern",
-      "Inclination",
-      "Anteversion",
-      "Combined anteversion"
-     ],
-     "rows": [
-      [
-       "Normal",
-       "35–45°",
-       "15–25°",
-       "25–45°"
-      ],
-      [
-       "Stiff",
-       "45–50° (50° only in the elderly)",
-       "20–25°",
-       "35–45°"
-      ],
-      [
-       "Kyphotic",
-       "35–40°",
-       "15–20°",
-       "25–35°"
-      ],
-      [
-       "Hypermobile",
-       "35–40°",
-       "12–20°",
-       "25–35°"
-      ]
-     ],
-     "caption": "Ideal cup position by spinopelvic mobility (Campbell Table 3.1) [ref:campbell-hip|p.260]",
-     "note": "Spinal fusion doubles early dislocation and triples revision risk; most early dislocations occur with cups inside the Lewinnek zone (40 ± 10° inclination, 15 ± 10° anteversion) [ref:campbell-hip|p.204/260]."
-    },
-    {
-     "type": "heading",
-     "text": "Femur"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Cementless (Technique 3.5): ream and broach; broaching compacts cancellous bone and a proximal wedge creates hoop stress, so intra-op fracture is the main risk. Consider a prophylactic cerclage [ref:campbell-hip|p.182/214-218].",
-      "Femoral version check: knee at 90°, the neck perpendicular to the tibia is neutral; aim 5–15° stem anteversion [ref:campbell-hip|p.261]."
-     ]
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Prepare the canal",
-       "detail": "Cement restrictor, pulsatile lavage, dry"
-      },
-      {
-       "title": "Mix",
-       "detail": "Vacuum mix; change gloves"
-      },
-      {
-       "title": "Inject",
-       "detail": "Retrograde with a gun at dough phase (~4 min for Simplex)"
-      },
-      {
-       "title": "Pressurise",
-       "detail": "Occlusive nozzle ~30 s"
-      },
-      {
-       "title": "Insert the stem",
-       "detail": "~6 min; hold still until set; do not rigidly attach the inserter. Mantle 2–4 mm proximal, 2 mm distal"
-      }
-     ],
-     "title": "Cemented stem (Campbell Technique 3.6) [ref:campbell-hip|p.218-221]"
-    },
-    {
-     "type": "warning",
-     "text": "Cement timings vary with brand, temperature and humidity. Too runny gives a weak mantle; too late and the stem will not seat [ref:campbell-hip|p.220].",
-     "title": "Cement timing"
-    },
-    {
-     "type": "heading",
-     "text": "Intra-op checks"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Offset",
-       "detail": "Compare with the other hip; within ~5 mm [ref:hip-notes]"
-      },
-      {
-       "title": "Leg length",
-       "detail": "Pin and caliper, or compare limbs. LLD ≤10 mm is usually tolerated [ref:hip-notes]"
-      },
-      {
-       "title": "Shuck test",
-       "detail": "Traction in extension gives ~2–4 mm distraction; none = tight/long, too much = lax. Not reliable on its own [ref:campbell-hip|p.258]"
-      },
-      {
-       "title": "Stability",
-       "detail": "Flexion ~90° + internal rotation (posterior) and extension + external rotation (anterior); look for impingement [ref:hip-notes]"
-      },
-      {
-       "title": "Never lengthen for stability",
-       "detail": "Fix offset, version or soft tissue instead. Lengthening of ~1.9–3.7 cm has been associated with peroneal-division palsy [ref:campbell-hip|p.255]"
-      }
-     ],
-     "title": "Order of checks"
-    },
-    {
-     "type": "pearl",
-     "text": "Priorities are pain relief, stability, mobility, then equal leg length. A slightly long but stable hip is better than a short unstable one [ref:campbell-hip|p.259].",
-     "title": "Leg length"
-    }
-   ]
-  },
-  {
-   "id": "implants",
-   "title": "Implants & Bearings",
-   "kind": "implants",
-   "order": 8,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Feature",
-      "Composite beam",
-      "Taper-slip"
-     ],
-     "rows": [
-      [
-       "Surface",
-       "Rough / matt",
-       "Polished"
-      ],
-      [
-       "Bond",
-       "Bonded to cement",
-       "Debonded by design"
-      ],
-      [
-       "Subsidence",
-       "Should not occur",
-       "1–2 mm intended"
-      ],
-      [
-       "Collar",
-       "Often",
-       "None"
-      ],
-      [
-       "Failure",
-       "Debonding → micromotion → osteolysis",
-       "Poor mantle, malalignment"
-      ]
-     ],
-     "caption": "Cemented stems [ref:campbell-hip|p.186-188][ref:hip-notes]"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Khanuja type",
-      "Design",
-      "Fixation zone"
-     ],
-     "rows": [
-      [
-       "1",
-       "Single wedge (flat AP, tapered ML)",
-       "Metaphysis"
-      ],
-      [
-       "2",
-       "Dual wedge",
-       "Metaphysis"
-      ],
-      [
-       "3",
-       "Tapered (conical, fluted, rectangular)",
-       "Metaphyseal–diaphyseal junction"
-      ],
-      [
-       "4",
-       "Cylindrical, extensively coated",
-       "Diaphysis"
-      ],
-      [
-       "5",
-       "Modular",
-       "Variable"
-      ],
-      [
-       "6",
-       "Anatomic",
-       "Metaphysis"
-      ]
-     ],
-     "caption": "Cementless stems [ref:campbell-hip|p.189-191]"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Cementless shell 1–2 mm oversize; undersized = rim gaps, oversized = rim fracture [ref:campbell-hip|p.182/194].",
-      "Cemented all-poly cup: acceptable in older, low-demand patients [ref:campbell-hip|p.193].",
-      "Polyethylene ≥5 mm thick; use a smaller head in a small cup [ref:campbell-hip|p.182/194].",
-      "Heads ≥36 mm: dislocation 0.05% in one series; a larger head increases jump distance [ref:campbell-hip|p.185]."
-     ],
-     "title": "Cups and heads"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Bearing",
-      "Key facts"
-     ],
-     "rows": [
-      [
-       "Highly cross-linked PE",
-       "Simulator wear down 80–90%; registry 16-year revision 6.2% vs 11.7% for conventional PE [ref:campbell-hip|p.197-199]"
-      ],
-      [
-       "Ceramic-on-ceramic",
-       "Lowest wear; delta head fracture ~1 in 100,000; squeaking, chipping and edge loading with vertical cups [ref:campbell-hip|p.199]"
-      ],
-      [
-       "Oxidised zirconium",
-       "Ceramic surface on metal, no nickel; heads only, with PE [ref:campbell-hip|p.199-200]"
-      ],
-      [
-       "Metal-on-metal (large head)",
-       "Largely abandoned because of adverse local tissue reactions [ref:campbell-hip|p.197]"
-      ]
-     ],
-     "caption": "Bearings"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Liner",
-      "Use and catch"
-     ],
-     "rows": [
-      [
-       "Dual mobility",
-       "Large effective head with ROM preserved; dislocation ~0.9% primary; intraprosthetic dislocation risk [ref:campbell-hip|p.195/262]"
-      ],
-      [
-       "Constrained",
-       "Deficient abductors or recurrent dislocation; less ROM; does not rescue a malpositioned shell; ~10% recurrent dislocation [ref:campbell-hip|p.195-196/263]"
-      ]
-     ],
-     "caption": "Special liners"
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 9,
-   "blocks": [
-    {
-     "type": "complications",
-     "items": [
-      {
-       "name": "Dislocation",
-       "definition": "Historical rate ~3%; most occur within 3 months [ref:campbell-hip|p.259].",
-       "riskFactors": [
-        "Cup or stem malposition, impingement, small head, poor soft-tissue repair",
-        "Weak abductors, trochanteric nonunion, prior hip surgery, spinopelvic stiffness, neuromuscular disease, dementia [ref:campbell-hip|p.259]"
-       ],
-       "diagnosis": [
-        "Direction tells the cause: anterior = too much anteversion; posterior = retroversion or failed posterior repair [ref:campbell-hip|p.261]"
-       ],
-       "management": [
-        "Gentle closed reduction under sedation or GA, then X-ray; look for liner dissociation [ref:campbell-hip|p.262]",
-        "Abduction brace is of questionable benefit [ref:campbell-hip|p.262]",
-        "Recurrent: classify by cause (Wera I–VI) and treat the cause: revise the malpositioned component, remove impingement, larger head, dual mobility or constrained liner [ref:campbell-hip|p.263]"
-       ]
-      },
-      {
-       "name": "Leg-length discrepancy",
-       "riskFactors": [
-        "Neck cut too high, long neck, inferior cup, offset not restored [ref:campbell-hip|p.257]"
-       ],
-       "prevention": [
-        "Template plus intra-op measurement [ref:campbell-hip|p.258]"
-       ],
-       "management": [
-        "<1 cm is well tolerated and perception fades. Unacceptable LLD: look for a malpositioned cup [ref:campbell-hip|p.259]"
-       ]
-      },
-      {
-       "name": "Nerve injury",
-       "definition": "0.5% in primary OA, 2.3% in DDH, 3.5% in revision [ref:campbell-hip|p.255].",
-       "riskFactors": [
-        "Sciatic: traction, retractors, lengthening, cement, haematoma",
-        "Femoral: anterior retractors, anterior approaches",
-        "Superior gluteal: splitting gluteus medius more than 5 cm above the trochanter",
-        "LFCN: direct anterior approach [ref:campbell-hip|p.255-256]"
-       ],
-       "management": [
-        "Document nerve function. If sciatic palsy follows lengthening, consider shortening or decompressing a haematoma [ref:campbell-hip|p.255]"
-       ]
-      },
-      {
-       "name": "Venous thromboembolism",
-       "definition": "Most clots are in the operated limb; many events occur after discharge [ref:campbell-hip|p.254].",
-       "prevention": [
-        "Options include LMWH, factor Xa inhibitors, aspirin and mechanical devices for 10–35 days, chosen by bleeding and VTE risk [ref:campbell-hip|p.254-255]"
-       ],
-       "evidence": "See CRISTAL in Evidence."
-      },
-      {
-       "name": "Heterotopic ossification",
-       "riskFactors": [
-        "Prior HO, hypertrophic OA, ankylosing spondylitis, DISH, Paget disease, male sex [ref:campbell-hip|p.254]"
-       ],
-       "prevention": [
-        "High-risk patients only: radiation 500 cGy or NSAIDs [ref:campbell-hip|p.254]"
-       ],
-       "management": [
-        "Symptomatic mainly at Brooker III/IV; excise only mature bone, then repeat prophylaxis [ref:campbell-hip|p.254]"
-       ]
-      },
-      {
-       "name": "Periprosthetic fracture",
-       "definition": "Intra-op 1.7% primary; more with cementless stems [ref:campbell-hip|p.263].",
-       "management": [
-        "Classify with Vancouver. The key question is whether the stem is loose [ref:campbell-hip|p.264-267]",
-        "About half of fractures labelled B1 on X-ray are found loose (B2) at surgery: test the stem and have a revision stem ready [ref:hip-notes]"
-       ]
-      },
-      {
-       "name": "Periprosthetic joint infection",
-       "definition": "Current infection rate 1–2% [ref:campbell-hip|p.270].",
-       "management": [
-        "See the PJI topic for diagnosis and DAIR vs staged exchange."
-       ]
-      }
-     ]
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "pji",
-      "revision-tha"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation & Follow-up",
-   "kind": "rehabilitation",
-   "order": 10,
-   "blocks": [
-    {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Immediate",
-       "timing": "Day 0",
-       "goals": [
-        "Mobilise",
-        "DVT prophylaxis"
-       ],
-       "exercises": [
-        "Ankle pumps",
-        "Quadriceps and gluteal isometrics",
-        "Gait training"
-       ],
-       "weightBearing": "Cemented: as tolerated. Cementless: varies; some surgeons limit for 6–8 weeks [ref:campbell-hip|p.321-322]."
-      },
-      {
-       "phase": "Early",
-       "timing": "Day 1–2 to discharge",
-       "goals": [
-        "Bed transfers, level walking, a few stairs [ref:campbell-hip|p.322]"
-       ],
-       "exercises": [
-        "Heel slides with hip flexion <90° (posterior approach)",
-        "Gravity-eliminated abduction without crossing the midline [ref:hip-notes]"
-       ],
-       "rom": "Avoid straight-leg raises: they load the stem in rotation and cause groin pain [ref:campbell-hip|p.321]."
-      },
-      {
-       "phase": "First 6 weeks",
-       "timing": "Weeks 1–6",
-       "goals": [
-        "Safe ADLs, limp resolving"
-       ],
-       "exercises": [
-        "Walking programme with a cane in the hand opposite the operated hip [ref:hip-notes]"
-       ],
-       "criteria": [
-        "Raised toilet seat, pillow between the knees, shower rather than bath [ref:campbell-hip|p.322]",
-        "Driving at about 2–4 weeks [ref:campbell-hip|p.323]"
-       ]
-      },
-      {
-       "phase": "Return to activity",
-       "timing": "6 weeks–1 year",
-       "goals": [
-        "Sedentary work ~4 weeks; lifting at 2–3 months [ref:campbell-hip|p.323]"
-       ],
-       "exercises": [
-        "Swimming, cycling, golf are fine; avoid jogging and racquet sports [ref:campbell-hip|p.323]"
-       ],
-       "criteria": [
-        "Abductor weakness can persist up to a year [ref:campbell-hip|p.323]"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Stairs: up with the good leg, down with the operated leg [ref:hip-notes].",
-      "Precautions depend on the approach: strict for posterior, fewer after anterior or lateral. A meta-analysis of 1122 patients found unrestricted patients more satisfied with no rise in dislocation [ref:campbell-hip|p.321-323].",
-      "Follow-up at 2 weeks, 6 weeks, 3 months, 1 year, then radiographs about every 2 years [ref:campbell-hip|p.323]."
-     ]
-    },
-    {
-     "type": "warning",
-     "text": "Red flags in the first weeks: dislocation, calf swelling or chest symptoms, wound drainage or fever, new thigh pain (loose stem or fracture), and foot drop [ref:hip-notes].",
-     "title": "When to see the patient early"
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 11,
-   "blocks": [
-    {
-     "type": "evidence",
-     "kind": "evidence",
-     "source": "CRISTAL randomized trial, JAMA 2022",
-     "text": "In 9711 patients having primary THA or TKA, aspirin 100 mg daily resulted in a significantly higher rate of symptomatic VTE within 90 days than enoxaparin 40 mg daily (3.45% vs 1.82%); noninferiority was not shown.",
-     "refIds": [
-      "cristal"
-     ]
-    },
-    {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "Campbell 14th ed. (author practice)",
-     "text": "Low-risk patients: aspirin plus compression for up to 5 weeks. High-risk: LMWH or apixaban for up to 5 weeks [ref:campbell-hip|p.255]. This is the chapter authors' practice, not a guideline.",
-     "refIds": [
-      "campbell-hip"
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "Guideline summaries for hip arthroplasty (AAOS, AAHKS, ICM) are under development. Open the Guidelines tab for the official portals."
-    }
-   ]
-  }
- ]
+  ]
 }
