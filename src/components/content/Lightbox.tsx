@@ -13,7 +13,7 @@ export function Lightbox({ src, alt, caption, onClose }: { src: string; alt: str
           <X size={20} />
         </button>
         <img src={src} alt={alt} className="max-h-[78vh] w-full bg-white object-contain" />
-        <p className="p-4 text-[14px] dark:text-slate-200">{caption}</p>
+        <p className="p-4 text-[14px] dark:text-slate-200">{caption.replace(/\s*\[ref:[^\]]+\]/g, '')}</p>
       </div>
     </dialog>
   );

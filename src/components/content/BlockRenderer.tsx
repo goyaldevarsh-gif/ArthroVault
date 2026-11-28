@@ -203,7 +203,7 @@ function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; ca
         <span className="absolute right-2 top-2 rounded-full bg-navy/80 p-1.5 text-white opacity-80 group-hover:opacity-100"><Maximize2 size={14} /></span>
       </button>
       <figcaption className="border-t border-slate-100 px-4 py-2.5 text-[13px] dark:border-white/5 dark:bg-[#12303D]">
-        {caption}
+        <RichText text={caption} />
         <span className="mt-0.5 block text-[11px] muted">{kind === 'book' ? 'Figure reproduced from the cited book for personal reference.' : 'Illustration — not to scale, not a patient image.'}</span>
       </figcaption>
       {open && <Lightbox src={url} alt={alt} caption={caption} onClose={() => setOpen(false)} />}

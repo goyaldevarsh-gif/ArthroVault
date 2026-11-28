@@ -278,6 +278,48 @@
           ]
         },
         {
+          "type": "image",
+          "src": "figures/book/hop-knee-scope-portals.webp",
+          "alt": "Fig 10-2",
+          "caption": "Fig 10-2. Portal incisions about 1–1.5 cm above the joint line, lateral slightly lower than medial. [ref:hoppenfeld|p.1165]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-scope-v1-4.webp",
+          "alt": "Fig 10-3",
+          "caption": "Fig 10-3. Views 1 to 4: suprapatellar pouch, patellofemoral joint, lateral gutter, popliteus insertion. [ref:hoppenfeld|p.1170]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-scope-v5-7.webp",
+          "alt": "Fig 10-4 and 10-5",
+          "caption": "Fig 10-4 and 10-5. Views 5 to 7: anterior lateral meniscus, medial gutter, medial compartment. [ref:hoppenfeld|p.1172]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-scope-v8.webp",
+          "alt": "Fig 10-6",
+          "caption": "Fig 10-6. View 8: valgus and external rotation to see the posterior horn of the medial meniscus. [ref:hoppenfeld|p.1173]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-scope-v9.webp",
+          "alt": "Fig 10-7",
+          "caption": "Fig 10-7. View 9: the cruciate ligaments from the intercondylar notch. [ref:hoppenfeld|p.1174]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-scope-v10.webp",
+          "alt": "Fig 10-8",
+          "caption": "Fig 10-8. View 10: figure-of-eight position to see the whole lateral compartment. [ref:hoppenfeld|p.1175]",
+          "kind": "book"
+        },
+        {
           "type": "warning",
           "title": "Dangers",
           "text": "Resistance while moving the scope means cartilage is being damaged. Make posteromedial or posterolateral portals under arthroscopic control; portals too close to the joint line can cut the meniscus [ref:hoppenfeld|p.1170/1172]. Start the irrigation before the light source to avoid thermal injury to the synovium [ref:hoppenfeld|p.1167]."

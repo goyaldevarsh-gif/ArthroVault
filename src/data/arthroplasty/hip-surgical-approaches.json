@@ -116,6 +116,41 @@
           ]
         },
         {
+          "type": "image",
+          "src": "figures/book/hop-hip-post-position.webp",
+          "alt": "Fig 8-52",
+          "caption": "Fig 8-52. Position for the posterior approach: true lateral, operative hip up. [ref:hoppenfeld|p.1026]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-post-incision.webp",
+          "alt": "Fig 8-54",
+          "caption": "Fig 8-54. Skin incision centred on the back of the greater trochanter, then incise the fascia lata. [ref:hoppenfeld|p.1029]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-post-glutealsplit.webp",
+          "alt": "Fig 8-55",
+          "caption": "Fig 8-55. Retract the split gluteus maximus to see the fat over the short external rotators. [ref:hoppenfeld|p.1030]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-post-rotators.webp",
+          "alt": "Fig 8-57",
+          "caption": "Fig 8-57. Internally rotate the femur, then detach the short rotators close to the femur and lay them over the sciatic nerve. [ref:hoppenfeld|p.1032]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-post-capsule.webp",
+          "alt": "Fig 8-58",
+          "caption": "Fig 8-58. Incise the posterior capsule to expose the femoral head and neck. [ref:hoppenfeld|p.1033]",
+          "kind": "book"
+        },
+        {
           "type": "steps",
           "title": "Anterior (Smith-Petersen) approach",
           "steps": [
@@ -140,6 +175,41 @@
               "detail": "Adduct and externally rotate, incise capsule, dislocate by external rotation [ref:hoppenfeld|p.952]"
             }
           ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-ant-position.webp",
+          "alt": "Fig 8-2",
+          "caption": "Fig 8-2. Supine position for the anterior approach. [ref:hoppenfeld|p.943]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-ant-incision.webp",
+          "alt": "Fig 8-3",
+          "caption": "Fig 8-3. Incision along the front half of the iliac crest to the ASIS, then down the thigh. [ref:hoppenfeld|p.945]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-ant-plane.webp",
+          "alt": "Fig 8-4",
+          "caption": "Fig 8-4. Internervous plane: sartorius and tensor fasciae latae superficially, rectus femoris and gluteus medius deep. [ref:hoppenfeld|p.946]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-ant-lfcn.webp",
+          "alt": "Fig 8-5",
+          "caption": "Fig 8-5. The lateral femoral cutaneous nerve pierces the fascia close to the interval. [ref:hoppenfeld|p.947]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-ant-capsule.webp",
+          "alt": "Fig 8-12",
+          "caption": "Fig 8-12. Incise the capsule; the hip is dislocated by external rotation. [ref:hoppenfeld|p.957]",
+          "kind": "book"
         },
         {
           "type": "steps",

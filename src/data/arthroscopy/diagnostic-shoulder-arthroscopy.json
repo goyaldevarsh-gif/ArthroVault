@@ -159,6 +159,62 @@
           ]
         },
         {
+          "type": "image",
+          "src": "figures/book/hop-sh-beachchair.webp",
+          "alt": "Fig 1-78",
+          "caption": "Fig 1-78. Beach-chair position, table at 60°, shoulder off the table edge. [ref:hoppenfeld|p.158]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-posterior-portal.webp",
+          "alt": "Fig 1-79",
+          "caption": "Fig 1-79. Posterior portal: 2 cm below and 1 cm medial to the posterolateral tip of the acromion. [ref:hoppenfeld|p.160]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-anterior-portal.webp",
+          "alt": "Fig 1-80",
+          "caption": "Fig 1-80. Anterior portal: halfway between the coracoid tip and the front of the acromion. [ref:hoppenfeld|p.160]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-anterior-needle.webp",
+          "alt": "Fig 1-82",
+          "caption": "Fig 1-82. Make the anterior portal with a needle under direct vision from the posterior scope. [ref:hoppenfeld|p.163]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-views-1-2.webp",
+          "alt": "Fig 1-83",
+          "caption": "Fig 1-83. Views 1 and 2: biceps tendon and supraspinatus. [ref:hoppenfeld|p.165]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-view-3.webp",
+          "alt": "Fig 1-84",
+          "caption": "Fig 1-84. View 3: infraspinatus and teres minor, rotating the humeral head. [ref:hoppenfeld|p.166]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-views-4-6.webp",
+          "alt": "Fig 1-85",
+          "caption": "Fig 1-85. Views 4 to 6: anterior triangle, anterior glenohumeral complex, space under the subscapularis. [ref:hoppenfeld|p.167]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-view-7.webp",
+          "alt": "Fig 1-86",
+          "caption": "Fig 1-86. View 7: posterior recess. [ref:hoppenfeld|p.168]",
+          "kind": "book"
+        },
+        {
           "type": "warning",
           "title": "Danger points",
           "text": "Posterior portal too inferior risks the axillary nerve, too medial the suprascapular nerve [ref:hoppenfeld|p.169]. Anterior portals made low can endanger the axillary nerve; one superior and lateral to the coracoid keeps clear of the musculocutaneous nerve [ref:hoppenfeld|p.169]."

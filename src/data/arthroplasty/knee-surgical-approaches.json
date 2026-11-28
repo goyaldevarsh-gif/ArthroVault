@@ -97,6 +97,34 @@
           ]
         },
         {
+          "type": "image",
+          "src": "figures/book/hop-knee-mp-incision.webp",
+          "alt": "Fig 10-10",
+          "caption": "Fig 10-10. Straight midline longitudinal incision. [ref:hoppenfeld|p.1182]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-mp-capsule.webp",
+          "alt": "Fig 10-11",
+          "caption": "Fig 10-11. Medial parapatellar capsular incision, leaving a cuff of tissue for closure. [ref:hoppenfeld|p.1183]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-mp-patella.webp",
+          "alt": "Fig 10-13",
+          "caption": "Fig 10-13. Dislocate the patella laterally and flex the knee to 90° for the widest exposure. [ref:hoppenfeld|p.1186]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-knee-mp-boneblock.webp",
+          "alt": "Fig 10-14",
+          "caption": "Fig 10-14. If the patella will not evert, detach the patellar ligament with an underlying block of bone. [ref:hoppenfeld|p.1187]",
+          "kind": "book"
+        },
+        {
           "type": "warning",
           "title": "Minimally invasive TKA",
           "text": "Approaches that avoid everting the patella reduce damage to the extensor mechanism and scarring but limit view of the distal femur, making implant positioning harder. Extra imaging or computer assistance may help [ref:hoppenfeld|p.1176]."
