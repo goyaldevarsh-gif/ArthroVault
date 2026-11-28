@@ -5,6 +5,18 @@
       "joint": "hip",
       "topics": [
         {
+          "id": "hip-clinical-examination",
+          "title": "Hip OPD Examination",
+          "shortTitle": "Hip exam",
+          "tags": [
+            "hip examination",
+            "OPD",
+            "Thomas",
+            "Trendelenburg",
+            "FABER"
+          ]
+        },
+        {
           "id": "primary-tha",
           "title": "Primary Total Hip Arthroplasty",
           "shortTitle": "Primary THA",
@@ -330,6 +342,18 @@
       "group": "Shoulder",
       "joint": "shoulder",
       "topics": [
+        {
+          "id": "shoulder-clinical-examination",
+          "title": "Shoulder OPD Examination",
+          "shortTitle": "Shoulder exam",
+          "tags": [
+            "shoulder examination",
+            "OPD",
+            "apprehension",
+            "full can",
+            "lift-off"
+          ]
+        },
         {
           "id": "diagnostic-shoulder-arthroscopy",
           "title": "Diagnostic Shoulder Arthroscopy",

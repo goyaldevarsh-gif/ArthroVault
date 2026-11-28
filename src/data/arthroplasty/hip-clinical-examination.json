@@ -1,0 +1,264 @@
+{
+  "id": "hip-clinical-examination",
+  "title": "Hip OPD Examination",
+  "shortTitle": "Hip exam",
+  "category": "arthroplasty",
+  "joint": "hip",
+  "group": "Hip",
+  "description": "Step-by-step OPD hip examination: gait, deformity assessment, range of movement, limb length and the special tests for stability, contracture and impingement.",
+  "tags": [
+    "hip examination",
+    "OPD",
+    "Thomas test",
+    "Trendelenburg",
+    "FABER",
+    "FADDIR",
+    "Stinchfield",
+    "limb length"
+  ],
+  "illustration": "illustrations/tha.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "mske-pandey",
+      "type": "textbook",
+      "citation": "Pandey V, Shah H. Musculoskeletal Examination. 2nd ed. New Delhi: Jaypee Brothers Medical Publishers; 2022. Chapter 7: Clinical Evaluation of the Hip Joint.",
+      "year": 2022,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy (ISBN 978-93-5465-198-4)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Examine with consent, privacy and a chaperone. Always look for deformity before commenting on range of movement, and describe movement as fixed deformity plus further free movement, for example 20° flexion deformity with further flexion to 80° [ref:mske-pandey|p.210/224]."
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Examination",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Examination sequence",
+          "steps": [
+            {
+              "title": "1. General and systemic",
+              "detail": "Many hip disorders are part of a systemic disease (RA, sickle cell, TB, ankylosing spondylitis). Do a head-to-toe check in non-traumatic hip pain; chest expansion (normal 4–5 cm) for ankylosing spondylitis [ref:mske-pandey|p.209]"
+            },
+            {
+              "title": "2. Gait",
+              "detail": "Antalgic (short stance on the painful side, pelvis level), Trendelenburg (lurch with a normal stance, pelvis tilts), short-limb, gluteus maximus (backward lurch), stiff hip (circumduction) [ref:mske-pandey|p.210]"
+            },
+            {
+              "title": "3. Attitude and inspection",
+              "detail": "Supine, normal limb lies in 10–15° external rotation. Inspect standing then supine, proximal to distal [ref:mske-pandey|p.210/211]"
+            },
+            {
+              "title": "4. Palpation",
+              "detail": "Warmth, ASIS levels, joint line (2–3 cm below and lateral to the mid-inguinal point), greater trochanter level and broadening [ref:mske-pandey|p.214]"
+            },
+            {
+              "title": "5. Deformity",
+              "detail": "Fixed flexion (Thomas test), coronal (ASIS levels, Perkin's or Kothari's method), rotational [ref:mske-pandey|p.216/223]"
+            },
+            {
+              "title": "6. Movement",
+              "detail": "Check deformity first, then active before passive; flexion, extension, abduction, adduction and rotation in extension and in flexion [ref:mske-pandey|p.223/226]"
+            },
+            {
+              "title": "7. Measurements",
+              "detail": "Apparent and true limb length, thigh and calf girth, Craig's test for anteversion [ref:mske-pandey|p.227]"
+            },
+            {
+              "title": "8. Special tests",
+              "detail": "Stability, muscle contracture, impingement [ref:mske-pandey|p.231]"
+            },
+            {
+              "title": "9. Spine and knee",
+              "detail": "Examine the joint above and below [ref:mske-pandey|p.209]"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Movement",
+            "Normal range"
+          ],
+          "rows": [
+            [
+              "Flexion",
+              "120°"
+            ],
+            [
+              "Extension",
+              "10° (best tested prone, knee flexed)"
+            ],
+            [
+              "Abduction",
+              "40°"
+            ],
+            [
+              "Adduction",
+              "10°"
+            ],
+            [
+              "Rotation in flexion",
+              "5–10° more than in extension"
+            ]
+          ],
+          "caption": "Normal hip movement [ref:mske-pandey|p.224/225]"
+        },
+        {
+          "type": "pearl",
+          "title": "Fixed deformity versus attitude",
+          "text": "A fixed deformity means the joint cannot be brought back to neutral. A mere attitude comes from pain, spasm or effusion and goes away when the cause settles [ref:mske-pandey|p.216]. A rotation difference of more than 20° between flexion and extension (sectoral sign) is typical of avascular necrosis [ref:mske-pandey|p.225]."
+        },
+        {
+          "type": "pearl",
+          "title": "Pelvis tilt tells you the coronal deformity",
+          "text": "With a unilateral abduction deformity the affected ASIS is lower, with adduction it is higher. Use Perkin's method if the pelvis can be squared [ref:mske-pandey|p.218/219]."
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Thomas test",
+              "purpose": "Unilateral fixed flexion deformity of the hip.",
+              "howTo": "Supine on a hard couch. One hand under the lumbar spine; flex the normal hip until the lordosis just flattens and stop. Measure the angle of the affected thigh from the horizontal.",
+              "positive": "The affected thigh rises off the couch.",
+              "significance": "Exaggerated lumbar lordosis hides a flexion deformity; flexing the normal hip unmasks it [ref:mske-pandey|p.216/217]",
+              "limitations": "Hard in obese patients, with a stiff extended knee or fixed lumbar lordosis. Stop flexing the normal hip once lordosis is obliterated, or you over-estimate the deformity."
+            },
+            {
+              "name": "Staheli prone extension",
+              "purpose": "Bilateral fixed flexion deformity.",
+              "howTo": "Prone, legs dangling over the end of the couch. Hand on the sacrum; extend one hip at a time until the pelvis moves.",
+              "positive": "The angle of the thigh from the horizontal is the deformity.",
+              "significance": "Alternative to the supine hanging method for both hips [ref:mske-pandey|p.217]",
+              "limitations": "Easier in children."
+            },
+            {
+              "name": "Trendelenburg",
+              "purpose": "Abductor mechanism (single-leg stance).",
+              "howTo": "Examiner behind, PSIS exposed. The patient stands 30 seconds on the normal side, then on the affected side.",
+              "positive": "On the affected side stance, the opposite pelvis drops.",
+              "significance": "Seen in dislocation, DDH, femoral neck fracture or non-union, abductor paralysis, coxa vara and valga, greater trochanter overgrowth [ref:mske-pandey|p.232/233]",
+              "limitations": "Needs 30 seconds stance and at least 15° free adduction and abduction. False positive: fixed adduction deformity, quadratus lumborum palsy, painful hip or knee. False negative: fixed abduction deformity, arthrodesis. Use the assisted (kneeling) version if standing on the painful leg is impossible."
+            },
+            {
+              "name": "Telescopy",
+              "purpose": "Broken lever arm (neck) or disturbed fulcrum (dislocated head).",
+              "howTo": "Hip and knee 90°, hip adducted 10°. Thumb on the ASIS, fingers on the trochanter; push and pull along the femur.",
+              "positive": "Trochanteric excursion of 4–5 cm (normal under 1 cm).",
+              "significance": "Seen in non-union of the neck, chronic posterior dislocation, DDH [ref:mske-pandey|p.231/232]",
+              "limitations": "Never in an acute fracture or dislocation."
+            },
+            {
+              "name": "Vascular sign of Narath",
+              "purpose": "Is the head in the acetabulum?",
+              "howTo": "Palpate the femoral pulse against the head, 1–2 cm inferolateral to the mid-inguinal point.",
+              "positive": "Pulse feeble or absent.",
+              "significance": "Suggests a posteriorly dislocated or subluxated head [ref:mske-pandey|p.233]",
+              "limitations": "Difficult in obese patients."
+            },
+            {
+              "name": "Ely",
+              "purpose": "Rectus femoris contracture.",
+              "howTo": "Prone, hip extended, flex the knee.",
+              "positive": "The hip appears to flex before the heel reaches the buttock.",
+              "significance": "Rectus femoris tightness [ref:mske-pandey|p.234]",
+              "limitations": ""
+            },
+            {
+              "name": "Ober",
+              "purpose": "Iliotibial band and tensor fasciae latae contracture.",
+              "howTo": "Lateral position, index side up, other hip and knee flexed 90°. Abduct and slightly extend the index hip, then let it drop.",
+              "positive": "The limb stays abducted.",
+              "significance": "Also positive in gluteus maximus contracture [ref:mske-pandey|p.234/235]",
+              "limitations": ""
+            },
+            {
+              "name": "FADDIR",
+              "purpose": "Anterior impingement.",
+              "howTo": "Supine, hip flexed 90°, adducted and internally rotated.",
+              "positive": "Groin pain.",
+              "significance": "Highly sensitive but not specific. Posterior pain suggests posterior apprehension from dysplasia or a tight piriformis [ref:mske-pandey|p.235/236]",
+              "limitations": ""
+            },
+            {
+              "name": "FIR (flexion, internal rotation)",
+              "purpose": "Anterior impingement.",
+              "howTo": "Supine, hip flexed 90°, internally rotate and measure the range.",
+              "positive": "Under 20°, painful at end range, with no pain in other directions.",
+              "significance": "Very specific if so; normal or increased range is less specific because dysplasia also causes anterior pain [ref:mske-pandey|p.236]",
+              "limitations": ""
+            },
+            {
+              "name": "FABER",
+              "purpose": "Anterolateral impingement; also sacroiliac pain.",
+              "howTo": "Figure-of-four, press down on the medial knee. Compare epicondyle-to-couch distance with the other side.",
+              "positive": "Hip pain; a reduced distance suggests capsular tightness.",
+              "significance": "Pain over the SI joint points to SI pathology [ref:mske-pandey|p.236]",
+              "limitations": ""
+            },
+            {
+              "name": "HABER",
+              "purpose": "Posterior impingement.",
+              "howTo": "Supine, hip hanging over the couch edge, abduct, externally rotate and extend with downward force at the knee.",
+              "positive": "Posterior hip pain.",
+              "significance": "Anterior pain suggests anterior apprehension from dysplasia [ref:mske-pandey|p.236]",
+              "limitations": ""
+            },
+            {
+              "name": "Stinchfield (resisted straight leg raise)",
+              "purpose": "Intra-articular versus extra-articular hip pain.",
+              "howTo": "Supine, active straight leg raise to 30° against downward resistance above the knee.",
+              "positive": "Groin, thigh, buttock or knee pain in the usual hip pattern.",
+              "significance": "Pain in the low back or SI area is not a positive response [ref:mske-pandey|p.237]",
+              "limitations": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "investigations",
+      "title": "Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "pending",
+          "note": "Content under development — source verification pending."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tha",
+            "hip-surgical-approaches"
+          ]
+        }
+      ]
+    }
+  ]
+}

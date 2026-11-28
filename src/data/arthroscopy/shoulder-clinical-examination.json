@@ -1,0 +1,362 @@
+{
+  "id": "shoulder-clinical-examination",
+  "title": "Shoulder OPD Examination",
+  "shortTitle": "Shoulder exam",
+  "category": "arthroscopy",
+  "joint": "shoulder",
+  "group": "Shoulder",
+  "description": "Step-by-step OPD shoulder examination: inspection, range of movement and the special tests for instability, impingement, rotator cuff, SLAP, biceps and AC joint.",
+  "tags": [
+    "shoulder examination",
+    "OPD",
+    "apprehension",
+    "relocation",
+    "full can",
+    "lift-off",
+    "belly press",
+    "O'Brien",
+    "Hawkins"
+  ],
+  "illustration": "illustrations/shoulder-arthroscopy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "mske-pandey",
+      "type": "textbook",
+      "citation": "Pandey V, Shah H. Musculoskeletal Examination. 2nd ed. New Delhi: Jaypee Brothers Medical Publishers; 2022. Chapter 4: Clinical Evaluation of the Shoulder Joint.",
+      "year": 2022,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy (ISBN 978-93-5465-198-4)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Examine with consent, privacy and a chaperone, with the upper half of the body exposed [ref:mske-pandey|p.81]. Always compare with the other side, and remember that impingement and bursitis usually sit on top of another problem such as a cuff tear or scapular dyskinesia [ref:mske-pandey|p.97]."
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Examination",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Examination sequence",
+          "steps": [
+            {
+              "title": "1. Attitude",
+              "detail": "Describe sitting posture of the shoulder, arm, elbow, forearm and wrist in the standard way [ref:mske-pandey|p.81]"
+            },
+            {
+              "title": "2. Inspect",
+              "detail": "From the front: contour, shoulder level, SC joint, clavicle and AC joint, Popeye sign. Loss of contour suggests a dislocated head or deltoid wasting [ref:mske-pandey|p.81/82]"
+            },
+            {
+              "title": "3. Palpate",
+              "detail": "Bony landmarks and soft tissue tenderness, joint by joint [ref:mske-pandey|p.84]"
+            },
+            {
+              "title": "4. Movement",
+              "detail": "Normal side first, then the index side. Active before passive. Hold the scapula still for true glenohumeral movement [ref:mske-pandey|p.87/89]"
+            },
+            {
+              "title": "5. Neurovascular",
+              "detail": "Standard upper limb examination [ref:mske-pandey|p.90]"
+            },
+            {
+              "title": "6. Special tests",
+              "detail": "Instability, impingement, rotator cuff, SLAP, biceps, AC joint [ref:mske-pandey|p.91]"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Movement",
+            "Normal range"
+          ],
+          "rows": [
+            [
+              "Flexion",
+              "0–180°"
+            ],
+            [
+              "Extension",
+              "0–60°"
+            ],
+            [
+              "Abduction",
+              "0–180° (in the scapular plane)"
+            ],
+            [
+              "Adduction",
+              "0–60° across the chest"
+            ],
+            [
+              "External rotation",
+              "0–70° with the arm at the side"
+            ],
+            [
+              "Internal rotation",
+              "Thumb reaches D6–D7, sometimes D3"
+            ]
+          ],
+          "caption": "Normal shoulder movement [ref:mske-pandey|p.88]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Finding",
+            "Think of"
+          ],
+          "rows": [
+            [
+              "Only active range reduced",
+              "Rotator cuff tear, nerve injury (brachial plexus, axillary)"
+            ],
+            [
+              "Active and passive both grossly reduced",
+              "Frozen shoulder, glenohumeral arthritis, dislocation"
+            ],
+            [
+              "Painful terminal restriction of both",
+              "Cuff tendinopathy, impingement, subacromial bursitis"
+            ],
+            [
+              "Pain in the mid-arc 60–120°",
+              "Painful arc syndrome"
+            ],
+            [
+              "Internal rotation in 90° abduction lost by more than 20°",
+              "Glenohumeral internal rotation deficit (GIRD)"
+            ]
+          ],
+          "caption": "What the pattern of movement tells you [ref:mske-pandey|p.89]"
+        },
+        {
+          "type": "pearl",
+          "title": "Pseudoparalysis",
+          "text": "Normal or near-normal passive abduction in the scapular plane but active abduction under 45–90° is pseudoparalysis, seen after a large or massive cuff tear (two or more tendons). Authors use different cut-offs [ref:mske-pandey|p.89]."
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Apprehension",
+              "purpose": "Anterior instability.",
+              "howTo": "Seated or standing, examiner behind. Shoulder at 90° abduction and 90° external rotation; gently push the head forward with the thumb while rotating further.",
+              "positive": "Apprehension, fear, or refusal to continue.",
+              "significance": "Chronic anterior instability from a torn anteroinferior capsulolabral complex (Bankart lesion). Apprehension even in mid-abduction suggests gross bone or soft tissue deficiency [ref:mske-pandey|p.91]",
+              "limitations": "Can dislocate the shoulder; the relocation-release test is preferred for being more controlled."
+            },
+            {
+              "name": "Relocation-release",
+              "purpose": "Anteroinferior labral tear; sensitive and specific, and safe.",
+              "howTo": "Supine, arm at 90° abduction, 90° external rotation at the table edge. Push the head back (relocate), then ease the pressure (release) while extending and rotating further.",
+              "positive": "Apprehension or pain on release, relieved on relocation.",
+              "significance": "Anteroinferior instability [ref:mske-pandey|p.92]",
+              "limitations": "Never remove the hand fully from the front of the shoulder."
+            },
+            {
+              "name": "Gagey hyperabduction",
+              "purpose": "IGHL integrity.",
+              "howTo": "Seated, scapula stabilised, abduct passively until the scapula starts to move; compare with the other side.",
+              "positive": "Passive abduction more than 105°.",
+              "significance": "Torn or stretched IGHL in anteroinferior instability [ref:mske-pandey|p.92/93]",
+              "limitations": ""
+            },
+            {
+              "name": "Anterior drawer (Gerber and Ganz)",
+              "purpose": "Anterior translation.",
+              "howTo": "Supine, 80–120° abduction, slight flexion, 0–30° external rotation; fingers on the scapular spine, thumb on the coracoid; pull the humeral head forward.",
+              "positive": "Excess movement, click or apprehension versus the other side.",
+              "significance": "Graded by Modified Hawkins and Bokor: 1 to the rim, 2 over the rim, 3 locks out [ref:mske-pandey|p.93/94]",
+              "limitations": "Can also be done under anaesthesia."
+            },
+            {
+              "name": "Load and shift",
+              "purpose": "Translation and glenoid rim adequacy.",
+              "howTo": "Seated, 20° flexion and abduction; load the head into the glenoid, then translate forwards and backwards.",
+              "positive": "Translation more than the other side: grade I up to 1 cm, II 1–2 cm, III over 2 cm.",
+              "significance": "Normal is about 25% of head diameter anteriorly and 50% posteriorly [ref:mske-pandey|p.94]",
+              "limitations": "Detects posterior instability as well."
+            },
+            {
+              "name": "Jerk test",
+              "purpose": "Posterior instability.",
+              "howTo": "Arm at 90° abduction and internal rotation, axial load towards the glenoid, then horizontal adduction.",
+              "positive": "Posterior subluxation with a jerk, reducing with another jerk when returning to the scapular plane; often only pain or apprehension.",
+              "significance": "Posteroinferior labral tear with or without glenoid defect [ref:mske-pandey|p.94/95]",
+              "limitations": ""
+            },
+            {
+              "name": "Posterior drawer",
+              "purpose": "Posterior translation.",
+              "howTo": "Supine, 90° abduction, slight flexion, 60–80° internal rotation; push the head backwards.",
+              "positive": "Excess movement, click or apprehension versus the other side.",
+              "significance": "Posterior instability, graded as for the anterior drawer [ref:mske-pandey|p.95/96]",
+              "limitations": "Internal rotation tightens the posterior capsule, the opposite of the anterior drawer."
+            },
+            {
+              "name": "Sulcus sign",
+              "purpose": "Inferior instability.",
+              "howTo": "Arm by the side, elbow 90°, traction downward while the other hand steadies the opposite scapula. Repeat in full external rotation.",
+              "positive": "A sulcus below the acromion of more than a fingerbreadth.",
+              "significance": "Persisting in external rotation implies inferior or multidirectional instability or rotator interval laxity. Grades: I under 1 cm, II 1–2 cm, III over 2 cm [ref:mske-pandey|p.96/97]",
+              "limitations": "Rarely isolated."
+            },
+            {
+              "name": "Neer sign and Neer test",
+              "purpose": "Subacromial impingement.",
+              "howTo": "Forward flex the arm to 180°. For the test, repeat after injecting 2–5 mL of lignocaine into the subacromial space.",
+              "positive": "Pain usually after 140–150° of flexion; if pain goes after injection it came from the subacromial space.",
+              "significance": "Neer sign is done before Neer test [ref:mske-pandey|p.97]",
+              "limitations": "Impingement usually reflects another problem such as a cuff tear or scapular dyskinesia."
+            },
+            {
+              "name": "Hawkins-Kennedy",
+              "purpose": "Subacromial bursitis and impingement.",
+              "howTo": "Shoulder 90° forward flexion, elbow 90°, then internally rotate.",
+              "positive": "Pain on internal rotation.",
+              "significance": "Compresses an inflamed bursa under the acromion [ref:mske-pandey|p.97]",
+              "limitations": ""
+            },
+            {
+              "name": "Full can",
+              "purpose": "Supraspinatus.",
+              "howTo": "Arm 60–70° elevated in the scapular plane, externally rotated (thumb up); resist downward pressure at the wrist.",
+              "positive": "Weakness with or without pain.",
+              "significance": "Start with this test: it is more accurate than the empty can [ref:mske-pandey|p.98/99]",
+              "limitations": "No elbow bending or shrugging. If painful and weak, skip the empty can."
+            },
+            {
+              "name": "Empty can (Jobe)",
+              "purpose": "Supraspinatus; provocative.",
+              "howTo": "Same elevation, internally rotated (thumb down).",
+              "positive": "Pain or weakness.",
+              "significance": "Also positive in partial tears, tendinopathy, bursitis and impingement [ref:mske-pandey|p.99]",
+              "limitations": "More provocative for pain than the full can."
+            },
+            {
+              "name": "Drop arm",
+              "purpose": "Supraspinatus tear.",
+              "howTo": "Passively abduct to 180° and ask the patient to lower the arm slowly to the waist.",
+              "positive": "Pain, sudden drop, or weakness below 90°.",
+              "significance": "Control below 90° is mainly deltoid; the sudden drop after 90° reflects supraspinatus [ref:mske-pandey|p.99]",
+              "limitations": ""
+            },
+            {
+              "name": "External rotation lag (20° and 90°)",
+              "purpose": "Infraspinatus; the 90° drop sign.",
+              "howTo": "Elbow 90°, shoulder at 20° or 90° abduction in the scapular plane and near-maximum external rotation (minus 5°); release the wrist and hold 10 seconds.",
+              "positive": "Arm falls back more than 10° into internal rotation.",
+              "significance": "Infraspinatus tear; a fall of more than 40° at 20° suggests teres minor [ref:mske-pandey|p.100/101]",
+              "limitations": "Drop sign and drop arm sign are different tests."
+            },
+            {
+              "name": "Patte and Hornblower",
+              "purpose": "Teres minor (Patte, Hornblower) and infraspinatus.",
+              "howTo": "Patte: 90° abduction, maximum external rotation against resistance. Hornblower: bring both hands to the mouth.",
+              "positive": "Cannot resist; the elbow rises higher with the wrist more extended.",
+              "significance": "Hornblower sign indicates deficient external rotators [ref:mske-pandey|p.100/101]",
+              "limitations": ""
+            },
+            {
+              "name": "Lift-off and passive lift-off",
+              "purpose": "Subscapularis.",
+              "howTo": "Hand behind the back at mid-lumbar level; lift the hand away against resistance, or hold it away after the examiner releases.",
+              "positive": "Cannot hold the hand off the back.",
+              "significance": "Subscapularis tear [ref:mske-pandey|p.102]",
+              "limitations": "Hard with a stiff or painful shoulder; use the belly press, belly off or bear-hug tests instead. The bear-hug test is the most sensitive."
+            },
+            {
+              "name": "Belly press and belly off",
+              "purpose": "Subscapularis.",
+              "howTo": "Hand on the belly with the elbow in front of the trunk. Belly press: elbow must stay forward against a push. Belly off: hand must stay on the belly after the examiner lets go.",
+              "positive": "Elbow falls behind the trunk; the hand goes off the belly.",
+              "significance": "Modified belly press: 0° wrist flexion normal, 30–60° partial tear, 90° complete tear [ref:mske-pandey|p.102/103]",
+              "limitations": ""
+            },
+            {
+              "name": "O'Brien",
+              "purpose": "SLAP tear.",
+              "howTo": "90° forward flexion, 10° horizontal adduction, full internal rotation; resist upward flexion.",
+              "positive": "Pain or weakness.",
+              "significance": "No SLAP test is highly sensitive or specific; false positives are common with cuff tears and other painful conditions [ref:mske-pandey|p.104]",
+              "limitations": "Easier supine."
+            },
+            {
+              "name": "Crank (Liu)",
+              "purpose": "SLAP tear.",
+              "howTo": "160° abduction, elbow 90°, axial load and repeated rotation.",
+              "positive": "Pain, or a click felt by the examiner.",
+              "significance": "Interpret with the history and other tests [ref:mske-pandey|p.104]",
+              "limitations": ""
+            },
+            {
+              "name": "Speed and Yergason",
+              "purpose": "Long head of biceps.",
+              "howTo": "Speed: arm flexed 90°, forearm supinated, resist further flexion. Yergason: elbow 90°, resist supination.",
+              "positive": "Pain in the bicipital groove or along the tendon.",
+              "significance": "Bicipital tendinitis; groove tenderness is just lateral to the lesser tuberosity; Popeye sign suggests rupture [ref:mske-pandey|p.105]",
+              "limitations": ""
+            },
+            {
+              "name": "AC joint tenderness and cross-chest adduction",
+              "purpose": "AC joint arthritis.",
+              "howTo": "Point tenderness over the AC joint; horizontally adduct the flexed arm across the chest.",
+              "positive": "Tenderness or pain at the AC joint.",
+              "significance": "AC tenderness is sensitive and specific; clinical tenderness is more sensitive than radiographic arthritis [ref:mske-pandey|p.106]",
+              "limitations": ""
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Pitfalls",
+          "text": "Keep the elbow straight and avoid shrugging during the full and empty can tests [ref:mske-pandey|p.98]. Hold the scapula when testing passive movement, because scapulothoracic motion adds in beyond 90° [ref:mske-pandey|p.89]."
+        }
+      ]
+    },
+    {
+      "id": "investigations",
+      "title": "Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "pending",
+          "note": "Content under development — source verification pending."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "related",
+          "topicIds": [
+            "rotator-cuff-repair",
+            "bankart-repair",
+            "slap-repair",
+            "biceps-tenodesis",
+            "subacromial-decompression"
+          ]
+        }
+      ]
+    }
+  ]
+}
