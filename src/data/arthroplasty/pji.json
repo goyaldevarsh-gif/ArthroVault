@@ -82,26 +82,28 @@
      "type": "flowchart",
      "title": "Painful arthroplasty: is it infected?",
      "root": {
-      "label": "Serum CRP + ESR (± D-dimer)",
+      "label": "Painful or failing arthroplasty: serum CRP, ESR (± D-dimer)",
       "tone": "action",
       "branches": [
        {
-        "label": "Raised, or suspicion high",
+        "label": "Any raised, or suspicion high",
         "node": {
-         "label": "Aspirate: cell count, differential, culture (± leukocyte esterase, alpha-defensin)",
+         "label": "Aspirate (≥2 weeks off antibiotics): cell count, differential, culture (± leukocyte esterase, alpha-defensin)",
          "tone": "action",
          "branches": [
           {
-           "label": "Major criterion",
+           "label": "Major criterion present",
            "node": {
             "label": "Infected",
+            "note": "Two positive cultures of the same organism, or a sinus tract communicating with the joint",
             "tone": "stop"
            }
           },
           {
-           "label": "Score minor criteria",
+           "label": "No major criterion",
            "node": {
-            "label": "≥6 infected · 3–5 inconclusive · <3 not infected",
+            "label": "Score the minor criteria",
+            "note": "Combined score: ≥6 infected · 3–5 inconclusive · <3 not infected",
             "tone": "decision"
            }
           }
@@ -109,15 +111,15 @@
         }
        },
        {
-        "label": "Normal, low suspicion",
+        "label": "All normal and suspicion low",
         "node": {
-         "label": "Infection unlikely: look for other causes",
+         "label": "These tests do not call for aspiration: look for other causes of pain",
          "tone": "default"
         }
        }
       ]
      },
-     "source": "Campbell 14th ed., hip p.272-274 and knee p.460-462"
+     "source": "Campbell 14th ed., hip p.272-274 (2018 ICM criteria) and knee p.461-462 (Table 7.2)"
     }
    ]
   },

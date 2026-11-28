@@ -1,9 +1,9 @@
 [
   {
     "id": "knee-anatomy",
-    "title": "Knee \u2014 anterior view",
+    "title": "Knee — anterior view",
     "src": "illustrations/knee-anatomy.svg",
-    "caption": "Femur, patella, menisci, tibia and fibula; cruciate ligaments indicated in the notch.",
+    "caption": "Right knee from the front with the patella removed: femur, tibia, fibula, both menisci, ACL, PCL, MCL and LCL.",
     "joint": "knee",
     "kind": "illustrative",
     "topicIds": [
@@ -14,8 +14,8 @@
   {
     "id": "tka",
     "title": "Total knee arthroplasty",
-    "src": "illustrations/tka.svg",
-    "caption": "Femoral component, polyethylene insert and tibial tray with keel.",
+    "src": "brand/onboarding-arthroplasty.webp",
+    "caption": "Femoral component, polyethylene insert and tibial tray.",
     "joint": "knee",
     "kind": "illustrative",
     "topicIds": [
@@ -27,7 +27,7 @@
     "id": "tha",
     "title": "Total hip arthroplasty",
     "src": "illustrations/tha.svg",
-    "caption": "Acetabular cup, femoral head and stem.",
+    "caption": "Right hip AP: acetabular shell and liner, femoral head, stem in the femoral canal.",
     "joint": "hip",
     "kind": "illustrative",
     "topicIds": [
@@ -39,7 +39,7 @@
     "id": "rsa",
     "title": "Reverse shoulder arthroplasty",
     "src": "illustrations/rsa.svg",
-    "caption": "Glenosphere on a baseplate and a humeral cup on a stem.",
+    "caption": "Right shoulder from the front: glenosphere on a glenoid baseplate, polyethylene cup on the humeral stem.",
     "joint": "shoulder",
     "kind": "illustrative",
     "topicIds": [
@@ -50,7 +50,7 @@
     "id": "acl",
     "title": "ACL reconstruction",
     "src": "illustrations/acl.svg",
-    "caption": "Graft from the tibial tunnel to the femoral tunnel through the notch.",
+    "caption": "Right knee from the front: graft from the tibial tunnel through the notch to a femoral tunnel in the lateral condyle.",
     "joint": "knee",
     "kind": "illustrative",
     "topicIds": [
@@ -60,8 +60,8 @@
   {
     "id": "arthroscopy-knee",
     "title": "Arthroscopic view",
-    "src": "illustrations/arthroscopy-knee.svg",
-    "caption": "Circular arthroscopic field with meniscus and probe.",
+    "src": "brand/onboarding-arthroscopy.webp",
+    "caption": "Arthroscopic view of the knee joint with a probe.",
     "joint": "knee",
     "kind": "illustrative",
     "topicIds": [
@@ -71,9 +71,9 @@
   },
   {
     "id": "shoulder",
-    "title": "Shoulder \u2014 glenohumeral joint",
+    "title": "Shoulder arthroscopy (subacromial)",
     "src": "illustrations/shoulder-arthroscopy.svg",
-    "caption": "Humeral head, glenoid and rotator cuff with an arthroscope.",
+    "caption": "Right shoulder from the front: arthroscope in the subacromial space above the supraspinatus, below the acromion.",
     "joint": "shoulder",
     "kind": "illustrative",
     "topicIds": [
@@ -86,7 +86,7 @@
     "id": "hip-arthroscopy",
     "title": "Hip arthroscopy",
     "src": "illustrations/hip-arthroscopy.svg",
-    "caption": "Femoral head, labrum and head\u2013neck junction (cam region marked).",
+    "caption": "Right hip AP: arthroscope entering the central compartment from the lateral side, next to the labrum.",
     "joint": "hip",
     "kind": "illustrative",
     "topicIds": [

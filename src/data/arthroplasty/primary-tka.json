@@ -16,7 +16,7 @@
   "varus knee",
   "valgus knee"
  ],
- "illustration": "illustrations/tka.svg",
+ "illustration": "brand/onboarding-arthroplasty.webp",
  "lastReviewed": "2026-11-28",
  "contentStatus": "basic",
  "references": [
@@ -112,7 +112,7 @@
     },
     {
      "type": "image",
-     "src": "illustrations/tka.svg",
+     "src": "brand/onboarding-arthroplasty.webp",
      "alt": "Illustration of a total knee arthroplasty",
      "caption": "Components of a TKA: femoral component, polyethylene insert and tibial tray.",
      "kind": "illustrative"

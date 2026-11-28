@@ -4,13 +4,21 @@ export const DEFAULT_ILLUSTRATION: Record<string, string> = {
   knee: 'illustrations/knee-anatomy.svg',
   hip: 'illustrations/tha.svg',
   shoulder: 'illustrations/shoulder-arthroscopy.svg',
-  ankle: 'illustrations/arthroscopy-knee.svg',
-  elbow: 'illustrations/arthroscopy-knee.svg',
-  wrist: 'illustrations/arthroscopy-knee.svg',
+  ankle: 'brand/onboarding-arthroscopy.webp',
+  elbow: 'brand/onboarding-arthroscopy.webp',
+  wrist: 'brand/onboarding-arthroscopy.webp',
   general: 'illustrations/knee-anatomy.svg'
 };
 
-export const topicIllustration = (t: Topic) => t.illustration ?? DEFAULT_ILLUSTRATION[t.joint];
+function pickIllustration(t: Topic) {
+  if (t.illustration) return t.illustration;
+  if (t.joint === 'hip' && t.category === 'arthroscopy') return 'illustrations/hip-arthroscopy.svg';
+  if (t.joint === 'shoulder' && t.category === 'arthroplasty') return 'illustrations/rsa.svg';
+  return DEFAULT_ILLUSTRATION[t.joint];
+}
+
+/** Small, label-free version for lists and topic headers (labelled diagrams are used in the content itself). */
+export const topicIllustration = (t: Topic) => pickIllustration(t).replace(/^(illustrations\/[\w-]+)\.svg$/, '$1-thumb.svg');
 
 export const sortedSections = (t: Topic) => [...t.sections].sort((a, b) => a.order - b.order);
 
