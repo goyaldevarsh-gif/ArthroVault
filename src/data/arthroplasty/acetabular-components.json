@@ -1,0 +1,260 @@
+{
+ "id": "acetabular-components",
+ "title": "Acetabular Components in Hip Replacement",
+ "shortTitle": "Acetabular components",
+ "description": "Cemented and cementless cups, liner options, constrained and dual-mobility designs, augments, and reconstruction rings and cages.",
+ "tags": [
+  "acetabular",
+  "cup",
+  "liner",
+  "dual mobility",
+  "constrained",
+  "cage",
+  "augment",
+  "porous metal"
+ ],
+ "illustration": "figures/tha-hero.webp",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Cups are cemented or cementless. The long-term survival of cemented cups has not improved much, so most patients now get a cementless cup. All-polyethylene cemented cups remain a satisfactory, low-cost option in older, low-demand patients [ref:campbell-hip|p.193]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Type",
+      "Key points",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Cemented all-polyethylene",
+       "Spacers (typically 3 mm) give an even cement mantle and prevent 'bottoming out'; rim flange helps pressurise cement",
+       "[ref:campbell-hip|p.193]"
+      ],
+      [
+       "Cementless porous shell",
+       "Fully porous-coated, oversized 1–2 mm for press-fit; screws give the most reliable ingrowth; shell 40–75 mm with modular liner; heads 22–40 mm",
+       "[ref:campbell-hip|p.194]"
+      ],
+      [
+       "Cemented with reconstruction ring",
+       "Used when extensive bone deficiency or poor ingrowth is expected",
+       "[ref:campbell-hip|p.193/195-196]"
+      ]
+     ],
+     "caption": "Fixation choices"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "primary-tha",
+      "revision-tha",
+      "hip-implant-designs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "implants",
+   "title": "Liners and Special Designs",
+   "kind": "implants",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Design",
+      "What it does",
+      "Watch for",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Standard liner",
+       "Neutral rim",
+       "—",
+       "[ref:campbell-hip|p.195]"
+      ],
+      [
+       "Elevated-rim or reoriented liner (up to 20°)",
+       "Adds stability in one direction",
+       "Wrongly placed elevation causes impingement; used less with large heads",
+       "[ref:campbell-hip|p.195]"
+      ],
+      [
+       "Lateralised liner",
+       "Allows a larger head with adequate polyethylene",
+       "—",
+       "[ref:campbell-hip|p.195]"
+      ],
+      [
+       "Constrained liner",
+       "Locks the head into the liner. For deficient soft tissue or abductors, neuromuscular disease, recurrent dislocation with well-placed implants",
+       "Reduced range of motion, impingement failure; never use to cover a malpositioned shell; avoid skirted heads",
+       "[ref:campbell-hip|p.195]"
+      ],
+      [
+       "Dual mobility",
+       "Unconstrained tripolar design: larger effective head, better head-neck ratio",
+       "Intraprosthetic dislocation; cannot correct poor positioning. Dislocation 0.88% (Combes, primary) and 1.5% (Wegrzyn, revisions)",
+       "[ref:campbell-hip|p.195]"
+      ]
+     ],
+     "caption": "Liner options"
+    },
+    {
+     "type": "warning",
+     "text": "A polyethylene thickness under 5 mm risks high stress and early wear. Use a smaller head with a small outer-diameter cup [ref:campbell-hip|p.194].",
+     "title": "Thin liners"
+    },
+    {
+     "type": "paragraph",
+     "text": "Hydroxyapatite coating, solid shells and spikes or fins have declined as highly porous metal shells improved initial fixation [ref:campbell-hip|p.194]. Modular liners can dissociate and cause backside wear; monoblock cups did not prove better [ref:campbell-hip|p.194]."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Deficient Acetabulum: Augments, Rings and Cages",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Acetabular bone deficiency",
+     "root": {
+      "label": "Deficient acetabulum",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Can be made hemispherical",
+        "node": {
+         "label": "Standard, larger cementless cup",
+         "tone": "action",
+         "note": "[ref:campbell-hip|p.195]"
+        }
+       },
+       {
+        "label": "Large superior segmental defect",
+        "node": {
+         "label": "Cementless cup with porous metal augments",
+         "tone": "action",
+         "note": "Augments screwed to bone and joined with cement [ref:campbell-hip|p.195]"
+        }
+       },
+       {
+        "label": "Massive bone loss",
+        "node": {
+         "label": "Custom implant from CT",
+         "tone": "action",
+         "note": "3D model, flanges and planned screws [ref:campbell-hip|p.195]"
+        }
+       },
+       {
+        "label": "Poor bone ingrowth expected",
+        "node": {
+         "label": "Reconstruction ring or cage with graft",
+         "tone": "action",
+         "note": "Best when supported by intact host bone; prone to fracture and loosening. Cup-cage is a rare option [ref:campbell-hip|p.195-196]"
+        }
+       }
+      ]
+     },
+     "source": "Campbell 14th ed., pp. 195-196"
+    },
+    {
+     "type": "paragraph",
+     "text": "Antiprotrusio cages need full exposure of the posterior column. Ilium and ischium plates carry the fixation; dome screws go in before the plates are attached. Highly porous metal has reduced the need for cages [ref:campbell-hip|p.196]."
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "pending",
+     "note": "Cup implantation steps are in Campbell's Technique section (acetabular component implantation) and have not yet been summarised here."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Screw fixation risks intrapelvic vessels and viscera; use flexible instruments [ref:campbell-hip|p.194].",
+      "Liner dissociation and backside wear [ref:campbell-hip|p.194].",
+      "Constrained liners fail by impingement [ref:campbell-hip|p.195]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  }
+ ],
+ "category": "arthroplasty",
+ "joint": "hip",
+ "group": "Hip",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-hip",
+   "type": "textbook",
+   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "hip-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal notes. Not peer-reviewed; confirm before citing."
+  }
+ ]
+}

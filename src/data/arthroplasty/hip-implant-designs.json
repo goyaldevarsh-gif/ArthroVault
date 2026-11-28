@@ -1,0 +1,221 @@
+{
+ "id": "hip-implant-designs",
+ "title": "Hip Bearings and Implant Design Choices",
+ "shortTitle": "Hip implant designs",
+ "description": "Bearing couples after hip replacement: highly crosslinked polyethylene, ceramic-on-ceramic and metal-on-metal, with wear data and problems of each.",
+ "tags": [
+  "bearings",
+  "highly crosslinked polyethylene",
+  "ceramic",
+  "metal-on-metal",
+  "squeaking",
+  "head size",
+  "wear"
+ ],
+ "illustration": "figures/tha-hero.webp",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Osteolysis from polyethylene debris threatens long-term survival, so alternative bearings were developed. Highly crosslinked polyethylene on a cobalt-chrome or ceramic head is now the dominant bearing. Large-head metal-on-metal has largely been abandoned after adverse local tissue reactions; metal-on-metal resurfacing remains an option in younger men [ref:campbell-hip|p.196/197]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bearing",
+      "Strengths",
+      "Problems",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Highly crosslinked polyethylene",
+       "80–90% less wear in simulators; steady-state wear well under the 0.1 mm/year osteolysis threshold; wear not related to head size in 22–46 mm",
+       "Thin liners with large heads risk fatigue, delamination, fracture; short-term clinical wear reduction smaller than simulators",
+       "[ref:campbell-hip|p.197-199]"
+      ],
+      [
+       "Ceramic-on-ceramic (alumina)",
+       "Very smooth, hard, wear 4000 times lower than CoCr-on-polyethylene; inert",
+       "Head fracture (more with small heads and short necks); liner chipping from impingement; stripe wear; squeaking (over 10% in some series); sensitive to malposition",
+       "[ref:campbell-hip|p.199]"
+      ],
+      [
+       "Metal-on-metal",
+       "Resurfacing still viable in younger men",
+       "Adverse local tissue reaction (ALTR); large-head use abandoned",
+       "[ref:campbell-hip|p.197]"
+      ]
+     ],
+     "caption": "Bearing couples"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "primary-tha",
+      "acetabular-components",
+      "revision-tha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "implants",
+   "title": "Highly Crosslinked Polyethylene",
+   "kind": "implants",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Step",
+      "What happens",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Older sterilisation",
+       "2.5 Mrad radiation leaves free radicals, causing oxidation and wear",
+       "[ref:campbell-hip|p.197]"
+      ],
+      [
+       "Crosslinking",
+       "5–10 Mrad radiation, but free radicals remain",
+       "[ref:campbell-hip|p.197]"
+      ],
+      [
+       "Remelting",
+       "Eliminates free radicals but lowers crystallinity (toughness, strength)",
+       "[ref:campbell-hip|p.197]"
+      ],
+      [
+       "Annealing",
+       "Keeps crystallinity but is less effective at removing free radicals",
+       "[ref:campbell-hip|p.197]"
+      ],
+      [
+       "Vitamin E doping or sequential doses with annealing",
+       "Newer ways to scavenge free radicals without remelting",
+       "[ref:campbell-hip|p.197]"
+      ]
+     ],
+     "caption": "How it is made"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Reported wear data (as quoted by Campbell)",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Snir et al., first-generation HXLPE",
+       "0.05 mm/year after bedding-in [ref:campbell-hip|p.198]"
+      ],
+      [
+       "Glyn-Jones et al., RSA at 10 years",
+       "0.003 mm/year [ref:campbell-hip|p.198]"
+      ],
+      [
+       "Rames et al., age under 50, 15 years",
+       "Survivorship 97.8%, wear 0.0185 mm/year [ref:campbell-hip|p.198]"
+      ],
+      [
+       "de Steiger, Australian registry, 16 years",
+       "All-cause revision 6.2% (HXLPE) vs 11.7% (conventional) [ref:campbell-hip|p.198]"
+      ]
+     ],
+     "caption": "Wear data"
+    },
+    {
+     "type": "pearl",
+     "text": "Liners fit existing modular shells, so a worn liner can be exchanged without revising a well-fixed cup [ref:campbell-hip|p.199].",
+     "title": "Practical"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Ceramic Problems",
+   "kind": "complications",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Fracture risk is higher with small heads and short necks, and when a ceramic head goes on a damaged trunnion; a metal sleeve is used in that case [ref:campbell-hip|p.199].",
+      "Rim impingement can chip the insert or notch the metal neck [ref:campbell-hip|p.199].",
+      "Squeaking usually appears after 1 year; stripe wear is implicated; cause is multifactorial [ref:campbell-hip|p.199]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not applicable to this design topic. See primary THA."
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not applicable to this design topic."
+    }
+   ]
+  }
+ ],
+ "category": "arthroplasty",
+ "joint": "hip",
+ "group": "Hip",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-hip",
+   "type": "textbook",
+   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "hip-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal notes. Not peer-reviewed; confirm before citing."
+  }
+ ]
+}
