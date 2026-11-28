@@ -36,6 +36,14 @@
       "year": 2015,
       "verified": true,
       "note": "Checked against the copyright footer of your copy (DOI 10.1007/978-1-4471-6593-4)."
+    },
+    {
+      "id": "hoppenfeld",
+      "type": "textbook",
+      "citation": "Hoppenfeld S, de Boer P, Buckley R. Surgical Exposures in Orthopaedics: The Anatomic Approach. 5th ed. Philadelphia: Wolters Kluwer; 2017.",
+      "year": 2017,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
     }
   ],
   "sections": [
@@ -202,6 +210,78 @@
       "kind": "technique",
       "order": 5,
       "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Portal",
+            "Landmark and incision",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Anterolateral (viewing)",
+              "Knee at 90°; finger in the soft spot beside the lateral edge of the patellar tendon. 8 mm transverse stab about 1–1.5 cm above the joint line [ref:hoppenfeld|p.1164]",
+              "Most used diagnostic portal. Lateral incision sits slightly lower than the medial because the lateral plateau is lower [ref:hoppenfeld|p.1164]"
+            ],
+            [
+              "Anteromedial (instrument)",
+              "Medial soft spot, about 1.5 cm above the joint line [ref:hoppenfeld|p.1164]",
+              "For the probe or hook; create the needle track under vision [ref:hoppenfeld|p.1161]"
+            ]
+          ],
+          "caption": "Standard knee portals, Hoppenfeld [ref:hoppenfeld|p.1164]"
+        },
+        {
+          "type": "steps",
+          "title": "Diagnostic arthroscopy: ten standard views (Hoppenfeld)",
+          "steps": [
+            {
+              "title": "View 1: suprapatellar pouch",
+              "detail": "Synovium and loose bodies [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 2: patellofemoral joint",
+              "detail": "Knee extended; rotate the scope, move the patella medially and laterally [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 3–4: lateral gutter",
+              "detail": "Lateral femur and popliteus insertion; the popliteal hiatus is a common recess for loose bodies [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 5: anterior lateral meniscus",
+              "detail": "Sweep into the lateral compartment in full extension [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 6: medial gutter",
+              "detail": "Pass the scope medially and look posteriorly [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 7: medial compartment",
+              "detail": "Flex to 90°. Cartilage of the medial femoral condyle and tibial plateau, meniscus and its rim [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 8: posterior horn of the medial meniscus",
+              "detail": "Valgus and external rotation, scope looking laterally [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 9: intercondylar notch",
+              "detail": "ACL and PCL [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "View 10: lateral compartment",
+              "detail": "Figure-of-eight position (lateral malleolus on the opposite knee); whole lateral meniscus and cartilage [ref:hoppenfeld|p.1169]"
+            },
+            {
+              "title": "Probe",
+              "detail": "A hook through the anteromedial portal palpates menisci undersurface and cruciates under vision [ref:hoppenfeld|p.1169]"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Dangers",
+          "text": "Resistance while moving the scope means cartilage is being damaged. Make posteromedial or posterolateral portals under arthroscopic control; portals too close to the joint line can cut the meniscus [ref:hoppenfeld|p.1170/1172]. Start the irrigation before the light source to avoid thermal injury to the synovium [ref:hoppenfeld|p.1167]."
+        },
         {
           "type": "image",
           "src": "figures/book/knee-three-portals.webp",
