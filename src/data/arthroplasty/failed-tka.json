@@ -1,0 +1,300 @@
+{
+ "id": "failed-tka",
+ "title": "Failed Total Knee Replacement: Aseptic Causes and Instability",
+ "shortTitle": "Failed TKA",
+ "category": "arthroplasty",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Why a TKA fails without infection: loosening, polyethylene wear, instability, fracture, arthrofibrosis and patellofemoral problems; how to read the X-ray and how to choose constraint in instability.",
+ "tags": [
+  "failed TKA",
+  "aseptic loosening",
+  "radiolucent line",
+  "instability",
+  "constraint",
+  "PS",
+  "CCK",
+  "hinge",
+  "polyethylene wear"
+ ],
+ "illustration": "figures/tka-hero.webp",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-knee",
+   "type": "textbook",
+   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "cora-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Registry data put 10-year survivorship of primary TKA at about 95%. Infection and instability are now the more common reasons for revision, and osteolysis and aseptic loosening have become less common [ref:campbell-knee|p.470]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Cause of aseptic failure",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Component loosening",
+       "Tibial loosening is more common than femoral. Linked to limb malalignment, ligamentous laxity, time in situ, high activity, polyethylene wear and excess constraint [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Polyethylene wear",
+       "Loosening and osteolysis, rarely catastrophic insert fracture [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Instability",
+       "An increasingly frequent cause of revision [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Periprosthetic fracture",
+       "See the separate topic [ref:campbell-knee|p.470]"
+      ],
+      [
+       "Arthrofibrosis, patellofemoral problems",
+       "Listed as causes of aseptic failure [ref:campbell-knee|p.470]"
+      ]
+     ],
+     "caption": "Aseptic failure of TKA"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "revision-tka",
+      "pji",
+      "periprosthetic-fractures-knee",
+      "stiff-tka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Campbell's section lists causes but not the painful-TKA work-up (history, infection screen, examination). Content under development — source verification pending."
+    },
+    {
+     "type": "pending",
+     "note": "Painful TKA work-up to be added from a cited source. Infection must be excluded first; see the PJI topic."
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "How to read it"
+     ],
+     "rows": [
+      [
+       "Complete radiolucent line of 2 mm or more at the bone-cement interface (cemented)",
+       "Suggests aseptic loosening [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Incomplete lucency under 2 mm (cemented)",
+       "Common; not shown to correlate with poor clinical outcome [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Radiolucent lines around uncemented implants",
+       "Areas without bone ingrowth. Consider loosening if extensive, progressive or symptomatic [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Line under a metal-backed tibial tray",
+       "Can be hidden by 4° of knee flexion [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Progression over time",
+       "Compare views taken the same way each visit [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Migration or subsidence on serial films",
+       "Another sign of loosening [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Normal films but unexplained pain",
+       "Fluoroscopy with the beam parallel to the implant surface can show subtle lucency [ref:campbell-knee|p.471]"
+      ],
+      [
+       "Suspected instability",
+       "Stress radiographs can document less severe instability [ref:campbell-knee|p.471]"
+      ]
+     ],
+     "caption": "Radiographic signs of a failing TKA"
+    },
+    {
+     "type": "image",
+     "src": "illustrations/tka.svg",
+     "alt": "TKA AP schematic",
+     "caption": "Schematic of TKA components. Use it to locate the bone-cement interfaces when reading lucent lines (illustrative, not a patient image).",
+     "kind": "illustrative"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Choose the lowest level of constraint that treats the instability [ref:campbell-knee|p.471]. McAuley, Engh and Ammeen divide unstable TKAs into three patterns:"
+    },
+    {
+     "type": "flowchart",
+     "title": "Unstable TKA: pick the implant",
+     "root": {
+      "label": "Unstable TKA, identify the pattern",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Anteroposterior (flexion space)",
+        "node": {
+         "label": "Convert to PS",
+         "tone": "action",
+         "note": "CR insert exchange only if PCL intact and flexion space balanced, using a thicker insert [ref:campbell-knee|p.471]"
+        }
+       },
+       {
+        "label": "Varus-valgus (extension space)",
+        "node": {
+         "label": "Soft-tissue balancing possible?",
+         "tone": "decision",
+         "branches": [
+          {
+           "label": "Yes",
+           "node": {
+            "label": "Constrained condylar design",
+            "tone": "action",
+            "note": "[ref:campbell-knee|p.471]"
+           }
+          },
+          {
+           "label": "No, soft tissues inadequate",
+           "node": {
+            "label": "Linked implant",
+            "tone": "action",
+            "note": "[ref:campbell-knee|p.471]"
+           }
+          }
+         ]
+        }
+       },
+       {
+        "label": "Global (multiplanar)",
+        "node": {
+         "label": "Linked implant",
+         "tone": "action",
+         "note": "If host soft tissues cannot be balanced or reconstructed adequately [ref:campbell-knee|p.471]"
+        }
+       }
+      ]
+     },
+     "source": "Campbell 14th ed., p. 471"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Worn modular polyethylene can rarely be exchanged on its own, only if the other components are well fixed and well aligned [ref:campbell-knee|p.471].",
+      "Any revision needs attention to alignment, flexion and extension balancing, joint-line restoration and patellar tracking [ref:campbell-knee|p.471]."
+     ],
+     "title": "Other points"
+    },
+    {
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "Campbell's Operative Orthopaedics, 14th ed., Ch. 7",
+     "text": "The constraint algorithm is a textbook recommendation based on McAuley et al.; it is not a graded guideline.",
+     "refIds": [
+      "campbell-knee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Use the previous skin incision. With two old incisions, take the more lateral one for better blood supply from the medial side [ref:campbell-knee|p.471/472].",
+      "A standard medial parapatellar arthrotomy usually works; thin scarred capsule, recreate the gutters, release the medial tibia, externally rotate the tibia and release the lateral retinaculum to evert the patella [ref:campbell-knee|p.471/472].",
+      "Watch the patellar tendon insertion during eversion. If the medial fibres start to peel off, release tension and move to a quadriceps-relaxing exposure (V-Y or quadriceps turndown) [ref:campbell-knee|p.471/472]."
+     ],
+     "title": "Revision exposure"
+    },
+    {
+     "type": "pending",
+     "note": "Implant removal, bone-loss management and stem/augment technique to be added from Campbell's revision section after a page-by-page read."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "warning",
+     "text": "Avulsion of the patellar tendon from the tibial tubercle can compromise knee function drastically and must be avoided [ref:campbell-knee|p.471/472]."
+    },
+    {
+     "type": "pending",
+     "note": "Complication rates after revision to be added from cited series."
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 8,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in the section we hold. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  }
+ ]
+}
