@@ -147,7 +147,22 @@ def rsa():
     body+=note(200,368,'Right shoulder, anterior view (schematic); designs vary')
     return svg(400,376,body,'Schematic of a reverse shoulder arthroplasty: glenosphere on a glenoid baseplate articulating with a humeral cup on a stem')
 
-JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('hip-arthroscopy',hip_scope,'52 10 275 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350'),('rsa',rsa,'100 10 205 350')]
+def tka():
+    g=bone(FIB)+bone(TIBIA)+bone(FEMUR)
+    g+='<path d="M54 150 C52 176 66 188 88 188 C104 188 114 176 118 156 L118 148 C122 140 138 140 142 148 L142 156 C146 176 156 188 172 188 C194 188 208 176 206 150" fill="none" stroke="url(#metal)" stroke-width="10"/>'
+    g+=f'<path d="M54 150 C52 176 66 188 88 188 C104 188 114 176 118 156 L118 148 C122 140 138 140 142 148 L142 156 C146 176 156 188 172 188 C194 188 208 176 206 150" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".55"/>'
+    g+=f'<rect x="58" y="190" width="144" height="13" rx="3" fill="#F8FAFC" stroke="{INK}" stroke-width="1.6"/>'
+    g+=f'<rect x="54" y="203" width="152" height="7" rx="2" fill="url(#metal)" stroke="{INK}" stroke-width="1.6"/>'
+    g+=f'<path d="M122 210 L122 256 L138 256 L138 210 Z" fill="url(#metal)" stroke="{INK}" stroke-width="1.6"/>'
+    body=f'<g transform="translate(100,14)">{g}</g>'
+    T=lambda x,y:(x+100,y+14)
+    L=[('Femur',6,40,*T(108,60),'start'),('Femoral component',6,134,*T(60,166),'start'),('Fibula',6,300,*T(52,290),'start'),
+       ('Polyethylene insert',394,196,*T(196,196),'end'),('Tibial tray',394,232,*T(200,207),'end'),('Stem / keel',394,274,*T(130,238),'end'),('Tibia',394,330,*T(150,300),'end')]
+    for t,x,y,tx,ty,a in L: body+=label(x,y,t,tx,ty,a)
+    body+=note(150,12,'LATERAL',size=9)+note(290,12,'MEDIAL',size=9)+note(200,372,'Right knee, AP view (schematic); designs vary')
+    return svg(400,380,body,'Schematic of a total knee arthroplasty: femoral component, polyethylene insert, tibial tray and stem')
+
+JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'130 8 186 350'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
 for name,fn,vb in JOBS:
     PLAIN=False; open(os.path.join(OUT,name+'.svg'),'w').write(fn())
     PLAIN=True; CROP['vb']=vb; open(os.path.join(OUT,name+'-thumb.svg'),'w').write(fn())

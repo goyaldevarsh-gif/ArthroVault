@@ -1,3 +1,18 @@
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2-variations'), url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Source Serif 4 Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url('/fonts/source-serif-4-latin-wght-normal.woff2') format('woff2-variations'), url('/fonts/source-serif-4-latin-wght-normal.woff2') format('woff2');
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -28,7 +43,7 @@
   .h-page { @apply text-[22px] font-bold tracking-tight text-ink dark:text-white; }
   .h-sec { @apply text-[13px] font-semibold uppercase tracking-wider text-ink-muted dark:text-slate-400; }
   .muted { @apply text-ink-muted dark:text-slate-400; }
-  .reader p, .reader li { @apply text-[16px] leading-[1.7]; }
+  .reader p, .reader li { @apply text-[16px]; line-height: var(--av-lh, 1.7); }
   .no-scrollbar::-webkit-scrollbar { display: none; }
   .no-scrollbar { scrollbar-width: none; }
   .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
@@ -43,3 +58,13 @@
 .av-loading-bar { animation: av-bar 1.1s ease-in-out infinite; }
 @keyframes av-fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .av-fade { animation: av-fade 0.35s ease-out both; }
+
+/* Reading preferences (Settings > Reading). Applied to topic content only. */
+html[data-fs='sm'] .reader { zoom: 0.92; }
+html[data-fs='lg'] .reader { zoom: 1.12; }
+html[data-fs='xl'] .reader { zoom: 1.28; }
+html[data-ff='serif'] .reader { font-family: 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif; }
+html[data-ff='system'] .reader { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+html[data-ls='tight'] { --av-lh: 1.5; }
+html[data-ls='normal'] { --av-lh: 1.7; }
+html[data-ls='relaxed'] { --av-lh: 1.95; }

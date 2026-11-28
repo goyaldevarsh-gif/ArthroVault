@@ -3,12 +3,29 @@ import { useEffect, useState } from 'react';
 import { ConfirmDialog } from '../../components/common/ConfirmDialog';
 import { Page, PageHeader } from '../../components/layout/PageHeader';
 import { useOnline } from '../../hooks/useOnline';
+import { useReaderPrefs, type FontFamily, type FontSize, type LineSpacing } from '../../hooks/useReaderPrefs';
 import { useTheme, type Theme } from '../../hooks/useTheme';
 import { clearAllData } from '../../services/database/db';
 import { APP_VERSION, BUILD_DATE } from '../../utils/version';
 
+function Seg({ label, value, onChange, options }: { label: string; value: string; onChange: (v: string) => void; options: [string, string][] }) {
+  return (
+    <div>
+      <p className="mb-1.5 text-[13px] font-semibold">{label}</p>
+      <div className="grid gap-1 rounded-xl bg-bg p-1 dark:bg-white/5" style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }} role="radiogroup" aria-label={label}>
+        {options.map(([v, l]) => (
+          <button key={v} role="radio" aria-checked={value === v} onClick={() => onChange(v)} className={`rounded-lg px-1 py-2 text-[13px] font-medium ${value === v ? 'bg-white text-navy shadow-card dark:bg-teal/20 dark:text-teal' : 'muted'}`}>
+            {l}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function Settings() {
   const { theme, setTheme } = useTheme();
+  const { prefs, setPrefs, reset } = useReaderPrefs();
   const online = useOnline();
   const [swReady, setSwReady] = useState<boolean | null>(null);
   const [storage, setStorage] = useState<string>('');
@@ -31,6 +48,22 @@ export default function Settings() {
     <>
       <PageHeader title="Settings" />
       <Page>
+        <section className="mb-6">
+          <div className="mb-2 flex items-center justify-between px-1">
+            <h2 className="h-sec">Reading</h2>
+            <button className="text-[13px] font-semibold text-teal-dark dark:text-teal" onClick={reset}>Reset</button>
+          </div>
+          <div className="card space-y-4 p-4">
+            <Seg label="Text size" value={prefs.size} onChange={(v) => setPrefs({ size: v as FontSize })} options={[['sm', 'Small'], ['md', 'Medium'], ['lg', 'Large'], ['xl', 'Extra large']]} />
+            <Seg label="Font" value={prefs.family} onChange={(v) => setPrefs({ family: v as FontFamily })} options={[['sans', 'Sans (Inter)'], ['serif', 'Serif'], ['system', 'Device font']]} />
+            <Seg label="Line spacing" value={prefs.spacing} onChange={(v) => setPrefs({ spacing: v as LineSpacing })} options={[['tight', 'Compact'], ['normal', 'Normal'], ['relaxed', 'Relaxed']]} />
+            <div className="reader rounded-xl bg-bg p-3 dark:bg-white/5" aria-label="Preview">
+              <p className="mb-1 text-[11px] font-semibold uppercase tracking-wider muted">Preview</p>
+              <p><strong>Cup position.</strong> Aim for about 40–45° of inclination and 15–20° of anteversion, adjusted for spinopelvic mobility.</p>
+            </div>
+          </div>
+        </section>
+
         <section className="mb-6">
           <h2 className="h-sec mb-2 px-1">Theme</h2>
           <div className="card grid grid-cols-3 gap-1 p-1" role="radiogroup" aria-label="Theme">

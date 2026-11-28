@@ -8,7 +8,8 @@ import Home from './pages/Home/Home';
 import { isOnboarded } from './utils/onboarding';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 
-const Category = lazy(() => import('./pages/Category/Category'));
+const Pillar = lazy(() => import('./pages/Pillar/Pillar'));
+const PillarChapter = lazy(() => import('./pages/Pillar/PillarChapter'));
 const TopicOverview = lazy(() => import('./pages/Topic/TopicOverview'));
 const SectionReader = lazy(() => import('./pages/Topic/SectionReader'));
 const SearchPage = lazy(() => import('./pages/Search/SearchPage'));
@@ -72,7 +73,9 @@ export default function App() {
               <Suspense fallback={<Loading />}>
                 <Routes>
                   <Route path="/" element={<Home />} />
-                  <Route path="/c/:category" element={<Category />} />
+                  <Route path="/p/:pillarId" element={<Pillar />} />
+                  <Route path="/p/:pillarId/:chapterId" element={<PillarChapter />} />
+                  <Route path="/c/*" element={<Navigate to="/" replace />} />
                   <Route path="/topics" element={<AllTopics />} />
                   <Route path="/t/:topicId" element={<TopicOverview />} />
                   <Route path="/t/:topicId/:sectionId" element={<SectionReader />} />

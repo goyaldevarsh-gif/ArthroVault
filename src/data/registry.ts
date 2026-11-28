@@ -1,6 +1,7 @@
 // Content registry. Drop a new JSON file into the matching data folder and it
 // is picked up automatically — no component changes needed.
 import catalogJson from './catalog.json';
+import pillarsJson from './pillars.json';
 import type {
   AtlasItem,
   Category,
@@ -83,9 +84,46 @@ export const getClassification = (id: string) => classifications.find((c) => c.i
 export const getLiterature = (id: string) => literature.find((l) => l.id === id);
 export const getLibraryEntry = (id: string) => library.find((l) => l.id === id);
 
+export interface ChapterDef {
+  id: string;
+  title: string;
+  blurb: string;
+  kinds: string[];
+  library?: string[];
+  classifications?: boolean;
+  literature?: boolean;
+}
+export interface PillarDef {
+  id: string;
+  title: string;
+  short: string;
+  subtitle: string;
+  category: Category;
+  group: string;
+  joint: Joint;
+  extraTopics: string[];
+  icon: string;
+  libraryIds: string[];
+  literatureIds: string[];
+}
+export const chapters = pillarsJson.chapters as ChapterDef[];
+export const pillars = pillarsJson.pillars as PillarDef[];
+export const getPillar = (id?: string) => pillars.find((p) => p.id === id);
+export const pillarTopics = (p: PillarDef): Topic[] => {
+  const own = allTopicsList.filter((t) => t.category === p.category && t.group === p.group);
+  const extra = p.extraTopics.map((id) => getTopic(id)).filter((t): t is Topic => !!t && !own.includes(t));
+  return [...own, ...extra];
+};
+export const pillarClassifications = (p: PillarDef) => {
+  const ids = new Set(pillarTopics(p).map((t) => t.id));
+  return classifications.filter((c) => c.relatedTopicIds?.some((id) => ids.has(id)));
+};
+export const pillarLibrary = (p: PillarDef) => library.filter((e) => p.libraryIds.includes(e.id));
+export const pillarLiterature = (p: PillarDef) => literature.filter((l) => p.literatureIds.includes(l.id));
+
 export const categoryMeta: Record<Category, { title: string; subtitle: string }> = {
-  arthroplasty: { title: 'Arthroplasty', subtitle: 'TKA · THA · UKA · Revision · Shoulder' },
-  arthroscopy: { title: 'Arthroscopy', subtitle: 'ACL · Meniscus · Shoulder · Hip' }
+  arthroplasty: { title: 'Arthroplasty', subtitle: 'Hip · Knee' },
+  arthroscopy: { title: 'Arthroscopy', subtitle: 'Knee · Shoulder' }
 };
 
 export const contentCounts = () => ({

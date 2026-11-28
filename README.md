@@ -9,13 +9,13 @@ ArthroVault is an offline-first Progressive Web App for orthopaedic surgeons and
 
 ## Features
 
-- Arthroplasty (hip, knee, shoulder) and arthroscopy (knee, shoulder, hip, ankle/elbow/wrist) topic libraries
-- Each topic: overview, anatomy, clinical evaluation, investigations, classification, management, technique, implants, complications, rehabilitation, evidence
+- Four focus areas: hip arthroplasty, knee arthroplasty, knee arthroscopy and shoulder arthroscopy. Each has an A to Z chapter map: anatomy, OPD examination, X-ray and MRI reading, classifications, management, operative technique, implants, complications, rehabilitation, guidelines and evidence
+- Topic pages follow the same layout: overview, anatomy, clinical evaluation, investigations, classification, management, technique, implants, complications, rehabilitation, evidence
 - Inline citations with page numbers, and a reference list showing what has and has not been verified
 - Classifications, guidelines and papers, special tests, portals, anatomy and implant notes
 - Fast offline search with orthopaedic synonyms (TKR = TKA, "stiff knee" finds arthrofibrosis, and so on)
 - Bookmarks, recently viewed and notes linked to topics or sections, stored in IndexedDB on the device
-- Light and dark themes, installable on Android, iOS and desktop, works fully offline after the first visit
+- Reading settings (text size, serif or sans font, line spacing), light and dark themes, installable on Android, iOS and desktop, works fully offline after the first visit
 
 There is no backend, no login and no patient data.
 

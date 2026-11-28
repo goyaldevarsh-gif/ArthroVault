@@ -1,0 +1,204 @@
+{
+ "chapters": [
+  {
+   "id": "anatomy",
+   "title": "Anatomy & biomechanics",
+   "blurb": "Landmarks, safe zones and mechanics",
+   "kinds": [
+    "anatomy"
+   ],
+   "library": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "opd",
+   "title": "OPD: history & examination",
+   "blurb": "What to ask, what to examine, which test",
+   "kinds": [
+    "clinical"
+   ],
+   "library": [
+    "tests"
+   ]
+  },
+  {
+   "id": "imaging",
+   "title": "X-ray & MRI reading",
+   "blurb": "Views, measurements and what to look for",
+   "kinds": [
+    "investigations"
+   ]
+  },
+  {
+   "id": "classification",
+   "title": "Classifications",
+   "blurb": "Grading systems and when to use them",
+   "kinds": [
+    "classification"
+   ],
+   "classifications": true
+  },
+  {
+   "id": "management",
+   "title": "Management & algorithms",
+   "blurb": "Indications, decision flowcharts, non-operative care",
+   "kinds": [
+    "management"
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative technique",
+   "blurb": "Set-up, steps, pearls and pitfalls",
+   "kinds": [
+    "technique"
+   ],
+   "library": [
+    "portals"
+   ]
+  },
+  {
+   "id": "implants",
+   "title": "Implants & instruments",
+   "blurb": "Design choices and constraint",
+   "kinds": [
+    "implants"
+   ],
+   "library": [
+    "implants"
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "blurb": "Prevention, recognition and rescue",
+   "kinds": [
+    "complications"
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "blurb": "Phase-wise protocols, always subject to the surgeon's protocol",
+   "kinds": [
+    "rehabilitation"
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Guidelines & evidence",
+   "blurb": "Guidelines, landmark trials and what they changed",
+   "kinds": [
+    "evidence"
+   ],
+   "literature": true
+  }
+ ],
+ "pillars": [
+  {
+   "id": "hip-arthroplasty",
+   "title": "Hip Arthroplasty",
+   "short": "Hip arthroplasty",
+   "subtitle": "Primary THA · Revision · Fractures · PJI",
+   "category": "arthroplasty",
+   "group": "Hip",
+   "joint": "hip",
+   "extraTopics": [],
+   "icon": "tha",
+   "libraryIds": [
+    "hip-arthroplasty-tests",
+    "acetabular-screw-quadrants",
+    "tha-femoral-stems"
+   ],
+   "literatureIds": [
+    "icm-2018",
+    "cristal",
+    "portal-aahks",
+    "portal-icm",
+    "portal-aaos",
+    "portal-orthoguidelines"
+   ]
+  },
+  {
+   "id": "knee-arthroplasty",
+   "title": "Knee Arthroplasty",
+   "short": "Knee arthroplasty",
+   "subtitle": "Primary TKA · UKA · Revision · Stiff · PJI",
+   "category": "arthroplasty",
+   "group": "Knee",
+   "joint": "knee",
+   "extraTopics": [
+    "pji"
+   ],
+   "icon": "tka",
+   "libraryIds": [
+    "knee-arthroplasty-tests",
+    "knee-joint-line-landmarks",
+    "tka-constraint"
+   ],
+   "literatureIds": [
+    "topkat",
+    "icm-2018",
+    "cristal",
+    "aaos-smoak",
+    "aaos-oak",
+    "portal-aahks",
+    "portal-icm",
+    "portal-aaos",
+    "portal-orthoguidelines"
+   ]
+  },
+  {
+   "id": "knee-arthroscopy",
+   "title": "Knee Arthroscopy",
+   "short": "Knee scopy",
+   "subtitle": "ACL · PCL · Meniscus · Cartilage · Patella",
+   "category": "arthroscopy",
+   "group": "Knee",
+   "joint": "knee",
+   "extraTopics": [],
+   "icon": "knee-scope",
+   "libraryIds": [
+    "knee-acl-tests",
+    "knee-pcl-tests",
+    "knee-arthroscopy-portals",
+    "knee-joint-line-landmarks"
+   ],
+   "literatureIds": [
+    "kanon",
+    "compare",
+    "fidelity",
+    "escape",
+    "essk-meniscus",
+    "aaos-smoak",
+    "aaos-oak",
+    "portal-esska",
+    "portal-isakos",
+    "portal-aaos",
+    "portal-orthoguidelines"
+   ]
+  },
+  {
+   "id": "shoulder-arthroscopy",
+   "title": "Shoulder Arthroscopy",
+   "short": "Shoulder scopy",
+   "subtitle": "Cuff · Instability · SLAP · Biceps · SAD",
+   "category": "arthroscopy",
+   "group": "Shoulder",
+   "joint": "shoulder",
+   "extraTopics": [],
+   "icon": "shoulder-scope",
+   "libraryIds": [
+    "shoulder-instability-tests",
+    "shoulder-cuff-tests",
+    "shoulder-instability-portals"
+   ],
+   "literatureIds": [
+    "portal-isakos",
+    "portal-aaos",
+    "portal-orthoguidelines"
+   ]
+  }
+ ]
+}

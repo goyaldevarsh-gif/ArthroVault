@@ -12,8 +12,7 @@ export const DEFAULT_ILLUSTRATION: Record<string, string> = {
 
 function pickIllustration(t: Topic) {
   if (t.illustration) return t.illustration;
-  if (t.joint === 'hip' && t.category === 'arthroscopy') return 'illustrations/hip-arthroscopy.svg';
-  if (t.joint === 'shoulder' && t.category === 'arthroplasty') return 'illustrations/rsa.svg';
+  if (t.joint === 'knee' && t.category === 'arthroplasty') return 'illustrations/tka.svg';
   return DEFAULT_ILLUSTRATION[t.joint];
 }
 

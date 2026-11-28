@@ -13,7 +13,7 @@ export default {
         danger: '#D9534F',
         success: '#218C74'
       },
-      fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] },
+      fontFamily: { sans: ['Inter Variable', 'Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] },
       boxShadow: { card: '0 1px 2px rgba(16,42,67,0.06), 0 2px 8px rgba(16,42,67,0.05)' },
       borderRadius: { xl2: '1.125rem' }
     }

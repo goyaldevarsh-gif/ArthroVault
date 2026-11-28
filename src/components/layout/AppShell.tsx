@@ -1,9 +1,9 @@
-import { Bookmark, BookOpen, ClipboardList, Home, LayoutGrid, NotebookPen, Search, Settings } from 'lucide-react';
+import { Bone, Bookmark, BookOpen, ClipboardList, Home, LayoutGrid, NotebookPen, Search, Settings } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { LogoLockup } from '../common/Logo';
 import { UpdatePrompt } from '../common/UpdatePrompt';
-import { ArthroplastyIcon, ArthroscopyIcon } from '../common/CategoryIcons';
+import { pillars } from '../../data/registry';
 
 const NAV = [
   { to: '/', label: 'Home', Icon: Home, end: true },
@@ -14,8 +14,7 @@ const NAV = [
 ];
 
 const SIDE_EXTRA = [
-  { to: '/c/arthroplasty', label: 'Arthroplasty', Icon: ArthroplastyIcon },
-  { to: '/c/arthroscopy', label: 'Arthroscopy', Icon: ArthroscopyIcon },
+  ...pillars.map((p) => ({ to: `/p/${p.id}`, label: p.title, Icon: Bone })),
   { to: '/classifications', label: 'Classifications', Icon: ClipboardList },
   { to: '/papers', label: 'Guidelines & Papers', Icon: BookOpen },
   { to: '/settings', label: 'Settings', Icon: Settings }

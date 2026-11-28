@@ -13,9 +13,21 @@
   },
   {
     "id": "tka",
-    "title": "Total knee arthroplasty",
+    "title": "Total knee arthroplasty (artwork)",
     "src": "brand/onboarding-arthroplasty.webp",
     "caption": "Femoral component, polyethylene insert and tibial tray.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "primary-tka",
+      "revision-tka"
+    ]
+  },
+  {
+    "id": "tka-labelled",
+    "title": "Total knee arthroplasty (labelled)",
+    "src": "illustrations/tka.svg",
+    "caption": "Right knee AP: femoral component, polyethylene insert, tibial tray and stem.",
     "joint": "knee",
     "kind": "illustrative",
     "topicIds": [
@@ -33,17 +45,6 @@
     "topicIds": [
       "primary-tha",
       "revision-tha"
-    ]
-  },
-  {
-    "id": "rsa",
-    "title": "Reverse shoulder arthroplasty",
-    "src": "illustrations/rsa.svg",
-    "caption": "Right shoulder from the front: glenosphere on a glenoid baseplate, polyethylene cup on the humeral stem.",
-    "joint": "shoulder",
-    "kind": "illustrative",
-    "topicIds": [
-      "reverse-tsa"
     ]
   },
   {
@@ -80,18 +81,6 @@
       "rotator-cuff-repair",
       "bankart-repair",
       "slap-repair"
-    ]
-  },
-  {
-    "id": "hip-arthroscopy",
-    "title": "Hip arthroscopy",
-    "src": "illustrations/hip-arthroscopy.svg",
-    "caption": "Right hip AP: arthroscope entering the central compartment from the lateral side, next to the labrum.",
-    "joint": "hip",
-    "kind": "illustrative",
-    "topicIds": [
-      "hip-arthroscopy",
-      "fai"
     ]
   }
 ]

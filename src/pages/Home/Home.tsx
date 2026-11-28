@@ -2,12 +2,12 @@ import { Bell, Bookmark, ChevronRight, Clock, NotebookPen, Search } from 'lucide
 import { Link, useNavigate } from 'react-router-dom';
 import { LogoLockup } from '../../components/common/Logo';
 import { useLiveQuery } from '../../hooks/useLiveQuery';
+import { pillars } from '../../data/registry';
 import { db } from '../../services/database/db';
+import { PILLAR_ART } from '../../utils/pillar';
 import { assetUrl, greeting } from '../../utils/format';
 
-const TILES = [
-  { to: '/c/arthroplasty', title: 'Arthroplasty', sub: 'TKA · THA · Revision', icon: 'arthroplasty' },
-  { to: '/c/arthroscopy', title: 'Arthroscopy', sub: 'ACL · Meniscus · Shoulder', icon: 'arthroscopy' },
+const SECONDARY = [
   { to: '/classifications', title: 'Classifications', sub: 'Scores · Grading', icon: 'classifications' },
   { to: '/papers', title: 'Guidelines & Papers', sub: 'AAOS · ICM · ESSKA', icon: 'papers' }
 ];
@@ -36,14 +36,24 @@ export default function Home() {
         </button>
       </section>
 
-      <nav aria-label="Categories" className="mt-5 grid grid-cols-2 gap-3">
-        {TILES.map(({ to, title, sub, icon }) => (
-          <Link key={to} to={to} className="group flex flex-col items-center rounded-2xl bg-teal-light px-3 py-4 text-center transition hover:shadow-card dark:bg-[#12303D]">
-            <img src={assetUrl(`brand/tile-${icon}.webp`)} alt="" aria-hidden width={60} height={60} className="h-[60px] w-[60px] object-contain dark:hidden" />
-            <img src={assetUrl(`brand/tile-${icon}-dark.webp`)} alt="" aria-hidden width={60} height={60} className="hidden h-[60px] w-[60px] object-contain dark:block" />
-            <span className="mt-2.5 text-[15px] font-semibold leading-tight text-navy dark:text-white">{title}</span>
-            <span className="mt-1 text-[12px] muted">{sub}</span>
+      <nav aria-label="Main areas" className="mt-5 grid grid-cols-2 gap-3">
+        {pillars.map((p) => (
+          <Link key={p.id} to={`/p/${p.id}`} className="group flex flex-col items-center rounded-2xl bg-teal-light px-3 py-4 text-center transition hover:shadow-card dark:bg-[#12303D]">
+            <span className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-white p-1.5 dark:bg-[#EEF5F7]">
+              <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full object-contain" />
+            </span>
+            <span className="mt-2.5 text-[15px] font-semibold leading-tight text-navy dark:text-white">{p.title}</span>
+            <span className="mt-1 text-[12px] leading-snug muted">{p.subtitle}</span>
             <span className="mt-2.5 h-1 w-6 rounded-full bg-teal transition-all group-hover:w-10" aria-hidden />
+          </Link>
+        ))}
+      </nav>
+      <nav aria-label="Reference" className="mt-3 grid grid-cols-2 gap-3">
+        {SECONDARY.map(({ to, title, sub, icon }) => (
+          <Link key={to} to={to} className="card flex items-center gap-3 p-3">
+            <img src={assetUrl(`brand/tile-${icon}.webp`)} alt="" aria-hidden width={36} height={36} className="h-9 w-9 object-contain dark:hidden" />
+            <img src={assetUrl(`brand/tile-${icon}-dark.webp`)} alt="" aria-hidden width={36} height={36} className="hidden h-9 w-9 object-contain dark:block" />
+            <span className="min-w-0"><span className="block text-[14px] font-semibold leading-tight">{title}</span><span className="block truncate text-[12px] muted">{sub}</span></span>
           </Link>
         ))}
       </nav>
