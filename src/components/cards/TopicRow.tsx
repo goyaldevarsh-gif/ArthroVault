@@ -9,7 +9,7 @@ export function TopicRow({ t, showGroup = false }: { t: Topic; showGroup?: boole
   return (
     <Link to={`/t/${t.id}`} className="card-row">
       <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-teal-light dark:bg-white/90">
-        <img src={assetUrl(topicIllustration(t))} alt="" aria-hidden className="h-10 w-10 object-contain" loading="lazy" />
+        <img src={assetUrl(topicIllustration(t))} alt="" aria-hidden className="h-10 w-10 rounded-lg object-cover" loading="lazy" />
       </span>
       <span className="min-w-0 flex-1">
         <span className="block text-[15px] font-medium leading-snug">{t.title}</span>

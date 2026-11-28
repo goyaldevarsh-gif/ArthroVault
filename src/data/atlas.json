@@ -24,18 +24,6 @@
     ]
   },
   {
-    "id": "tka-labelled",
-    "title": "Total knee arthroplasty (labelled)",
-    "src": "illustrations/tka.svg",
-    "caption": "Right knee AP: femoral component, polyethylene insert, tibial tray and stem.",
-    "joint": "knee",
-    "kind": "illustrative",
-    "topicIds": [
-      "primary-tka",
-      "revision-tka"
-    ]
-  },
-  {
     "id": "tha",
     "title": "Total hip arthroplasty",
     "src": "illustrations/tha.svg",
@@ -81,6 +69,63 @@
       "rotator-cuff-repair",
       "bankart-repair",
       "slap-repair"
+    ]
+  },
+  {
+    "id": "rotator-cuff",
+    "title": "Rotator cuff repair",
+    "src": "figures/rotator-cuff.webp",
+    "caption": "Rotator cuff tear, then single-row and double-row (suture-bridge) anchor repair.",
+    "joint": "shoulder",
+    "kind": "illustrative",
+    "topicIds": [
+      "rotator-cuff-repair"
+    ]
+  },
+  {
+    "id": "bankart",
+    "title": "Shoulder instability",
+    "src": "figures/bankart.webp",
+    "caption": "Anterior labral (Bankart) tear, Hill-Sachs lesion and anchor repair of the labrum.",
+    "joint": "shoulder",
+    "kind": "illustrative",
+    "topicIds": [
+      "bankart-repair",
+      "shoulder-instability"
+    ]
+  },
+  {
+    "id": "rorabeck",
+    "title": "Periprosthetic fractures around TKA",
+    "src": "figures/rorabeck.webp",
+    "caption": "Distal femoral and tibial periprosthetic fracture patterns around a knee replacement.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "primary-tka",
+      "revision-tka"
+    ]
+  },
+  {
+    "id": "tha-xray-guide",
+    "title": "Pelvis AP: cup and offset lines (schematic)",
+    "src": "figures/tha-xray-guide.webp",
+    "caption": "Schematic pelvis with reference lines for cup inclination and femoral offset. Not a radiograph.",
+    "joint": "hip",
+    "kind": "illustrative",
+    "topicIds": [
+      "primary-tha"
+    ]
+  },
+  {
+    "id": "acl-recon",
+    "title": "ACL reconstruction",
+    "src": "figures/acl-recon.webp",
+    "caption": "Femoral and tibial tunnels with graft and fixation.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "acl-reconstruction"
     ]
   }
 ]

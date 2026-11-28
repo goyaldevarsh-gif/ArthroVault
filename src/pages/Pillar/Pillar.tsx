@@ -22,7 +22,7 @@ export default function Pillar() {
       <Page wide>
         <section className="flex items-center gap-4 rounded-3xl bg-gradient-to-br from-navy to-navy-2 p-5 text-white">
           <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-white p-1.5">
-            <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full object-contain" />
+            <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full rounded-xl object-cover" />
           </span>
           <div className="min-w-0">
             <h2 className="text-[20px] font-bold leading-tight">{p.title}</h2>

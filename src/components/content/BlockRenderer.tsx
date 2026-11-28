@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { getTopic } from '../../data/registry';
 import type { Block, ComplicationItem, EvidenceKind, RehabPhase, SpecialTest } from '../../types/content';
 import { assetUrl } from '../../utils/format';
+import { figureSrc } from '../../utils/figures';
 import { PendingNotice } from '../common/StatusBadge';
 import { Flowchart } from './Flowchart';
 import { Lightbox } from './Lightbox';
@@ -194,7 +195,7 @@ function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; ca
         <p className="text-[12px] muted">Image placeholder — licensed or user-provided image to be added. No patient images are shown.</p>
       </figure>
     );
-  const url = assetUrl(src);
+  const url = assetUrl(figureSrc(src));
   return (
     <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-white/10">
       <button onClick={() => setOpen(true)} className="group relative block w-full" aria-label={`Enlarge: ${alt}`}>

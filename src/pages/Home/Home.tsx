@@ -40,7 +40,7 @@ export default function Home() {
         {pillars.map((p) => (
           <Link key={p.id} to={`/p/${p.id}`} className="group flex flex-col items-center rounded-2xl bg-teal-light px-3 py-4 text-center transition hover:shadow-card dark:bg-[#12303D]">
             <span className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-white p-1.5 dark:bg-[#EEF5F7]">
-              <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full object-contain" />
+              <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full rounded-xl object-cover" />
             </span>
             <span className="mt-2.5 text-[15px] font-semibold leading-tight text-navy dark:text-white">{p.title}</span>
             <span className="mt-1 text-[12px] leading-snug muted">{p.subtitle}</span>

@@ -1,4 +1,5 @@
 import type { Block, Section, Topic } from '../types/content';
+import { figureThumb } from './figures';
 
 export const DEFAULT_ILLUSTRATION: Record<string, string> = {
   knee: 'illustrations/knee-anatomy.svg',
@@ -17,7 +18,11 @@ function pickIllustration(t: Topic) {
 }
 
 /** Small, label-free version for lists and topic headers (labelled diagrams are used in the content itself). */
-export const topicIllustration = (t: Topic) => pickIllustration(t).replace(/^(illustrations\/[\w-]+)\.svg$/, '$1-thumb.svg');
+export const topicIllustration = (t: Topic) => {
+  const s = pickIllustration(t);
+  const f = figureThumb(s);
+  return f !== s ? f : s.replace(/^(illustrations\/[\w-]+)\.svg$/, '$1-thumb.svg');
+};
 
 export const sortedSections = (t: Topic) => [...t.sections].sort((a, b) => a.order - b.order);
 
