@@ -1,4 +1,5 @@
 import { RefreshCw, WifiOff, X } from 'lucide-react';
+import { useEffect } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 
 /** Shows a small banner when a new app version is ready, and once when offline use is ready. */
@@ -13,6 +14,12 @@ export function UpdatePrompt() {
       if (reg) setInterval(() => reg.update().catch(() => undefined), 60 * 60 * 1000);
     }
   });
+  // The offline-ready note is informational: hide it after a few seconds.
+  useEffect(() => {
+    if (!offlineReady || needRefresh) return;
+    const t = setTimeout(() => setOfflineReady(false), 5000);
+    return () => clearTimeout(t);
+  }, [offlineReady, needRefresh, setOfflineReady]);
   if (!needRefresh && !offlineReady) return null;
   return (
     <div role="status" className="fixed inset-x-3 bottom-[calc(80px+env(safe-area-inset-bottom))] z-40 mx-auto max-w-md lg:bottom-6">

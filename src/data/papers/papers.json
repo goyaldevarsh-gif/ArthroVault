@@ -115,7 +115,7 @@
   "topic": "Degenerative meniscal tear",
   "joint": "knee",
   "url": "https://pubmed.ncbi.nlm.nih.gov/30285177/",
-  "verification": "metadata",
+  "verification": "link",
   "relatedTopicIds": [
    "meniscus-repair"
   ],
@@ -136,7 +136,7 @@
   "topic": "UKA vs TKA",
   "joint": "knee",
   "url": "https://pubmed.ncbi.nlm.nih.gov/31326135/",
-  "verification": "metadata",
+  "verification": "link",
   "relatedTopicIds": [
    "uka",
    "primary-tka"
@@ -159,7 +159,7 @@
   "joint": "knee",
   "doi": "10.1007/s00167-016-4407-4",
   "url": "https://link.springer.com/article/10.1007/s00167-016-4407-4",
-  "verification": "metadata",
+  "verification": "link",
   "relatedTopicIds": [
    "meniscus-repair"
   ],
@@ -180,7 +180,7 @@
   "topic": "PJI diagnosis",
   "joint": "general",
   "url": "https://pubmed.ncbi.nlm.nih.gov/29551303/",
-  "verification": "metadata",
+  "verification": "link",
   "relatedTopicIds": [
    "pji"
   ],

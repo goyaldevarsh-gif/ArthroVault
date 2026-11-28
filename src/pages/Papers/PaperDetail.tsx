@@ -34,7 +34,7 @@ export default function PaperDetail() {
         </dl>
         <p className={`mt-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[12px] font-semibold ${full ? 'bg-success/10 text-success' : 'bg-warn/15 text-[#8a5a12] dark:text-warn'}`}>
           {full ? <BadgeCheck size={14} /> : <CircleDashed size={14} />}
-          {full ? 'Publication details and findings checked against the source' : l.verification === 'metadata' ? 'Publication details checked; summary pending verification' : 'Official link checked'}
+          {full ? 'Publication details and findings checked against the source' : l.verification === 'metadata' ? 'Publication details checked; summary pending verification' : l.kind === 'portal' || l.kind === 'guideline' ? 'Official link checked' : 'Source record located; publication details and summary pending verification'}
         </p>
         {l.outdated && <p className="mt-3 rounded-xl bg-warn/10 p-3 text-[13px] font-medium">This item may be superseded. Check the organisation's website for the current version.</p>}
         <div className="mt-5 space-y-4">

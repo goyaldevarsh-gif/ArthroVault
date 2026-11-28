@@ -43,14 +43,20 @@ export default function NoteEditor() {
     db.notes.get(Number(id)).then((n) => (n ? setNote(n) : setMissing(true)));
   }, [id, isNew]);
 
-  // Autosave existing notes shortly after typing stops.
+  // Autosave shortly after typing stops. A new note is created on its first
+  // save so nothing typed is lost if the user navigates away.
   useEffect(() => {
-    if (!note || isNew || note.id === undefined) return;
+    if (!note) return;
+    if (isNew && !note.title.trim() && !note.body.trim()) return;
+    if (!isNew && note.id === undefined) return;
     const t = setTimeout(() => {
-      db.notes.put({ ...note, updatedAt: Date.now() }).then(() => setSaved(true));
+      db.notes.put({ ...note, updatedAt: Date.now() }).then((newId) => {
+        setSaved(true);
+        if (isNew) nav(`/notes/${newId}`, { replace: true });
+      });
     }, 600);
     return () => clearTimeout(t);
-  }, [note, isNew]);
+  }, [note, isNew, nav]);
 
   const save = async () => {
     if (!note) return;
