@@ -1,0 +1,364 @@
+{
+  "id": "knee-clinical-examination",
+  "title": "Knee OPD Examination",
+  "shortTitle": "Knee exam",
+  "category": "arthroscopy",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Step-by-step OPD knee examination: inspection, palpation, movements, measurements and the special tests for ACL, PCL, collaterals, menisci and patella.",
+  "tags": [
+    "knee examination",
+    "OPD",
+    "Lachman",
+    "pivot shift",
+    "McMurray",
+    "Thessaly",
+    "patellar tap",
+    "clinical tests"
+  ],
+  "illustration": "illustrations/knee-anatomy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "mske-pandey",
+      "type": "textbook",
+      "citation": "Pandey V, Shah H. Musculoskeletal Examination. 2nd ed. New Delhi: Jaypee Brothers Medical Publishers; 2022. Chapter 8: Clinical Evaluation of the Knee Joint.",
+      "year": 2022,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy (ISBN 978-93-5465-198-4)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Examine the whole limb with privacy and a chaperone, always compare with the other knee, and look for deformity before measuring movement [ref:mske-pandey|p.265-266]. Use this page as the OPD checklist; the topic pages carry the diagnosis-specific detail."
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Examination",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Examination sequence",
+          "steps": [
+            {
+              "title": "1. Gait and footwear",
+              "detail": "Antalgic, stiff-knee, varus or valgus thrust, foot progression angle. Note walking aids [ref:mske-pandey|p.266]"
+            },
+            {
+              "title": "2. Inspect standing",
+              "detail": "Front, side and behind: alignment, patella position, thigh and calf wasting, flat foot; recurvatum or flexion deformity from the side [ref:mske-pandey|p.266]"
+            },
+            {
+              "title": "3. Inspect supine",
+              "detail": "Skin, contusion pattern, swelling (effusion fills the parapatellar hollows but keeps the patellar silhouette), scars. Check coronal, sagittal and rotational deformity, standing in the plane perpendicular to the deformity [ref:mske-pandey|p.267-270]"
+            },
+            {
+              "title": "4. Inspect prone",
+              "detail": "Popliteal fossa for Baker's cyst, pulsation, varicose veins [ref:mske-pandey|p.270]"
+            },
+            {
+              "title": "5. Palpate",
+              "detail": "Warmth, bony and soft-tissue tenderness in sequence, joint line, effusion, synovial thickening, retropatellar tenderness, popliteal fossa, common peroneal nerve [ref:mske-pandey|p.271-276]"
+            },
+            {
+              "title": "6. Movement",
+              "detail": "Flexion, hyperextension, fixed flexion deformity versus extensor lag, crepitus (fixed vs mobile), clicks and thuds [ref:mske-pandey|p.276-279]"
+            },
+            {
+              "title": "7. Measure",
+              "detail": "Limb length, thigh and calf girth, Q angle, intercondylar or intermalleolar distance, clinical tibiofemoral angle [ref:mske-pandey|p.279-280]"
+            },
+            {
+              "title": "8. Neurovascular exam",
+              "detail": "Standard lower limb neurovascular examination [ref:mske-pandey|p.281]"
+            },
+            {
+              "title": "9. Special tests",
+              "detail": "ACL, PCL, posteromedial corner, posterolateral corner, menisci, patella [ref:mske-pandey|p.281-297]"
+            },
+            {
+              "title": "10. Joints above and below",
+              "detail": "Hip, ankle-foot and spine; also inguinal and popliteal nodes where infection or tumour is suspected [ref:mske-pandey|p.298]"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tender point",
+            "Think of"
+          ],
+          "rows": [
+            [
+              "Joint line",
+              "Arthritis, meniscal tear"
+            ],
+            [
+              "Lateral epicondyle",
+              "LCL injury, ITB friction syndrome"
+            ],
+            [
+              "Medial epicondyle",
+              "MCL injury, MPFL injury, Pellegrini–Stieda disease"
+            ],
+            [
+              "Lower pole of patella",
+              "Patellar tendinosis"
+            ],
+            [
+              "Tibial tuberosity",
+              "Osgood–Schlatter disease"
+            ],
+            [
+              "Pes anserinus",
+              "Pes anserinus bursitis"
+            ],
+            [
+              "Patellar facets",
+              "Chondromalacia"
+            ],
+            [
+              "Fibular neck",
+              "Common peroneal nerve (thickening in Hansen's disease)"
+            ]
+          ],
+          "caption": "Tenderness over bony landmarks is a clue to the diagnosis [ref:mske-pandey|p.272]"
+        },
+        {
+          "type": "pearl",
+          "title": "Deformity: where to stand",
+          "text": "Stand in the plane perpendicular to the deformity: in front for varus and valgus, at the side for recurvatum and flexion deformity [ref:mske-pandey|p.268]. Bilateral recurvatum is usually physiological; unilateral recurvatum is almost always pathological [ref:mske-pandey|p.277]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Test",
+            "Positive means"
+          ],
+          "rows": [
+            [
+              "ACL?",
+              "Lachman, anterior drawer, pivot shift, Lelli",
+              "Soft end point, increased translation, glide or clunk"
+            ],
+            [
+              "PCL?",
+              "Sag sign, posterior drawer, quadriceps active",
+              "Posterior sag, loss of step-off"
+            ],
+            [
+              "Medial side?",
+              "Valgus at 0° and 30°",
+              "Medial opening"
+            ],
+            [
+              "Lateral side?",
+              "Varus at 0° and 30°, dial, reverse pivot",
+              "Lateral opening, extra external rotation"
+            ],
+            [
+              "Meniscus?",
+              "Joint line tenderness, McMurray, Thessaly, Payr",
+              "Pain or click at joint line"
+            ],
+            [
+              "Patella?",
+              "Apprehension, glide, tilt, J-sign",
+              "Apprehension, excess glide, lateral jump"
+            ]
+          ],
+          "caption": "Which test answers which question [ref:mske-pandey|p.281-297]"
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Patellar tap",
+              "purpose": "Detect a moderate effusion.",
+              "howTo": "Supine, knee extended. Squeeze the suprapatellar pouch down with one hand, then push the patella sharply onto the trochlea with the other.",
+              "positive": "The patella floats and knocks back.",
+              "significance": "Pathognomonic of excess intra-articular fluid [ref:mske-pandey|p.273]",
+              "limitations": "Not reliable for minimal or very large effusions, or with a flexion deformity above 10–15°. Use the stroke (bulge) test or standing tap for minimal fluid."
+            },
+            {
+              "name": "Joint line tenderness",
+              "purpose": "Screen for meniscal or arthritic pathology.",
+              "howTo": "Knee flexed to 90°. Thumb beside the patellar tendon, slide into the soft joint space, then follow it medially and laterally.",
+              "positive": "Local tenderness.",
+              "significance": "Suggests arthritis, a meniscal tear or a mid-substance collateral injury [ref:mske-pandey|p.272]",
+              "limitations": "Sensitive but not specific; meniscal tests are more specific [ref:mske-pandey|p.292]."
+            },
+            {
+              "name": "Clarke (patellar grind)",
+              "purpose": "Patellofemoral cartilage lesion.",
+              "howTo": "Supine, knee extended. Web of the hand on the upper pole of the patella, push down while the patient contracts the quadriceps.",
+              "positive": "Pain reproduced within about 2 seconds.",
+              "significance": "Points to patellofemoral cartilage damage [ref:mske-pandey|p.275]",
+              "limitations": "Provocative: be gentle. Also check facet tenderness by displacing the patella medially and laterally."
+            },
+            {
+              "name": "Lachman",
+              "purpose": "ACL integrity; best in the acute painful knee.",
+              "howTo": "Supine, knee at 15–20° flexion. Steady the femur, pull the tibia forward, note translation and end point. A modified version rests the thigh on the examiner's thigh.",
+              "positive": "More than 3 mm translation with a soft end point.",
+              "significance": "More sensitive than the anterior drawer [ref:mske-pandey|p.-1]",
+              "limitations": "Obese or painful patients: use the modified version."
+            },
+            {
+              "name": "Anterior drawer",
+              "purpose": "ACL (anteromedial bundle).",
+              "howTo": "Supine, hip 45°, knee 90°, foot stabilised, pull the tibia forward. Slocum modification adds 15° external or 30° internal rotation.",
+              "positive": "Increased forward translation with a soft end point.",
+              "significance": "Check first for a posterior sag, otherwise a PCL tear gives a false positive [ref:mske-pandey|p.-1]",
+              "limitations": "False negative if an intact meniscus acts as a door-stopper at 90°; Lachman does not have this problem."
+            },
+            {
+              "name": "Pivot shift",
+              "purpose": "Rotatory instability; most specific ACL test.",
+              "howTo": "Supine. Internally rotate the leg, apply valgus and flex the knee from extension. Look for the lateral plateau reducing at 20–30°.",
+              "positive": "Glide (1), clunk (2) or gross subluxation (3) on the IKDC scale.",
+              "significance": "Most specific test for ACL tear [ref:mske-pandey|p.284-285]",
+              "limitations": "Needs an intact MCL and ITB and no significant flexion deformity. Low grades are often not elicitable in an awake, guarded patient but are found under anaesthesia."
+            },
+            {
+              "name": "Lelli (lever sign)",
+              "purpose": "ACL tear in an acute, painful knee.",
+              "howTo": "Supine, legs extended. Fist under the upper calf as a fulcrum; press down on the lower thigh above the patella.",
+              "positive": "The heel does not lift off the couch.",
+              "significance": "With an intact ACL the heel rises [ref:mske-pandey|p.285-286]",
+              "limitations": "Adjunct to the conventional three tests."
+            },
+            {
+              "name": "Posterior sag and Godfrey sign",
+              "purpose": "PCL tear.",
+              "howTo": "Supine, hips 45° or 90°, knees 90°. View the tibial shin from the side; a pen along the shin should not touch the patella.",
+              "positive": "The tibia sags back; the line or pen touches the patella.",
+              "significance": "Always start PCL assessment with the sag sign [ref:mske-pandey|p.286-287]",
+              "limitations": "Look for it before doing the anterior drawer."
+            },
+            {
+              "name": "Posterior drawer",
+              "purpose": "PCL tear and grade.",
+              "howTo": "Hip 45°, knee 90°, foot stabilised. Thumbs on the joint line, push the tibia back and pull forward.",
+              "positive": "Loss of the normal ~1 cm anterior step-off and increased posterior translation. More than 10 mm suggests a complete (grade III) tear.",
+              "significance": "More than 12 mm should raise suspicion of PLC injury [ref:mske-pandey|p.287]",
+              "limitations": "Compare both sides and note the end point."
+            },
+            {
+              "name": "Quadriceps active test",
+              "purpose": "PCL tear.",
+              "howTo": "Hip 45°, knee 90°, foot held down. Patient tries to extend the knee repeatedly.",
+              "positive": "The sagged tibia moves forward.",
+              "significance": "Confirms posterior sag [ref:mske-pandey|p.288]",
+              "limitations": "Observe from the side at the joint line."
+            },
+            {
+              "name": "Valgus stress",
+              "purpose": "MCL and posteromedial corner.",
+              "howTo": "Supine, apply valgus at 0° and at 30°, thumb or fingers on the medial joint line.",
+              "positive": "Medial opening.",
+              "significance": "Opening at 30° only: isolated MCL. Opening at 0° as well: cruciates and posteromedial complex also involved [ref:mske-pandey|p.288-289]",
+              "limitations": "Grade opening: under 3 mm normal, 3–5 mild, 6–10 moderate, over 10 severe [ref:mske-pandey|p.281]."
+            },
+            {
+              "name": "Varus stress",
+              "purpose": "LCL and posterolateral corner.",
+              "howTo": "Supine, apply varus at 0° and at 30°, thumb on the lateral joint line.",
+              "positive": "Lateral opening.",
+              "significance": "At 30° only: LCL alone. At 0° as well: cruciates and posterolateral structures [ref:mske-pandey|p.289-290]",
+              "limitations": "Look for a varus thrust in gait."
+            },
+            {
+              "name": "Dial test",
+              "purpose": "Posterolateral corner.",
+              "howTo": "Prone (or supine), knees at 30° and 90°; externally rotate both feet and compare thigh-foot angles.",
+              "positive": "More than 10° increased external rotation on the injured side.",
+              "significance": "Increase at 30° only: isolated PLC. At both 30° and 90°: PLC plus PCL [ref:mske-pandey|p.290-292]",
+              "limitations": "Compare with the normal side."
+            },
+            {
+              "name": "McMurray",
+              "purpose": "Meniscal tear.",
+              "howTo": "Flex the knee fully, then rotate and extend. Medial: external rotation with valgus (VALER). Lateral: internal rotation with varus (VARIN).",
+              "positive": "Pain or a click at the joint line.",
+              "significance": "Where in the arc it occurs hints at the tear's position [ref:mske-pandey|p.293]",
+              "limitations": "Avoid forcing deep flexion; the location rule is seldom used in practice."
+            },
+            {
+              "name": "Thessaly",
+              "purpose": "Meniscal tear.",
+              "howTo": "Stand on the affected leg, knee at 20°, twist the body in and out three times with the examiner supporting the hands.",
+              "positive": "Medial or lateral joint line pain or a popping sensation.",
+              "significance": "Described as the most sensitive and specific meniscal test in this book [ref:mske-pandey|p.294]",
+              "limitations": "Weight-bearing: needs a patient who can stand on one leg."
+            },
+            {
+              "name": "Fairbank apprehension",
+              "purpose": "Lateral patellar instability.",
+              "howTo": "Supine, knee extended. Push the patella laterally while flexing from 0° to 30°.",
+              "positive": "Apprehension or a quadriceps guard.",
+              "significance": "Instability inside 0–30° suggests an insufficient MPFL; instability after 30° suggests trochlear dysplasia [ref:mske-pandey|p.295]",
+              "limitations": "Compare both sides."
+            },
+            {
+              "name": "Patellar glide and J-sign",
+              "purpose": "Soft tissue restraints and tracking.",
+              "howTo": "Quadrant test at 20–30° flexion; tracking by extending the seated knee and watching the patella from the front.",
+              "positive": "More than 2 quadrants of glide; a sudden lateral jump in terminal extension (J-sign).",
+              "significance": "J-sign is seen with trochlear dysplasia, tight lateral structures, VMO weakness or a high Q angle [ref:mske-pandey|p.296-297]",
+              "limitations": "Q angle averages 14° in men and 17° in women; measure with the patella centred [ref:mske-pandey|p.279-280]."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Pitfalls",
+          "text": "A PCL tear gives a false-positive anterior drawer: check the sag first [ref:mske-pandey|p.282]. The reverse pivot shift is positive in 35% of normal knees: always compare sides [ref:mske-pandey|p.292]. Apley grinding is not routinely done because it may damage the meniscus [ref:mske-pandey|p.294]."
+        }
+      ]
+    },
+    {
+      "id": "investigations",
+      "title": "Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "pending",
+          "note": "Content under development — source verification pending."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "related",
+          "topicIds": [
+            "acl-reconstruction",
+            "pcl-reconstruction",
+            "partial-meniscectomy",
+            "patellar-instability",
+            "multiligament-knee"
+          ]
+        }
+      ]
+    }
+  ]
+}
