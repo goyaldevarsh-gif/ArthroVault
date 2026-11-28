@@ -221,6 +221,27 @@
             "revision-tha",
             "pji"
           ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-1.webp",
+          "alt": "Campbell Fig 3.1. Lever arms on the hip.",
+          "caption": "Campbell Fig 3.1. Lever arms on the hip. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-3.webp",
+          "alt": "Campbell Fig 3.3. Dorr types A, B, C.",
+          "caption": "Campbell Fig 3.3. Dorr types A, B, C. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-4.webp",
+          "alt": "Campbell Fig 3.4. Stress shielding with an extensively coated stem at 2 years.",
+          "caption": "Campbell Fig 3.4. Stress shielding with an extensively coated stem at 2 years. [ref:campbell-hip]",
+          "kind": "book"
         }
       ]
     },
@@ -747,6 +768,13 @@
           "type": "pearl",
           "text": "Priorities are pain relief, stability, mobility, then equal leg length. A slightly long but stable hip is better than a short unstable one [ref:campbell-hip|p.259].",
           "title": "Leg length"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-57.webp",
+          "alt": "Campbell Fig 3.57. Cement restrictor occluding the medullary canal.",
+          "caption": "Campbell Fig 3.57. Cement restrictor occluding the medullary canal. [ref:campbell-hip]",
+          "kind": "book"
         }
       ]
     },
@@ -886,6 +914,20 @@
             ]
           ],
           "caption": "Special liners"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-12.webp",
+          "alt": "Campbell Fig 3.12. Jump distance: a larger head must travel farther to escape.",
+          "caption": "Campbell Fig 3.12. Jump distance: a larger head must travel farther to escape. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-13.webp",
+          "alt": "Campbell Fig 3.13. Effect of head size and neck geometry on range of motion.",
+          "caption": "Campbell Fig 3.13. Effect of head size and neck geometry on range of motion. [ref:campbell-hip]",
+          "kind": "book"
         }
       ]
     },

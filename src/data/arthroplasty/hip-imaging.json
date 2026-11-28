@@ -100,6 +100,20 @@
             }
           ],
           "title": "Templating (Campbell Technique 3.1)"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-40.webp",
+          "alt": "Campbell Fig 3.40. Standing vs sitting lateral spine-pelvis films: posterior pelvic tilt and change in sacral slope.",
+          "caption": "Campbell Fig 3.40. Standing vs sitting lateral spine-pelvis films: posterior pelvic tilt and change in sacral slope. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-41.webp",
+          "alt": "Campbell Fig 3.41. Stiff spine: little change in sacral slope between standing and sitting.",
+          "caption": "Campbell Fig 3.41. Stiff spine: little change in sacral slope between standing and sitting. [ref:campbell-hip]",
+          "kind": "book"
         }
       ]
     },
@@ -145,6 +159,55 @@
             "pji",
             "primary-tha"
           ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-134.webp",
+          "alt": "Campbell Fig 3.134. Gruen zones (femur, 7) and DeLee-Charnley zones (acetabulum).",
+          "caption": "Campbell Fig 3.134. Gruen zones (femur, 7) and DeLee-Charnley zones (acetabulum). [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-135.webp",
+          "alt": "Campbell Fig 3.135. Cement grade A (white-out) and B.",
+          "caption": "Campbell Fig 3.135. Cement grade A (white-out) and B. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-136.webp",
+          "alt": "Campbell Fig 3.136. Stable cementless stem with bone ingrowth: no radiolucent lines.",
+          "caption": "Campbell Fig 3.136. Stable cementless stem with bone ingrowth: no radiolucent lines. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-139.webp",
+          "alt": "Campbell Fig 3.139. Cemented cup migrated proximally and more horizontal = loose.",
+          "caption": "Campbell Fig 3.139. Cemented cup migrated proximally and more horizontal = loose. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-141.webp",
+          "alt": "Campbell Fig 3.141. Biologic reaction between wear debris and host cells (osteolysis).",
+          "caption": "Campbell Fig 3.141. Biologic reaction between wear debris and host cells (osteolysis). [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-142.webp",
+          "alt": "Campbell Fig 3.142. Distal femoral osteolysis behind a non-circumferential coat.",
+          "caption": "Campbell Fig 3.142. Distal femoral osteolysis behind a non-circumferential coat. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-112.webp",
+          "alt": "Campbell Fig 3.112. CT measurement of cup anteversion (20 degrees retroversion).",
+          "caption": "Campbell Fig 3.112. CT measurement of cup anteversion (20 degrees retroversion). [ref:campbell-hip]",
+          "kind": "book"
         }
       ]
     }

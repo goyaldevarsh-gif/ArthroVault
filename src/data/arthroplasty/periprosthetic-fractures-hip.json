@@ -1,385 +1,392 @@
 {
- "id": "periprosthetic-fractures-hip",
- "title": "Periprosthetic Fractures After Hip Replacement",
- "shortTitle": "Periprosthetic fracture (hip)",
- "category": "arthroplasty",
- "joint": "hip",
- "group": "Hip",
- "description": "Intraoperative and postoperative periprosthetic femoral and acetabular fractures: risk, Vancouver classification, and a type-by-type treatment decision.",
- "tags": [
-  "periprosthetic fracture",
-  "Vancouver",
-  "cerclage",
-  "long stem",
-  "allograft strut",
-  "B2",
-  "B3",
-  "acetabular fracture"
- ],
- "illustration": "illustrations/vancouver.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-hip",
-   "type": "textbook",
-   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "hip-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal notes. Not peer-reviewed; confirm before citing."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "periprosthetic-fractures-hip",
+  "title": "Periprosthetic Fractures After Hip Replacement",
+  "shortTitle": "Periprosthetic fracture (hip)",
+  "category": "arthroplasty",
+  "joint": "hip",
+  "group": "Hip",
+  "description": "Intraoperative and postoperative periprosthetic femoral and acetabular fractures: risk, Vancouver classification, and a type-by-type treatment decision.",
+  "tags": [
+    "periprosthetic fracture",
+    "Vancouver",
+    "cerclage",
+    "long stem",
+    "allograft strut",
+    "B2",
+    "B3",
+    "acetabular fracture"
+  ],
+  "illustration": "illustrations/vancouver.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Periprosthetic fractures around a hip replacement occur either during surgery (usually while broaching, inserting an uncemented stem, or dislocating the hip) or later after a low-energy fall. Treatment depends on fracture location, whether the stem is still fixed, and the quality of the remaining bone [ref:campbell-hip|p.264]."
+      "id": "campbell-hip",
+      "type": "textbook",
+      "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "table",
-     "headers": [
-      "Setting",
-      "Frequency reported in Campbell",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Intraoperative femoral fracture, Mayo Clinic Total Joint Registry",
-       "1.7% of primary THA; 12% of revisions",
-       "[ref:campbell-hip|p.263]"
-      ],
-      [
-       "Intraoperative proximal femoral fracture, cementless (Abdel et al.)",
-       "3.0% of primary; 19% of revisions",
-       "[ref:campbell-hip|p.264]"
-      ],
-      [
-       "Intraoperative acetabular fracture (Haidukewych et al., 7121 primary THA)",
-       "0.4%, all in uncemented cups",
-       "[ref:campbell-hip|p.265]"
-      ]
-     ],
-     "caption": "How common"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Higher intraoperative risk: females, elderly patients, uncemented stems [ref:campbell-hip|p.263].",
-      "Late fractures: mostly low-energy trauma (high-energy in under 10%); risk factors include massive heterotopic bone, cortical defects, stem loosening and osteolysis [ref:campbell-hip|p.264]."
-     ],
-     "title": "Risk"
-    },
-    {
-     "type": "image",
-     "src": "illustrations/vancouver.svg",
-     "alt": "Schematic of the Vancouver classification zones",
-     "caption": "Schematic of Vancouver types A, B and C around a femoral stem (original illustration, not a patient image).",
-     "kind": "illustrative"
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "primary-tha",
-      "revision-tha",
-      "periprosthetic-fractures-knee"
-     ]
+      "id": "hip-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal notes. Not peer-reviewed; confirm before citing."
     }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "paragraph",
-     "text": "Campbell's chapter does not give a separate clinical-examination section for periprosthetic fracture. Content under development — source verification pending."
-    },
-    {
-     "type": "pending",
-     "note": "OPD assessment (pain after a fall, new thigh pain suggesting a loose stem, pre-fracture function and medical fitness) to be added from a cited source."
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "X-ray Reading",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "The two radiographic questions that decide treatment are where the fracture lies relative to the stem and whether the stem is still fixed, plus how much bone remains [ref:campbell-hip|p.264]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Question",
-      "Why it matters"
-     ],
-     "rows": [
-      [
-       "Fracture level relative to the stem tip",
-       "Defines Vancouver A, B or C [ref:campbell-hip|p.267]"
-      ],
-      [
-       "Stem fixed or loose",
-       "Separates B1 (fixed) from B2 (loose) [ref:campbell-hip|p.264]"
-      ],
-      [
-       "Quality of remaining proximal bone",
-       "Separates B2 from B3 (osteolysis, osteoporosis, comminution) [ref:campbell-hip|p.264]"
-      ],
-      [
-       "Implants above and below",
-       "Duncan and Haddad type D: femur between hip and knee arthroplasties [ref:campbell-hip|p.265]"
-      ]
-     ],
-     "caption": "Reading the film"
-    },
-    {
-     "type": "warning",
-     "text": "Fractures found during cementless surgery tend to be underestimated. Expose the fracture to its distal extent with the broach or final implant still in place, because the gap can close once the implant is removed [ref:campbell-hip|p.264].",
-     "title": "Intraoperative pitfall"
-    }
-   ]
-  },
-  {
-   "id": "classification",
-   "title": "Vancouver Classification",
-   "kind": "classification",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Type",
-      "Location",
-      "Stem / bone",
-      "Source"
-     ],
-     "rows": [
-      [
-       "A (AG, AL)",
-       "Trochanteric region; greater (AG) or lesser (AL) trochanter",
-       "Stable",
-       "264, 267"
-      ],
-      [
-       "B1",
-       "At or just distal to stem tip",
-       "Stem well fixed",
-       "264"
-      ],
-      [
-       "B2",
-       "At or just distal to stem tip",
-       "Stem loose",
-       "264"
-      ],
-      [
-       "B3",
-       "At or just distal to stem tip",
-       "Stem loose and proximal femur deficient (osteolysis, osteoporosis or comminution)",
-       "264"
-      ],
-      [
-       "C",
-       "Well below the stem tip",
-       "Stem not loose",
-       "264"
-      ],
-      [
-       "D (Duncan and Haddad)",
-       "Femur between ipsilateral hip and knee arthroplasties",
-       "—",
-       "265"
-      ]
-     ],
-     "caption": "Postoperative Vancouver classification (Duncan and Masri; Table 3.2 in Campbell)",
-     "note": "Page numbers refer to Campbell 14th ed. Type B is the most common in large series and the most problematic [ref:campbell-hip|p.264]."
-    },
-    {
-     "type": "paragraph",
-     "text": "For intraoperative fractures the same A/B/C letters are used with subtypes: 1 simple perforation, 2 nondisplaced, 3 displaced. Type A is confined to the proximal metaphysis, B involves the proximal diaphysis but can be treated with long-stem fixation, and C extends beyond the longest revision stem [ref:campbell-hip|p.264]."
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Management",
-   "kind": "management",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "flowchart",
-     "title": "Postoperative femoral fracture: decision by Vancouver type",
-     "root": {
-      "label": "Periprosthetic femoral fracture after THA",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "Type A",
-        "node": {
-         "label": "Usually stable",
-         "tone": "action",
-         "note": "Protected weight bearing. Fix a significantly displaced greater trochanter; operate on the lesser trochanter only if the medial cortex is involved and the stem is unstable [ref:campbell-hip|p.264]"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Periprosthetic fractures around a hip replacement occur either during surgery (usually while broaching, inserting an uncemented stem, or dislocating the hip) or later after a low-energy fall. Treatment depends on fracture location, whether the stem is still fixed, and the quality of the remaining bone [ref:campbell-hip|p.264]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Setting",
+            "Frequency reported in Campbell",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Intraoperative femoral fracture, Mayo Clinic Total Joint Registry",
+              "1.7% of primary THA; 12% of revisions",
+              "[ref:campbell-hip|p.263]"
+            ],
+            [
+              "Intraoperative proximal femoral fracture, cementless (Abdel et al.)",
+              "3.0% of primary; 19% of revisions",
+              "[ref:campbell-hip|p.264]"
+            ],
+            [
+              "Intraoperative acetabular fracture (Haidukewych et al., 7121 primary THA)",
+              "0.4%, all in uncemented cups",
+              "[ref:campbell-hip|p.265]"
+            ]
+          ],
+          "caption": "How common"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Higher intraoperative risk: females, elderly patients, uncemented stems [ref:campbell-hip|p.263].",
+            "Late fractures: mostly low-energy trauma (high-energy in under 10%); risk factors include massive heterotopic bone, cortical defects, stem loosening and osteolysis [ref:campbell-hip|p.264]."
+          ],
+          "title": "Risk"
+        },
+        {
+          "type": "image",
+          "src": "illustrations/vancouver.svg",
+          "alt": "Schematic of the Vancouver classification zones",
+          "caption": "Schematic of Vancouver types A, B and C around a femoral stem (original illustration, not a patient image).",
+          "kind": "illustrative"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tha",
+            "revision-tha",
+            "periprosthetic-fractures-knee"
+          ]
         }
-       },
-       {
-        "label": "B1 (stem fixed)",
-        "node": {
-         "label": "ORIF, stem left in place",
-         "tone": "action",
-         "note": "Rigid fixation: locking or cable-plate, allograft strut; cerclage or screws alone fail often [ref:campbell-hip|p.264]"
-        }
-       },
-       {
-        "label": "B2 (stem loose)",
-        "node": {
-         "label": "Revision to a long cementless stem",
-         "tone": "action",
-         "note": "Bypasses the fracture; add cerclage or strut grafts and bone graft as needed [ref:campbell-hip|p.264]"
-        }
-       },
-       {
-        "label": "B3 (loose, poor bone)",
-        "node": {
-         "label": "Reconstruct bone stock",
-         "tone": "action",
-         "note": "Allograft-prosthesis composite, proximal femoral replacement, or a distally fluted tapered stem [ref:campbell-hip|p.265]"
-        }
-       },
-       {
-        "label": "C",
-        "node": {
-         "label": "ORIF, stem undisturbed",
-         "tone": "action",
-         "note": "Locked plates and less invasive techniques; avoid stress risers between plate and stem [ref:campbell-hip|p.265]"
-        }
-       }
       ]
-     },
-     "source": "Campbell 14th ed., Ch. 3, pp. 264-265"
     },
     {
-     "type": "table",
-     "headers": [
-      "Intraoperative fracture",
-      "What Campbell advises"
-     ],
-     "rows": [
-      [
-       "Any femoral fracture during cementless THA",
-       "Expose fully; remove the implant; place cerclage wires or cables; consider a trial broach one size smaller to avoid overtightening; one cable distal to the fracture to stop propagation [ref:campbell-hip|p.264]"
-      ],
-      [
-       "Uncertain stability",
-       "The authors know of no objective method to prove a fracture is stable and recommend cerclage in all cases [ref:campbell-hip|p.264]"
-      ],
-      [
-       "Thin or weakened cortex",
-       "Consider prophylactic cerclage [ref:campbell-hip|p.264]"
-      ],
-      [
-       "Treatment options by level and displacement",
-       "Bone grafting, cerclage, long-stem revision or ORIF [ref:campbell-hip|p.264]"
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Campbell's chapter does not give a separate clinical-examination section for periprosthetic fracture. Content under development — source verification pending."
+        },
+        {
+          "type": "pending",
+          "note": "OPD assessment (pain after a fall, new thigh pain suggesting a loose stem, pre-fracture function and medical fitness) to be added from a cited source."
+        }
       ]
-     ],
-     "caption": "Intraoperative femoral fracture"
     },
     {
-     "type": "table",
-     "headers": [
-      "Acetabular fracture",
-      "Campbell"
-     ],
-     "rows": [
-      [
-       "Intraoperative, primary THA",
-       "Most were stable and the original cup was retained; unstable cups were converted to a design allowing screw fixation; all united [ref:campbell-hip|p.265]"
-      ],
-      [
-       "Algorithm",
-       "Hickerson et al.: intraoperative treatment depends on wall or column involvement and cup stability; postoperative on cup stability and fracture displacement [ref:campbell-hip|p.265-266]"
-      ],
-      [
-       "Authors' preference",
-       "Uncemented hemispherical cup with extra screws if stable; consider an antiprotrusio cage or cup-cage if stability remains questionable [ref:campbell-hip|p.266]"
+      "id": "investigations",
+      "title": "X-ray Reading",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The two radiographic questions that decide treatment are where the fracture lies relative to the stem and whether the stem is still fixed, plus how much bone remains [ref:campbell-hip|p.264]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Fracture level relative to the stem tip",
+              "Defines Vancouver A, B or C [ref:campbell-hip|p.267]"
+            ],
+            [
+              "Stem fixed or loose",
+              "Separates B1 (fixed) from B2 (loose) [ref:campbell-hip|p.264]"
+            ],
+            [
+              "Quality of remaining proximal bone",
+              "Separates B2 from B3 (osteolysis, osteoporosis, comminution) [ref:campbell-hip|p.264]"
+            ],
+            [
+              "Implants above and below",
+              "Duncan and Haddad type D: femur between hip and knee arthroplasties [ref:campbell-hip|p.265]"
+            ]
+          ],
+          "caption": "Reading the film"
+        },
+        {
+          "type": "warning",
+          "text": "Fractures found during cementless surgery tend to be underestimated. Expose the fracture to its distal extent with the broach or final implant still in place, because the gap can close once the implant is removed [ref:campbell-hip|p.264].",
+          "title": "Intraoperative pitfall"
+        }
       ]
-     ],
-     "caption": "Acetabular periprosthetic fracture"
     },
     {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "Campbell's Operative Orthopaedics, 14th ed., Ch. 3",
-     "text": "The treatment algorithm above is the textbook authors' synthesis of case series and biomechanical studies; individual trials are not graded here. Pending: check original series (e.g. Springer, Berry and Lewallen B2 series) and current registry or guideline data.",
-     "refIds": [
-      "campbell-hip"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Operative Technique",
-   "kind": "technique",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "pending",
-     "note": "Plating, strut-graft, long-stem and allograft-prosthesis composite techniques are described in Campbell Ch. 3 (Technique 3.32 for allograft-prosthesis composite). Step-by-step content to be written after a page-by-page read."
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "High failure with simple cerclage, bands or isolated screws for B1 [ref:campbell-hip|p.264].",
-      "Late fracture risk rises with loosening, osteolysis and cortical defects, so address them early [ref:campbell-hip|p.264]."
-     ]
+      "id": "classification",
+      "title": "Vancouver Classification",
+      "kind": "classification",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "Location",
+            "Stem / bone",
+            "Source"
+          ],
+          "rows": [
+            [
+              "A (AG, AL)",
+              "Trochanteric region; greater (AG) or lesser (AL) trochanter",
+              "Stable",
+              "264, 267"
+            ],
+            [
+              "B1",
+              "At or just distal to stem tip",
+              "Stem well fixed",
+              "264"
+            ],
+            [
+              "B2",
+              "At or just distal to stem tip",
+              "Stem loose",
+              "264"
+            ],
+            [
+              "B3",
+              "At or just distal to stem tip",
+              "Stem loose and proximal femur deficient (osteolysis, osteoporosis or comminution)",
+              "264"
+            ],
+            [
+              "C",
+              "Well below the stem tip",
+              "Stem not loose",
+              "264"
+            ],
+            [
+              "D (Duncan and Haddad)",
+              "Femur between ipsilateral hip and knee arthroplasties",
+              "—",
+              "265"
+            ]
+          ],
+          "caption": "Postoperative Vancouver classification (Duncan and Masri; Table 3.2 in Campbell)",
+          "note": "Page numbers refer to Campbell 14th ed. Type B is the most common in large series and the most problematic [ref:campbell-hip|p.264]."
+        },
+        {
+          "type": "paragraph",
+          "text": "For intraoperative fractures the same A/B/C letters are used with subtypes: 1 simple perforation, 2 nondisplaced, 3 displaced. Type A is confined to the proximal metaphysis, B involves the proximal diaphysis but can be treated with long-stem fixation, and C extends beyond the longest revision stem [ref:campbell-hip|p.264]."
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-118.webp",
+          "alt": "Campbell Fig 3.118. Intraoperative periprosthetic femoral fracture classification.",
+          "caption": "Campbell Fig 3.118. Intraoperative periprosthetic femoral fracture classification. [ref:campbell-hip]",
+          "kind": "book"
+        }
+      ]
     },
     {
-     "type": "pending",
-     "note": "Nonunion, infection, re-fracture and mortality rates to be added from cited series."
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 8,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Campbell states only that most Type A fractures are managed with a period of protected weight bearing [ref:campbell-hip|p.264]. A phase-wise protocol needs a cited source. Content under development — source verification pending."
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "flowchart",
+          "title": "Postoperative femoral fracture: decision by Vancouver type",
+          "root": {
+            "label": "Periprosthetic femoral fracture after THA",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "Type A",
+                "node": {
+                  "label": "Usually stable",
+                  "tone": "action",
+                  "note": "Protected weight bearing. Fix a significantly displaced greater trochanter; operate on the lesser trochanter only if the medial cortex is involved and the stem is unstable [ref:campbell-hip|p.264]"
+                }
+              },
+              {
+                "label": "B1 (stem fixed)",
+                "node": {
+                  "label": "ORIF, stem left in place",
+                  "tone": "action",
+                  "note": "Rigid fixation: locking or cable-plate, allograft strut; cerclage or screws alone fail often [ref:campbell-hip|p.264]"
+                }
+              },
+              {
+                "label": "B2 (stem loose)",
+                "node": {
+                  "label": "Revision to a long cementless stem",
+                  "tone": "action",
+                  "note": "Bypasses the fracture; add cerclage or strut grafts and bone graft as needed [ref:campbell-hip|p.264]"
+                }
+              },
+              {
+                "label": "B3 (loose, poor bone)",
+                "node": {
+                  "label": "Reconstruct bone stock",
+                  "tone": "action",
+                  "note": "Allograft-prosthesis composite, proximal femoral replacement, or a distally fluted tapered stem [ref:campbell-hip|p.265]"
+                }
+              },
+              {
+                "label": "C",
+                "node": {
+                  "label": "ORIF, stem undisturbed",
+                  "tone": "action",
+                  "note": "Locked plates and less invasive techniques; avoid stress risers between plate and stem [ref:campbell-hip|p.265]"
+                }
+              }
+            ]
+          },
+          "source": "Campbell 14th ed., Ch. 3, pp. 264-265"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Intraoperative fracture",
+            "What Campbell advises"
+          ],
+          "rows": [
+            [
+              "Any femoral fracture during cementless THA",
+              "Expose fully; remove the implant; place cerclage wires or cables; consider a trial broach one size smaller to avoid overtightening; one cable distal to the fracture to stop propagation [ref:campbell-hip|p.264]"
+            ],
+            [
+              "Uncertain stability",
+              "The authors know of no objective method to prove a fracture is stable and recommend cerclage in all cases [ref:campbell-hip|p.264]"
+            ],
+            [
+              "Thin or weakened cortex",
+              "Consider prophylactic cerclage [ref:campbell-hip|p.264]"
+            ],
+            [
+              "Treatment options by level and displacement",
+              "Bone grafting, cerclage, long-stem revision or ORIF [ref:campbell-hip|p.264]"
+            ]
+          ],
+          "caption": "Intraoperative femoral fracture"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Acetabular fracture",
+            "Campbell"
+          ],
+          "rows": [
+            [
+              "Intraoperative, primary THA",
+              "Most were stable and the original cup was retained; unstable cups were converted to a design allowing screw fixation; all united [ref:campbell-hip|p.265]"
+            ],
+            [
+              "Algorithm",
+              "Hickerson et al.: intraoperative treatment depends on wall or column involvement and cup stability; postoperative on cup stability and fracture displacement [ref:campbell-hip|p.265-266]"
+            ],
+            [
+              "Authors' preference",
+              "Uncemented hemispherical cup with extra screws if stable; consider an antiprotrusio cage or cup-cage if stability remains questionable [ref:campbell-hip|p.266]"
+            ]
+          ],
+          "caption": "Acetabular periprosthetic fracture"
+        },
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "Campbell's Operative Orthopaedics, 14th ed., Ch. 3",
+          "text": "The treatment algorithm above is the textbook authors' synthesis of case series and biomechanical studies; individual trials are not graded here. Pending: check original series (e.g. Springer, Berry and Lewallen B2 series) and current registry or guideline data.",
+          "refIds": [
+            "campbell-hip"
+          ]
+        }
+      ]
     },
     {
-     "type": "pending"
+      "id": "technique",
+      "title": "Operative Technique",
+      "kind": "technique",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "pending",
+          "note": "Plating, strut-graft, long-stem and allograft-prosthesis composite techniques are described in Campbell Ch. 3 (Technique 3.32 for allograft-prosthesis composite). Step-by-step content to be written after a page-by-page read."
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "High failure with simple cerclage, bands or isolated screws for B1 [ref:campbell-hip|p.264].",
+            "Late fracture risk rises with loosening, osteolysis and cortical defects, so address them early [ref:campbell-hip|p.264]."
+          ]
+        },
+        {
+          "type": "pending",
+          "note": "Nonunion, infection, re-fracture and mortality rates to be added from cited series."
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Campbell states only that most Type A fractures are managed with a period of protected weight bearing [ref:campbell-hip|p.264]. A phase-wise protocol needs a cited source. Content under development — source verification pending."
+        },
+        {
+          "type": "pending"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

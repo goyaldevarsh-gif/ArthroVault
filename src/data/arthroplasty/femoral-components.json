@@ -1,239 +1,260 @@
 {
- "id": "femoral-components",
- "title": "Femoral Components in Hip Replacement",
- "shortTitle": "Femoral components",
- "description": "Restoring offset and leg length, Morse taper basics, and the design logic of cemented and cementless stems.",
- "tags": [
-  "femoral stem",
-  "offset",
-  "Morse taper",
-  "cemented",
-  "cementless",
-  "polished taper-slip",
-  "composite beam",
-  "Khanuja"
- ],
- "illustration": "figures/tha-hero.webp",
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "femoral-components",
+  "title": "Femoral Components in Hip Replacement",
+  "shortTitle": "Femoral components",
+  "description": "Restoring offset and leg length, Morse taper basics, and the design logic of cemented and cementless stems.",
+  "tags": [
+    "femoral stem",
+    "offset",
+    "Morse taper",
+    "cemented",
+    "cementless",
+    "polished taper-slip",
+    "composite beam",
+    "Khanuja"
+  ],
+  "illustration": "figures/tha-hero.webp",
+  "sections": [
     {
-     "type": "paragraph",
-     "text": "The stem must restore the centre of rotation of the head. Three factors set it: vertical height, medial offset and femoral neck version [ref:campbell-hip|p.183/184]. Poor offset shortens the abductor lever arm and raises joint reaction force, limp and impingement, which can lead to dislocation [ref:campbell-hip|p.184]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Variable",
-      "How it is controlled",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Vertical height",
-       "Neck base length plus modular head; depth of insertion (more flexible with cemented stems because the neck cut level can vary)",
-       "[ref:campbell-hip|p.184]"
-      ],
-      [
-       "Offset",
-       "Mainly stem design; high-offset stems reduce the neck-stem angle (about 127°). A longer neck raises offset but also lengthens the limb",
-       "[ref:campbell-hip|p.184]"
-      ],
-      [
-       "Neck length",
-       "25–50 mm, adjustable by 8–12 mm per stem size; skirted head needed only for long necks with heads up to 32 mm",
-       "[ref:campbell-hip|p.184]"
-      ],
-      [
-       "Morse taper",
-       "About 3° per side; common size 12/14 mm; heads and trunnions from different manufacturers are not interchangeable (toggling, dissociation, corrosion)",
-       "[ref:campbell-hip|p.184]"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The stem must restore the centre of rotation of the head. Three factors set it: vertical height, medial offset and femoral neck version [ref:campbell-hip|p.183/184]. Poor offset shortens the abductor lever arm and raises joint reaction force, limp and impingement, which can lead to dislocation [ref:campbell-hip|p.184]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Variable",
+            "How it is controlled",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Vertical height",
+              "Neck base length plus modular head; depth of insertion (more flexible with cemented stems because the neck cut level can vary)",
+              "[ref:campbell-hip|p.184]"
+            ],
+            [
+              "Offset",
+              "Mainly stem design; high-offset stems reduce the neck-stem angle (about 127°). A longer neck raises offset but also lengthens the limb",
+              "[ref:campbell-hip|p.184]"
+            ],
+            [
+              "Neck length",
+              "25–50 mm, adjustable by 8–12 mm per stem size; skirted head needed only for long necks with heads up to 32 mm",
+              "[ref:campbell-hip|p.184]"
+            ],
+            [
+              "Morse taper",
+              "About 3° per side; common size 12/14 mm; heads and trunnions from different manufacturers are not interchangeable (toggling, dissociation, corrosion)",
+              "[ref:campbell-hip|p.184]"
+            ]
+          ],
+          "caption": "Planning the stem"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tha",
+            "revision-tha",
+            "periprosthetic-fractures-hip"
+          ]
+        }
       ]
-     ],
-     "caption": "Planning the stem"
     },
     {
-     "type": "related",
-     "topicIds": [
-      "primary-tha",
-      "revision-tha",
-      "periprosthetic-fractures-hip"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
-    },
-    {
-     "type": "pending"
-    }
-   ]
-  },
-  {
-   "id": "implants",
-   "title": "Cemented and Cementless Stems",
-   "kind": "implants",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Cemented stem point",
-      "Detail",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Use in practice",
-       "Declining, but registries suggest better outcomes in patients over 75, mainly from fewer periprosthetic fractures",
-       "[ref:campbell-hip|p.186]"
-      ],
-      [
-       "Material",
-       "High-strength alloy, often cobalt-chrome; broad medial and lateral borders load the cement in compression; avoid sharp edges",
-       "[ref:campbell-hip|p.186]"
-      ],
-      [
-       "Failure mechanism",
-       "Debonding at the stem-cement interface, then cement fracture",
-       "[ref:campbell-hip|p.186]"
-      ],
-      [
-       "Polished vs matte",
-       "Matte debonded stems make more debris; polished stems regained interest",
-       "[ref:campbell-hip|p.186]"
-      ],
-      [
-       "PMMA precoating",
-       "Higher failure with some designs; largely abandoned",
-       "[ref:campbell-hip|p.186]"
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not covered in this section of Campbell. Content under development — source verification pending."
+        },
+        {
+          "type": "pending"
+        }
       ]
-     ],
-     "caption": "Cemented stems"
     },
     {
-     "type": "table",
-     "headers": [
-      "Khanuja type",
-      "Design",
-      "Fixation zone"
-     ],
-     "rows": [
-      [
-       "1",
-       "Single wedge",
-       "Metaphysis"
-      ],
-      [
-       "2",
-       "Dual wedge",
-       "Metaphysis"
-      ],
-      [
-       "3",
-       "Tapered",
-       "Metaphyseal-diaphyseal junction"
-      ],
-      [
-       "4",
-       "Cylindrical, extensively coated",
-       "Diaphysis"
-      ],
-      [
-       "5",
-       "Modular",
-       "Variable"
-      ],
-      [
-       "6",
-       "Anatomic",
-       "Metaphysis"
+      "id": "implants",
+      "title": "Cemented and Cementless Stems",
+      "kind": "implants",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Cemented stem point",
+            "Detail",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Use in practice",
+              "Declining, but registries suggest better outcomes in patients over 75, mainly from fewer periprosthetic fractures",
+              "[ref:campbell-hip|p.186]"
+            ],
+            [
+              "Material",
+              "High-strength alloy, often cobalt-chrome; broad medial and lateral borders load the cement in compression; avoid sharp edges",
+              "[ref:campbell-hip|p.186]"
+            ],
+            [
+              "Failure mechanism",
+              "Debonding at the stem-cement interface, then cement fracture",
+              "[ref:campbell-hip|p.186]"
+            ],
+            [
+              "Polished vs matte",
+              "Matte debonded stems make more debris; polished stems regained interest",
+              "[ref:campbell-hip|p.186]"
+            ],
+            [
+              "PMMA precoating",
+              "Higher failure with some designs; largely abandoned",
+              "[ref:campbell-hip|p.186]"
+            ]
+          ],
+          "caption": "Cemented stems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Khanuja type",
+            "Design",
+            "Fixation zone"
+          ],
+          "rows": [
+            [
+              "1",
+              "Single wedge",
+              "Metaphysis"
+            ],
+            [
+              "2",
+              "Dual wedge",
+              "Metaphysis"
+            ],
+            [
+              "3",
+              "Tapered",
+              "Metaphyseal-diaphyseal junction"
+            ],
+            [
+              "4",
+              "Cylindrical, extensively coated",
+              "Diaphysis"
+            ],
+            [
+              "5",
+              "Modular",
+              "Variable"
+            ],
+            [
+              "6",
+              "Anatomic",
+              "Metaphysis"
+            ]
+          ],
+          "caption": "Cementless stem types ([ref:campbell-hip|p.189-191])"
+        },
+        {
+          "type": "paragraph",
+          "text": "No implant brand is endorsed; examples in the source are design categories only."
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-18.webp",
+          "alt": "Campbell Fig 3.18. CPT stem (polished, tapered, collarless).",
+          "caption": "Campbell Fig 3.18. CPT stem (polished, tapered, collarless). [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-21.webp",
+          "alt": "Campbell Fig 3.21. Taperloc, type 1 single-wedge stem.",
+          "caption": "Campbell Fig 3.21. Taperloc, type 1 single-wedge stem. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-26.webp",
+          "alt": "Campbell Fig 3.26. S-ROM modular stem.",
+          "caption": "Campbell Fig 3.26. S-ROM modular stem. [ref:campbell-hip]",
+          "kind": "book"
+        }
       ]
-     ],
-     "caption": "Cementless stem types ([ref:campbell-hip|p.189-191])"
     },
     {
-     "type": "paragraph",
-     "text": "No implant brand is endorsed; examples in the source are design categories only."
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Operative Technique",
-   "kind": "technique",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "pending",
-     "note": "Femoral preparation and stem insertion steps are in Campbell's technique section and have not yet been summarised here."
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Intraoperative and postoperative femoral fractures: see the periprosthetic fracture topic.",
-      "Trunnion mismatch causes toggling, dissociation and corrosion [ref:campbell-hip|p.184]."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Not covered in this section. Content under development — source verification pending."
+      "id": "technique",
+      "title": "Operative Technique",
+      "kind": "technique",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "pending",
+          "note": "Femoral preparation and stem insertion steps are in Campbell's technique section and have not yet been summarised here."
+        }
+      ]
     },
     {
-     "type": "pending"
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Intraoperative and postoperative femoral fractures: see the periprosthetic fracture topic.",
+            "Trunnion mismatch causes toggling, dissociation and corrosion [ref:campbell-hip|p.184]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not covered in this section. Content under development — source verification pending."
+        },
+        {
+          "type": "pending"
+        }
+      ]
     }
-   ]
-  }
- ],
- "category": "arthroplasty",
- "joint": "hip",
- "group": "Hip",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-hip",
-   "type": "textbook",
-   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "hip-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal notes. Not peer-reviewed; confirm before citing."
-  }
- ]
+  ],
+  "category": "arthroplasty",
+  "joint": "hip",
+  "group": "Hip",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "campbell-hip",
+      "type": "textbook",
+      "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+    },
+    {
+      "id": "hip-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal notes. Not peer-reviewed; confirm before citing."
+    }
+  ]
 }

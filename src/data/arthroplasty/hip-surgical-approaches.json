@@ -28,6 +28,14 @@
       "year": 2017,
       "verified": true,
       "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
+    },
+    {
+      "id": "campbell-hip",
+      "type": "textbook",
+      "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     }
   ],
   "sections": [
@@ -324,6 +332,41 @@
           "src": "figures/book/hop-hip-lat-exposure.webp",
           "alt": "Fig 8-45. Head removed; retractors reveal the acetabulum.",
           "caption": "Fig 8-45. Head removed; retractors reveal the acetabulum. [ref:hoppenfeld|p.1010]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-62.webp",
+          "alt": "Campbell Fig 3.62. Direct anterior approach: TFL and sartorius interval, vessels, capsule.",
+          "caption": "Campbell Fig 3.62. Direct anterior approach: TFL and sartorius interval, vessels, capsule. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-64.webp",
+          "alt": "Campbell Fig 3.64. Positioning for femoral exposure (direct anterior).",
+          "caption": "Campbell Fig 3.64. Positioning for femoral exposure (direct anterior). [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-65.webp",
+          "alt": "Campbell Fig 3.65. Soft tissue release for femoral elevation.",
+          "caption": "Campbell Fig 3.65. Soft tissue release for femoral elevation. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-106.webp",
+          "alt": "Campbell Fig 3.106. Safe zone for splitting gluteus medius 5 cm above the greater trochanter.",
+          "caption": "Campbell Fig 3.106. Safe zone for splitting gluteus medius 5 cm above the greater trochanter. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-70.webp",
+          "alt": "Campbell Fig 3.70. Types of trochanteric osteotomy.",
+          "caption": "Campbell Fig 3.70. Types of trochanteric osteotomy. [ref:campbell-hip]",
           "kind": "book"
         }
       ]

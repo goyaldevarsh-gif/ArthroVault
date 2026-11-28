@@ -1,506 +1,513 @@
 {
- "id": "pji",
- "title": "Periprosthetic Joint Infection",
- "shortTitle": "PJI",
- "category": "arthroplasty",
- "joint": "general",
- "group": "Hip",
- "description": "Risk, timing, diagnostic criteria and the DAIR vs one- or two-stage decision for infected hip and knee arthroplasty.",
- "tags": [
-  "PJI",
-  "infection",
-  "infected TKA",
-  "infected THA",
-  "DAIR",
-  "two-stage revision",
-  "spacer",
-  "ICM 2018",
-  "MSIS",
-  "aspiration",
-  "septic"
- ],
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-hip",
-   "type": "textbook",
-   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "campbell-knee",
-   "type": "textbook",
-   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "icm-2018",
-   "type": "consensus",
-   "citation": "Parvizi J, et al. The 2018 definition of periprosthetic hip and knee infection: an evidence-based and validated criteria. J Arthroplasty. 2018;33(5):1309-1314.",
-   "year": 2018,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29551303/",
-   "verified": false,
-   "note": "Title and PubMed record located; volume/pages and criteria not yet checked against the full text."
-  },
-  {
-   "id": "hip-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal notes. Not peer-reviewed; confirm before citing."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "pji",
+  "title": "Periprosthetic Joint Infection",
+  "shortTitle": "PJI",
+  "category": "arthroplasty",
+  "joint": "general",
+  "group": "Hip",
+  "description": "Risk, timing, diagnostic criteria and the DAIR vs one- or two-stage decision for infected hip and knee arthroplasty.",
+  "tags": [
+    "PJI",
+    "infection",
+    "infected TKA",
+    "infected THA",
+    "DAIR",
+    "two-stage revision",
+    "spacer",
+    "ICM 2018",
+    "MSIS",
+    "aspiration",
+    "septic"
+  ],
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "PJI is the commonest reason for early revision. Treat every painful arthroplasty as possibly infected until the work-up says otherwise [ref:campbell-knee|p.432][ref:campbell-hip|p.272]."
+      "id": "campbell-hip",
+      "type": "textbook",
+      "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Current infection rate after THA is about 1–2% [ref:campbell-hip|p.270].",
-      "Early revision (<2 years) after TKA is infection until proven otherwise [ref:campbell-knee|p.432].",
-      "Work-up: serum CRP and ESR → aspiration (after ≥2 weeks off antibiotics) → score the criteria [ref:campbell-hip|p.272-274][ref:campbell-knee|p.460].",
-      "Treatment depends on **timing, implant fixation, organism and soft tissue** [ref:campbell-hip|p.274-277].",
-      "Chronic infection or a loose implant: remove everything. Retention does poorly [ref:campbell-hip|p.275][ref:campbell-knee|p.462]."
-     ],
-     "title": "Key points"
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "flowchart",
-     "title": "Painful arthroplasty: is it infected?",
-     "root": {
-      "label": "Painful or failing arthroplasty: serum CRP, ESR (± D-dimer)",
-      "tone": "action",
-      "branches": [
-       {
-        "label": "Any raised, or suspicion high",
-        "node": {
-         "label": "Aspirate (≥2 weeks off antibiotics): cell count, differential, culture (± leukocyte esterase, alpha-defensin)",
-         "tone": "action",
-         "branches": [
-          {
-           "label": "Major criterion present",
-           "node": {
-            "label": "Infected",
-            "note": "Two positive cultures of the same organism, or a sinus tract communicating with the joint",
-            "tone": "stop"
-           }
+      "id": "icm-2018",
+      "type": "consensus",
+      "citation": "Parvizi J, et al. The 2018 definition of periprosthetic hip and knee infection: an evidence-based and validated criteria. J Arthroplasty. 2018;33(5):1309-1314.",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29551303/",
+      "verified": false,
+      "note": "Title and PubMed record located; volume/pages and criteria not yet checked against the full text."
+    },
+    {
+      "id": "hip-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal notes. Not peer-reviewed; confirm before citing."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "PJI is the commonest reason for early revision. Treat every painful arthroplasty as possibly infected until the work-up says otherwise [ref:campbell-knee|p.432][ref:campbell-hip|p.272]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Current infection rate after THA is about 1–2% [ref:campbell-hip|p.270].",
+            "Early revision (<2 years) after TKA is infection until proven otherwise [ref:campbell-knee|p.432].",
+            "Work-up: serum CRP and ESR → aspiration (after ≥2 weeks off antibiotics) → score the criteria [ref:campbell-hip|p.272-274][ref:campbell-knee|p.460].",
+            "Treatment depends on **timing, implant fixation, organism and soft tissue** [ref:campbell-hip|p.274-277].",
+            "Chronic infection or a loose implant: remove everything. Retention does poorly [ref:campbell-hip|p.275][ref:campbell-knee|p.462]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "flowchart",
+          "title": "Painful arthroplasty: is it infected?",
+          "root": {
+            "label": "Painful or failing arthroplasty: serum CRP, ESR (± D-dimer)",
+            "tone": "action",
+            "branches": [
+              {
+                "label": "Any raised, or suspicion high",
+                "node": {
+                  "label": "Aspirate (≥2 weeks off antibiotics): cell count, differential, culture (± leukocyte esterase, alpha-defensin)",
+                  "tone": "action",
+                  "branches": [
+                    {
+                      "label": "Major criterion present",
+                      "node": {
+                        "label": "Infected",
+                        "note": "Two positive cultures of the same organism, or a sinus tract communicating with the joint",
+                        "tone": "stop"
+                      }
+                    },
+                    {
+                      "label": "No major criterion",
+                      "node": {
+                        "label": "Score the minor criteria",
+                        "note": "Combined score: ≥6 infected · 3–5 inconclusive · <3 not infected",
+                        "tone": "decision"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "All normal and suspicion low",
+                "node": {
+                  "label": "These tests do not call for aspiration: look for other causes of pain",
+                  "tone": "default"
+                }
+              }
+            ]
           },
-          {
-           "label": "No major criterion",
-           "node": {
-            "label": "Score the minor criteria",
-            "note": "Combined score: ≥6 infected · 3–5 inconclusive · <3 not infected",
-            "tone": "decision"
-           }
-          }
-         ]
+          "source": "Campbell 14th ed., hip p.272-274 (2018 ICM criteria) and knee p.461-462 (Table 7.2)"
         }
-       },
-       {
-        "label": "All normal and suspicion low",
-        "node": {
-         "label": "These tests do not call for aspiration: look for other causes of pain",
-         "tone": "default"
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Pain from a previously well-functioning arthroplasty, or pain that never settled [ref:campbell-hip|p.272].",
+            "History of prolonged wound drainage, repeated erythema, or long courses of antibiotics [ref:campbell-hip|p.272].",
+            "Recent distant infection (urinary, skin, dental) in acute haematogenous infection [ref:campbell-hip|p.271].",
+            "Sinus tract communicating with the joint is diagnostic on its own [ref:campbell-hip|p.274]."
+          ],
+          "title": "Clues"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Risk factor",
+            "Points (Tan calculator)"
+          ],
+          "rows": [
+            [
+              "Prior procedures on the joint",
+              "60–100"
+            ],
+            [
+              "Drug abuse",
+              "62"
+            ],
+            [
+              "Revision THA (vs primary)",
+              "50 (vs 18)"
+            ],
+            [
+              "HIV",
+              "49"
+            ],
+            [
+              "Coagulopathy",
+              "38"
+            ],
+            [
+              "Renal disease",
+              "35"
+            ],
+            [
+              "CHF / psychosis",
+              "31"
+            ],
+            [
+              "Diabetes",
+              "19"
+            ],
+            [
+              "Smoking",
+              "10"
+            ]
+          ],
+          "caption": "Relative PJI risk [ref:campbell-hip|p.270-271]",
+          "note": "Knee risk factors in Campbell: RA, skin ulceration, previous surgery, hinged implants, obesity, UTI, steroids, diabetes, malnutrition and psoriasis [ref:campbell-knee|p.459]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tsukayama",
+            "Timing"
+          ],
+          "rows": [
+            [
+              "1 Early postoperative",
+              "<1 month"
+            ],
+            [
+              "2 Late chronic",
+              "> 1 month, insidious"
+            ],
+            [
+              "3 Acute haematogenous",
+              "> 1 month, acute onset with a distant source"
+            ],
+            [
+              "4 Positive intra-op cultures",
+              "Unexpected positive cultures at revision"
+            ]
+          ],
+          "caption": "Classification by timing [ref:campbell-hip|p.271]",
+          "note": "Trampuz/Zimmerli use early <3 months, delayed 3–24 months and late >24 months."
         }
-       }
       ]
-     },
-     "source": "Campbell 14th ed., hip p.272-274 (2018 ICM criteria) and knee p.461-462 (Table 7.2)"
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Pain from a previously well-functioning arthroplasty, or pain that never settled [ref:campbell-hip|p.272].",
-      "History of prolonged wound drainage, repeated erythema, or long courses of antibiotics [ref:campbell-hip|p.272].",
-      "Recent distant infection (urinary, skin, dental) in acute haematogenous infection [ref:campbell-hip|p.271].",
-      "Sinus tract communicating with the joint is diagnostic on its own [ref:campbell-hip|p.274]."
-     ],
-     "title": "Clues"
     },
     {
-     "type": "table",
-     "headers": [
-      "Risk factor",
-      "Points (Tan calculator)"
-     ],
-     "rows": [
-      [
-       "Prior procedures on the joint",
-       "60–100"
-      ],
-      [
-       "Drug abuse",
-       "62"
-      ],
-      [
-       "Revision THA (vs primary)",
-       "50 (vs 18)"
-      ],
-      [
-       "HIV",
-       "49"
-      ],
-      [
-       "Coagulopathy",
-       "38"
-      ],
-      [
-       "Renal disease",
-       "35"
-      ],
-      [
-       "CHF / psychosis",
-       "31"
-      ],
-      [
-       "Diabetes",
-       "19"
-      ],
-      [
-       "Smoking",
-       "10"
-      ]
-     ],
-     "caption": "Relative PJI risk [ref:campbell-hip|p.270-271]",
-     "note": "Knee risk factors in Campbell: RA, skin ulceration, previous surgery, hinged implants, obesity, UTI, steroids, diabetes, malnutrition and psoriasis [ref:campbell-knee|p.459]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Tsukayama",
-      "Timing"
-     ],
-     "rows": [
-      [
-       "1 Early postoperative",
-       "<1 month"
-      ],
-      [
-       "2 Late chronic",
-       "> 1 month, insidious"
-      ],
-      [
-       "3 Acute haematogenous",
-       "> 1 month, acute onset with a distant source"
-      ],
-      [
-       "4 Positive intra-op cultures",
-       "Unexpected positive cultures at revision"
-      ]
-     ],
-     "caption": "Classification by timing [ref:campbell-hip|p.271]",
-     "note": "Trampuz/Zimmerli use early <3 months, delayed 3–24 months and late >24 months."
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Investigations",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Serum: ESR >30 mm/h and CRP >10 mg/L in chronic PJI; D-dimer is also used. Peripheral WBC is not sensitive [ref:campbell-hip|p.272].",
-      "CRP is more reliable than ESR or WBC [ref:campbell-knee|p.460].",
-      "Plain films are usually normal or look like aseptic loosening [ref:campbell-hip|p.272]."
-     ],
-     "title": "Blood tests and imaging"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Stop antibiotics",
-       "detail": "At least 2 weeks before aspiration [ref:campbell-hip|p.273][ref:campbell-knee|p.460]"
-      },
-      {
-       "title": "Aspirate",
-       "detail": "Under fluoroscopy or ultrasound. Hip: 18-gauge needle from anterior, lateral to the femoral artery, onto the neck of the component [ref:campbell-hip|p.273]"
-      },
-      {
-       "title": "Send",
-       "detail": "Culture, cell count with differential; leukocyte esterase and alpha-defensin where available [ref:campbell-hip|p.273]"
-      },
-      {
-       "title": "Do not aspirate",
-       "detail": "When infection is thought to be superficial to the fascia only [ref:campbell-hip|p.273]"
-      }
-     ],
-     "title": "Aspiration"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Criterion",
-      "Score"
-     ],
-     "rows": [
-      [
-       "Major: two positive cultures of the same organism, or a sinus tract to the joint",
-       "Infected"
-      ],
-      [
-       "Raised serum CRP or D-dimer",
-       "2"
-      ],
-      [
-       "Raised ESR",
-       "1"
-      ],
-      [
-       "Raised synovial WBC or leukocyte esterase ++",
-       "3"
-      ],
-      [
-       "Positive alpha-defensin",
-       "3"
-      ],
-      [
-       "Raised synovial PMN%",
-       "2"
-      ],
-      [
-       "Single positive culture",
-       "2"
-      ],
-      [
-       "Positive histology",
-       "3"
-      ],
-      [
-       "Positive purulence",
-       "3"
-      ]
-     ],
-     "caption": "Scoring (2018 criteria as reproduced in Campbell) [ref:campbell-hip|p.274]",
-     "note": "Total ≥6 infected, 3–5 inconclusive, <3 not infected. The original 2018 paper has not yet been checked against its full text here [ref:icm-2018]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Threshold",
-      "Acute (<90 days)",
-      "Chronic"
-     ],
-     "rows": [
-      [
-       "Serum CRP (mg/L)",
-       "100",
-       "10"
-      ],
-      [
-       "ESR (mm/h)",
-       "No role",
-       "30"
-      ],
-      [
-       "Synovial WBC (cells/µL)",
-       "10,000",
-       "3,000"
-      ],
-      [
-       "Synovial PMN %",
-       "90",
-       "70"
-      ]
-     ],
-     "caption": "Cut-offs [ref:campbell-hip|p.274]"
-    },
-    {
-     "type": "warning",
-     "text": "In the knee chapter, Table 7.2 and the running text give the PMN% cut-off the other way round. The table values are used here. Check the book before quoting [ref:campbell-knee|p.461-462].",
-     "title": "Source discrepancy: verify"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Knee aspirate: WBC >2500 and PMN ≥60% suggested infection in the series quoted by Campbell [ref:campbell-knee|p.460]."
-     ],
-     "title": "Knee aspirate (older threshold)"
-    },
-    {
-     "type": "warning",
-     "text": "Adverse local tissue reaction (metal debris) can raise CRP and ESR without infection, and automated cell counts can be falsely high. Do a manual count and send cultures [ref:campbell-hip|p.285].",
-     "title": "Mimic"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Management",
-   "kind": "management",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "flowchart",
-     "title": "DAIR or exchange?",
-     "root": {
-      "label": "Timing and implant fixation",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "Early post-op or acute haematogenous, implants well fixed, good soft tissue, sensitive organism",
-        "node": {
-         "label": "DAIR: debride, irrigate, exchange modular parts, ≥3 cultures, IV antibiotics ~6 weeks",
-         "tone": "action",
-         "note": "Hip success rates in the literature vary widely (20–100%) [ref:campbell-hip|p.275]"
+      "id": "investigations",
+      "title": "Investigations",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Serum: ESR >30 mm/h and CRP >10 mg/L in chronic PJI; D-dimer is also used. Peripheral WBC is not sensitive [ref:campbell-hip|p.272].",
+            "CRP is more reliable than ESR or WBC [ref:campbell-knee|p.460].",
+            "Plain films are usually normal or look like aseptic loosening [ref:campbell-hip|p.272]."
+          ],
+          "title": "Blood tests and imaging"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Stop antibiotics",
+              "detail": "At least 2 weeks before aspiration [ref:campbell-hip|p.273][ref:campbell-knee|p.460]"
+            },
+            {
+              "title": "Aspirate",
+              "detail": "Under fluoroscopy or ultrasound. Hip: 18-gauge needle from anterior, lateral to the femoral artery, onto the neck of the component [ref:campbell-hip|p.273]"
+            },
+            {
+              "title": "Send",
+              "detail": "Culture, cell count with differential; leukocyte esterase and alpha-defensin where available [ref:campbell-hip|p.273]"
+            },
+            {
+              "title": "Do not aspirate",
+              "detail": "When infection is thought to be superficial to the fascia only [ref:campbell-hip|p.273]"
+            }
+          ],
+          "title": "Aspiration"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Criterion",
+            "Score"
+          ],
+          "rows": [
+            [
+              "Major: two positive cultures of the same organism, or a sinus tract to the joint",
+              "Infected"
+            ],
+            [
+              "Raised serum CRP or D-dimer",
+              "2"
+            ],
+            [
+              "Raised ESR",
+              "1"
+            ],
+            [
+              "Raised synovial WBC or leukocyte esterase ++",
+              "3"
+            ],
+            [
+              "Positive alpha-defensin",
+              "3"
+            ],
+            [
+              "Raised synovial PMN%",
+              "2"
+            ],
+            [
+              "Single positive culture",
+              "2"
+            ],
+            [
+              "Positive histology",
+              "3"
+            ],
+            [
+              "Positive purulence",
+              "3"
+            ]
+          ],
+          "caption": "Scoring (2018 criteria as reproduced in Campbell) [ref:campbell-hip|p.274]",
+          "note": "Total ≥6 infected, 3–5 inconclusive, <3 not infected. The original 2018 paper has not yet been checked against its full text here [ref:icm-2018]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Threshold",
+            "Acute (<90 days)",
+            "Chronic"
+          ],
+          "rows": [
+            [
+              "Serum CRP (mg/L)",
+              "100",
+              "10"
+            ],
+            [
+              "ESR (mm/h)",
+              "No role",
+              "30"
+            ],
+            [
+              "Synovial WBC (cells/µL)",
+              "10,000",
+              "3,000"
+            ],
+            [
+              "Synovial PMN %",
+              "90",
+              "70"
+            ]
+          ],
+          "caption": "Cut-offs [ref:campbell-hip|p.274]"
+        },
+        {
+          "type": "warning",
+          "text": "In the knee chapter, Table 7.2 and the running text give the PMN% cut-off the other way round. The table values are used here. Check the book before quoting [ref:campbell-knee|p.461-462].",
+          "title": "Source discrepancy: verify"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Knee aspirate: WBC >2500 and PMN ≥60% suggested infection in the series quoted by Campbell [ref:campbell-knee|p.460]."
+          ],
+          "title": "Knee aspirate (older threshold)"
+        },
+        {
+          "type": "warning",
+          "text": "Adverse local tissue reaction (metal debris) can raise CRP and ESR without infection, and automated cell counts can be falsely high. Do a manual count and send cultures [ref:campbell-hip|p.285].",
+          "title": "Mimic"
         }
-       },
-       {
-        "label": "Chronic, or implant loose",
-        "node": {
-         "label": "Remove all implants and cement, debride, antibiotic spacer",
-         "tone": "action",
-         "branches": [
-          {
-           "label": "Infection controlled",
-           "node": {
-            "label": "Reimplant when markers improve and repeat aspirate is negative (hip ~3 months)",
-            "tone": "action"
-           }
-          }
-         ]
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "flowchart",
+          "title": "DAIR or exchange?",
+          "root": {
+            "label": "Timing and implant fixation",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "Early post-op or acute haematogenous, implants well fixed, good soft tissue, sensitive organism",
+                "node": {
+                  "label": "DAIR: debride, irrigate, exchange modular parts, ≥3 cultures, IV antibiotics ~6 weeks",
+                  "tone": "action",
+                  "note": "Hip success rates in the literature vary widely (20–100%) [ref:campbell-hip|p.275]"
+                }
+              },
+              {
+                "label": "Chronic, or implant loose",
+                "node": {
+                  "label": "Remove all implants and cement, debride, antibiotic spacer",
+                  "tone": "action",
+                  "branches": [
+                    {
+                      "label": "Infection controlled",
+                      "node": {
+                        "label": "Reimplant when markers improve and repeat aspirate is negative (hip ~3 months)",
+                        "tone": "action"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "source": "Campbell 14th ed. hip p.274-277, knee p.462-464"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Option",
+            "When",
+            "Source"
+          ],
+          "rows": [
+            [
+              "DAIR",
+              "Knee: early (<4 weeks) or acute haematogenous with well-fixed implants; poly exchange + 6 weeks IV antibiotics. Chronic insidious infection: DAIR is universally unsuccessful",
+              "Campbell [ref:campbell-knee|p.462]"
+            ],
+            [
+              "One-stage exchange",
+              "Known organism, effective antibiotics, no sinus, no sepsis",
+              "Campbell [ref:campbell-hip|p.276]"
+            ],
+            [
+              "Two-stage exchange",
+              "Septic or compromised host, unknown, virulent or resistant organism, sinus tract, poor soft tissue",
+              "Campbell [ref:campbell-hip|p.276]"
+            ],
+            [
+              "Arthrodesis (knee)",
+              "High demand with a poor extensor mechanism or soft tissue; IM nail fusion 95% vs external fixator 64%",
+              "Campbell [ref:campbell-knee|p.463]"
+            ],
+            [
+              "Resection arthroplasty",
+              "Low demand (e.g. polyarticular RA) or failed reconstruction; Girdlestone controls infection with poor function",
+              "Campbell [ref:campbell-hip|p.276][ref:campbell-knee|p.463]"
+            ],
+            [
+              "Amputation",
+              "Last option, to save life or limb function",
+              "Campbell [ref:campbell-hip|p.277][ref:campbell-knee|p.463]"
+            ]
+          ],
+          "caption": "Treatment options"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Knee spacer: 3.6 g tobramycin + 3 g vancomycin per pack of cement; articulating spacers 88–96% success with 100–104° flexion [ref:campbell-knee|p.463].",
+            "Hip PROSTALAC (antibiotic cement around a simple stem with an all-poly cup) keeps length and mobility; risk of spacer dislocation or fracture [ref:campbell-hip|p.276].",
+            "Knee two-stage protocol in Campbell: remove, debride, spacer, 6 weeks IV antibiotics with a bactericidal titre of 1:8, then reimplant [ref:campbell-knee|p.464].",
+            "At hip reimplantation: cultures from three sites and frozen section; >10 PMN per high-power field means re-debride [ref:campbell-hip|p.277]."
+          ],
+          "title": "Staged exchange details"
+        },
+        {
+          "type": "warning",
+          "text": "Two-stage exchange has real mortality: 2.6% at 90 days after hip two-stage, and 13.9% in one series of 570 knee PJI patients [ref:campbell-hip|p.276][ref:campbell-knee|p.464]. Counsel accordingly.",
+          "title": "Mortality"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Failed two-stage: a repeat two-stage succeeds in only 36–40% [ref:campbell-hip|p.277]."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-hip-3-132.webp",
+          "alt": "Campbell Fig 3.132. PROSTALAC antibiotic cement spacer.",
+          "caption": "Campbell Fig 3.132. PROSTALAC antibiotic cement spacer. [ref:campbell-hip]",
+          "kind": "book"
         }
-       }
       ]
-     },
-     "source": "Campbell 14th ed. hip p.274-277, knee p.462-464"
     },
     {
-     "type": "table",
-     "headers": [
-      "Option",
-      "When",
-      "Source"
-     ],
-     "rows": [
-      [
-       "DAIR",
-       "Knee: early (<4 weeks) or acute haematogenous with well-fixed implants; poly exchange + 6 weeks IV antibiotics. Chronic insidious infection: DAIR is universally unsuccessful",
-       "Campbell [ref:campbell-knee|p.462]"
-      ],
-      [
-       "One-stage exchange",
-       "Known organism, effective antibiotics, no sinus, no sepsis",
-       "Campbell [ref:campbell-hip|p.276]"
-      ],
-      [
-       "Two-stage exchange",
-       "Septic or compromised host, unknown, virulent or resistant organism, sinus tract, poor soft tissue",
-       "Campbell [ref:campbell-hip|p.276]"
-      ],
-      [
-       "Arthrodesis (knee)",
-       "High demand with a poor extensor mechanism or soft tissue; IM nail fusion 95% vs external fixator 64%",
-       "Campbell [ref:campbell-knee|p.463]"
-      ],
-      [
-       "Resection arthroplasty",
-       "Low demand (e.g. polyarticular RA) or failed reconstruction; Girdlestone controls infection with poor function",
-       "Campbell [ref:campbell-hip|p.276][ref:campbell-knee|p.463]"
-      ],
-      [
-       "Amputation",
-       "Last option, to save life or limb function",
-       "Campbell [ref:campbell-hip|p.277][ref:campbell-knee|p.463]"
+      "id": "complications",
+      "title": "Prevention",
+      "kind": "complications",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Optimise before surgery: glucose control, smoking cessation, nutrition, S. aureus decolonisation, clear skin, dental and urinary sources [ref:campbell-hip|p.201-202].",
+            "Cefazolin or cefuroxime prophylaxis; vancomycin for MRSA carriers; clindamycin for allergy [ref:campbell-hip|p.271].",
+            "Vertical laminar flow; horizontal flow increased infection in one study [ref:campbell-knee|p.460].",
+            "Dental prophylaxis: AAOS/ADA 2012 found no strong evidence either way [ref:campbell-hip|p.275]."
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tha",
+            "primary-tka",
+            "revision-tha",
+            "revision-tka"
+          ]
+        }
       ]
-     ],
-     "caption": "Treatment options"
     },
     {
-     "type": "bullets",
-     "items": [
-      "Knee spacer: 3.6 g tobramycin + 3 g vancomycin per pack of cement; articulating spacers 88–96% success with 100–104° flexion [ref:campbell-knee|p.463].",
-      "Hip PROSTALAC (antibiotic cement around a simple stem with an all-poly cup) keeps length and mobility; risk of spacer dislocation or fracture [ref:campbell-hip|p.276].",
-      "Knee two-stage protocol in Campbell: remove, debride, spacer, 6 weeks IV antibiotics with a bactericidal titre of 1:8, then reimplant [ref:campbell-knee|p.464].",
-      "At hip reimplantation: cultures from three sites and frozen section; >10 PMN per high-power field means re-debride [ref:campbell-hip|p.277]."
-     ],
-     "title": "Staged exchange details"
-    },
-    {
-     "type": "warning",
-     "text": "Two-stage exchange has real mortality: 2.6% at 90 days after hip two-stage, and 13.9% in one series of 570 knee PJI patients [ref:campbell-hip|p.276][ref:campbell-knee|p.464]. Counsel accordingly.",
-     "title": "Mortality"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Failed two-stage: a repeat two-stage succeeds in only 36–40% [ref:campbell-hip|p.277]."
-     ]
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "consensus",
+          "source": "2018 definition of periprosthetic hip and knee infection (Parvizi et al.)",
+          "text": "The scoring table above is the version reproduced in Campbell 14th ed. The original paper is listed but its full text has not yet been checked here, so confirm details before citing.",
+          "refIds": [
+            "icm-2018",
+            "campbell-hip"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Guideline and ICM consensus summaries are under development. Open the Guidelines tab for the ICM portal."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Prevention",
-   "kind": "complications",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Optimise before surgery: glucose control, smoking cessation, nutrition, S. aureus decolonisation, clear skin, dental and urinary sources [ref:campbell-hip|p.201-202].",
-      "Cefazolin or cefuroxime prophylaxis; vancomycin for MRSA carriers; clindamycin for allergy [ref:campbell-hip|p.271].",
-      "Vertical laminar flow; horizontal flow increased infection in one study [ref:campbell-knee|p.460].",
-      "Dental prophylaxis: AAOS/ADA 2012 found no strong evidence either way [ref:campbell-hip|p.275]."
-     ]
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "primary-tha",
-      "primary-tka",
-      "revision-tha",
-      "revision-tka"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "evidence",
-     "kind": "consensus",
-     "source": "2018 definition of periprosthetic hip and knee infection (Parvizi et al.)",
-     "text": "The scoring table above is the version reproduced in Campbell 14th ed. The original paper is listed but its full text has not yet been checked here, so confirm details before citing.",
-     "refIds": [
-      "icm-2018",
-      "campbell-hip"
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "Guideline and ICM consensus summaries are under development. Open the Guidelines tab for the ICM portal."
-    }
-   ]
-  }
- ]
+  ]
 }
