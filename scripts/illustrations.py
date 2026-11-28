@@ -231,7 +231,26 @@ def glenoid_track():
     body+=f'<text x="{x0+gt+4}" y="236" {f} font-size="11" font-weight="600" fill="#0B3D4A">edge of glenoid track</text>'
     return svg(420,262,body,'Schematic of the glenoid track concept: Hill-Sachs interval shorter than the glenoid track is on-track, longer is off-track')
 
-JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('glenoid-track',glenoid_track,'0 0 420 262'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
+def vancouver():
+    f='font-family="Inter,system-ui,sans-serif"'
+    g=bone('M98 150 C92 138 80 134 70 140 C60 150 62 176 70 196 C78 226 82 262 86 410 L136 410 C134 330 134 254 136 234 C142 228 148 220 142 212 C134 206 130 198 128 188 Z')
+    g+='<rect x="52" y="130" width="110" height="95" fill="#14B8A6" opacity=".18"/><rect x="52" y="225" width="110" height="110" fill="#E5A34C" opacity=".22"/><rect x="52" y="335" width="110" height="80" fill="#D9534F" opacity=".16"/>'
+    g+=f'<path d="M104 150 L140 116 L150 126 L124 176 Z" fill="url(#metal)" stroke="{INK}" stroke-width="1.6"/>'
+    g+=f'<path d="M98 152 L126 180 C120 214 116 260 114 300 L111 332 C110 338 103 338 102 332 L92 216 C90 192 90 170 98 152 Z" fill="url(#metal)" stroke="{INK}" stroke-width="1.6"/>'
+    g+=f'<circle cx="152" cy="108" r="23" fill="url(#ball)" stroke="{INK}" stroke-width="1.6"/>'
+    body=f'<g transform="translate(20,10)">{g}</g>'
+    def tag(y,t,sub,col):
+        return (f'<rect x="212" y="{y}" width="8" height="46" rx="2" fill="{col}"/>'
+                f'<text x="228" y="{y+16}" {f} font-size="13" font-weight="700" fill="{LBL}">{t}</text>'
+                f'<text x="228" y="{y+34}" {f} font-size="11" fill="{LEAD}">{sub}</text>')
+    body+=tag(150,'Type A','Trochanteric (AG greater, AL lesser)','#14B8A6')
+    body+=tag(252,'Type B','Around or just below the stem tip','#E5A34C')
+    body+=f'<text x="228" y="304" {f} font-size="11" fill="{LEAD}">B1 stable · B2 loose · B3 loose + poor bone</text>'
+    body+=tag(352,'Type C','Well below the stem','#D9534F')
+    body+=note(150,444,'Right femur after THA (schematic)',size=10)
+    return svg(440,452,body,'Schematic of the Vancouver classification of periprosthetic femoral fractures after hip replacement: types A, B and C relative to the stem')
+
+JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('vancouver',vancouver,'0 0 440 452'),('glenoid-track',glenoid_track,'0 0 420 262'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
 for name,fn,vb in JOBS:
     PLAIN=False; open(os.path.join(OUT,name+'.svg'),'w').write(fn())
     PLAIN=True; CROP['vb']=vb; open(os.path.join(OUT,name+'-thumb.svg'),'w').write(fn())
