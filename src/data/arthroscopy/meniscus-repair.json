@@ -102,6 +102,13 @@
           "alt": "Example MRI of a meniscal tear — licensed image to be added",
           "caption": "Example MRI of a meniscal tear — licensed image to be added",
           "kind": "placeholder"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-1.webp",
+          "alt": "Fig 7-1. Axial proton-density MRI: full-thickness radial tear of the anterior horn lateral meniscus in a 29-year-old athlete (A), and healing 9 months after radial repair (B).",
+          "caption": "Fig 7-1. Axial proton-density MRI: full-thickness radial tear of the anterior horn lateral meniscus in a 29-year-old athlete (A), and healing 9 months after radial repair (B). [ref:aana-knee|p.90]",
+          "kind": "book"
         }
       ]
     },
@@ -214,6 +221,62 @@
             ]
           ],
           "caption": "Inside-out safety incisions [ref:aana-knee|p.95-96]"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-2.webp",
+          "alt": "Fig 7-2. (A) Horizontal cleavage tear. (B) After debridement and resection of the white-white zone. (C) After repair with 3 all-inside vertical mattress sutures.",
+          "caption": "Fig 7-2. (A) Horizontal cleavage tear. (B) After debridement and resection of the white-white zone. (C) After repair with 3 all-inside vertical mattress sutures. [ref:aana-knee|p.90]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-3.webp",
+          "alt": "Fig 7-3. Set-up and positioning for meniscal repair with a knee holder.",
+          "caption": "Fig 7-3. Set-up and positioning for meniscal repair with a knee holder. [ref:aana-knee|p.94]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-4.webp",
+          "alt": "Fig 7-4. MCL pie-crusting, before (A) and after (B), to open the medial compartment.",
+          "caption": "Fig 7-4. MCL pie-crusting, before (A) and after (B), to open the medial compartment. [ref:aana-knee|p.95]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-5.webp",
+          "alt": "Fig 7-5. Inside-out incisions: posteromedial (A) and posterolateral (B).",
+          "caption": "Fig 7-5. Inside-out incisions: posteromedial (A) and posterolateral (B). [ref:aana-knee|p.96]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-6.webp",
+          "alt": "Fig 7-6. (A) Vertical tear, posterior horn lateral meniscus. (B) Bed preparation with a shaver. (C) Vertical mattress suture reducing the tear.",
+          "caption": "Fig 7-6. (A) Vertical tear, posterior horn lateral meniscus. (B) Bed preparation with a shaver. (C) Vertical mattress suture reducing the tear. [ref:aana-knee|p.97]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-7.webp",
+          "alt": "Fig 7-7. (A) Vertical mattress suture in a posterior horn medial tear. (B) Puckering. (C) Undersurface horizontal mattress suture. (D) Reduced meniscus.",
+          "caption": "Fig 7-7. (A) Vertical mattress suture in a posterior horn medial tear. (B) Puckering. (C) Undersurface horizontal mattress suture. (D) Reduced meniscus. [ref:aana-knee|p.98]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-8.webp",
+          "alt": "Fig 7-8. Microfracture of the femoral notch to aid meniscal healing.",
+          "caption": "Fig 7-8. Microfracture of the femoral notch to aid meniscal healing. [ref:aana-knee|p.99]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-meniscus-repair-7-9.webp",
+          "alt": "Fig 7-9. Fibrin clot: (A) prepared, (B) during insertion, (C) final position.",
+          "caption": "Fig 7-9. Fibrin clot: (A) prepared, (B) during insertion, (C) final position. [ref:aana-knee|p.99]",
+          "kind": "book"
         }
       ]
     },

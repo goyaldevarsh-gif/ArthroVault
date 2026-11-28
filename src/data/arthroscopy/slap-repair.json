@@ -1,206 +1,304 @@
 {
- "id": "slap-repair",
- "title": "SLAP Repair",
- "shortTitle": "SLAP Repair",
- "category": "arthroscopy",
- "joint": "shoulder",
- "group": "Shoulder",
- "description": "Selecting the right type II SLAP lesion for repair, distinguishing normal variants, repair steps, rehabilitation and when tenodesis is preferred.",
- "tags": [
-  "SLAP",
-  "superior labrum",
-  "labral tear",
-  "biceps anchor",
-  "peel-back",
-  "overhead athlete",
-  "biceps tenodesis"
- ],
- "illustration": "illustrations/shoulder-arthroscopy.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "aana-shoulder",
-   "type": "textbook",
-   "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
-   "year": 2016,
-   "verified": true,
-   "note": "Checked against the copyright page of your copy."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "slap-repair",
+  "title": "SLAP Repair",
+  "shortTitle": "SLAP Repair",
+  "category": "arthroscopy",
+  "joint": "shoulder",
+  "group": "Shoulder",
+  "description": "Selecting the right type II SLAP lesion for repair, distinguishing normal variants, repair steps, rehabilitation and when tenodesis is preferred.",
+  "tags": [
+    "SLAP",
+    "superior labrum",
+    "labral tear",
+    "biceps anchor",
+    "peel-back",
+    "overhead athlete",
+    "biceps tenodesis"
+  ],
+  "illustration": "illustrations/shoulder-arthroscopy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Repair is for a true type II SLAP lesion with mechanical symptoms, or one that has failed all non-operative care, when history, examination and imaging agree and other pain generators are excluded [ref:aana-shoulder|p.297-298]."
+      "id": "aana-shoulder",
+      "type": "textbook",
+      "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Repair is for a true type II SLAP lesion with mechanical symptoms, or one that has failed all non-operative care, when history, examination and imaging agree and other pain generators are excluded [ref:aana-shoulder|p.297-298]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Relative indications: age 30–40; type III/IV with a large bucket-handle tear and good blood supply [ref:aana-shoulder|p.298].",
+            "Contraindications: glenohumeral arthritis, chronic or massive cuff tears, biceps instability or tendinitis, CRPS, unrealistic expectations, type I and III lesions, degenerative tears [ref:aana-shoulder|p.298].",
+            "In older patients failure is high: consider biceps tenodesis instead [ref:aana-shoulder|p.298]."
+          ],
+          "title": "Key points"
+        }
+      ]
     },
     {
-     "type": "bullets",
-     "items": [
-      "Relative indications: age 30–40; type III/IV with a large bucket-handle tear and good blood supply [ref:aana-shoulder|p.298].",
-      "Contraindications: glenohumeral arthritis, chronic or massive cuff tears, biceps instability or tendinitis, CRPS, unrealistic expectations, type I and III lesions, degenerative tears [ref:aana-shoulder|p.298].",
-      "In older patients failure is high: consider biceps tenodesis instead [ref:aana-shoulder|p.298]."
-     ],
-     "title": "Key points"
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Clinical tests for SLAP lesions are unreliable, with variable sensitivity and specificity and frequent associated lesions [ref:aana-shoulder|p.298].",
-      "Test strength carefully: weakness may point to a paralabral cyst compressing the suprascapular nerve [ref:aana-shoulder|p.298]."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Investigations & Imaging",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Grashey, scapular Y and axillary radiographs to look for AC or glenohumeral arthritis [ref:aana-shoulder|p.299].",
-      "MRI at 1.5 T or higher in a closed scanner [ref:aana-shoulder|p.299]."
-     ]
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Clinical tests for SLAP lesions are unreliable, with variable sensitivity and specificity and frequent associated lesions [ref:aana-shoulder|p.298].",
+            "Test strength carefully: weakness may point to a paralabral cyst compressing the suprascapular nerve [ref:aana-shoulder|p.298]."
+          ]
+        }
+      ]
     },
     {
-     "type": "image",
-     "alt": "Example MRI of a SLAP tear — licensed image to be added",
-     "caption": "Example MRI of a SLAP tear — licensed image to be added",
-     "kind": "placeholder"
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Surgical Technique",
-   "kind": "technique",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Diagnostic arthroscopy",
-       "detail": "Watch for peel-back through motion; probe to tell a normal labrochondral cleft from a true SLAP lesion [ref:aana-shoulder|p.299-300/310]"
-      },
-      {
-       "title": "Portals",
-       "detail": "Posterior and anterosuperior, with trans-cuff or percutaneous anchor entry (port of Wilmington for posterior anchors) [ref:aana-shoulder|p.300-301]"
-      },
-      {
-       "title": "Prepare",
-       "detail": "Free the labrum and prepare a bleeding glenoid bed [ref:aana-shoulder|p.301-302]"
-      },
-      {
-       "title": "Pass and fix",
-       "detail": "Pass suture through the chondrolabral junction; knotless anchors avoid knot irritation; if knotted, keep the knot stack away from the articular surface [ref:aana-shoulder|p.302-309]"
-      },
-      {
-       "title": "Posterior extension",
-       "detail": "If the tear runs to mid-glenoid, repair posteriorly first and work towards the biceps root [ref:aana-shoulder|p.309]"
-      }
-     ],
-     "title": "Repair steps (AANA Ch. 25)"
+      "id": "investigations",
+      "title": "Investigations & Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Grashey, scapular Y and axillary radiographs to look for AC or glenohumeral arthritis [ref:aana-shoulder|p.299].",
+            "MRI at 1.5 T or higher in a closed scanner [ref:aana-shoulder|p.299]."
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Example MRI of a SLAP tear — licensed image to be added",
+          "caption": "Example MRI of a SLAP tear — licensed image to be added",
+          "kind": "placeholder"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-1.webp",
+          "alt": "Fig 25-1. Coronal T2 fat-suppressed MRI: SLAP tear with intralabral signal and a paralabral cyst.",
+          "caption": "Fig 25-1. Coronal T2 fat-suppressed MRI: SLAP tear with intralabral signal and a paralabral cyst. [ref:aana-shoulder|p.299]",
+          "kind": "book"
+        }
+      ]
     },
     {
-     "type": "warning",
-     "text": "Place no anchor or suture anterior to the biceps root: it causes loss of motion [ref:aana-shoulder|p.310].",
-     "title": "Avoid"
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Persistent shoulder or biceps pain",
-      "Arthrofibrosis",
-      "CRPS",
-      "Infection"
-     ],
-     "title": "Potential complications [ref:aana-shoulder|p.309]"
+      "id": "technique",
+      "title": "Surgical Technique",
+      "kind": "technique",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Diagnostic arthroscopy",
+              "detail": "Watch for peel-back through motion; probe to tell a normal labrochondral cleft from a true SLAP lesion [ref:aana-shoulder|p.299-300/310]"
+            },
+            {
+              "title": "Portals",
+              "detail": "Posterior and anterosuperior, with trans-cuff or percutaneous anchor entry (port of Wilmington for posterior anchors) [ref:aana-shoulder|p.300-301]"
+            },
+            {
+              "title": "Prepare",
+              "detail": "Free the labrum and prepare a bleeding glenoid bed [ref:aana-shoulder|p.301-302]"
+            },
+            {
+              "title": "Pass and fix",
+              "detail": "Pass suture through the chondrolabral junction; knotless anchors avoid knot irritation; if knotted, keep the knot stack away from the articular surface [ref:aana-shoulder|p.302-309]"
+            },
+            {
+              "title": "Posterior extension",
+              "detail": "If the tear runs to mid-glenoid, repair posteriorly first and work towards the biceps root [ref:aana-shoulder|p.309]"
+            }
+          ],
+          "title": "Repair steps (AANA Ch. 25)"
+        },
+        {
+          "type": "warning",
+          "text": "Place no anchor or suture anterior to the biceps root: it causes loss of motion [ref:aana-shoulder|p.310].",
+          "title": "Avoid"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-2.webp",
+          "alt": "Fig 25-2. Portal placement: 1 posterior, 2 mid-anterior in the rotator interval, 3 anterosuperior in the interval.",
+          "caption": "Fig 25-2. Portal placement: 1 posterior, 2 mid-anterior in the rotator interval, 3 anterosuperior in the interval. [ref:aana-shoulder|p.301]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-3.webp",
+          "alt": "Fig 25-3. SLAP tear with posterior extension.",
+          "caption": "Fig 25-3. SLAP tear with posterior extension. [ref:aana-shoulder|p.301]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-4.webp",
+          "alt": "Fig 25-4. Labrum displaced from the glenoid with the shaver.",
+          "caption": "Fig 25-4. Labrum displaced from the glenoid with the shaver. [ref:aana-shoulder|p.302]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-5.webp",
+          "alt": "Fig 25-5. Glenoid bony bed prepared before labral repair.",
+          "caption": "Fig 25-5. Glenoid bony bed prepared before labral repair. [ref:aana-shoulder|p.303]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-6.webp",
+          "alt": "Fig 25-6. Shuttling suture passed through the chondrolabral junction from the anterosuperior portal.",
+          "caption": "Fig 25-6. Shuttling suture passed through the chondrolabral junction from the anterosuperior portal. [ref:aana-shoulder|p.304]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-7.webp",
+          "alt": "Fig 25-7. Shuttling suture retrieved through the same portal.",
+          "caption": "Fig 25-7. Shuttling suture retrieved through the same portal. [ref:aana-shoulder|p.305]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-8.webp",
+          "alt": "Fig 25-8. Shuttling stitch used to pass the labral tape retrograde.",
+          "caption": "Fig 25-8. Shuttling stitch used to pass the labral tape retrograde. [ref:aana-shoulder|p.305]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-9.webp",
+          "alt": "Fig 25-9. Second shuttling suture to create a mattress.",
+          "caption": "Fig 25-9. Second shuttling suture to create a mattress. [ref:aana-shoulder|p.305]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-10.webp",
+          "alt": "Fig 25-10. Labral side of the tape passed so both free ends lie at the articular surface.",
+          "caption": "Fig 25-10. Labral side of the tape passed so both free ends lie at the articular surface. [ref:aana-shoulder|p.306]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-11.webp",
+          "alt": "Fig 25-11. Drilling for the anchor through the Port of Wilmington portal.",
+          "caption": "Fig 25-11. Drilling for the anchor through the Port of Wilmington portal. [ref:aana-shoulder|p.306]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-12.webp",
+          "alt": "Fig 25-12. Anchor inserted through the Port of Wilmington portal.",
+          "caption": "Fig 25-12. Anchor inserted through the Port of Wilmington portal. [ref:aana-shoulder|p.307]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-13.webp",
+          "alt": "Fig 25-13. Cutting the sutures.",
+          "caption": "Fig 25-13. Cutting the sutures. [ref:aana-shoulder|p.308]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-slap-repair-25-14.webp",
+          "alt": "Fig 25-14. Completed SLAP repair (extra posterior simple sutures added).",
+          "caption": "Fig 25-14. Completed SLAP repair (extra posterior simple sutures added). [ref:aana-shoulder|p.308]",
+          "kind": "book"
+        }
+      ]
     },
     {
-     "type": "paragraph",
-     "text": "Some advocate biceps tenodesis instead of SLAP repair; this remains controversial [ref:aana-shoulder|p.309]."
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Persistent shoulder or biceps pain",
+            "Arthrofibrosis",
+            "CRPS",
+            "Infection"
+          ],
+          "title": "Potential complications [ref:aana-shoulder|p.309]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Some advocate biceps tenodesis instead of SLAP repair; this remains controversial [ref:aana-shoulder|p.309]."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "bankart-repair",
+            "rotator-cuff-repair"
+          ]
+        }
+      ]
     },
     {
-     "type": "related",
-     "topicIds": [
-      "bankart-repair",
-      "rotator-cuff-repair"
-     ]
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Protection",
+              "timing": "Weeks 0–4",
+              "rom": "Sling for 4 weeks with limited supervised motion from day 1; no internal rotation behind the back, no external rotation behind the head, no resisted flexion. Goal at 4 weeks: forward flexion 90°, ER 20°.",
+              "exercises": [
+                "Isometrics from 6 weeks"
+              ]
+            },
+            {
+              "phase": "Motion",
+              "timing": "Weeks 4–8",
+              "rom": "Goal at 8 weeks: forward flexion 140°, ER 40°, abduction 60°, IR to the waist",
+              "exercises": [
+                "Light weights from 8 weeks"
+              ]
+            },
+            {
+              "phase": "Strengthening",
+              "timing": "From 12 weeks",
+              "exercises": [
+                "Eccentric strengthening"
+              ]
+            },
+            {
+              "phase": "Throwing",
+              "timing": "4.5–6 months",
+              "goals": [
+                "Throwing at 4.5 months; pitching from the mound at 6 months"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Chapter authors' protocol [ref:aana-shoulder|p.309]. Follow the operating surgeon's instructions.",
+          "title": "Protocol source"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Protection",
-       "timing": "Weeks 0–4",
-       "rom": "Sling for 4 weeks with limited supervised motion from day 1; no internal rotation behind the back, no external rotation behind the head, no resisted flexion. Goal at 4 weeks: forward flexion 90°, ER 20°.",
-       "exercises": [
-        "Isometrics from 6 weeks"
-       ]
-      },
-      {
-       "phase": "Motion",
-       "timing": "Weeks 4–8",
-       "rom": "Goal at 8 weeks: forward flexion 140°, ER 40°, abduction 60°, IR to the waist",
-       "exercises": [
-        "Light weights from 8 weeks"
-       ]
-      },
-      {
-       "phase": "Strengthening",
-       "timing": "From 12 weeks",
-       "exercises": [
-        "Eccentric strengthening"
-       ]
-      },
-      {
-       "phase": "Throwing",
-       "timing": "4.5–6 months",
-       "goals": [
-        "Throwing at 4.5 months; pitching from the mound at 6 months"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "warning",
-     "text": "Chapter authors' protocol [ref:aana-shoulder|p.309]. Follow the operating surgeon's instructions.",
-     "title": "Protocol source"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,507 +1,556 @@
 {
- "id": "partial-meniscectomy",
- "title": "Arthroscopic Partial Meniscectomy",
- "shortTitle": "Partial meniscectomy",
- "category": "arthroscopy",
- "joint": "knee",
- "group": "Knee",
- "description": "When to resect rather than repair, how to read the tear on examination and MRI, tear-pattern specific technique, and complications.",
- "tags": [
-  "meniscectomy",
-  "meniscus",
-  "partial meniscectomy",
-  "bucket handle",
-  "flap tear",
-  "horizontal cleavage",
-  "McMurray",
-  "MRI meniscus",
-  "discoid",
-  "meniscal cyst"
- ],
- "illustration": "illustrations/meniscus-tears.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "aana-knee",
-   "type": "textbook",
-   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
-   "year": 2016,
-   "verified": true,
-   "note": "Checked against the copyright page of your copy."
-  },
-  {
-   "id": "fidelity",
-   "type": "paper",
-   "citation": "Sihvonen R, Paavola M, Malmivaara A, et al. Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear. N Engl J Med. 2013;369(26):2515-2524.",
-   "year": 2013,
-   "doi": "10.1056/NEJMoa1305189",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24369076/",
-   "verified": true
-  },
-  {
-   "id": "escape",
-   "type": "paper",
-   "citation": "van de Graaf VA, Noorduyn JCA, Willigenburg NW, et al. Effect of early surgery vs physical therapy on knee function among patients with nonobstructive meniscal tears: the ESCAPE randomized clinical trial. JAMA. 2018.",
-   "year": 2018,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30285177/",
-   "verified": false,
-   "note": "PubMed record located; volume/pages and findings not yet checked."
-  },
-  {
-   "id": "essk-meniscus",
-   "type": "consensus",
-   "citation": "Beaufils P, Becker R, Kopf S, et al. Surgical management of degenerative meniscus lesions: the 2016 ESSKA meniscus consensus. Knee Surg Sports Traumatol Arthrosc. 2017;25(2):335-346.",
-   "year": 2017,
-   "doi": "10.1007/s00167-016-4407-4",
-   "url": "https://link.springer.com/article/10.1007/s00167-016-4407-4",
-   "verified": false,
-   "note": "DOI taken from the publisher link; content not yet checked."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "partial-meniscectomy",
+  "title": "Arthroscopic Partial Meniscectomy",
+  "shortTitle": "Partial meniscectomy",
+  "category": "arthroscopy",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "When to resect rather than repair, how to read the tear on examination and MRI, tear-pattern specific technique, and complications.",
+  "tags": [
+    "meniscectomy",
+    "meniscus",
+    "partial meniscectomy",
+    "bucket handle",
+    "flap tear",
+    "horizontal cleavage",
+    "McMurray",
+    "MRI meniscus",
+    "discoid",
+    "meniscal cyst"
+  ],
+  "illustration": "illustrations/meniscus-tears.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Partial meniscectomy beats total meniscectomy, but even partial resection raises the risk of osteoarthritis. Most tears cannot be repaired, so partial meniscectomy remains the procedure for a symptomatic tear that has failed non-operative care [ref:aana-knee|p.77]."
+      "id": "aana-knee",
+      "type": "textbook",
+      "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Non-operative care first: ice, NSAIDs where not contraindicated, physiotherapy, activity modification, and possibly an intra-articular steroid [ref:aana-knee|p.77].",
-      "Resect only unstable, damaged tissue and keep every bit of reasonable meniscus; taper the margins so there is no sharp step [ref:aana-knee|p.82/87].",
-      "Degenerative tear with osteoarthritis: about 30% of non-operative patients crossed over to surgery in one trial cited by the chapter [ref:aana-knee|p.78]; see the evidence section for the randomised trials.",
-      "Always inspect the peripheral rim for repairability before resecting a bucket-handle tear [ref:aana-knee|p.83]."
-     ],
-     "title": "Key points"
+      "id": "fidelity",
+      "type": "paper",
+      "citation": "Sihvonen R, Paavola M, Malmivaara A, et al. Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear. N Engl J Med. 2013;369(26):2515-2524.",
+      "year": 2013,
+      "doi": "10.1056/NEJMoa1305189",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24369076/",
+      "verified": true
     },
     {
-     "type": "image",
-     "src": "illustrations/meniscus-tears.svg",
-     "alt": "Schematic of common meniscal tear patterns",
-     "caption": "Common tear patterns seen from above (schematic, not to scale).",
-     "kind": "illustrative"
+      "id": "escape",
+      "type": "paper",
+      "citation": "van de Graaf VA, Noorduyn JCA, Willigenburg NW, et al. Effect of early surgery vs physical therapy on knee function among patients with nonobstructive meniscal tears: the ESCAPE randomized clinical trial. JAMA. 2018.",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30285177/",
+      "verified": false,
+      "note": "PubMed record located; volume/pages and findings not yet checked."
     },
     {
-     "type": "related",
-     "topicIds": [
-      "meniscus-repair",
-      "meniscal-root-repair",
-      "acl-reconstruction"
-     ]
+      "id": "essk-meniscus",
+      "type": "consensus",
+      "citation": "Beaufils P, Becker R, Kopf S, et al. Surgical management of degenerative meniscus lesions: the 2016 ESSKA meniscus consensus. Knee Surg Sports Traumatol Arthrosc. 2017;25(2):335-346.",
+      "year": 2017,
+      "doi": "10.1007/s00167-016-4407-4",
+      "url": "https://link.springer.com/article/10.1007/s00167-016-4407-4",
+      "verified": false,
+      "note": "DOI taken from the publisher link; content not yet checked."
     }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "paragraph",
-     "text": "A young patient usually gives a traumatic flexion-rotation injury; in the avascular zone pain and swelling can take 24 h or more to appear. In middle age there may be no injury at all, and squatting or kneeling may start the problem [ref:aana-knee|p.78]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Finding",
-      "Sensitivity",
-      "Specificity"
-     ],
-     "rows": [
-      [
-       "History plus examination together",
-       "88%",
-       "94%"
-      ],
-      [
-       "Joint-line tenderness, medial",
-       "86%",
-       "67%"
-      ],
-      [
-       "Joint-line tenderness, lateral",
-       "92%",
-       "97%"
-      ],
-      [
-       "McMurray test (with audible clunk)",
-       "98%",
-       "15%"
-      ]
-     ],
-     "caption": "Diagnostic accuracy quoted in AANA Ch. 6 [ref:aana-knee|p.78]",
-     "note": "Values are those quoted by the chapter authors from the cited studies."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Effusion in acute injuries; Steinman and Apley tests are also listed [ref:aana-knee|p.78]."
-     ]
-    },
-    {
-     "type": "tests",
-     "tests": [
-      {
-       "name": "Joint-line tenderness",
-       "purpose": "Localise the symptomatic meniscus.",
-       "howTo": "Palpate the medial and lateral joint lines with the knee flexed.",
-       "positive": "Focal tenderness at the joint line.",
-       "significance": "Sensitive for both menisci; the lateral side is more specific [ref:aana-knee|p.78].",
-       "limitations": "Medial specificity is only 67%."
-      },
-      {
-       "name": "McMurray test",
-       "purpose": "Provoke a mechanical meniscal click or clunk.",
-       "howTo": "Flex the knee, then extend it while rotating the tibia and applying varus or valgus stress (see the chapter figure for the technique).",
-       "positive": "An audible or palpable clunk with pain.",
-       "significance": "Very sensitive when a clunk is heard [ref:aana-knee|p.78].",
-       "limitations": "Specificity 15%, so a positive test alone does not prove a tear."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "X-ray and MRI Reading",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Study",
-      "What it is for",
-      "Accuracy quoted"
-     ],
-     "rows": [
-      [
-       "Weight-bearing AP or PA (including bent-knee Rosenberg), lateral and sunrise views",
-       "Exclude other causes: loose body, osteoarthritis, osteochondritis dissecans [ref:aana-knee|p.79]",
-       "Not a test for meniscal tear"
-      ],
-      [
-       "MRI",
-       "Gold standard for meniscal tears [ref:aana-knee|p.79]",
-       "Medial meniscus accuracy >90%; somewhat lower for the lateral meniscus because of the popliteal hiatus [ref:aana-knee|p.79]"
-      ],
-      [
-       "Ultrasound",
-       "Limited use: operator dependent, low specificity [ref:aana-knee|p.79]",
-       "Sensitivity 86.4%, specificity 69.2%, PPV 82.6%, NPV 75% [ref:aana-knee|p.79]"
-      ]
-     ],
-     "caption": "Imaging for a suspected meniscal tear"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Define the anatomy of the tear from the MRI before you start, then confirm by probing at arthroscopy [ref:aana-knee|p.87].",
-      "A meniscal cyst (more common with lateral tears, arising from a tear just in front of the mid-body) is readily seen on MRI; clinically a firm, rubbery, sometimes transilluminable nodule [ref:aana-knee|p.86].",
-      "Describe each tear by site (posterior horn, body, anterior horn) and pattern: longitudinal, horizontal, radial, bucket-handle, oblique or complex [ref:aana-knee|p.89]."
-     ],
-     "title": "MRI reading checklist"
-    },
-    {
-     "type": "image",
-     "alt": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
-     "caption": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
-     "kind": "placeholder"
-    }
-   ]
-  },
-  {
-   "id": "classification",
-   "title": "Tear Patterns",
-   "kind": "classification",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Pattern",
-      "Where and who",
-      "Resection approach"
-     ],
-     "rows": [
-      [
-       "Vertical longitudinal",
-       "Often posterior horn, may extend along circumferential fibres [ref:aana-knee|p.82]",
-       "Cut posterior-lateral attachment of the unstable piece, release the anterior axilla with a biter, avulse with rolling motions, then shave and balance [ref:aana-knee|p.82-83]"
-      ],
-      [
-       "Bucket handle",
-       "Long vertical longitudinal tear that can displace and lock the knee [ref:aana-knee|p.83]",
-       "Reduce with valgus and a blunt obturator, inspect the peripheral rim for repair first, then resect [ref:aana-knee|p.83]"
-      ],
-      [
-       "Flap",
-       "Common in the posterior and mid medial meniscus; more central, softer tissue [ref:aana-knee|p.83]",
-       "As for vertical longitudinal but keep one attachment; often a shaver is enough. Make sure no flap is left folded under the meniscus [ref:aana-knee|p.83]"
-      ],
-      [
-       "Horizontal cleavage",
-       "Older patients, degenerative; pain but rarely mechanical symptoms [ref:aana-knee|p.83]",
-       "Remove the smaller (usually inferior) leaflet back to where there is no abnormal motion [ref:aana-knee|p.83]"
-      ],
-      [
-       "Radial",
-       "Common in the lateral meniscus, mid or slightly anterior [ref:aana-knee|p.86]",
-       "Resect if confined to the thin central zone; if it reaches the vascular periphery consider a complex repair [ref:aana-knee|p.86]"
-      ],
-      [
-       "Complex",
-       "At least two patterns; older patients with already abnormal tissue [ref:aana-knee|p.82]",
-       "Define the pattern by probing, then apply the techniques above [ref:aana-knee|p.83]"
-      ]
-     ],
-     "caption": "Tear patterns and how the chapter authors resect them"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Management",
-   "kind": "management",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "flowchart",
-     "title": "Symptomatic meniscal tear: resect, repair or observe?",
-     "root": {
-      "label": "Symptomatic tear after a trial of non-operative care",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "Repairable (peripheral, vascular, healthy tissue, young patient, ACL surgery planned)",
-        "node": {
-         "label": "Consider repair rather than resection",
-         "tone": "action",
-         "note": "See the meniscus repair topic"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Partial meniscectomy beats total meniscectomy, but even partial resection raises the risk of osteoarthritis. Most tears cannot be repaired, so partial meniscectomy remains the procedure for a symptomatic tear that has failed non-operative care [ref:aana-knee|p.77]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Non-operative care first: ice, NSAIDs where not contraindicated, physiotherapy, activity modification, and possibly an intra-articular steroid [ref:aana-knee|p.77].",
+            "Resect only unstable, damaged tissue and keep every bit of reasonable meniscus; taper the margins so there is no sharp step [ref:aana-knee|p.82/87].",
+            "Degenerative tear with osteoarthritis: about 30% of non-operative patients crossed over to surgery in one trial cited by the chapter [ref:aana-knee|p.78]; see the evidence section for the randomised trials.",
+            "Always inspect the peripheral rim for repairability before resecting a bucket-handle tear [ref:aana-knee|p.83]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "image",
+          "src": "illustrations/meniscus-tears.svg",
+          "alt": "Schematic of common meniscal tear patterns",
+          "caption": "Common tear patterns seen from above (schematic, not to scale).",
+          "kind": "illustrative"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "meniscus-repair",
+            "meniscal-root-repair",
+            "acl-reconstruction"
+          ]
         }
-       },
-       {
-        "label": "Not repairable, with persistent pain or mechanical symptoms",
-        "node": {
-         "label": "Arthroscopic partial meniscectomy",
-         "tone": "action",
-         "note": "Remove only unstable tissue; preserve the balanced rim [ref:aana-knee|p.77/82]"
-        }
-       },
-       {
-        "label": "Asymptomatic or small stable tear (<1.5 cm, incomplete, ACL-deficient knee)",
-        "node": {
-         "label": "Controversial to resect: usually leave in situ",
-         "tone": "stop",
-         "note": "[ref:aana-knee|p.78] Posterior horn lateral tears behind the popliteus hiatus rarely cause symptoms [ref:aana-knee|p.85]"
-        }
-       }
       ]
-     },
-     "source": "AANA Knee, Ch. 6"
     },
     {
-     "type": "table",
-     "headers": [
-      "Indication",
-      "Controversial or not indicated"
-     ],
-     "rows": [
-      [
-       "Persistent pain despite conservative treatment, mechanical symptoms, younger physiological age, high activity demands, failed previous repair [ref:aana-knee|p.77]",
-       "A repairable tear; an asymptomatic tear; a stable tear <1.5 cm and incomplete (especially in an ACL-deficient knee); a degenerative tear with osteoarthritis [ref:aana-knee|p.78]"
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A young patient usually gives a traumatic flexion-rotation injury; in the avascular zone pain and swelling can take 24 h or more to appear. In middle age there may be no injury at all, and squatting or kneeling may start the problem [ref:aana-knee|p.78]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Finding",
+            "Sensitivity",
+            "Specificity"
+          ],
+          "rows": [
+            [
+              "History plus examination together",
+              "88%",
+              "94%"
+            ],
+            [
+              "Joint-line tenderness, medial",
+              "86%",
+              "67%"
+            ],
+            [
+              "Joint-line tenderness, lateral",
+              "92%",
+              "97%"
+            ],
+            [
+              "McMurray test (with audible clunk)",
+              "98%",
+              "15%"
+            ]
+          ],
+          "caption": "Diagnostic accuracy quoted in AANA Ch. 6 [ref:aana-knee|p.78]",
+          "note": "Values are those quoted by the chapter authors from the cited studies."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Effusion in acute injuries; Steinman and Apley tests are also listed [ref:aana-knee|p.78]."
+          ]
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Joint-line tenderness",
+              "purpose": "Localise the symptomatic meniscus.",
+              "howTo": "Palpate the medial and lateral joint lines with the knee flexed.",
+              "positive": "Focal tenderness at the joint line.",
+              "significance": "Sensitive for both menisci; the lateral side is more specific [ref:aana-knee|p.78].",
+              "limitations": "Medial specificity is only 67%."
+            },
+            {
+              "name": "McMurray test",
+              "purpose": "Provoke a mechanical meniscal click or clunk.",
+              "howTo": "Flex the knee, then extend it while rotating the tibia and applying varus or valgus stress (see the chapter figure for the technique).",
+              "positive": "An audible or palpable clunk with pain.",
+              "significance": "Very sensitive when a clunk is heard [ref:aana-knee|p.78].",
+              "limitations": "Specificity 15%, so a positive test alone does not prove a tear."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-1.webp",
+          "alt": "Fig 6-1. McMurray test for a meniscal tear.",
+          "caption": "Fig 6-1. McMurray test for a meniscal tear. [ref:aana-knee|p.78]",
+          "kind": "book"
+        }
       ]
-     ],
-     "caption": "Indications (chapter authors)"
     },
     {
-     "type": "evidence",
-     "kind": "evidence",
-     "source": "FIDELITY and ESCAPE trials, ESSKA 2016 consensus",
-     "text": "The FIDELITY trial (NEJM 2013) compared arthroscopic partial meniscectomy with sham surgery for a degenerative meniscal tear. The ESCAPE trial and the ESSKA 2016 consensus also address degenerative tears; the findings of those two have not yet been checked against the source text here.",
-     "refIds": [
-      "fidelity",
-      "escape",
-      "essk-meniscus"
-     ]
+      "id": "investigations",
+      "title": "X-ray and MRI Reading",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Study",
+            "What it is for",
+            "Accuracy quoted"
+          ],
+          "rows": [
+            [
+              "Weight-bearing AP or PA (including bent-knee Rosenberg), lateral and sunrise views",
+              "Exclude other causes: loose body, osteoarthritis, osteochondritis dissecans [ref:aana-knee|p.79]",
+              "Not a test for meniscal tear"
+            ],
+            [
+              "MRI",
+              "Gold standard for meniscal tears [ref:aana-knee|p.79]",
+              "Medial meniscus accuracy >90%; somewhat lower for the lateral meniscus because of the popliteal hiatus [ref:aana-knee|p.79]"
+            ],
+            [
+              "Ultrasound",
+              "Limited use: operator dependent, low specificity [ref:aana-knee|p.79]",
+              "Sensitivity 86.4%, specificity 69.2%, PPV 82.6%, NPV 75% [ref:aana-knee|p.79]"
+            ]
+          ],
+          "caption": "Imaging for a suspected meniscal tear"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Define the anatomy of the tear from the MRI before you start, then confirm by probing at arthroscopy [ref:aana-knee|p.87].",
+            "A meniscal cyst (more common with lateral tears, arising from a tear just in front of the mid-body) is readily seen on MRI; clinically a firm, rubbery, sometimes transilluminable nodule [ref:aana-knee|p.86].",
+            "Describe each tear by site (posterior horn, body, anterior horn) and pattern: longitudinal, horizontal, radial, bucket-handle, oblique or complex [ref:aana-knee|p.89]."
+          ],
+          "title": "MRI reading checklist"
+        },
+        {
+          "type": "image",
+          "alt": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
+          "caption": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
+          "kind": "placeholder"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-2.webp",
+          "alt": "Fig 6-2. Sagittal (A) and coronal (B) MRI of a complex degenerative medial meniscal tear.",
+          "caption": "Fig 6-2. Sagittal (A) and coronal (B) MRI of a complex degenerative medial meniscal tear. [ref:aana-knee|p.79]",
+          "kind": "book"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "title": "Tear Patterns",
+      "kind": "classification",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "Where and who",
+            "Resection approach"
+          ],
+          "rows": [
+            [
+              "Vertical longitudinal",
+              "Often posterior horn, may extend along circumferential fibres [ref:aana-knee|p.82]",
+              "Cut posterior-lateral attachment of the unstable piece, release the anterior axilla with a biter, avulse with rolling motions, then shave and balance [ref:aana-knee|p.82-83]"
+            ],
+            [
+              "Bucket handle",
+              "Long vertical longitudinal tear that can displace and lock the knee [ref:aana-knee|p.83]",
+              "Reduce with valgus and a blunt obturator, inspect the peripheral rim for repair first, then resect [ref:aana-knee|p.83]"
+            ],
+            [
+              "Flap",
+              "Common in the posterior and mid medial meniscus; more central, softer tissue [ref:aana-knee|p.83]",
+              "As for vertical longitudinal but keep one attachment; often a shaver is enough. Make sure no flap is left folded under the meniscus [ref:aana-knee|p.83]"
+            ],
+            [
+              "Horizontal cleavage",
+              "Older patients, degenerative; pain but rarely mechanical symptoms [ref:aana-knee|p.83]",
+              "Remove the smaller (usually inferior) leaflet back to where there is no abnormal motion [ref:aana-knee|p.83]"
+            ],
+            [
+              "Radial",
+              "Common in the lateral meniscus, mid or slightly anterior [ref:aana-knee|p.86]",
+              "Resect if confined to the thin central zone; if it reaches the vascular periphery consider a complex repair [ref:aana-knee|p.86]"
+            ],
+            [
+              "Complex",
+              "At least two patterns; older patients with already abnormal tissue [ref:aana-knee|p.82]",
+              "Define the pattern by probing, then apply the techniques above [ref:aana-knee|p.83]"
+            ]
+          ],
+          "caption": "Tear patterns and how the chapter authors resect them"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "flowchart",
+          "title": "Symptomatic meniscal tear: resect, repair or observe?",
+          "root": {
+            "label": "Symptomatic tear after a trial of non-operative care",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "Repairable (peripheral, vascular, healthy tissue, young patient, ACL surgery planned)",
+                "node": {
+                  "label": "Consider repair rather than resection",
+                  "tone": "action",
+                  "note": "See the meniscus repair topic"
+                }
+              },
+              {
+                "label": "Not repairable, with persistent pain or mechanical symptoms",
+                "node": {
+                  "label": "Arthroscopic partial meniscectomy",
+                  "tone": "action",
+                  "note": "Remove only unstable tissue; preserve the balanced rim [ref:aana-knee|p.77/82]"
+                }
+              },
+              {
+                "label": "Asymptomatic or small stable tear (<1.5 cm, incomplete, ACL-deficient knee)",
+                "node": {
+                  "label": "Controversial to resect: usually leave in situ",
+                  "tone": "stop",
+                  "note": "[ref:aana-knee|p.78] Posterior horn lateral tears behind the popliteus hiatus rarely cause symptoms [ref:aana-knee|p.85]"
+                }
+              }
+            ]
+          },
+          "source": "AANA Knee, Ch. 6"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Indication",
+            "Controversial or not indicated"
+          ],
+          "rows": [
+            [
+              "Persistent pain despite conservative treatment, mechanical symptoms, younger physiological age, high activity demands, failed previous repair [ref:aana-knee|p.77]",
+              "A repairable tear; an asymptomatic tear; a stable tear <1.5 cm and incomplete (especially in an ACL-deficient knee); a degenerative tear with osteoarthritis [ref:aana-knee|p.78]"
+            ]
+          ],
+          "caption": "Indications (chapter authors)"
+        },
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "FIDELITY and ESCAPE trials, ESSKA 2016 consensus",
+          "text": "The FIDELITY trial (NEJM 2013) compared arthroscopic partial meniscectomy with sham surgery for a degenerative meniscal tear. The ESCAPE trial and the ESSKA 2016 consensus also address degenerative tears; the findings of those two have not yet been checked against the source text here.",
+          "refIds": [
+            "fidelity",
+            "escape",
+            "essk-meniscus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Operative Technique",
+      "kind": "technique",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Equipment: pump, 30° scope with a 70° available, probe, a range of punches, a 4.0 mm shaver (3.5 or 3.0 mm for tight knees); knives (straight, banana, back-cutting) may help [ref:aana-knee|p.79].",
+            "Positioning: supine with a leg holder or post for valgus and varus force; with a holder and the table foot up, keep the hip flexed about 30° to leave the knee free [ref:aana-knee|p.79].",
+            "Tourniquet is optional. The senior authors inject the joint with local anaesthetic and adrenaline before draping and infiltrate the portal sites [ref:aana-knee|p.80-81].",
+            "Portals: a vertical anterolateral portal just beside the patellar tendon (knee flexed at least 50° to protect cartilage) and a lower oblique anteromedial portal made with a spinal needle [ref:aana-knee|p.81]. Posterior portals at 90° flexion if a fragment has gone posterior; keep the posterolateral portal well in front of the biceps tendon [ref:aana-knee|p.81]."
+          ],
+          "title": "Set-up"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Diagnostic arthroscopy",
+              "detail": "Pump pressure of 30–40 mm Hg is usually enough. Complete diagnostic examination first [ref:aana-knee|p.82]"
+            },
+            {
+              "title": "Probe the meniscus",
+              "detail": "Probe above and below, define length and width of the tear, stability and distance from the blood supply, then the cruciates, then the lateral compartment in the figure-4 position [ref:aana-knee|p.82]"
+            },
+            {
+              "title": "Cut and avulse",
+              "detail": "Nearly detach the unstable fragment with cutting instruments, leave a few fibres so it does not float away, grasp it and avulse with repeated rolling motions [ref:aana-knee|p.82]"
+            },
+            {
+              "title": "Balance the rim",
+              "detail": "Use a 3–4 mm shaver to clear debris and smooth the rim, tapering the margin [ref:aana-knee|p.82/83]"
+            }
+          ],
+          "title": "Cut and avulse technique"
+        },
+        {
+          "type": "pearl",
+          "text": "If the medial compartment is too tight to see or instrument without scuffing cartilage, needle the MCL: multiple perforations with an 18-gauge spinal needle (bevel perpendicular to the fibres) just above the meniscus, then gradually firmer valgus until it releases. Avoid cutting or contact sport for at least 6 weeks afterwards [ref:aana-knee|p.82].",
+          "title": "MCL pie-crusting"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Lateral meniscus: use the figure-4 position and place the anteromedial portal a little higher so instruments pass above the tibial spine [ref:aana-knee|p.83].",
+            "Posterior axilla of a lateral vertical tear can be blocked by an intact ACL; switch the scope to the medial portal and bring instruments in laterally [ref:aana-knee|p.85].",
+            "Lateral flap tears at the posterior bony attachment are often associated with ACL tears; keep the bony attachment intact and leave small tears alone [ref:aana-knee|p.85-86].",
+            "Discoid lateral meniscus: do not resect unless there are mechanical symptoms; contour carefully to a near-normal shape [ref:aana-knee|p.86].",
+            "Meniscal cyst: resect the degenerative torn portion, then enter the cyst with a 3.0–3.5 mm shaver and open it widely so it does not re-form [ref:aana-knee|p.86]."
+          ],
+          "title": "Lateral meniscus and special cases"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-4.webp",
+          "alt": "Fig 6-4. Leg in a leg holder, foot of the table dropped and hip flexed 30° for access to the knee.",
+          "caption": "Fig 6-4. Leg in a leg holder, foot of the table dropped and hip flexed 30° for access to the knee. [ref:aana-knee|p.80]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-5.webp",
+          "alt": "Fig 6-5. Portals marked on a left knee: the lateral is high, vertical and just off the patellar tendon; the medial is oblique for flexibility.",
+          "caption": "Fig 6-5. Portals marked on a left knee: the lateral is high, vertical and just off the patellar tendon; the medial is oblique for flexibility. [ref:aana-knee|p.81]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-3.webp",
+          "alt": "Fig 6-3. An array of punches makes resection of the tear easier.",
+          "caption": "Fig 6-3. An array of punches makes resection of the tear easier. [ref:aana-knee|p.80]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-6.webp",
+          "alt": "Fig 6-6. (A) Displaced bucket-handle tear too far from the blood supply to repair. (B, C) Balanced rim preserved after resecting the unstable segment.",
+          "caption": "Fig 6-6. (A) Displaced bucket-handle tear too far from the blood supply to repair. (B, C) Balanced rim preserved after resecting the unstable segment. [ref:aana-knee|p.84]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-partial-meniscectomy-6-7.webp",
+          "alt": "Fig 6-7. Complex tear before (A) and after (B) resection.",
+          "caption": "Fig 6-7. Complex tear before (A) and after (B) resection. [ref:aana-knee|p.85]",
+          "kind": "book"
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "complications",
+          "items": [
+            {
+              "name": "Articular cartilage injury",
+              "definition": "Probably the most likely complication; not routinely reported [ref:aana-knee|p.87].",
+              "prevention": [
+                "Low threshold to release the MCL; figure-4 for the lateral meniscus [ref:aana-knee|p.87]"
+              ]
+            },
+            {
+              "name": "Saphenous nerve (infrapatellar branch) injury",
+              "definition": "The commonest neurological injury; sensory change in 22.2% after standard portals in one study; can produce a painful neuroma or CRPS [ref:aana-knee|p.87].",
+              "management": [
+                "Desensitisation massage for a neuroma [ref:aana-knee|p.87]"
+              ]
+            },
+            {
+              "name": "Infection",
+              "definition": "Rare after partial meniscectomy but potentially devastating; pre-operative prophylactic antibiotics encouraged [ref:aana-knee|p.87]."
+            },
+            {
+              "name": "Deep vein thrombosis",
+              "definition": "Uncommon; the authors use compression stockings and consider aspirin 325 mg once or twice daily for several weeks [ref:aana-knee|p.86/87]."
+            },
+            {
+              "name": "Neurovascular injury",
+              "definition": "Popliteal artery, tibial or peroneal nerve; rare [ref:aana-knee|p.87]."
+            },
+            {
+              "name": "Spontaneous osteonecrosis of the femoral condyle",
+              "definition": "Very uncommon; reported with all resection methods, thought more likely with laser or thermal devices; usually middle-aged patients with early osteoarthritis [ref:aana-knee|p.87]."
+            },
+            {
+              "name": "MCL injury",
+              "definition": "From forcing a tight joint open; treat with a valgus-protecting brace [ref:aana-knee|p.87]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 8,
+      "blocks": [
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Early",
+              "timing": "First days",
+              "goals": [
+                "Control swelling, regain quadriceps tone"
+              ],
+              "exercises": [
+                "Bulky compressive dressing and cryotherapy",
+                "Crutches until walking comfortably with a minimal limp (typically several days)",
+                "Range of motion, quadriceps sets, straight-leg raises [ref:aana-knee|p.86]"
+              ]
+            },
+            {
+              "phase": "Follow-up",
+              "timing": "First post-operative visit",
+              "goals": [
+                "Check for DVT signs"
+              ],
+              "exercises": [
+                "Physiotherapy only for selected patients; not needed if they recover strength and function on their own [ref:aana-knee|p.86]"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "This is the chapter authors' routine. The operating surgeon's instructions take precedence.",
+          "title": "Protocol source"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 9,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "AANA Knee, Ch. 6 (Richmond and McGonigle)",
+          "text": "Technique, indications and pearls are the chapter authors' recommendations, supported by the cited studies; they are not a guideline.",
+          "refIds": [
+            "aana-knee"
+          ]
+        },
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "FIDELITY (NEJM 2013)",
+          "text": "Randomised comparison of arthroscopic partial meniscectomy with sham surgery for a degenerative meniscal tear.",
+          "refIds": [
+            "fidelity"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Operative Technique",
-   "kind": "technique",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Equipment: pump, 30° scope with a 70° available, probe, a range of punches, a 4.0 mm shaver (3.5 or 3.0 mm for tight knees); knives (straight, banana, back-cutting) may help [ref:aana-knee|p.79].",
-      "Positioning: supine with a leg holder or post for valgus and varus force; with a holder and the table foot up, keep the hip flexed about 30° to leave the knee free [ref:aana-knee|p.79].",
-      "Tourniquet is optional. The senior authors inject the joint with local anaesthetic and adrenaline before draping and infiltrate the portal sites [ref:aana-knee|p.80-81].",
-      "Portals: a vertical anterolateral portal just beside the patellar tendon (knee flexed at least 50° to protect cartilage) and a lower oblique anteromedial portal made with a spinal needle [ref:aana-knee|p.81]. Posterior portals at 90° flexion if a fragment has gone posterior; keep the posterolateral portal well in front of the biceps tendon [ref:aana-knee|p.81]."
-     ],
-     "title": "Set-up"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Diagnostic arthroscopy",
-       "detail": "Pump pressure of 30–40 mm Hg is usually enough. Complete diagnostic examination first [ref:aana-knee|p.82]"
-      },
-      {
-       "title": "Probe the meniscus",
-       "detail": "Probe above and below, define length and width of the tear, stability and distance from the blood supply, then the cruciates, then the lateral compartment in the figure-4 position [ref:aana-knee|p.82]"
-      },
-      {
-       "title": "Cut and avulse",
-       "detail": "Nearly detach the unstable fragment with cutting instruments, leave a few fibres so it does not float away, grasp it and avulse with repeated rolling motions [ref:aana-knee|p.82]"
-      },
-      {
-       "title": "Balance the rim",
-       "detail": "Use a 3–4 mm shaver to clear debris and smooth the rim, tapering the margin [ref:aana-knee|p.82/83]"
-      }
-     ],
-     "title": "Cut and avulse technique"
-    },
-    {
-     "type": "pearl",
-     "text": "If the medial compartment is too tight to see or instrument without scuffing cartilage, needle the MCL: multiple perforations with an 18-gauge spinal needle (bevel perpendicular to the fibres) just above the meniscus, then gradually firmer valgus until it releases. Avoid cutting or contact sport for at least 6 weeks afterwards [ref:aana-knee|p.82].",
-     "title": "MCL pie-crusting"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Lateral meniscus: use the figure-4 position and place the anteromedial portal a little higher so instruments pass above the tibial spine [ref:aana-knee|p.83].",
-      "Posterior axilla of a lateral vertical tear can be blocked by an intact ACL; switch the scope to the medial portal and bring instruments in laterally [ref:aana-knee|p.85].",
-      "Lateral flap tears at the posterior bony attachment are often associated with ACL tears; keep the bony attachment intact and leave small tears alone [ref:aana-knee|p.85-86].",
-      "Discoid lateral meniscus: do not resect unless there are mechanical symptoms; contour carefully to a near-normal shape [ref:aana-knee|p.86].",
-      "Meniscal cyst: resect the degenerative torn portion, then enter the cyst with a 3.0–3.5 mm shaver and open it widely so it does not re-form [ref:aana-knee|p.86]."
-     ],
-     "title": "Lateral meniscus and special cases"
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "complications",
-     "items": [
-      {
-       "name": "Articular cartilage injury",
-       "definition": "Probably the most likely complication; not routinely reported [ref:aana-knee|p.87].",
-       "prevention": [
-        "Low threshold to release the MCL; figure-4 for the lateral meniscus [ref:aana-knee|p.87]"
-       ]
-      },
-      {
-       "name": "Saphenous nerve (infrapatellar branch) injury",
-       "definition": "The commonest neurological injury; sensory change in 22.2% after standard portals in one study; can produce a painful neuroma or CRPS [ref:aana-knee|p.87].",
-       "management": [
-        "Desensitisation massage for a neuroma [ref:aana-knee|p.87]"
-       ]
-      },
-      {
-       "name": "Infection",
-       "definition": "Rare after partial meniscectomy but potentially devastating; pre-operative prophylactic antibiotics encouraged [ref:aana-knee|p.87]."
-      },
-      {
-       "name": "Deep vein thrombosis",
-       "definition": "Uncommon; the authors use compression stockings and consider aspirin 325 mg once or twice daily for several weeks [ref:aana-knee|p.86/87]."
-      },
-      {
-       "name": "Neurovascular injury",
-       "definition": "Popliteal artery, tibial or peroneal nerve; rare [ref:aana-knee|p.87]."
-      },
-      {
-       "name": "Spontaneous osteonecrosis of the femoral condyle",
-       "definition": "Very uncommon; reported with all resection methods, thought more likely with laser or thermal devices; usually middle-aged patients with early osteoarthritis [ref:aana-knee|p.87]."
-      },
-      {
-       "name": "MCL injury",
-       "definition": "From forcing a tight joint open; treat with a valgus-protecting brace [ref:aana-knee|p.87]."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 8,
-   "blocks": [
-    {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Early",
-       "timing": "First days",
-       "goals": [
-        "Control swelling, regain quadriceps tone"
-       ],
-       "exercises": [
-        "Bulky compressive dressing and cryotherapy",
-        "Crutches until walking comfortably with a minimal limp (typically several days)",
-        "Range of motion, quadriceps sets, straight-leg raises [ref:aana-knee|p.86]"
-       ]
-      },
-      {
-       "phase": "Follow-up",
-       "timing": "First post-operative visit",
-       "goals": [
-        "Check for DVT signs"
-       ],
-       "exercises": [
-        "Physiotherapy only for selected patients; not needed if they recover strength and function on their own [ref:aana-knee|p.86]"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "warning",
-     "text": "This is the chapter authors' routine. The operating surgeon's instructions take precedence.",
-     "title": "Protocol source"
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 9,
-   "blocks": [
-    {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "AANA Knee, Ch. 6 (Richmond and McGonigle)",
-     "text": "Technique, indications and pearls are the chapter authors' recommendations, supported by the cited studies; they are not a guideline.",
-     "refIds": [
-      "aana-knee"
-     ]
-    },
-    {
-     "type": "evidence",
-     "kind": "evidence",
-     "source": "FIDELITY (NEJM 2013)",
-     "text": "Randomised comparison of arthroscopic partial meniscectomy with sham surgery for a degenerative meniscal tear.",
-     "refIds": [
-      "fidelity"
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
