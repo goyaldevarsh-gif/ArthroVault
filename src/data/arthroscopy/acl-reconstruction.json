@@ -47,6 +47,16 @@
       "doi": "10.1136/bmj.n375",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941216",
       "verified": true
+    },
+    {
+      "id": "aspetar-acl-2023",
+      "type": "guideline",
+      "citation": "Kotsifaki R, Korakakis V, King E, et al. Aspetar clinical practice guideline on rehabilitation after anterior cruciate ligament reconstruction. Br J Sports Med. 2023;57(9):500-514.",
+      "year": 2023,
+      "doi": "10.1136/bjsports-2022-106158",
+      "url": "https://bjsm.bmj.com/content/early/2023/02/20/bjsports-2022-106158",
+      "verified": true,
+      "note": "Abstract and first part of full text read. Return-to-run and return-to-sport numeric criteria were not read verbatim and are not reproduced here."
     }
   ],
   "sections": [
@@ -485,6 +495,48 @@
               ]
             }
           ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topic",
+            "Aspetar 2023 guideline statement"
+          ],
+          "rows": [
+            [
+              "Phases",
+              "Very early (<1 month), early (1-2 months), intermediate (2-4 months), advanced (>4 months)"
+            ],
+            [
+              "Knee motion",
+              "Active knee motion should begin immediately after surgery, mindful of surgical instructions"
+            ],
+            [
+              "Quadriceps isometrics",
+              "May be prescribed in the first 2 weeks without compromising the graft"
+            ],
+            [
+              "Leg press",
+              "May start as early as 3 weeks after hamstring graft"
+            ],
+            [
+              "Quadriceps eccentric work",
+              "May start at 3 weeks after patellar tendon or hamstring autograft"
+            ],
+            [
+              "Open chain exercise",
+              "Limited range (90 to 45 degrees flexion) from week 4 without compromising stability"
+            ],
+            [
+              "Progression",
+              "Criteria-based, respecting minimum time for graft protection and healing; duration is individual"
+            ],
+            [
+              "Certainty",
+              "Most evidence very low certainty; most recommendations rest on expert agreement"
+            ]
+          ],
+          "caption": "Aspetar clinical practice guideline, Br J Sports Med 2023 [ref:aspetar-acl-2023]. The guideline itself says there is no evidence on which running or return-to-training criteria to use. The AANA protocol above (brace, CPM) is older and stricter: compare both and follow your surgeon's protocol."
         },
         {
           "type": "warning",
