@@ -349,8 +349,89 @@
       "order": 6,
       "blocks": [
         {
-          "type": "pending",
-          "note": "Plating, strut-graft, long-stem and allograft-prosthesis composite techniques are described in Campbell Ch. 3 (Technique 3.32 for allograft-prosthesis composite). Step-by-step content to be written after a page-by-page read."
+          "type": "steps",
+          "title": "Intraoperative femoral fracture",
+          "steps": [
+            {
+              "title": "Expose",
+              "detail": "See the fracture to its distal end with the component in place, because the gap closes once the implant is out [ref:campbell-hip|p.264]"
+            },
+            {
+              "title": "Remove and wire",
+              "detail": "Remove the stem and cerclage; trial a broach one size smaller to avoid collapse [ref:campbell-hip|p.264]"
+            },
+            {
+              "title": "Distal cable",
+              "detail": "One cable distal to the fracture to stop propagation; recommended in all cases as there is no objective way to call a fracture stable [ref:campbell-hip|p.264]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Postoperative B1 (stem fixed)",
+          "steps": [
+            {
+              "title": "Fixation",
+              "detail": "Rigid fixation: locking plate with proximal and distal screws, plus a strut graft. Wires, bands or lone screws fail [ref:campbell-hip|p.264]"
+            },
+            {
+              "title": "Plan for B2",
+              "detail": "About half of B1 labels are really loose stems (CORA course). Test the stem in theatre and keep a revision stem ready [ref:hip-notes]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "B2 and B3 (stem loose)",
+          "steps": [
+            {
+              "title": "B2",
+              "detail": "Revise to a long cementless stem (extensively coated, fluted tapered or modular) with cerclage, strut or graft [ref:campbell-hip|p.264]"
+            },
+            {
+              "title": "B3",
+              "detail": "Allograft-prosthesis composite, proximal femoral replacement or a tapered fluted stem [ref:campbell-hip|p.264/267]"
+            }
+          ]
+        },
+        {
+          "type": "flowchart",
+          "title": "Is the stem loose? (CORA course algorithm)",
+          "root": {
+            "label": "Any 'yes' means the stem is loose",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "History",
+                "node": {
+                  "label": "Thigh pain before the fracture",
+                  "tone": "action"
+                }
+              },
+              {
+                "label": "Imaging",
+                "node": {
+                  "label": "Comminution around the stem; subsidence; periosteal reaction; fracture at the fixation level; uncemented stem with fracture in the first weeks",
+                  "tone": "action"
+                }
+              },
+              {
+                "label": "Cemented stem",
+                "node": {
+                  "label": "Fragmented or deficient cement (in a polished taper, subsidence alone may be normal)",
+                  "tone": "action"
+                }
+              },
+              {
+                "label": "Surgery",
+                "node": {
+                  "label": "Any motion on the intra-op stem test",
+                  "tone": "action"
+                }
+              }
+            ]
+          },
+          "source": "CORA course notes [ref:hip-notes]"
         }
       ]
     },

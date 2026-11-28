@@ -198,8 +198,56 @@
       "order": 3,
       "blocks": [
         {
-          "type": "pending",
-          "note": "Femoral preparation and stem insertion steps are in Campbell's technique section and have not yet been summarised here."
+          "type": "steps",
+          "title": "Cementless stem (Campbell Technique 3.5)",
+          "steps": [
+            {
+              "title": "Prepare",
+              "detail": "Ream then broach along the canal [ref:campbell-hip|p.214/218]"
+            },
+            {
+              "title": "Trial",
+              "detail": "Trial reduction to check stability and leg length [ref:campbell-hip|p.214/218]"
+            },
+            {
+              "title": "Risk",
+              "detail": "Intraoperative femoral fracture is the main risk during broaching and insertion [ref:campbell-hip|p.214/218]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Cemented stem (Campbell Technique 3.6)",
+          "steps": [
+            {
+              "title": "Canal",
+              "detail": "Cement restrictor plug, pulsatile lavage, dry the canal [ref:campbell-hip|p.218/221]"
+            },
+            {
+              "title": "Mix",
+              "detail": "Vacuum mix to reduce porosity [ref:campbell-hip|p.218/221]"
+            },
+            {
+              "title": "Inject",
+              "detail": "At the dough phase, retrograde with a gun, about 4 minutes for Simplex [ref:campbell-hip|p.220]"
+            },
+            {
+              "title": "Pressurise",
+              "detail": "Occlusive nozzle, about 30 seconds [ref:campbell-hip|p.218/221]"
+            },
+            {
+              "title": "Insert",
+              "detail": "About 6 minutes (medium dough); hold the stem still until the cement hardens and do not rigidly attach the inserter [ref:campbell-hip|p.220]"
+            },
+            {
+              "title": "Mantle",
+              "detail": "Aim for 2 to 4 mm proximally and 2 mm distally. Fill unfilled centraliser holes because air expands with the heat of the cement [ref:campbell-hip|p.218/221]"
+            }
+          ]
+        },
+        {
+          "type": "pearl",
+          "text": "Cement timing varies with brand, temperature and humidity. Runny cement carries blood and debris and gives a weak mantle; too late and the stem cannot be seated [ref:campbell-hip|p.220]"
         }
       ]
     },
