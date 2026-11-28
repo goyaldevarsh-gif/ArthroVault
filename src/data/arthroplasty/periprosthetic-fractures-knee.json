@@ -1,0 +1,350 @@
+{
+ "id": "periprosthetic-fractures-knee",
+ "title": "Periprosthetic Fractures Around Total Knee Replacement",
+ "shortTitle": "Periprosthetic fracture (knee)",
+ "category": "arthroplasty",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Supracondylar femoral and tibial fractures around a TKA: risk factors, Rorabeck classification, treatment algorithm and fixation options.",
+ "tags": [
+  "periprosthetic fracture",
+  "supracondylar",
+  "Rorabeck",
+  "Felix",
+  "retrograde nail",
+  "locked plate",
+  "distal femoral replacement",
+  "notching"
+ ],
+ "illustration": "figures/rorabeck.webp",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-knee",
+   "type": "textbook",
+   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "cora-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Supracondylar femoral fracture above a TKA is uncommon (0.3% to 2%). The anterior flange of condylar-type femoral components creates a stress riser at its upper junction with weaker supracondylar bone [ref:campbell-knee|p.468]. Tibial fractures below a TKA are less common still [ref:campbell-knee|p.469]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Reported risk factors: anterior femoral notching, osteoporosis, rheumatoid arthritis, steroid use, female gender, revision arthroplasty and neurological disorders [ref:campbell-knee|p.468].",
+      "Notching is debated: Lesh et al. found 30.5% of periprosthetic supracondylar fractures were associated with a notched femur, but in a later series of 1089 TKAs, 30% were notched and both fractures occurred in femurs without notching [ref:campbell-knee|p.468].",
+      "After fixation, final function depends on alignment, patellofemoral function, implant fixation and early range of motion [ref:campbell-knee|p.470]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "image",
+     "src": "figures/rorabeck.webp",
+     "alt": "Periprosthetic fractures around a TKA",
+     "caption": "Illustration of periprosthetic femoral and tibial fracture patterns around a knee replacement (illustrative, not a patient image).",
+     "kind": "illustrative"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "primary-tka",
+      "revision-tka",
+      "periprosthetic-fractures-hip"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Campbell's chapter does not describe the OPD or emergency assessment of these fractures. Content under development — source verification pending."
+    },
+    {
+     "type": "pending",
+     "note": "Examination, bone-quality and medical-fitness assessment to be added from a cited source."
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Question on the film",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Is the fracture displaced?",
+       "Separates Rorabeck type I from II [ref:campbell-knee|p.469]"
+      ],
+      [
+       "Is the femoral component stable or loose?",
+       "Type III means an unstable prosthesis, with or without displacement [ref:campbell-knee|p.469]"
+      ],
+      [
+       "Does the fracture reach the fixation surface of the component?",
+       "Revision with a long stem may be needed [ref:campbell-knee|p.469]"
+      ],
+      [
+       "Bone quality (good or poor)",
+       "Decides between fixation and revision or allograft composite in the algorithm [ref:campbell-knee|p.470]"
+      ]
+     ],
+     "caption": "What decides treatment"
+    },
+    {
+     "type": "paragraph",
+     "text": "Femoral notching is judged on the lateral film; its link to fracture is disputed [ref:campbell-knee|p.468]."
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "title": "Classifications",
+   "kind": "classification",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Rorabeck type (supracondylar femur)",
+      "Definition"
+     ],
+     "rows": [
+      [
+       "I",
+       "Undisplaced fracture, prosthesis stable"
+      ],
+      [
+       "II",
+       "Displaced fracture, prosthesis stable"
+      ],
+      [
+       "III",
+       "Unstable prosthesis, with or without fracture displacement"
+      ]
+     ],
+     "caption": "Rorabeck, Angliss and Lewis [ref:campbell-knee|p.469]"
+    },
+    {
+     "type": "paragraph",
+     "text": "Tibial fractures below a TKA are classified by Felix, Stuart and Hanssen by location, implant stability and timing (intraoperative or postoperative), shown in Campbell Fig. 7.84 [ref:campbell-knee|p.469/470]. The individual type definitions are not reproduced in the text we hold. Content under development — source verification pending."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Supracondylar periprosthetic fracture: treatment algorithm",
+     "root": {
+      "label": "Supracondylar periprosthetic fracture",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Type I: undisplaced, prosthesis stable",
+        "node": {
+         "label": "Closed treatment",
+         "tone": "action",
+         "note": "Brace [ref:campbell-knee|p.470]"
+        }
+       },
+       {
+        "label": "Type II: displaced, prosthesis stable",
+        "node": {
+         "label": "Bone quality?",
+         "tone": "decision",
+         "branches": [
+          {
+           "label": "Good",
+           "node": {
+            "label": "ORIF",
+            "tone": "action",
+            "note": "IM rod, plate and screws, or external fixation [ref:campbell-knee|p.470]"
+           }
+          },
+          {
+           "label": "Poor",
+           "node": {
+            "label": "Closed reduction and brace",
+            "tone": "action",
+            "note": "[ref:campbell-knee|p.470]"
+           }
+          }
+         ]
+        }
+       },
+       {
+        "label": "Type III: prosthesis unstable",
+        "node": {
+         "label": "Bone quality?",
+         "tone": "decision",
+         "branches": [
+          {
+           "label": "Good",
+           "node": {
+            "label": "Stemmed revision ± ORIF",
+            "tone": "action",
+            "note": "With bone graft [ref:campbell-knee|p.470]"
+           }
+          },
+          {
+           "label": "Poor",
+           "node": {
+            "label": "Stemmed revision, allograft composite or custom TKA",
+            "tone": "action",
+            "note": "[ref:campbell-knee|p.470]"
+           }
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "source": "Campbell 14th ed., Fig. 7.83, p. 470 (redrawn as a text flowchart; Type III branches follow the figure's labels)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Option",
+      "Notes from Campbell"
+     ],
+     "rows": [
+      [
+       "Retrograde IM nail",
+       "Authors' series: 11 of 13 fractures (85%) in 12 patients healed primarily, mean 16 weeks [ref:campbell-knee|p.468]"
+      ],
+      [
+       "Locked distal plating",
+       "Indirect reduction, little soft-tissue stripping, fixed-angle screws, early motion reported [ref:campbell-knee|p.468]"
+      ],
+      [
+       "Blade plate, condylar screw plate, buttress plate with grafting; Rush pins",
+       "Other operative methods described [ref:campbell-knee|p.468]"
+      ],
+      [
+       "Hinged brace and limited weight bearing",
+       "Recommended early in osteoporotic or non-compliant patients [ref:campbell-knee|p.468]"
+      ],
+      [
+       "Long-stem revision ± strut allograft",
+       "If the fracture reaches the fixation surface or the component is loose [ref:campbell-knee|p.469]"
+      ],
+      [
+       "Distal femoral allograft-prosthetic composite",
+       "Kassab et al.: graft-host junction united in 9 of 10 with severe osteoporosis; 3 reoperations [ref:campbell-knee|p.469]"
+      ],
+      [
+       "Distal femoral replacement",
+       "Consider in older patients with comminuted or osteoporotic bone [ref:campbell-knee|p.468]"
+      ]
+     ],
+     "caption": "Fixation and revision options"
+    },
+    {
+     "type": "warning",
+     "text": "Some TKA designs cannot take a retrograde nail: a closed intercondylar box, a narrow intercondylar dimension, or a stemmed implant. The box can be opened with a burr, or an antegrade nail used. Check the manufacturer's information on compatible implants [ref:campbell-knee|p.468].",
+     "title": "Implant check before nailing"
+    },
+    {
+     "type": "paragraph",
+     "text": "Tibial fractures: loose implants are revised with bone grafting and stemmed implants as needed; nondisplaced fractures with well-fixed implants are treated nonoperatively; displaced fractures with well-fixed implants are fixed internally [ref:campbell-knee|p.469]."
+    },
+    {
+     "type": "warning",
+     "text": "If the femur is notched inadvertently, Lesh et al. advised avoiding manipulation and considering a stemmed femoral component if the notch is found intraoperatively [ref:campbell-knee|p.468].",
+     "title": "Intraoperative notch"
+    },
+    {
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "Campbell's Operative Orthopaedics, 14th ed., Ch. 7",
+     "text": "Treatment algorithm and authors' nailing series are textbook-level evidence (case series). Age at fracture predicts outcome, with high 1-year mortality in older patients [ref:campbell-knee|p.468]. Pending: registry and comparative data from primary papers.",
+     "refIds": [
+      "campbell-knee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "pending",
+     "note": "Step-by-step nailing and locked plating technique to be written from a cited source."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Older patients have a high mortality rate 1 year after surgery [ref:campbell-knee|p.468].",
+      "Three of 10 allograft-composite patients needed reoperation in the Kassab series [ref:campbell-knee|p.469]."
+     ]
+    },
+    {
+     "type": "pending",
+     "note": "Nonunion, malunion, infection and stiffness rates to be added from cited series."
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 8,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Campbell mentions early range of motion with plating and a hinged brace with limited weight bearing in osteoporotic or non-compliant patients [ref:campbell-knee|p.468]. A phase-wise protocol needs a cited source. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  }
+ ]
+}
