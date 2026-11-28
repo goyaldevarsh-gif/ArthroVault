@@ -1,0 +1,408 @@
+{
+ "id": "patellar-instability",
+ "title": "Patellar Instability and MPFL Reconstruction",
+ "shortTitle": "Patellar instability",
+ "category": "arthroscopy",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Lateral patellar instability: history and examination, X-ray, CT and MRI measures (patellar height, TT-TG, trochlear dysplasia), when to reef versus reconstruct, and a stepwise MPFL reconstruction with semitendinosus graft.",
+ "tags": [
+  "patellar instability",
+  "MPFL",
+  "Caton-Deschamps",
+  "TT-TG",
+  "trochlear dysplasia",
+  "patella alta",
+  "J sign",
+  "reefing",
+  "tibial tubercle"
+ ],
+ "illustration": "illustrations/knee-anatomy.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-knee",
+   "type": "textbook",
+   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Most patients with mild to moderate lateral patellar instability do well with arthroscopic reefing of the lax medial patellofemoral ligament (MPFL), reported with success rates above 90% and few complications. A graft reconstruction is kept for severe cases, poor native tissue or marked trochlear dysplasia [ref:aana-knee|p.145/146]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Arthroscopic reefing (APR)",
+      "MPFL reconstruction with graft"
+     ],
+     "rows": [
+      [
+       "Best for",
+       "Mild to moderate instability, lateral subluxation, open growth plates [ref:aana-knee|p.145]",
+       "Severe instability, severe J sign (3–4 quadrants), severe trochlear dysplasia, poor native tissue [ref:aana-knee|p.146]"
+      ],
+      [
+       "Avoid when",
+       "Previous failed reefing; poor tissue (old scarring, radiation, Ehlers-Danlos) [ref:aana-knee|p.146]",
+       "—"
+      ],
+      [
+       "Downsides",
+       "Not for severe dysplasia",
+       "Open procedure; complications reported in up to 26% (patellar fracture, overtightening, non-isometric graft) [ref:aana-knee|p.145]"
+      ]
+     ],
+     "caption": "Choosing the operation"
+    },
+    {
+     "type": "pearl",
+     "text": "Surgery for graft reconstruction is advised after at least 2 documented patellar instability events with a confirming examination showing excess lateral patellar laxity, and an examination under anaesthesia [ref:aana-knee|p.171].",
+     "title": "Indication in the MPFL chapter"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "mpfl-reconstruction",
+      "cartilage-restoration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation (OPD)",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "History: the instability event, previous events, mechanical symptoms (locking, catching), crepitus [ref:aana-knee|p.162].",
+      "Effusion: acute traumatic events give moderate or severe effusion; a large tense effusion should raise the possibility of an osteochondral fracture [ref:aana-knee|p.162].",
+      "Range of motion: a block can mean a symptomatic loose body. Check cruciate and collateral ligaments [ref:aana-knee|p.162]."
+     ],
+     "title": "History and general examination"
+    },
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "Patellar translation",
+       "purpose": "Detect MPFL laxity.",
+       "howTo": "Knee at 30° flexion, translate the patella laterally.",
+       "positive": "More than 2 quadrants (about 10 mm).",
+       "significance": "Increased laxity. The chapter authors' recommended best test [ref:aana-knee|p.162].",
+       "limitations": "Patient guarding gives false negatives; intra-articular anaesthetic can help [ref:aana-knee|p.162]."
+      },
+      {
+       "name": "Patellar apprehension",
+       "purpose": "Support MPFL injury.",
+       "howTo": "Lateral translation of the patella.",
+       "positive": "Patient apprehension.",
+       "significance": "Supports MPFL injury [ref:aana-knee|p.162].",
+       "limitations": "Guarding can mask it."
+      },
+      {
+       "name": "Check-rein sign and medial tenderness",
+       "purpose": "Other signs of MPFL injury.",
+       "howTo": "Feel for the endpoint during translation; palpate the medial retinaculum.",
+       "positive": "No endpoint; tenderness along the medial retinaculum.",
+       "significance": "Other signs of MPFL injury [ref:aana-knee|p.162]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray, CT and MRI Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Study",
+      "What it shows"
+     ],
+     "rows": [
+      [
+       "Standing AP",
+       "Avulsion fractures, loose bodies [ref:aana-knee|p.163]"
+      ],
+      [
+       "True lateral at 30° flexion",
+       "Patellar height and trochlear dysplasia [ref:aana-knee|p.163]"
+      ],
+      [
+       "Axial (skyline) at 30° or 45°",
+       "Subluxation, dislocation, avulsion fractures [ref:aana-knee|p.163]"
+      ],
+      [
+       "CT",
+       "Characterises avulsion or osteochondral fractures and loose bodies; trochlear dysplasia [ref:aana-knee|p.163]"
+      ],
+      [
+       "Stress axial view at 30°",
+       "Side-to-side increase of 3.7 mm or more in lateral translation is abnormal [ref:aana-knee|p.163]"
+      ],
+      [
+       "MRI",
+       "Site and degree of medial soft-tissue injury; osteochondral injury and loose bodies. Tears are commonly near the femoral attachment, but can be midsubstance or off the patella [ref:aana-knee|p.163]"
+      ]
+     ],
+     "caption": "What each study adds"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Measurement",
+      "Abnormal",
+      "Action suggested"
+     ],
+     "rows": [
+      [
+       "Patellar height (Caton-Deschamps: distance from the lower edge of the patellar articular surface to the upper edge of the tibial plateau, divided by the patellar articular length)",
+       "1.2 or more = patella alta [ref:aana-knee|p.164]",
+       "Consider tibial tubercle osteotomy and distalisation [ref:aana-knee|p.164]"
+      ],
+      [
+       "TT-TG distance (axial CT or MRI; MRI may underestimate versus CT)",
+       "20 mm or more [ref:aana-knee|p.164]",
+       "Consider tibial tubercle medialisation [ref:aana-knee|p.164]"
+      ],
+      [
+       "Crossing sign (true lateral)",
+       "Trochlear floor crosses the anterior border of both condyles = trochlear dysplasia [ref:aana-knee|p.164]",
+       "Severe dysplasia challenges MPFL reconstruction [ref:aana-knee|p.164]"
+      ],
+      [
+       "Trochlear prominence",
+       "More than 3 mm on lateral view correlates with dysplasia [ref:aana-knee|p.164]",
+       "—"
+      ]
+     ],
+     "caption": "Planning measurements"
+    },
+    {
+     "type": "image",
+     "alt": "Example axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1) — licensed image to be added",
+     "caption": "Example axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1) — licensed image to be added",
+     "kind": "placeholder"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Choosing treatment in recurrent patellar instability",
+     "root": {
+      "label": "Recurrent lateral instability, confirmed on exam",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Mild or moderate; native tissue good; or open physes",
+        "node": {
+         "label": "Arthroscopic reefing (APR)",
+         "tone": "action",
+         "note": "[ref:aana-knee|p.145/146]"
+        }
+       },
+       {
+        "label": "Severe, J sign 3–4 quadrants, severe trochlear dysplasia, or poor tissue",
+        "node": {
+         "label": "MPFL reconstruction with graft",
+         "tone": "action",
+         "note": "Possibly with tubercle osteotomy [ref:aana-knee|p.146]"
+        }
+       },
+       {
+        "label": "Associated deformity",
+        "node": {
+         "label": "Add a bony procedure",
+         "tone": "decision",
+         "branches": [
+          {
+           "label": "Caton-Deschamps 1.2 or more",
+           "node": {
+            "label": "Tubercle distalisation",
+            "tone": "action",
+            "note": "[ref:aana-knee|p.164]"
+           }
+          },
+          {
+           "label": "TT-TG 20 mm or more",
+           "node": {
+            "label": "Tubercle medialisation",
+            "tone": "action",
+            "note": "[ref:aana-knee|p.164]"
+           }
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "source": "AANA Knee, Ch. 11 (pp. 145-146) and Ch. 12 (pp. 164, 171)"
+    },
+    {
+     "type": "pending",
+     "note": "Acute dislocation, non-operative care, and the evidence comparing reefing with reconstruction (the chapter cites studies; none checked yet) need cited sources."
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique (MPFL reconstruction)",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Supine, small bump under the hip, knee slightly flexed. Arthroscopy first if needed to stage cartilage or exclude severe patellofemoral arthritis; mini C-arm for the femoral pin [ref:aana-knee|p.165]."
+    },
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "1. Examination under anaesthesia",
+       "detail": "More than 10 mm of lateral translation and no endpoint at 30° confirms laxity [ref:aana-knee|p.165]"
+      },
+      {
+       "title": "2. Harvest semitendinosus",
+       "detail": "2–3 cm incision 2 cm medial and distal to the tibial tubercle, avoid cutting too deep (superficial MCL). Closed stripper preferred [ref:aana-knee|p.165/166]"
+      },
+      {
+       "title": "3. Prepare the graft",
+       "detail": "Size to 240 mm and fold to 120 mm doubled (not under 120). Baseball stitches on both free ends [ref:aana-knee|p.166]"
+      },
+      {
+       "title": "4. Patellar tunnels",
+       "detail": "Two 4.5 mm tunnels from the medial border to the anterior surface: one at the upper pole, one two-thirds down. Do not place the distal tunnel below the native MPFL insertion [ref:aana-knee|p.166/167]"
+      },
+      {
+       "title": "5. Soft-tissue interval",
+       "detail": "Develop between layers 2 and 3 (preferred) from the patella to the medial epicondyle. Keep the graft extra-articular [ref:aana-knee|p.167]"
+      },
+      {
+       "title": "6. Femoral tunnel",
+       "detail": "Pin about 9 mm proximal and 5 mm posterior to the medial epicondyle, checked on lateral fluoroscopy. Check isometry with a suture through ROM and move the pin distally (lengthens in flexion) or proximally (lengthens in extension) [ref:aana-knee|p.167/168]"
+      },
+      {
+       "title": "7. Ream and fix",
+       "detail": "Blind tunnel 6–7 mm, at least 20 mm deep (preferred 25 mm). Interference screw 20–25 mm [ref:aana-knee|p.169]"
+      },
+      {
+       "title": "8. Patellar side and tension",
+       "detail": "Pass the arms through the patellar tunnels, double back and suture with two figure-8 sutures. Check for a firm endpoint and 7–9 mm lateral displacement at 30°. Graft lax through ROM, tight only when the patella is pushed laterally [ref:aana-knee|p.169/170]"
+      },
+      {
+       "title": "9. Close",
+       "detail": "Suture native MPFL to the graft, close the retinaculum [ref:aana-knee|p.170]"
+      }
+     ],
+     "title": "MPFL reconstruction, semitendinosus graft (AANA Ch. 12)"
+    },
+    {
+     "type": "warning",
+     "text": "A non-anatomic femoral tunnel reliably gives poor results, and an overtensioned graft causes a painful overconstrained patella [ref:aana-knee|p.170].",
+     "title": "Critical points"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Problem",
+      "How the authors handle it"
+     ],
+     "rows": [
+      [
+       "Short graft (under 240 mm, or large patient)",
+       "Consent for allograft and have one ready [ref:aana-knee|p.170]"
+      ],
+      [
+       "Patellar bone bridge breaks",
+       "Second exit hole more laterally, or a transverse tunnel with button fixation [ref:aana-knee|p.170]"
+      ],
+      [
+       "Overconstraint or non-anatomic tunnel",
+       "Avoid: graft must be lax through ROM [ref:aana-knee|p.170]"
+      ],
+      [
+       "Prominent screw",
+       "Bury the screw. Avoid removal within 6 months and until fully rehabilitated [ref:aana-knee|p.170/171]"
+      ],
+      [
+       "Patellar fracture",
+       "Standard AO fixation [ref:aana-knee|p.171]"
+      ],
+      [
+       "Stiffness",
+       "Avoid combining with procedures needing motion restriction [ref:aana-knee|p.171]"
+      ]
+     ],
+     "caption": "MPFL reconstruction"
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Early",
+       "timing": "First 6 weeks",
+       "goals": [
+        "Restore motion and quadriceps control; preserving motion is key [ref:aana-knee|p.170]"
+       ],
+       "weightBearing": "As tolerated at once in a drop-lock or extension brace [ref:aana-knee|p.170]",
+       "rom": "Passive ROM from the start; if under 90° flexion at 6 weeks, increase therapy; manipulation under anaesthesia may be needed at 9–12 weeks [ref:aana-knee|p.170]",
+       "exercises": [
+        "Resisted closed-chain exercises as soon as possible [ref:aana-knee|p.170]",
+        "Brace for ambulation up to 6 weeks until quadriceps control returns [ref:aana-knee|p.170]"
+       ]
+      },
+      {
+       "phase": "Return to sport",
+       "timing": "When criteria met",
+       "criteria": [
+        "Full range of motion [ref:aana-knee|p.170]",
+        "At least 80% quadriceps strength compared with the other limb [ref:aana-knee|p.170]"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
