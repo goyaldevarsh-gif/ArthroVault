@@ -1,0 +1,311 @@
+{
+ "id": "multiligament-knee",
+ "title": "Multiligament Knee Injury and Knee Dislocation",
+ "shortTitle": "Multiligament knee",
+ "description": "Knee dislocation: neurovascular check, ligament-by-ligament examination, imaging, timing and staging of surgery, and the order of reconstruction.",
+ "tags": [
+  "knee dislocation",
+  "multiligament",
+  "PLC",
+  "PMC",
+  "dial test",
+  "ankle-brachial index",
+  "staging",
+  "hinged external fixator"
+ ],
+ "illustration": "illustrations/acl.svg",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A multiligament-injured knee is a knee dislocation until proven otherwise. Check circulation and nerves first, then plan the timing, repair versus reconstruction, order of ligaments and staging [ref:aana-knee|p.472/473]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Tibial or peroneal nerve injury occurs in up to 25% of dislocated knees [ref:aana-knee|p.472].",
+      "Three- or four-ligament injuries do better with reconstruction than repair, especially of the posteromedial and posterolateral corners [ref:aana-knee|p.473].",
+      "Recurrent instability, arthrofibrosis and persistent pain are the commonest complications; unplanned repeat surgery in up to 28% [ref:aana-knee|p.473]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "acl-reconstruction",
+      "pcl-reconstruction",
+      "meniscus-repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Do a full neurovascular examination at first presentation, with bilateral pulses; measure ankle-brachial indices if pulses, colour or warmth differ. An index under 0.9 needs arterial ultrasound or CT angiography, and any vascular repair comes before orthopaedic surgery [ref:aana-knee|p.472]."
+    },
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "Lachman",
+       "purpose": "ACL",
+       "howTo": "Standard Lachman test.",
+       "positive": "Positive test.",
+       "significance": "ACL injury [ref:aana-knee|p.472]"
+      },
+      {
+       "name": "Posterior drawer and tibial sag",
+       "purpose": "PCL",
+       "howTo": "Posterior drawer; look for posterior tibial sag.",
+       "positive": "Positive drawer or sag.",
+       "significance": "PCL injury [ref:aana-knee|p.472]"
+      },
+      {
+       "name": "Varus and valgus stress at 20–30°",
+       "purpose": "LCL and MCL",
+       "howTo": "Varus stress for the LCL, valgus for the MCL, at 20–30° flexion.",
+       "positive": "Laxity compared with the other side.",
+       "significance": "Lateral or medial collateral injury [ref:aana-knee|p.472]"
+      },
+      {
+       "name": "Dial test",
+       "purpose": "Posterolateral corner",
+       "howTo": "Prone, knees at 30° and 90°.",
+       "positive": "Side-to-side difference of 10–15° at 30° = isolated PLC; also at 90° = PLC plus PCL.",
+       "significance": "PLC and PCL [ref:aana-knee|p.472]"
+      },
+      {
+       "name": "Anterior drawer in neutral then external rotation",
+       "purpose": "Posteromedial corner",
+       "howTo": "Anterior drawer with the foot neutral, then in external rotation.",
+       "positive": "More anteromedial rotation in external rotation.",
+       "significance": "PMC injury [ref:aana-knee|p.472]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray and MRI Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Study",
+      "Use"
+     ],
+     "rows": [
+      [
+       "MRI",
+       "Extent of ligament injury; meniscal tears and chondral defects [ref:aana-knee|p.472]"
+      ],
+      [
+       "Stress X-rays (varus, valgus, posterior) against the other knee",
+       "Degree of medial, lateral and PCL instability [ref:aana-knee|p.472]"
+      ],
+      [
+       "Fluoroscopic stress exam under anaesthesia",
+       "Confirms clinical and MRI findings [ref:aana-knee|p.472]"
+      ]
+     ],
+     "caption": "Imaging"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Timing and Staging",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Planning surgery",
+     "root": {
+      "label": "Knee dislocation or multiligament injury",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Abnormal vascular exam (ABI under 0.9) or severe soft-tissue injury",
+        "node": {
+         "label": "Treat vascular or soft tissue first",
+         "tone": "stop",
+         "note": "Delay ligament surgery; stabilise fractures before soft tissue work [ref:aana-knee|p.472]"
+        }
+       },
+       {
+        "label": "Stable physiology and skin",
+        "node": {
+         "label": "Surgery within 2–4 weeks",
+         "tone": "action",
+         "note": "Authors' preference; early stabilisation may lower arthrofibrosis [ref:aana-knee|p.473]"
+        }
+       },
+       {
+        "label": "Three or four ligaments",
+        "node": {
+         "label": "Consider staging in two operations",
+         "tone": "decision",
+         "branches": [
+          {
+           "label": "Reasons",
+           "node": {
+            "label": "Long anaesthesia and infection risk; planned manipulation or lysis; different rehab at different stages",
+            "tone": "action",
+            "note": "[ref:aana-knee|p.473]"
+           }
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "source": "AANA Knee, Ch. 34 (pp. 472-473)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Choice",
+      "Authors' preference"
+     ],
+     "rows": [
+      [
+       "Repair vs reconstruction",
+       "Repair identifiable native tissue and add reconstruction (belt and braces) [ref:aana-knee|p.473]"
+      ],
+      [
+       "Grafts",
+       "Allograft often, to spare native tissue [ref:aana-knee|p.473]"
+      ],
+      [
+       "Senior author's staging",
+       "Early PMC, PLC and PCL; ACL reconstruction delayed to 6 weeks [ref:aana-knee|p.473]"
+      ],
+      [
+       "Hinged external fixator",
+       "Consider for four-ligament injury, fracture-dislocation, flexion deformity over 15°, or chronic dislocation; protects the reconstruction while allowing early motion [ref:aana-knee|p.474]"
+      ]
+     ],
+     "caption": "Decisions"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Supine on a radiolucent bed, no leg holder, single mid-thigh post only; arthroscopic portals standard, open approaches as needed [ref:aana-knee|p.475].",
+      "Figure-4 position at about 70° for open PCL or PMC work to protect the posterior neurovascular structures; flex the knee to relax the peroneal nerve for the PLC approach [ref:aana-knee|p.475].",
+      "Anatomic restoration is the aim: PMC needs the superficial MCL, posterior oblique ligament and semimembranosus direct head; PLC needs the LCL, popliteus and popliteofibular ligament [ref:aana-knee|p.476]."
+     ],
+     "title": "Set-up and principles"
+    },
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "1. Diagnostic arthroscopy",
+       "detail": "Treat chondral and meniscal pathology first [ref:aana-knee|p.476]"
+      },
+      {
+       "title": "2. Posteromedial approach",
+       "detail": "PCL reconstruction, then PMC [ref:aana-knee|p.476]"
+      },
+      {
+       "title": "3. Posterolateral approach",
+       "detail": "Then the PLC reconstruction [ref:aana-knee|p.476]"
+      },
+      {
+       "title": "4. Tension",
+       "detail": "Tension all reconstructions at the end, so the exact order can change with the number of ligaments [ref:aana-knee|p.476]"
+      }
+     ],
+     "title": "Senior author's sequence"
+    },
+    {
+     "type": "paragraph",
+     "text": "The authors prefer a double-bundle tibial inlay PCL, a modified two-tailed PLC, a modified loop PMC and a quadrupled-tendon suspensory ACL; full steps are published elsewhere and are not reproduced [ref:aana-knee|p.475]."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Missed PMC or PLC injury causes persistent instability and early ACL or PCL failure [ref:aana-knee|p.479].",
+      "Wound breakdown or infection if the skin and swelling are not suitable [ref:aana-knee|p.479].",
+      "Neurovascular injury: saphenous nerve and vein, tibial nerve, popliteal vessels (posteromedial approach); peroneal nerve (posterolateral) [ref:aana-knee|p.479]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Early",
+       "timing": "First 6 weeks",
+       "goals": [
+        "Early, progressive motion [ref:aana-knee|p.479]"
+       ],
+       "weightBearing": "Immediate, with a brace or the hinged fixator locked in extension [ref:aana-knee|p.479]",
+       "rom": "CPM 0–60° from day 1; progress as quadriceps recovers; with a hinge, lock in full extension and in maximum flexion for at least 1 hour a day [ref:aana-knee|p.479]"
+      },
+      {
+       "phase": "After 6 weeks",
+       "timing": "6 weeks onward",
+       "exercises": [
+        "Hinge removed and ACL reconstruction done, then the surgeon's ACL protocol [ref:aana-knee|p.479]"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "category": "arthroscopy",
+ "joint": "knee",
+ "group": "Knee",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-knee",
+   "type": "textbook",
+   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "meniscal-transplantation",
+ "title": "Meniscal Allograft Transplantation",
+ "shortTitle": "Meniscal transplant",
+ "description": "Selecting patients, sizing and preserving the allograft, lateral dovetail and medial double bone plug techniques, rehabilitation and outcomes.",
+ "tags": [
+  "meniscal transplant",
+  "allograft",
+  "dovetail",
+  "bone plug",
+  "Pollard sizing",
+  "fresh-frozen"
+ ],
+ "illustration": "illustrations/meniscus-tears.svg",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Meniscal allograft transplantation is for pain in a meniscus-deficient compartment after nonsurgical care has failed. The goal is less pain and more activity. Because of the lack of evidence, patients should not be told it will delay or prevent osteoarthritis [ref:aana-knee|p.116]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Indications",
+      "Controversial",
+      "Contraindications"
+     ],
+     "rows": [
+      [
+       "Most of the meniscus removed; pain in that compartment; chondromalacia no worse than grade III; stable knee; typically under 55 years [ref:aana-knee|p.116]",
+       "Isolated full-thickness chondral defect, limb malalignment, age over 55; ligament laxity must be addressed [ref:aana-knee|p.116/117]",
+       "Advanced arthritis (main one), infection history, inflammatory arthropathy, synovial disease, morbid obesity; grade IV chondromalacia unless the defect is focal and treatable [ref:aana-knee|p.116/117]"
+      ]
+     ],
+     "caption": "Selection"
+    },
+    {
+     "type": "pearl",
+     "text": "A meniscus-deficient ACL-deficient knee needs ACL reconstruction before or, more often, at the same time as the transplant [ref:aana-knee|p.116/117].",
+     "title": "Ligaments"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "meniscus-repair",
+      "acl-reconstruction",
+      "cartilage-restoration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation (OPD)",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Pain localised to the area of meniscus excision is the best test [ref:aana-knee|p.117].",
+      "Palpate the joint line for tenderness, look for effusion, and assess ligament laxity and limb alignment. Range of motion is usually preserved [ref:aana-knee|p.117].",
+      "Get old operative notes and photographs to judge how much meniscus and cartilage remain [ref:aana-knee|p.116].",
+      "Check the whole leg, the other limb and core strength for other contributors [ref:aana-knee|p.117]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray and MRI Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Study",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Weight-bearing AP in full extension; weight-bearing PA at 45° flexion; true lateral; axial patellofemoral view",
+       "Joint space, and spurring or condylar flattening that show more arthritis than the joint space suggests [ref:aana-knee|p.117]"
+      ],
+      [
+       "Long-leg alignment film",
+       "Any question of malalignment or gait abnormality [ref:aana-knee|p.118]"
+      ],
+      [
+       "MRI",
+       "Other pathology and bone stress reaction [ref:aana-knee|p.118]"
+      ],
+      [
+       "Magnification marker on the cassette, 2 orthogonal views",
+       "If X-rays are used for graft sizing [ref:aana-knee|p.118]"
+      ]
+     ],
+     "caption": "Imaging"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sizing step (Pollard method)",
+      "How"
+     ],
+     "rows": [
+      [
+       "Width",
+       "Peak of the tibial eminence to the edge of the plateau on the AP film [ref:aana-knee|p.118]"
+      ],
+      [
+       "Length",
+       "Sagittal length of the plateau on the lateral film; medial meniscus about 80% and lateral about 70% of plateau length [ref:aana-knee|p.118]"
+      ],
+      [
+       "Tolerance",
+       "A 5% difference is commonly accepted; err on bigger because shrinkage averages 7% in the author's study [ref:aana-knee|p.118]"
+      ]
+     ],
+     "caption": "Sizing from plain films"
+    },
+    {
+     "type": "paragraph",
+     "text": "Oversized grafts raise forces across the cartilage; undersized grafts load the repair more [ref:aana-knee|p.118]."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Planning and Graft Choice",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Choice",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "Preservation",
+       "Fresh-frozen is most common. Fresh carries infection and immune load; cryopreservation costs more without better results; freeze-drying alters properties and is not recommended [ref:aana-knee|p.118/119]"
+      ],
+      [
+       "Source",
+       "AATB-certified tissue banks [ref:aana-knee|p.119]"
+      ],
+      [
+       "Donor age",
+       "Under 45 years; tensile strength and collagen content do not vary in donors 15–44 [ref:aana-knee|p.119]"
+      ],
+      [
+       "Malalignment",
+       "Many surgeons osteotomise if the axis is a few degrees beyond the other knee, correcting to the contralateral tibial spine; staged or simultaneous [ref:aana-knee|p.117]"
+      ],
+      [
+       "Cartilage defect",
+       "An isolated defect can be treated at the same time; do the meniscus first because many cartilage fixations are not durable early [ref:aana-knee|p.117/129]"
+      ]
+     ],
+     "caption": "Decisions before the case"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Supine, thigh tourniquet (inflate only for the arthrotomy), posteromedial and posterolateral corners accessible for inside-out repair [ref:aana-knee|p.119].",
+      "Make the portal opposite the affected side first and line the working portal up with the horn attachments with a spinal needle [ref:aana-knee|p.119].",
+      "Do not open the graft until diagnostic arthroscopy confirms the patient is suitable [ref:aana-knee|p.119].",
+      "Debride the remnant to a 1–2 mm rim; keep horn attachments as guides; mini-arthrotomy beside the patellar tendon plus a posterior incision for sutures [ref:aana-knee|p.119]."
+     ],
+     "title": "Set-up"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Lateral: dovetail",
+      "Medial: double bone plug"
+     ],
+     "rows": [
+      [
+       "Recipient bed",
+       "Shallow trough, osteotome, 6 mm then 7 mm drill to a 10 mm deep slot, rasp along the tibial slope [ref:aana-knee|p.119/120]",
+       "60° guide to the posterior horn, 7 mm tibial tunnel with shuttle suture [ref:aana-knee|p.126]"
+      ],
+      [
+       "Graft",
+       "Hemitibial plateau cut to match the slot with three jigs [ref:aana-knee|p.120]",
+       "Posterior plug 6 mm × 8 mm (cored 8 mm), anterior plug 8 mm × 10 mm [ref:aana-knee|p.126]"
+      ],
+      [
+       "Fixation",
+       "Reduction suture, then repair rim: inside-out posterior and middle, outside-in anterior, 8–10 sutures in total [ref:aana-knee|p.126]",
+       "Posterior plug first, then middle sutures, then the anterior plug (suture, or press-fit once experienced) [ref:aana-knee|p.127]"
+      ]
+     ],
+     "caption": "Two techniques"
+    },
+    {
+     "type": "warning",
+     "text": "Anatomic placement of the bone bridge or plugs is essential to prevent graft extrusion [ref:aana-knee|p.119]. With a combined ACL reconstruction, finish all bone preparation first and place the meniscal graft before the ACL graft to avoid tunnel overlap [ref:aana-knee|p.127/128].",
+     "title": "Pitfalls"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications and Results",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Overall complication rate",
+       "21.3% (meta-analysis of 44 studies, Elattar); early series up to 50% [ref:aana-knee|p.129]"
+      ],
+      [
+       "Graft tear",
+       "Commonest complication; 45 tears in 547 patients (8.2%) in Matava's review [ref:aana-knee|p.129]"
+      ],
+      [
+       "10-year survival",
+       "74.2% medial, 69.8% lateral (Verdonk, 100 patients) [ref:aana-knee|p.129]"
+      ],
+      [
+       "Immune reaction",
+       "About 1% with fresh-frozen acellular grafts; no HIV transmission reported [ref:aana-knee|p.129]"
+      ],
+      [
+       "Arthrofibrosis",
+       "Greater concern than after routine repair; avoid overtightening posterior sutures [ref:aana-knee|p.129]"
+      ]
+     ],
+     "caption": "As quoted in the chapter"
+    },
+    {
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "AANA Knee, Ch. 9",
+     "text": "Figures are the chapter author's citations of case series and reviews; original papers not yet checked [ref:aana-knee|p.129].",
+     "refIds": [
+      "aana-knee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Protection",
+       "timing": "0–4 weeks",
+       "goals": [
+        "Control pain and swelling; get full extension [ref:aana-knee|p.129]"
+       ],
+       "weightBearing": "Limited [ref:aana-knee|p.129]",
+       "rom": "Brace, flexion limited to 90° [ref:aana-knee|p.129]"
+      },
+      {
+       "phase": "Loading",
+       "timing": "4 weeks to 4 months",
+       "weightBearing": "Full from 4 weeks [ref:aana-knee|p.129]",
+       "rom": "Unrestricted from 4 weeks [ref:aana-knee|p.129]",
+       "exercises": [
+        "Stationary bike with low resistance and straight-leg swimming from 4 weeks",
+        "Progressive low-impact strengthening once gait is normal",
+        "Jogging usually after 4 months (author allows from 12 weeks) [ref:aana-knee|p.129]"
+       ]
+      },
+      {
+       "phase": "Return",
+       "timing": "4–6 months",
+       "exercises": [
+        "Strength, core and balance"
+       ],
+       "criteria": [
+        "Strength and endurance comparable to the other leg and normal agility testing for release at 6 months [ref:aana-knee|p.129]",
+        "Do not expect a return to unlimited high-impact or contact sport [ref:aana-knee|p.129]"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "category": "arthroscopy",
+ "joint": "knee",
+ "group": "Knee",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-knee",
+   "type": "textbook",
+   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ]
+}

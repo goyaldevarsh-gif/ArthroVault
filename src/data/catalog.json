@@ -268,19 +268,13 @@
     },
     {
      "id": "patellar-instability",
-     "title": "Patellar Instability",
+     "title": "Patellar Instability and MPFL Reconstruction",
      "shortTitle": "Patellar instability",
      "tags": [
       "patella dislocation",
       "trochlear dysplasia",
-      "TT-TG"
-     ]
-    },
-    {
-     "id": "mpfl-reconstruction",
-     "title": "MPFL Reconstruction",
-     "shortTitle": "MPFLR",
-     "tags": [
+      "TT-TG",
+      "MPFL",
       "medial patellofemoral ligament"
      ]
     },
