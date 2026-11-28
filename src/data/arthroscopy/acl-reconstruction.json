@@ -1,0 +1,406 @@
+{
+ "id": "acl-reconstruction",
+ "title": "ACL Reconstruction",
+ "shortTitle": "ACL Reconstruction",
+ "category": "arthroscopy",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Diagnosis, graft choice, anatomic single-bundle technique with independent femoral drilling, rehabilitation and the evidence on timing.",
+ "tags": [
+  "ACL",
+  "ACLR",
+  "anterior cruciate ligament",
+  "ACL tear",
+  "graft choice",
+  "BPTB",
+  "hamstring",
+  "quadriceps tendon",
+  "Lachman",
+  "pivot shift"
+ ],
+ "illustration": "illustrations/acl.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-knee",
+   "type": "textbook",
+   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  },
+  {
+   "id": "kanon",
+   "type": "paper",
+   "citation": "Frobell RB, Roos EM, Roos HP, Ranstam J, Lohmander LS. A randomized trial of treatment for acute anterior cruciate ligament tears. N Engl J Med. 2010;363(4):331-342.",
+   "year": 2010,
+   "doi": "10.1056/NEJMoa0907797",
+   "url": "https://lup.lub.lu.se/record/1644537",
+   "verified": true
+  },
+  {
+   "id": "compare",
+   "type": "paper",
+   "citation": "Reijman M, Eggerding V, van Es E, et al. Early surgical reconstruction versus rehabilitation with elective delayed reconstruction for patients with anterior cruciate ligament rupture: COMPARE randomised controlled trial. BMJ. 2021;372:n375.",
+   "year": 2021,
+   "doi": "10.1136/bmj.n375",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941216",
+   "verified": true
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "ACL reconstruction aims for a stable, functional knee and a return to the pre-injury level [ref:aana-knee|p.323]. Not every ACL tear needs early surgery: see the evidence on timing."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Indications: functional instability in an ACL-deficient knee, an acute tear in a young active athlete, or an ACL tear in a multiligament injury [ref:aana-knee|p.342].",
+      "Single-bundle reconstruction is the most widely performed; double-bundle results have been inconsistent [ref:aana-knee|p.342].",
+      "Drill the femoral socket independently of the tibial tunnel (medial portal or outside-in) to place it on the true footprint [ref:aana-knee|p.339].",
+      "Hamstring grafts ≤8 mm fail more often: augment if small [ref:aana-knee|p.324/341].",
+      "Tension and fix the graft in full extension to protect extension [ref:aana-knee|p.349/351]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "image",
+     "src": "illustrations/acl.svg",
+     "alt": "Illustration of ACL graft position",
+     "caption": "Schematic of an ACL graft from the tibial footprint to the femoral footprint.",
+     "kind": "illustrative"
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A non-contact injury with a pop and immediate swelling is the typical history. Examine early, before swelling and pain limit the test [ref:aana-knee|p.342]."
+    },
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "Lachman test",
+       "purpose": "Most sensitive test for an ACL tear.",
+       "howTo": "Patient supine and relaxed, knee at about 30° flexion (a pillow helps in the acute knee). One hand steadies the femur, the other pulls the tibia forward.",
+       "positive": "Increased translation or a soft end point. ≥5 mm more translation than the other knee indicates a complete tear.",
+       "significance": "Most sensitive clinical test [ref:aana-knee|p.342].",
+       "limitations": "A tense haemarthrosis and guarding make it harder; partial tears give subtle findings."
+      },
+      {
+       "name": "Pivot shift",
+       "purpose": "Detect rotatory instability.",
+       "howTo": "Many techniques; typically valgus and internal rotation applied as the knee moves from extension into flexion.",
+       "positive": "Subluxation of the lateral tibial plateau that reduces with a clunk.",
+       "significance": "Highest specificity for a complete ACL tear [ref:aana-knee|p.342].",
+       "limitations": "Difficult to elicit in a painful knee; most reliable under anaesthesia."
+      },
+      {
+       "name": "Anterior drawer",
+       "purpose": "Assess anterior tibial translation.",
+       "howTo": "Knee at 90° flexion, foot stabilised, the tibia drawn forward.",
+       "positive": "Increased anterior translation compared with the other side.",
+       "significance": "One of the three commonly performed ACL tests [ref:aana-knee|p.342].",
+       "limitations": "Less sensitive than the Lachman in the acute knee."
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "An instrumented laxity tester (KT-1000) helps quantify subtle translation [ref:aana-knee|p.342]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Investigations & Imaging",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "AP and lateral radiographs: look for a tibial spine avulsion or a Segond fracture [ref:aana-knee|p.342].",
+      "MRI is the imaging of choice; it also shows bone bruising and associated meniscal or chondral injury [ref:aana-knee|p.342-343].",
+      "Check patellar tendon length on MRI when planning BPTB, to avoid graft–tunnel mismatch [ref:aana-knee|p.341]."
+     ]
+    },
+    {
+     "type": "image",
+     "alt": "Example MRI of an ACL tear — licensed image to be added",
+     "caption": "Example MRI of an ACL tear — licensed image to be added",
+     "kind": "placeholder"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Graft",
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Bone–patellar tendon–bone",
+       "Bone-to-bone tunnel healing; good stability",
+       "Anterior and kneeling pain, patellar fracture, fixed length, extension loss, quadriceps weakness"
+      ],
+      [
+       "Hamstring",
+       "Least donor-site morbidity, cosmesis",
+       "Variable diameter, soft tissue-to-bone healing, hamstring weakness"
+      ],
+      [
+       "Quadriceps tendon",
+       "Large graft, with or without a bone plug",
+       "Patellar fracture (with plug), quadriceps weakness"
+      ],
+      [
+       "Allograft",
+       "No donor-site morbidity",
+       "Sterilisation weakens the graft, slower incorporation, donor variability, theoretical disease transmission"
+      ]
+     ],
+     "caption": "Graft comparison (AANA Table 24-1) [ref:aana-knee|p.335]"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Graft",
+      "Chapter authors' indication"
+     ],
+     "rows": [
+      [
+       "BPTB autograft",
+       "High-demand young athletes; revision of failed soft-tissue grafts"
+      ],
+      [
+       "Quadrupled hamstring autograft",
+       "Recreational athletes under 40; young athletes with patellar tendon problems"
+      ],
+      [
+       "Quadriceps tendon autograft",
+       "High-demand young athletes with inadequate patellar and hamstring tendons"
+      ],
+      [
+       "Allograft",
+       "Recreational athletes over 40, multiligament knees, augmenting small hamstring grafts"
+      ]
+     ],
+     "caption": "Graft selection algorithm (AANA Table 25-1) [ref:aana-knee|p.341]",
+     "note": "This is the chapter authors' algorithm, not a guideline."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Hamstring grafts >8 mm: 0% revision at 2 years vs 7% for ≤8 mm in one cohort (Mariscalco); registry data conflict [ref:aana-knee|p.324].",
+      "The chapter authors add hamstring allograft when the autograft is <8 mm in women or ≤8 mm in men [ref:aana-knee|p.341]."
+     ],
+     "title": "Graft size"
+    },
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "KANON and COMPARE randomised trials",
+     "text": "Two RCTs compared early ACL reconstruction with rehabilitation plus optional delayed reconstruction. KANON found no significant difference in patient-reported outcome at 2 years. COMPARE found a statistically significant advantage for early reconstruction at 2 years that was smaller than a clinically relevant difference. In both, a large share of the rehabilitation group never needed reconstruction.",
+     "refIds": [
+      "kanon",
+      "compare"
+     ]
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "pcl-reconstruction",
+      "meniscus-repair",
+      "meniscal-root-repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Set-up",
+       "detail": "Supine, thigh tourniquet, leg positioned so the knee can flex to 120° for medial-portal drilling [ref:aana-knee|p.340]"
+      },
+      {
+       "title": "Graft",
+       "detail": "Harvest autograft first only if a complete tear is certain (MRI and pivot shift under anaesthesia); otherwise scope first. Keep the graft under tension on the back table [ref:aana-knee|p.344]"
+      },
+      {
+       "title": "Diagnostic arthroscopy",
+       "detail": "Assess menisci and cartilage and deal with them before graft insertion"
+      },
+      {
+       "title": "Notch",
+       "detail": "Minimal notchplasty only if narrow; keep remnants as landmarks; clear fat pad until the intermeniscal ligament is seen [ref:aana-knee|p.345/350]"
+      },
+      {
+       "title": "Tibial tunnel",
+       "detail": "Guide at the anatomic centre of the tibial footprint; check the pin before reaming; tunnel equals graft diameter. Aim for a coronal tunnel angle <70° (>75° gives a vertical graft with more laxity or failure) [ref:aana-knee|p.339/345]"
+      },
+      {
+       "title": "Femoral socket",
+       "detail": "Through a low anteromedial portal with the knee hyperflexed to ~110–120°; confirm the footprint position before drilling [ref:aana-knee|p.346-347]"
+      },
+      {
+       "title": "Fix",
+       "detail": "Femur, then tibia; tension in full extension [ref:aana-knee|p.349/351]"
+      }
+     ],
+     "title": "Anatomic single-bundle (AANA Ch. 25)"
+    },
+    {
+     "type": "pearl",
+     "text": "With BPTB, take about 8 mm of extra tibial bone proximal to the tendon insertion so the graft can be recessed and graft–tunnel mismatch is avoided [ref:aana-knee|p.350].",
+     "title": "BPTB pearl"
+    },
+    {
+     "type": "pending",
+     "note": "Graft harvest steps for each graft and fixation-device detail have not yet been summarised."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Thrombophlebitis and pulmonary embolism",
+      "Chondral injury",
+      "Stiffness and loss of motion",
+      "Infection",
+      "Neurovascular injury",
+      "Fracture",
+      "Graft rupture",
+      "Tunnel malposition",
+      "Graft–tunnel mismatch"
+     ],
+     "title": "Listed by the chapter authors [ref:aana-knee|p.351-352]"
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Immediate",
+       "timing": "Day 0 to ~10 days",
+       "goals": [
+        "Full extension"
+       ],
+       "rom": "Brace locked in extension 18 h/day; out for 6 h in 2-h blocks for motion. CPM from 0–40°, 2 h three times daily, increasing 5–10° per day [ref:aana-knee|p.351].",
+       "exercises": [
+        "Quadriceps sets",
+        "Straight-leg raises",
+        "Ankle pumps; compression stockings"
+       ]
+      },
+      {
+       "phase": "Early",
+       "timing": "~10 days to 4 weeks",
+       "goals": [
+        "Wound check, calf check, motion"
+       ],
+       "exercises": [
+        "Formal physiotherapy begins; brace locked in extension for walking only [ref:aana-knee|p.351]"
+       ],
+       "criteria": [
+        "Brace discontinued at 4 weeks [ref:aana-knee|p.351]"
+       ]
+      },
+      {
+       "phase": "Strengthening",
+       "timing": "After 4 weeks",
+       "goals": [
+        "Graduated strength and endurance"
+       ],
+       "exercises": [
+        "Avoid unopposed quadriceps contraction early, which may strain the graft [ref:aana-knee|p.351]"
+       ]
+      },
+      {
+       "phase": "Return to sport",
+       "timing": "≥4.5 months (BPTB); 6–9 months (soft-tissue autograft or allograft)",
+       "goals": [
+        "High-risk activities only after these minimums [ref:aana-knee|p.351]"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "These timings are the chapter authors' protocol. Follow the operating surgeon's instructions and objective return-to-sport criteria.",
+     "title": "Protocol source"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 8,
+   "blocks": [
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "KANON (NEJM 2010)",
+     "text": "Young active adults with acute ACL tears: structured rehabilitation plus early reconstruction was not superior to rehabilitation plus optional delayed reconstruction for patient-reported outcome at 2 years.",
+     "refIds": [
+      "kanon"
+     ]
+    },
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "COMPARE (BMJ 2021)",
+     "text": "Early reconstruction gave faster recovery and better knee function at 2 years than rehabilitation with optional delayed reconstruction, but the difference was not clinically relevant; about half of the rehabilitation group did not need reconstruction.",
+     "refIds": [
+      "compare"
+     ]
+    }
+   ]
+  }
+ ]
+}

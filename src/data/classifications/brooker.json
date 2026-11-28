@@ -1,0 +1,47 @@
+{
+ "id": "brooker",
+ "name": "Brooker classification of heterotopic ossification",
+ "joint": "hip",
+ "appliesTo": "Heterotopic ossification after THA on an AP radiograph",
+ "clinicalUse": "Describes extent of HO; symptoms mainly with grade III/IV.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "Islands of bone within the soft tissues"
+  },
+  {
+   "grade": "II",
+   "definition": "Bone spurs with at least 1 cm between opposing surfaces"
+  },
+  {
+   "grade": "III",
+   "definition": "Bone spurs with less than 1 cm between opposing surfaces"
+  },
+  {
+   "grade": "IV",
+   "definition": "Apparent bony ankylosis"
+  }
+ ],
+ "tags": [
+  "Brooker",
+  "heterotopic ossification",
+  "HO",
+  "THA complication"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.254.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Grade",
+ "notes": [
+  "HO is visible by 3–4 weeks and matures over 1–2 years (Campbell p.254)."
+ ],
+ "relatedTopicIds": [
+  "primary-tha"
+ ]
+}

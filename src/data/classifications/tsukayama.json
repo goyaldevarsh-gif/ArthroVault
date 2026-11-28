@@ -1,0 +1,43 @@
+{
+ "id": "tsukayama",
+ "name": "Tsukayama classification of PJI",
+ "joint": "general",
+ "appliesTo": "Periprosthetic infection by timing and presentation",
+ "clinicalUse": "Guides retention (DAIR) vs exchange.",
+ "grades": [
+  {
+   "grade": "1",
+   "definition": "Early postoperative (<1 month)"
+  },
+  {
+   "grade": "2",
+   "definition": "Late chronic (>1 month, insidious)"
+  },
+  {
+   "grade": "3",
+   "definition": "Acute haematogenous (>1 month, acute onset with a distant source)"
+  },
+  {
+   "grade": "4",
+   "definition": "Positive intra-operative cultures at revision"
+  }
+ ],
+ "tags": [
+  "Tsukayama",
+  "PJI",
+  "infection timing"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.271.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "relatedTopicIds": [
+  "pji"
+ ]
+}

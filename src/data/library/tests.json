@@ -1,1 +1,328 @@
-[]
+[
+ {
+  "id": "knee-acl-tests",
+  "kind": "tests",
+  "title": "ACL tests: Lachman, pivot shift, anterior drawer",
+  "joint": "knee",
+  "summary": "The three commonly performed ACL tests and what each tells you.",
+  "blocks": [
+   {
+    "type": "tests",
+    "tests": [
+     {
+      "name": "Lachman test",
+      "purpose": "Most sensitive test for an ACL tear.",
+      "howTo": "Patient supine and relaxed, knee at about 30° flexion (a pillow helps in the acute knee). One hand steadies the femur, the other pulls the tibia forward.",
+      "positive": "Increased translation or a soft end point. ≥5 mm more translation than the other knee indicates a complete tear.",
+      "significance": "Most sensitive clinical test [ref:aana-knee|p.342].",
+      "limitations": "A tense haemarthrosis and guarding make it harder; partial tears give subtle findings."
+     },
+     {
+      "name": "Pivot shift",
+      "purpose": "Detect rotatory instability.",
+      "howTo": "Many techniques; typically valgus and internal rotation applied as the knee moves from extension into flexion.",
+      "positive": "Subluxation of the lateral tibial plateau that reduces with a clunk.",
+      "significance": "Highest specificity for a complete ACL tear [ref:aana-knee|p.342].",
+      "limitations": "Difficult to elicit in a painful knee; most reliable under anaesthesia."
+     },
+     {
+      "name": "Anterior drawer",
+      "purpose": "Assess anterior tibial translation.",
+      "howTo": "Knee at 90° flexion, foot stabilised, the tibia drawn forward.",
+      "positive": "Increased anterior translation compared with the other side.",
+      "significance": "One of the three commonly performed ACL tests [ref:aana-knee|p.342].",
+      "limitations": "Less sensitive than the Lachman in the acute knee."
+     }
+    ]
+   }
+  ],
+  "relatedTopicIds": [
+   "acl-reconstruction"
+  ],
+  "tags": [
+   "Lachman",
+   "pivot shift",
+   "anterior drawer",
+   "ACL"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "aana-knee",
+    "type": "textbook",
+    "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+    "year": 2016,
+    "verified": true,
+    "note": "Checked against the copyright page of your copy."
+   }
+  ]
+ },
+ {
+  "id": "knee-pcl-tests",
+  "kind": "tests",
+  "title": "PCL tests: posterior drawer and quadriceps active test",
+  "joint": "knee",
+  "summary": "Grading posterior laxity and confirming posterior sag.",
+  "blocks": [
+   {
+    "type": "tests",
+    "tests": [
+     {
+      "name": "Posterior drawer",
+      "purpose": "Grade PCL laxity.",
+      "howTo": "Knee at 90° flexion, push the tibia posteriorly and judge the tibial step-off.",
+      "positive": "Grade I 0–5 mm, grade II 6–10 mm, grade III >10 mm posterior displacement.",
+      "significance": "Grade III suggests a complete tear and raises suspicion of associated corner injury [ref:aana-knee|p.417].",
+      "limitations": "Start from the reduced position; a sagging tibia makes an anterior drawer look positive."
+     },
+     {
+      "name": "Quadriceps active test",
+      "purpose": "Confirm posterior subluxation.",
+      "howTo": "Supine, knee at 90°, the patient contracts the quadriceps.",
+      "positive": "The posteriorly sagging tibia translates forward and reduces.",
+      "significance": "Indicates PCL deficiency [ref:aana-knee|p.417].",
+      "limitations": "Needs a relaxed patient and comparison with the other knee."
+     }
+    ]
+   },
+   {
+    "type": "bullets",
+    "items": [
+     "Dial test at 30° and 90°: increased external rotation at 30° only suggests posterolateral corner injury; at both 30° and 90° suggests PCL plus posterolateral corner (personal notes from the AANA Knee text) [ref:knee-scope-notes]."
+    ]
+   }
+  ],
+  "relatedTopicIds": [
+   "pcl-reconstruction"
+  ],
+  "tags": [
+   "posterior drawer",
+   "quadriceps active",
+   "dial test",
+   "PCL",
+   "posterolateral corner"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "aana-knee",
+    "type": "textbook",
+    "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+    "year": 2016,
+    "verified": true,
+    "note": "Checked against the copyright page of your copy."
+   },
+   {
+    "id": "knee-scope-notes",
+    "type": "personal-notes",
+    "citation": "Goyal D. Knee Arthroscopy Master Book — personal notes.",
+    "year": 2026,
+    "verified": true,
+    "note": "Personal notes. Not peer-reviewed; confirm before citing."
+   }
+  ]
+ },
+ {
+  "id": "knee-arthroplasty-tests",
+  "kind": "tests",
+  "title": "Pre-TKA examination: stress tests and gait",
+  "joint": "knee",
+  "summary": "Assessing deformity correctability and dynamic instability before TKA.",
+  "blocks": [
+   {
+    "type": "tests",
+    "tests": [
+     {
+      "name": "Varus–valgus stress at 0° and 30°",
+      "purpose": "Assess collateral integrity and whether the deformity is correctable before planning constraint.",
+      "howTo": "Apply varus then valgus stress with the knee in full extension and at 20–30° flexion.",
+      "positive": "Opening that does not correct to neutral (rigid) or excessive opening on the convex side (attenuated collateral).",
+      "significance": "Pliable <10° → routine TKA. Rigid >15° → extended release ± reduction osteotomy. Incompetent MCL → VVC/CCK with stems [ref:cora-notes].",
+      "limitations": "Pain and guarding limit assessment; examination under anaesthesia is more reliable in valgus knees."
+     },
+     {
+      "name": "Gait thrust observation",
+      "purpose": "Detect dynamic coronal instability.",
+      "howTo": "Observe the patient walking 15–20 steps from front and side.",
+      "positive": "Lateral thrust in stance (varus knee) or back-knee thrust (recurvatum).",
+      "significance": "Suggests collateral laxity or quadriceps weakness; influences constraint choice (recurvatum with weak quads → hinge or VVC with extension stop) [ref:cora-notes].",
+      "limitations": "Qualitative; may be masked by antalgic gait."
+     }
+    ]
+   }
+  ],
+  "relatedTopicIds": [
+   "primary-tka"
+  ],
+  "tags": [
+   "varus valgus stress",
+   "gait thrust",
+   "TKA examination"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "cora-notes",
+    "type": "personal-notes",
+    "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+    "year": 2026,
+    "verified": true,
+    "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+   }
+  ]
+ },
+ {
+  "id": "hip-arthroplasty-tests",
+  "kind": "tests",
+  "title": "Pre-THA examination: Trendelenburg and limb length",
+  "joint": "hip",
+  "summary": "Abductor function and true vs apparent limb length.",
+  "blocks": [
+   {
+    "type": "tests",
+    "tests": [
+     {
+      "name": "Trendelenburg sign",
+      "purpose": "Assess abductor function before surgery.",
+      "howTo": "Patient stands on the affected leg and lifts the other foot.",
+      "positive": "The pelvis drops on the unsupported side, or the trunk lurches over the stance hip.",
+      "significance": "Abductor weakness or reduced lever arm. Relevant to offset planning and post-op expectations; abductor strength may take up to a year to recover [ref:campbell-hip|p.323].",
+      "limitations": "Pain, poor balance and knee or spine problems confound it."
+     },
+     {
+      "name": "True vs apparent limb length",
+      "purpose": "Separate structural length difference from pelvic obliquity and contracture.",
+      "howTo": "Measure ASIS to medial malleolus (true) and umbilicus to medial malleolus (apparent), with the pelvis square.",
+      "positive": "A difference between limbs; true and apparent values that disagree point to contracture or pelvic obliquity.",
+      "significance": "Clinical length matches the radiograph within 1 cm in only about half of patients, so template on the film [ref:campbell-hip|p.257].",
+      "limitations": "Tape measurement is imprecise; contractures distort it."
+     }
+    ]
+   }
+  ],
+  "relatedTopicIds": [
+   "primary-tha"
+  ],
+  "tags": [
+   "Trendelenburg",
+   "limb length",
+   "LLD"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "campbell-hip",
+    "type": "textbook",
+    "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+    "year": 2021,
+    "verified": true,
+    "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+   }
+  ]
+ },
+ {
+  "id": "shoulder-instability-tests",
+  "kind": "tests",
+  "title": "Shoulder instability tests",
+  "joint": "shoulder",
+  "summary": "Apprehension, relocation, load-and-shift and sulcus sign.",
+  "blocks": [
+   {
+    "type": "tests",
+    "tests": [
+     {
+      "name": "Apprehension test",
+      "purpose": "Reproduce anterior instability.",
+      "howTo": "Arm at 90° abduction and 90° elbow flexion; progressively externally rotate with gentle anterior force.",
+      "positive": "Apprehension (not just pain) that the shoulder will dislocate.",
+      "significance": "Suggests anterior instability [ref:aana-shoulder|p.14].",
+      "limitations": "Pain alone is less specific."
+     },
+     {
+      "name": "Relocation test",
+      "purpose": "Confirm anterior instability.",
+      "howTo": "In the apprehension position, apply a posterior force to the humeral head.",
+      "positive": "Apprehension is relieved.",
+      "significance": "Supports anterior instability [ref:aana-shoulder|p.14].",
+      "limitations": "Best interpreted together with apprehension."
+     },
+     {
+      "name": "Load-and-shift and sulcus sign",
+      "purpose": "Grade translation and laxity.",
+      "howTo": "Translate the head anteriorly and posteriorly with the scapula steadied; pull the arm down for the sulcus sign.",
+      "positive": "Increased translation; a sulcus below the acromion.",
+      "significance": "Documents laxity; compare with the other side [ref:aana-shoulder|p.14-16].",
+      "limitations": "Easier and more reliable under anaesthesia."
+     }
+    ]
+   }
+  ],
+  "relatedTopicIds": [
+   "bankart-repair"
+  ],
+  "tags": [
+   "apprehension",
+   "relocation",
+   "load and shift",
+   "sulcus sign",
+   "instability"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "aana-shoulder",
+    "type": "textbook",
+    "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+    "year": 2016,
+    "verified": true,
+    "note": "Checked against the copyright page of your copy."
+   }
+  ]
+ },
+ {
+  "id": "shoulder-cuff-tests",
+  "kind": "tests",
+  "title": "Rotator cuff tests",
+  "joint": "shoulder",
+  "summary": "Supraspinatus strength testing.",
+  "blocks": [
+   {
+    "type": "tests",
+    "tests": [
+     {
+      "name": "Jobe (empty can) test",
+      "purpose": "Assess supraspinatus strength.",
+      "howTo": "Arm at 90° in the scapular plane with the thumb down; the patient resists downward pressure.",
+      "positive": "Weakness or pain compared with the other side.",
+      "significance": "Weakness of abduction supports a supraspinatus tear [ref:aana-shoulder|p.50].",
+      "limitations": "Pain inhibition can mimic weakness."
+     }
+    ]
+   },
+   {
+    "type": "pending",
+    "note": "Infraspinatus, subscapularis (belly press, lift-off, bear hug) and impingement tests have not yet been written."
+   }
+  ],
+  "relatedTopicIds": [
+   "rotator-cuff-repair"
+  ],
+  "tags": [
+   "Jobe",
+   "empty can",
+   "supraspinatus",
+   "rotator cuff"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "aana-shoulder",
+    "type": "textbook",
+    "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+    "year": 2016,
+    "verified": true,
+    "note": "Checked against the copyright page of your copy."
+   }
+  ]
+ }
+]

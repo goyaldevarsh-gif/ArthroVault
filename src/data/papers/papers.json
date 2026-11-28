@@ -1,0 +1,195 @@
+[
+ {
+  "id": "cristal",
+  "kind": "landmark-trial",
+  "title": "Aspirin vs enoxaparin for VTE prophylaxis after hip or knee arthroplasty (CRISTAL)",
+  "shortTitle": "CRISTAL",
+  "organization": "CRISTAL Study Group",
+  "year": 2022,
+  "topic": "VTE prophylaxis after arthroplasty",
+  "joint": "general",
+  "design": "Registry-nested cluster-randomised crossover non-inferiority trial, 31 Australian hospitals, 9711 patients",
+  "summary": "Aspirin 100 mg daily was compared with enoxaparin 40 mg daily for 35 days (THA) or 14 days (TKA). Symptomatic VTE within 90 days occurred in 3.45% with aspirin vs 1.82% with enoxaparin; non-inferiority of aspirin was not shown. The difference was mostly below-knee DVT.",
+  "keyMessage": "Aspirin was not non-inferior to enoxaparin for symptomatic VTE after primary THA/TKA.",
+  "doi": "10.1001/jama.2022.13416",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399863",
+  "verification": "metadata+findings",
+  "relatedTopicIds": [
+   "primary-tka",
+   "primary-tha"
+  ],
+  "tags": [
+   "VTE",
+   "DVT",
+   "aspirin",
+   "enoxaparin",
+   "thromboprophylaxis"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "kanon",
+  "kind": "landmark-trial",
+  "title": "A randomized trial of treatment for acute anterior cruciate ligament tears (KANON)",
+  "shortTitle": "KANON",
+  "organization": "Frobell RB et al.",
+  "year": 2010,
+  "topic": "ACL tear: early reconstruction vs rehabilitation",
+  "joint": "knee",
+  "design": "RCT, 121 young active adults with acute ACL tear",
+  "summary": "Structured rehabilitation plus early ACL reconstruction was compared with structured rehabilitation plus optional delayed reconstruction. At 2 years there was no significant difference in the primary patient-reported outcome (KOOS4). Fewer than half of the optional-delay group had a reconstruction.",
+  "keyMessage": "Rehabilitation with optional delayed reconstruction is a reasonable first strategy for many young active adults.",
+  "doi": "10.1056/NEJMoa0907797",
+  "url": "https://lup.lub.lu.se/record/1644537",
+  "verification": "metadata+findings",
+  "relatedTopicIds": [
+   "acl-reconstruction"
+  ],
+  "tags": [
+   "ACL",
+   "KANON",
+   "rehabilitation",
+   "timing"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "compare",
+  "kind": "landmark-trial",
+  "title": "Early surgical reconstruction vs rehabilitation with elective delayed reconstruction for ACL rupture (COMPARE)",
+  "shortTitle": "COMPARE",
+  "organization": "Reijman M et al.",
+  "year": 2021,
+  "topic": "ACL tear: early reconstruction vs rehabilitation",
+  "joint": "knee",
+  "design": "Multicentre RCT, 167 patients aged 18–65 with acute ACL rupture",
+  "summary": "Early reconstruction gave faster recovery and better knee function (IKDC) at 2 years than rehabilitation with optional delayed reconstruction, but the difference was not clinically relevant. About half of the rehabilitation group did not have a reconstruction.",
+  "keyMessage": "Early reconstruction is faster but not clinically superior at 2 years; many patients do well without it.",
+  "doi": "10.1136/bmj.n375",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941216",
+  "verification": "metadata+findings",
+  "relatedTopicIds": [
+   "acl-reconstruction"
+  ],
+  "tags": [
+   "ACL",
+   "COMPARE",
+   "rehabilitation",
+   "timing"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "fidelity",
+  "kind": "landmark-trial",
+  "title": "Arthroscopic partial meniscectomy vs sham surgery for a degenerative meniscal tear (FIDELITY)",
+  "shortTitle": "FIDELITY",
+  "organization": "Sihvonen R et al. (Finnish Degenerative Meniscal Lesion Study)",
+  "year": 2013,
+  "topic": "Degenerative meniscal tear",
+  "joint": "knee",
+  "design": "Multicentre sham-controlled RCT, 146 patients aged 35–65 with a degenerative medial meniscal tear and no knee OA",
+  "summary": "At 12 months, arthroscopic partial meniscectomy gave no better outcomes than sham surgery for knee pain and function.",
+  "keyMessage": "Do not offer APM for a degenerative meniscal tear without mechanical symptoms on the expectation of better outcome than sham.",
+  "doi": "10.1056/NEJMoa1305189",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24369076/",
+  "verification": "metadata+findings",
+  "relatedTopicIds": [
+   "meniscus-repair"
+  ],
+  "tags": [
+   "meniscus",
+   "APM",
+   "sham",
+   "degenerative tear"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "escape",
+  "kind": "landmark-trial",
+  "title": "Early surgery vs physical therapy for nonobstructive meniscal tears (ESCAPE)",
+  "shortTitle": "ESCAPE",
+  "organization": "van de Graaf VA et al.",
+  "year": 2018,
+  "topic": "Degenerative meniscal tear",
+  "joint": "knee",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30285177/",
+  "verification": "metadata",
+  "relatedTopicIds": [
+   "meniscus-repair"
+  ],
+  "tags": [
+   "meniscus",
+   "physical therapy",
+   "APM"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "topkat",
+  "kind": "landmark-trial",
+  "title": "Total vs partial knee replacement for medial compartment OA: 5-year outcomes (TOPKAT)",
+  "shortTitle": "TOPKAT",
+  "organization": "Beard DJ et al.",
+  "year": 2019,
+  "topic": "UKA vs TKA",
+  "joint": "knee",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31326135/",
+  "verification": "metadata",
+  "relatedTopicIds": [
+   "uka",
+   "primary-tka"
+  ],
+  "tags": [
+   "UKA",
+   "TKA",
+   "partial knee"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "essk-meniscus",
+  "kind": "consensus",
+  "title": "Surgical management of degenerative meniscus lesions: the 2016 ESSKA meniscus consensus",
+  "shortTitle": "ESSKA meniscus consensus",
+  "organization": "ESSKA",
+  "year": 2017,
+  "topic": "Degenerative meniscal lesions",
+  "joint": "knee",
+  "doi": "10.1007/s00167-016-4407-4",
+  "url": "https://link.springer.com/article/10.1007/s00167-016-4407-4",
+  "verification": "metadata",
+  "relatedTopicIds": [
+   "meniscus-repair"
+  ],
+  "tags": [
+   "meniscus",
+   "ESSKA",
+   "consensus"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "icm-2018",
+  "kind": "consensus",
+  "title": "The 2018 definition of periprosthetic hip and knee infection",
+  "shortTitle": "2018 PJI definition",
+  "organization": "Parvizi J et al.",
+  "year": 2018,
+  "topic": "PJI diagnosis",
+  "joint": "general",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29551303/",
+  "verification": "metadata",
+  "relatedTopicIds": [
+   "pji"
+  ],
+  "tags": [
+   "PJI",
+   "infection",
+   "criteria",
+   "ICM"
+  ],
+  "lastVerified": "2026-11-28"
+ }
+]

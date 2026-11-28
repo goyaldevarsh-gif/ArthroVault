@@ -64,7 +64,7 @@ export interface RehabPhase {
   criteria?: string[];
 }
 
-/** Text fields support **bold** and inline citations written as [ref:<referenceId>]. */
+/** Text fields support **bold** and inline citations written as [ref:<referenceId>] or [ref:<referenceId>|p.436] (with a page locator). */
 export type Block =
   | { type: 'paragraph'; text: string }
   | { type: 'heading'; text: string }
@@ -94,7 +94,7 @@ export interface Section {
   blocks: Block[];
 }
 
-export type ReferenceType = 'textbook' | 'guideline' | 'paper' | 'website' | 'consensus';
+export type ReferenceType = 'textbook' | 'guideline' | 'paper' | 'website' | 'consensus' | 'personal-notes';
 
 export interface Reference {
   id: string;
@@ -184,6 +184,7 @@ export interface LibraryEntry {
   relatedTopicIds?: string[];
   tags: string[];
   status: ContentStatus;
+  references?: Reference[];
 }
 
 export interface AtlasItem {

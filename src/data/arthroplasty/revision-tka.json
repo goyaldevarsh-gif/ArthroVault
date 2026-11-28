@@ -1,0 +1,299 @@
+{
+ "id": "revision-tka",
+ "title": "Revision Total Knee Arthroplasty",
+ "shortTitle": "Revision TKA",
+ "category": "arthroplasty",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Why TKAs fail, work-up, constraint choice for instability, exposure ladder, implant removal and reconstruction principles.",
+ "tags": [
+  "revision TKA",
+  "revision TKR",
+  "instability",
+  "loosening",
+  "CCK",
+  "hinge",
+  "rectus snip",
+  "tibial tubercle osteotomy",
+  "joint line",
+  "AORI",
+  "cones",
+  "sleeves"
+ ],
+ "illustration": "illustrations/tka.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-knee",
+   "type": "textbook",
+   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "cora-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Revision TKA gives worse results than a primary: good or excellent results at 5 years in only 46–74% of patients [ref:campbell-knee|p.476]. Know exactly why the knee failed before you operate."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Reasons for revision (Sharkey): loosening 39.9%, infection 27.4%, instability 7.5%, fracture 4.7%, arthrofibrosis 4.5% [ref:campbell-knee|p.432].",
+      "Early failure (<2 years) is infection until proven otherwise [ref:campbell-knee|p.432].",
+      "Use the **lowest constraint that gives stability** [ref:campbell-knee|p.471].",
+      "Restore the joint line and fill both gaps; do not just thicken the poly [ref:campbell-knee|p.475]."
+     ],
+     "title": "Key points"
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Investigations",
+   "kind": "investigations",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Exclude infection in every case: CRP, ESR and aspiration (see PJI) [ref:campbell-knee|p.460].",
+      "Cemented loosening: a complete radiolucent line ≥2 mm at the bone–cement interface. Incomplete lines <2 mm are common and benign [ref:campbell-knee|p.471].",
+      "A line under a metal-backed tibia can disappear with 4° of beam angle: compare like with like [ref:campbell-knee|p.471].",
+      "Tibial loosening is more common than femoral and is linked to malalignment, laxity, activity, wear and excess constraint [ref:campbell-knee|p.470]."
+     ]
+    },
+    {
+     "type": "image",
+     "alt": "Example loose tibial component radiograph — licensed image to be added",
+     "caption": "Example loose tibial component radiograph — licensed image to be added",
+     "kind": "placeholder"
+    },
+    {
+     "type": "link",
+     "label": "AORI bone defect classification",
+     "url": "#/classifications/aori"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Instability: choose the least constraint",
+     "root": {
+      "label": "Which gap is unstable?",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Flexion (AP) instability",
+        "node": {
+         "label": "Convert to posterior-stabilised",
+         "tone": "action"
+        }
+       },
+       {
+        "label": "Varus–valgus (collateral)",
+        "node": {
+         "label": "Varus–valgus constrained (CCK)",
+         "tone": "action"
+        }
+       },
+       {
+        "label": "Global, soft tissue cannot be rebuilt",
+        "node": {
+         "label": "Linked / rotating hinge",
+         "tone": "action"
+        }
+       }
+      ]
+     },
+     "source": "Campbell 14th ed. [ref:campbell-knee|p.471]"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Isolated poly exchange only if the other components are well fixed and well aligned [ref:campbell-knee|p.471].",
+      "Poly exchange less than 3 years after the primary carries about four times the re-revision risk of one done after 4 years [ref:campbell-knee|p.476]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Exposure ladder"
+    },
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Incision",
+       "detail": "Use the previous incision; if there are two, the more lateral [ref:campbell-knee|p.471]"
+      },
+      {
+       "title": "Medial parapatellar arthrotomy",
+       "detail": "Standard"
+      },
+      {
+       "title": "Rectus snip (Insall)",
+       "detail": "Results similar to a standard approach"
+      },
+      {
+       "title": "V-Y turndown (Scott–Siliski)",
+       "detail": "Corrects quadriceps contracture; risk of extensor lag; spare the superior lateral geniculate artery"
+      },
+      {
+       "title": "Tibial tubercle osteotomy",
+       "detail": "8–10 cm segment; can advance for patella baja; risks nonunion, migration and tibial fracture"
+      }
+     ],
+     "title": "Escalate early [ref:campbell-knee|p.471]"
+    },
+    {
+     "type": "warning",
+     "text": "If the patellar tendon starts to peel off the tubercle, switch to a quadriceps-relaxing exposure at once [ref:campbell-knee|p.471].",
+     "title": "Protect the tendon"
+    },
+    {
+     "type": "heading",
+     "text": "Removing implants"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Femur first: it clears space for the tibia.",
+      "Aim osteotomes at the implant–cement interface, not the bone; use only axial slap-hammer force so a condyle does not break.",
+      "Keep a well-bonded, unworn patellar button [ref:campbell-knee|p.472-473]."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Reconstruction principles"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Joint line at the anatomic level; manage defects and preserve bone; stability from soft tissue or constraint; limb alignment; stems; rigid fixation; patellofemoral mechanics; a modular system; fill both gaps [ref:campbell-knee|p.474].",
+      "Usually posterior-stabilised, because the PCL is scarred or incompetent. Prepare the tibia first [ref:campbell-knee|p.475]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Fix",
+      "Fills"
+     ],
+     "rows": [
+      [
+       "Thicker poly or tibial augment",
+       "Both gaps"
+      ],
+      [
+       "Distal femoral augment",
+       "Extension gap only"
+      ],
+      [
+       "Larger femoral AP size or posterior augment",
+       "Flexion gap only"
+      ]
+     ],
+     "caption": "Which change fills which gap [ref:campbell-knee|p.475]"
+    },
+    {
+     "type": "pearl",
+     "text": "Joint line: about one fingerbreadth above the tip of the fibular head and one below the inferior pole of the patella, or ~23 mm from the lateral and ~28 mm from the medial epicondyle [ref:campbell-knee|p.475]. When both gaps are loose the femur is usually too small and too proximal: upsize and augment rather than raising the joint line with thick poly [ref:campbell-knee|p.475].",
+     "title": "Joint line"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Defect",
+      "Option"
+     ],
+     "rows": [
+      [
+       "<5 mm",
+       "Cement"
+      ],
+      [
+       "Contained",
+       "Bone graft"
+      ],
+      [
+       "Non-contained",
+       "Wedge or block augment"
+      ],
+      [
+       "Severe",
+       "Cones or sleeves"
+      ]
+     ],
+     "caption": "Bone defects [ref:campbell-knee|p.475-476]",
+     "note": "Cones and sleeves for AORI IIb and III defects have good mid-term results [ref:campbell-knee|p.476]."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications & Results",
+   "kind": "complications",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Extensor mechanism problems and infection are more common than after a primary; re-revisions do worse [ref:campbell-knee|p.476].",
+      "Pain and function may worsen in year 2, so follow patients beyond 1 year [ref:campbell-knee|p.476]."
+     ]
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "pji",
+      "primary-tka",
+      "stiff-tka",
+      "periprosthetic-fractures-knee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "pending",
+     "note": "A revision TKA rehabilitation protocol has not yet been written. Weight bearing and range-of-motion limits depend on the reconstruction and the exposure used; follow the operating surgeon's instructions."
+    }
+   ]
+  }
+ ]
+}

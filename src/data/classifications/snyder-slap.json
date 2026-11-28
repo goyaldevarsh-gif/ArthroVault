@@ -1,0 +1,51 @@
+{
+ "id": "snyder-slap",
+ "name": "Snyder classification of SLAP lesions",
+ "joint": "shoulder",
+ "appliesTo": "Superior labral anterior–posterior lesions at arthroscopy",
+ "clinicalUse": "Type II lesions are the usual repair candidates.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "Fraying of the superior labrum and biceps anchor"
+  },
+  {
+   "grade": "II",
+   "definition": "Detachment of the superior labrum and biceps anchor from the glenoid"
+  },
+  {
+   "grade": "III",
+   "definition": "Bucket-handle tear of the superior labrum; biceps anchor still attached"
+  },
+  {
+   "grade": "IV",
+   "definition": "Bucket-handle tear extending into the biceps tendon"
+  },
+  {
+   "grade": "V–VIII",
+   "definition": "Later additions: extension from an anteroinferior labral tear (V), unstable flap (VI), extension below the MGHL (VII), posterior extension (VIII)"
+  }
+ ],
+ "tags": [
+  "SLAP",
+  "Snyder",
+  "superior labrum",
+  "biceps anchor"
+ ],
+ "reference": {
+  "id": "aana-shoulder",
+  "type": "textbook",
+  "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016, p.297.",
+  "year": 2016,
+  "verified": true,
+  "note": "Checked against the copyright page of your copy."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "notes": [
+  "Type II tears are the most commonly reported (AANA Shoulder p.297)."
+ ],
+ "relatedTopicIds": [
+  "slap-repair"
+ ]
+}

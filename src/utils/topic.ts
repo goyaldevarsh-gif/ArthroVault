@@ -14,7 +14,7 @@ export const topicIllustration = (t: Topic) => t.illustration ?? DEFAULT_ILLUSTR
 
 export const sortedSections = (t: Topic) => [...t.sections].sort((a, b) => a.order - b.order);
 
-const refsIn = (s: string) => [...s.matchAll(/\[ref:([^\]]+)\]/g)].flatMap((m) => m[1].split(',').map((x) => x.trim()));
+const refsIn = (s: string) => [...s.matchAll(/\[ref:([^\]]+)\]/g)].flatMap((m) => m[1].split(',').map((x) => x.split('|')[0].trim()));
 
 export function citedRefIds(section: Section): string[] {
   const json = JSON.stringify(section.blocks);

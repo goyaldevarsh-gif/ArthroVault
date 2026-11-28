@@ -6,7 +6,8 @@ const TYPE_LABEL: Record<Reference['type'], string> = {
   guideline: 'Guideline',
   paper: 'Paper',
   website: 'Website',
-  consensus: 'Consensus'
+  consensus: 'Consensus',
+  'personal-notes': 'Personal notes'
 };
 
 export function ReferenceList({ refs, filter }: { refs: Reference[]; filter?: string[] }) {

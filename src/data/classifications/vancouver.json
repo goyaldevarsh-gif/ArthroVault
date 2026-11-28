@@ -1,0 +1,54 @@
+{
+ "id": "vancouver",
+ "name": "Vancouver classification of periprosthetic femoral fracture",
+ "joint": "hip",
+ "appliesTo": "Femoral fractures around a hip stem",
+ "clinicalUse": "Directs fixation vs revision by fracture site, stem stability and bone stock.",
+ "grades": [
+  {
+   "grade": "A (AG / AL)",
+   "definition": "Greater or lesser trochanter; mostly non-operative unless displaced or the abductors are compromised"
+  },
+  {
+   "grade": "B1",
+   "definition": "Around or just below the stem; stem well fixed: fix the fracture"
+  },
+  {
+   "grade": "B2",
+   "definition": "Around the stem; stem loose, bone stock adequate: revise to a long stem"
+  },
+  {
+   "grade": "B3",
+   "definition": "Around the stem; stem loose with poor bone stock: allograft-prosthesis composite, proximal femoral replacement or tapered fluted stem"
+  },
+  {
+   "grade": "C",
+   "definition": "Well below the stem: fix the fracture independently of the stem"
+  }
+ ],
+ "tags": [
+  "Vancouver",
+  "periprosthetic fracture",
+  "B1",
+  "B2",
+  "B3",
+  "stem loose"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.264-267.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "pitfalls": [
+  "Personal course notes: about half of fractures labelled B1 on X-ray are found loose (B2) at surgery. Test the stem and have a revision stem ready."
+ ],
+ "relatedTopicIds": [
+  "primary-tha",
+  "revision-tha"
+ ]
+}

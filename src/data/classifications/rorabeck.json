@@ -1,0 +1,41 @@
+{
+ "id": "rorabeck",
+ "name": "Rorabeck classification of supracondylar fracture above TKA",
+ "joint": "knee",
+ "appliesTo": "Periprosthetic distal femoral fracture",
+ "clinicalUse": "Separates fractures that need fixation from those that need revision.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "Undisplaced; prosthesis stable: non-operative"
+  },
+  {
+   "grade": "II",
+   "definition": "Displaced; prosthesis stable: fixation (locked plate or retrograde nail)"
+  },
+  {
+   "grade": "III",
+   "definition": "Prosthesis loose: revision with a long stem"
+  }
+ ],
+ "tags": [
+  "Rorabeck",
+  "supracondylar fracture",
+  "periprosthetic fracture knee",
+  "TKA fracture"
+ ],
+ "reference": {
+  "id": "campbell-knee",
+  "type": "textbook",
+  "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7, p.468.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "relatedTopicIds": [
+  "revision-tka",
+  "primary-tka"
+ ]
+}

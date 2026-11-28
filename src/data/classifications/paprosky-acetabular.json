@@ -1,0 +1,52 @@
+{
+ "id": "paprosky-acetabular",
+ "name": "Paprosky acetabular defect classification",
+ "joint": "hip",
+ "appliesTo": "Acetabular bone loss at revision THA, from radiographs",
+ "clinicalUse": "Predicts the intra-operative defect and the reconstruction needed.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "Supportive rim; no osteolysis or migration"
+  },
+  {
+   "grade": "IIA",
+   "definition": "Distorted hemisphere with intact columns; <2 cm superomedial migration"
+  },
+  {
+   "grade": "IIB",
+   "definition": "<2 cm superolateral migration; superior dome missing"
+  },
+  {
+   "grade": "IIC",
+   "definition": "Medial wall breached; rim intact"
+  },
+  {
+   "grade": "IIIA",
+   "definition": ">2 cm superior migration; Kohler line intact; 30–60% of cup support from graft; bone loss 10 to 2 o'clock"
+  },
+  {
+   "grade": "IIIB",
+   "definition": ">2 cm migration; Kohler line broken; >60% of support from graft; bone loss 9 to 5 o'clock"
+  }
+ ],
+ "tags": [
+  "Paprosky",
+  "acetabular defect",
+  "revision THA",
+  "Kohler line"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.304.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "relatedTopicIds": [
+  "revision-tha"
+ ]
+}

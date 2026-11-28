@@ -1,0 +1,52 @@
+{
+ "id": "outerbridge",
+ "name": "Outerbridge classification of chondral damage",
+ "joint": "knee",
+ "appliesTo": "Articular cartilage lesions at arthroscopy",
+ "clinicalUse": "Describes chondral damage when planning cartilage procedures.",
+ "grades": [
+  {
+   "grade": "0",
+   "definition": "Normal cartilage"
+  },
+  {
+   "grade": "I",
+   "definition": "Softening and swelling"
+  },
+  {
+   "grade": "II",
+   "definition": "Fragmentation and fissuring in an area ≤1.27 cm (½ inch) across"
+  },
+  {
+   "grade": "III",
+   "definition": "Fragmentation and fissuring in an area >1.27 cm across"
+  },
+  {
+   "grade": "IV",
+   "definition": "Erosion of cartilage down to bone"
+  }
+ ],
+ "tags": [
+  "Outerbridge",
+  "chondral",
+  "cartilage grade",
+  "chondromalacia"
+ ],
+ "reference": {
+  "id": "outerbridge-1961",
+  "type": "paper",
+  "citation": "Outerbridge RE. The aetiology of chondromalacia patellae. J Bone Joint Surg Br. 1961;43-B:752-757.",
+  "verified": false,
+  "note": "Original paper cited from the source textbook's reference list or from standard references; grade wording is a summary and has not yet been checked against the original.",
+  "year": 1961
+ },
+ "status": "basic",
+ "gradesTitle": "Grade",
+ "notes": [
+  "Many authors use a modified version or the ICRS grades instead."
+ ],
+ "relatedTopicIds": [
+  "acl-reconstruction",
+  "meniscus-repair"
+ ]
+}

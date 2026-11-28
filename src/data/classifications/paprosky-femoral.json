@@ -1,0 +1,48 @@
+{
+ "id": "paprosky-femoral",
+ "name": "Della Valle–Paprosky femoral defect classification",
+ "joint": "hip",
+ "appliesTo": "Femoral bone loss at revision THA",
+ "clinicalUse": "Chooses the revision stem by how much diaphysis remains for fixation.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "Minimal metaphyseal loss; diaphysis intact"
+  },
+  {
+   "grade": "II",
+   "definition": "Extensive metaphyseal loss; diaphysis intact"
+  },
+  {
+   "grade": "IIIA",
+   "definition": "Non-supportive metaphysis; >4 cm of isthmus available for fixation"
+  },
+  {
+   "grade": "IIIB",
+   "definition": "Non-supportive metaphysis; <4 cm of isthmus"
+  },
+  {
+   "grade": "IV",
+   "definition": "Widened canal with no diaphyseal support"
+  }
+ ],
+ "tags": [
+  "Paprosky",
+  "femoral defect",
+  "revision THA",
+  "isthmus"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.312.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "relatedTopicIds": [
+  "revision-tha"
+ ]
+}

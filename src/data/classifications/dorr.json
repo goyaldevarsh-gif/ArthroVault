@@ -1,0 +1,41 @@
+{
+ "id": "dorr",
+ "name": "Dorr classification of proximal femoral morphology",
+ "joint": "hip",
+ "appliesTo": "Shape and cortical thickness of the proximal femur on an AP radiograph",
+ "clinicalUse": "Guides femoral stem fixation choice in THA.",
+ "grades": [
+  {
+   "grade": "A",
+   "definition": "Champagne-flute canal with thick cortices; typical in younger patients and men"
+  },
+  {
+   "grade": "B",
+   "definition": "Medial and posterior cortical thinning; fixation not usually a problem"
+  },
+  {
+   "grade": "C",
+   "definition": "Stovepipe canal with very thin cortices; typical in older women; unfavourable for cementless fixation"
+  }
+ ],
+ "tags": [
+  "Dorr",
+  "femoral canal",
+  "stovepipe",
+  "champagne flute",
+  "stem choice"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.181.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "relatedTopicIds": [
+  "primary-tha"
+ ]
+}

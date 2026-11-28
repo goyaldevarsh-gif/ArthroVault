@@ -1,0 +1,52 @@
+{
+ "id": "aori",
+ "name": "AORI bone defect classification (knee)",
+ "joint": "knee",
+ "appliesTo": "Femoral and tibial bone loss at revision TKA (also severe primary TKA)",
+ "clinicalUse": "Plans augments, cones or sleeves and stems for revision TKA.",
+ "grades": [
+  {
+   "grade": "F1 / T1",
+   "definition": "Intact metaphyseal bone; minor defects that do not compromise component stability"
+  },
+  {
+   "grade": "F2A / T2A",
+   "definition": "Damaged metaphyseal bone in one condyle or one side of the plateau"
+  },
+  {
+   "grade": "F2B / T2B",
+   "definition": "Damaged metaphyseal bone in both condyles or both sides of the plateau"
+  },
+  {
+   "grade": "F3 / T3",
+   "definition": "Deficient metaphyseal segment with major bone loss of a condyle or plateau"
+  }
+ ],
+ "tags": [
+  "AORI",
+  "Anderson Orthopaedic Research Institute",
+  "bone loss",
+  "revision TKA",
+  "augment",
+  "cone",
+  "sleeve"
+ ],
+ "reference": {
+  "id": "engh-aori",
+  "type": "paper",
+  "citation": "Engh GA, Ammeen DJ. Bone loss with revision total knee arthroplasty: defect classification and alternatives for reconstruction. Instr Course Lect. 1999;48:167-175.",
+  "verified": false,
+  "note": "Original paper cited from the source textbook's reference list or from standard references; grade wording is a summary and has not yet been checked against the original. Campbell 14th ed. (Ch. 7, p.449-450) confirms the F1–F3 / T1–T3 scheme with A (one condyle) and B (both condyles) subtypes.",
+  "year": 1999
+ },
+ "status": "basic",
+ "shortName": "AORI",
+ "gradesTitle": "Type",
+ "notes": [
+  "Cones and sleeves for AORI IIb and III defects have good mid-term results (Campbell 14th ed., p.476)."
+ ],
+ "relatedTopicIds": [
+  "revision-tka",
+  "primary-tka"
+ ]
+}

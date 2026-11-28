@@ -16,13 +16,15 @@ export function RichText({ text }: { text: string }) {
     else {
       const ids = tok.slice(5, -1).split(',').map((s) => s.trim());
       parts.push(
-        <sup key={k++} className="ml-0.5">
-          {ids.map((id, i) => {
+        <sup key={k++} className="ml-0.5 whitespace-nowrap">
+          {ids.map((raw, i) => {
+            const [id, loc] = raw.split('|').map((x) => x.trim());
             const n = indexOf(id);
             return (
-              <a key={id} href={`#ref-${id}`} onClick={(e) => { e.preventDefault(); document.getElementById(`ref-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }} className="font-semibold text-teal-dark no-underline hover:underline dark:text-teal" aria-label={`Reference ${n ?? id}`}>
-                {i > 0 ? ',' : ''}
+              <a key={raw} href={`#ref-${id}`} onClick={(e) => { e.preventDefault(); document.getElementById(`ref-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }} className="font-semibold text-teal-dark no-underline hover:underline dark:text-teal" aria-label={`Reference ${n ?? id}${loc ? `, ${loc}` : ''}`}>
+                {i > 0 ? ', ' : ''}
                 {n ?? '?'}
+                {loc && <span className="font-medium"> {loc}</span>}
               </a>
             );
           })}

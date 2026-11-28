@@ -1,0 +1,58 @@
+{
+ "id": "kellgren-lawrence",
+ "name": "Kellgren–Lawrence radiographic grading of osteoarthritis",
+ "joint": "knee",
+ "appliesTo": "Radiographic severity of osteoarthritis (knee and other joints)",
+ "clinicalUse": "Grades OA on plain films; used in trials and to select patients (for example, meniscal root repair is advised only below grade 3).",
+ "grades": [
+  {
+   "grade": "0",
+   "definition": "No radiographic features of OA"
+  },
+  {
+   "grade": "1",
+   "definition": "Doubtful joint-space narrowing and possible osteophytic lipping"
+  },
+  {
+   "grade": "2",
+   "definition": "Definite osteophytes and possible joint-space narrowing"
+  },
+  {
+   "grade": "3",
+   "definition": "Moderate multiple osteophytes, definite narrowing, some sclerosis and possible deformity of bone ends"
+  },
+  {
+   "grade": "4",
+   "definition": "Large osteophytes, marked narrowing, severe sclerosis and definite deformity of bone ends"
+  }
+ ],
+ "tags": [
+  "KL",
+  "Kellgren",
+  "OA grade",
+  "osteoarthritis grading",
+  "x-ray"
+ ],
+ "reference": {
+  "id": "kellgren-1957",
+  "type": "paper",
+  "citation": "Kellgren JH, Lawrence JS. Radiological assessment of osteo-arthrosis. Ann Rheum Dis. 1957;16(4):494-502.",
+  "verified": false,
+  "note": "Original paper cited from the source textbook's reference list or from standard references; grade wording is a summary and has not yet been checked against the original.",
+  "year": 1957
+ },
+ "status": "basic",
+ "shortName": "K-L",
+ "gradesTitle": "Grade",
+ "notes": [
+  "Use weight-bearing films; a PA flexion (Rosenberg) view shows narrowing better than a standing AP."
+ ],
+ "pitfalls": [
+  "Radiographic grade correlates poorly with symptoms; treat the patient, not the film."
+ ],
+ "relatedTopicIds": [
+  "primary-tka",
+  "uka",
+  "meniscal-root-repair"
+ ]
+}

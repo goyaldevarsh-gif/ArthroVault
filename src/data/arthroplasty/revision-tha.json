@@ -1,0 +1,392 @@
+{
+ "id": "revision-tha",
+ "title": "Revision Total Hip Arthroplasty",
+ "shortTitle": "Revision THA",
+ "category": "arthroplasty",
+ "joint": "hip",
+ "group": "Hip",
+ "description": "When to revise, work-up, exposure, implant removal, and reconstruction of acetabular and femoral bone loss (Paprosky).",
+ "tags": [
+  "revision THA",
+  "revision THR",
+  "loosening",
+  "osteolysis",
+  "Paprosky",
+  "ETO",
+  "extended trochanteric osteotomy",
+  "pelvic discontinuity",
+  "cup-cage",
+  "impaction grafting"
+ ],
+ "illustration": "illustrations/tha.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-hip",
+   "type": "textbook",
+   "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "hip-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal notes. Not peer-reviewed; confirm before citing."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Revision THA means more blood loss, longer surgery and higher rates of infection, VTE, dislocation, nerve palsy and fracture than a primary [ref:campbell-hip|p.286]. First prove that the pain comes from the hip replacement."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Exclude infection in every revision (see PJI) [ref:campbell-hip|p.286].",
+      "Loose cup = groin pain; loose stem = thigh or knee pain; start-up pain suggests loosening [ref:campbell-hip|p.281/287].",
+      "Classify bone loss on X-ray and CT (Paprosky) to plan the reconstruction [ref:campbell-hip|p.304/312].",
+      "Goals: anatomic centre of rotation, restored biomechanics, rigid fixation, preserved bone stock, equal leg length [ref:campbell-hip|p.302/312]."
+     ],
+     "title": "Key points"
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Disabling pain from loosening",
+      "Progressive bone loss, even if painless (later revision is harder)",
+      "Progressive stem deformation or incomplete fracture; complete stem fracture",
+      "Morse taper failure or liner locking failure",
+      "Recurrent dislocation with a correctable cause"
+     ],
+     "title": "Revise for [ref:campbell-hip|p.282/286-287]"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Painless stiffness",
+      "Limb lengthening alone (unless significant HO)",
+      "Limp without a correctable mechanical cause",
+      "Pain unchanged since the primary with no source found: do not operate just to do something"
+     ],
+     "title": "Do not revise for [ref:campbell-hip|p.287]"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exclude spine, tumour, vascular disease, stress fracture and CRPS as the source of pain [ref:campbell-hip|p.287]. In frail patients a modified Girdlestone may be the better option [ref:campbell-hip|p.287]."
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Investigations & Planning",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Radiographs of the whole pelvis and the entire femur with a magnification marker, plus a lateral of the femur for bow [ref:campbell-hip|p.287-288].",
+      "CT for acetabular bone stock; vascular study if cement is intrapelvic or the cup has migrated far medially [ref:campbell-hip|p.287-288].",
+      "Identify the implants from X-ray and the operation note so that matching liners, heads and extraction tools are available [ref:campbell-hip|p.288].",
+      "Routine pre-revision aspiration has poor sensitivity; aspirate on clinical or laboratory suspicion [ref:campbell-hip|p.287]."
+     ],
+     "title": "Work-up"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Femur (Gruen, 7 zones) and acetabulum (DeLee–Charnley, 3 zones) [ref:campbell-hip|p.278].",
+      "Cemented stem: debonding (zone 1 lucency), cement–bone lucency, subsidence, varus shift, cement fracture, stem deformation or fracture [ref:campbell-hip|p.278].",
+      "Cemented cup: lucency ≥2 mm in all three zones or a change in position means loosening (Hodgkinson: 3 zones 94% loose, 2 zones 71%, 1 zone 7%) [ref:campbell-hip|p.280-281].",
+      "Cementless stem (Engh): bone ingrowth vs stable fibrous vs unstable (progressive subsidence, divergent lines, pedestal) [ref:campbell-hip|p.278-280]."
+     ],
+     "title": "Reading loosening"
+    },
+    {
+     "type": "image",
+     "alt": "Example loose cemented stem radiograph — licensed image to be added",
+     "caption": "Example loose cemented stem radiograph — licensed image to be added",
+     "kind": "placeholder"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Stem and cup extractors, metal-cutting burr, cement-removal tools, image intensifier on a radiolucent table, flexible reamers, trephines, curved cup osteotomes, fibre-optic light, cables, plates and allograft [ref:campbell-hip|p.288].",
+      "Have options for large cups, calcar-replacing and long stems, augments and cages [ref:campbell-hip|p.288]."
+     ],
+     "title": "Equipment to book"
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "title": "Classification of Bone Loss",
+   "kind": "classification",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Paprosky",
+      "Acetabular findings"
+     ],
+     "rows": [
+      [
+       "I",
+       "Supportive rim, no lysis, no migration"
+      ],
+      [
+       "IIA",
+       "Distorted hemisphere, columns intact, <2 cm superomedial migration"
+      ],
+      [
+       "IIB",
+       "<2 cm superolateral migration (no dome)"
+      ],
+      [
+       "IIC",
+       "Medial wall breached, rim intact"
+      ],
+      [
+       "IIIA",
+       ">2 cm superior migration, Kohler line intact, 30–60% of cup support from graft, loss 10 to 2 o'clock"
+      ],
+      [
+       "IIIB",
+       ">2 cm migration, Kohler line broken, >60% graft support, loss 9 to 5 o'clock"
+      ]
+     ],
+     "caption": "Paprosky acetabular [ref:campbell-hip|p.304]"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Paprosky",
+      "Femoral findings",
+      "Typical stem"
+     ],
+     "rows": [
+      [
+       "I",
+       "Minimal metaphyseal loss, diaphysis intact",
+       "Primary-length cemented or cementless"
+      ],
+      [
+       "II",
+       "Extensive metaphyseal loss, diaphysis intact",
+       "Calcar replacement, extensively coated, tapered fluted"
+      ],
+      [
+       "IIIA",
+       "Non-supportive metaphysis, >4 cm isthmus",
+       "Extensively coated (≥20 cm) or tapered fluted"
+      ],
+      [
+       "IIIB",
+       "Non-supportive metaphysis, <4 cm isthmus",
+       "Tapered fluted or impaction grafting"
+      ],
+      [
+       "IV",
+       "Widened canal, no diaphyseal support",
+       "Impaction grafting, allograft-prosthesis composite or megaprosthesis"
+      ]
+     ],
+     "caption": "Della Valle–Paprosky femoral [ref:campbell-hip|p.312/314]"
+    },
+    {
+     "type": "paragraph",
+     "text": "AAOS (D'Antonio) types also exist for both sides: segmental, cavitary, combined, pelvic discontinuity and arthrodesis (acetabulum); segmental, cavitary, combined, malalignment, stenosis and discontinuity (femur) [ref:campbell-hip|p.300-313]."
+    },
+    {
+     "type": "link",
+     "label": "Paprosky acetabular classification",
+     "url": "#/classifications/paprosky-acetabular"
+    },
+    {
+     "type": "link",
+     "label": "Paprosky femoral classification",
+     "url": "#/classifications/paprosky-femoral"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Exposure"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Approach",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Posterolateral ± lifting vastus lateralis",
+       "Best view of posterior column and shaft; higher dislocation risk"
+      ],
+      [
+       "Trochanteric slide",
+       "Vastus kept in continuity to stop proximal migration of the fragment"
+      ],
+      [
+       "Extended trochanteric osteotomy (ETO)",
+       "Well-fixed stem or cement mantle to remove, varus remodelling. Union 98–99%; use with cementless reconstruction because cement blocks union [ref:campbell-hip|p.292-294]"
+      ]
+     ],
+     "caption": "Exposure options [ref:campbell-hip|p.288-289]"
+    },
+    {
+     "type": "heading",
+     "text": "Removing the femoral component"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Cemented stem: clear the trochanteric overhang and lateral cement, then extract; if it fails, ETO or a small window [ref:campbell-hip|p.289-290].",
+      "Cementless stem: thin flexible osteotomes or a thin burr around the porous area; extensive distal ingrowth needs a window, a cut stem and trephines [ref:campbell-hip|p.290-292].",
+      "Do not drive osteotomes into cement before the stem is out: the wedge splits the femur [ref:campbell-hip|p.290].",
+      "Cement: radial splits first, then osteotomes push fragments to the centre; use a biplane C-arm and fibre-optic light. If you perforate, the new stem must bypass the hole by two cortical diameters [ref:campbell-hip|p.295-298]."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Acetabulum"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Well-fixed cementless cup: an explant system with a centring head and curved blades limits bone loss [ref:campbell-hip|p.299].",
+      "Cavitary defect: graft as a filler only; the rim must give stability. Cup 1–2 mm oversize with screws [ref:campbell-hip|p.302].",
+      "Large segmental defect: structural graft or modular metal augment; structural graft does best with ≥50% host bone support [ref:campbell-hip|p.303].",
+      "Pelvic discontinuity: posterior column plating with a hemispherical cup if it can heal; distraction, cup-cage or custom triflange if it cannot. Refer these cases to a high-volume centre [ref:campbell-hip|p.309-312]."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Femur"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Stress returns to normal two bone diameters beyond a defect, so the stem must pass it by that much [ref:campbell-hip|p.312-315].",
+      "Cemented revision into a smooth, sclerotic canal is weak (re-revision ~20% by 15 years in one series) [ref:campbell-hip|p.315-316].",
+      "Extensively porous-coated stems need ≥4 cm of isthmus; tapered fluted modular stems for types III–IV; impaction grafting with a cemented polished stem is another route [ref:campbell-hip|p.316-318].",
+      "Massive loss: allograft-prosthesis composite or modular proximal femoral replacement (elderly, low demand) [ref:campbell-hip|p.318-321]."
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "These are complex reconstructions. The summaries above orient you to the decisions; follow the full technique in the source and your senior surgeon.",
+     "title": "Scope"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "complications",
+     "items": [
+      {
+       "name": "Instability",
+       "definition": "Dislocation after revision was 9.04% in one large series [ref:campbell-hip|p.259].",
+       "riskFactors": [
+        "Small head, previous dislocation, two or more revisions, non-elevated liner [ref:campbell-hip|p.259]"
+       ],
+       "management": [
+        "Find the cause (Wera types) and treat it; dual mobility or constrained liners for abductor deficiency [ref:campbell-hip|p.263]"
+       ]
+      },
+      {
+       "name": "Intra-op femoral fracture",
+       "definition": "About 12% of revisions in the Mayo registry, more with cementless stems [ref:campbell-hip|p.263].",
+       "management": [
+        "Expose to the distal end of the fracture; cerclage; bypass with a longer stem [ref:campbell-hip|p.263-264]"
+       ]
+      },
+      {
+       "name": "Femoral perforation",
+       "definition": "A risk during distal cement removal; the burr deflects from hard cement into softer bone [ref:campbell-hip|p.296].",
+       "management": [
+        "Image intra-operatively; reconstruct with cortical graft and bypass the defect with the stem [ref:campbell-hip|p.297]"
+       ]
+      },
+      {
+       "name": "Infection",
+       "management": [
+        "See the PJI topic."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "pji",
+      "primary-tha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Structural grafts or revision reconstructions: about 3 months on crutches [ref:campbell-hip|p.322].",
+      "After pelvic discontinuity distraction: touch-down weight bearing for 6–12 weeks [ref:campbell-hip|p.310]."
+     ]
+    },
+    {
+     "type": "pending",
+     "note": "A full revision rehabilitation protocol has not yet been written. Follow the operating surgeon's instructions."
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 8,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Results quoted in this topic come from series reproduced in Campbell 14th ed. Landmark revision studies and registry summaries are under development."
+    }
+   ]
+  }
+ ]
+}

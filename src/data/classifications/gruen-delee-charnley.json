@@ -1,0 +1,42 @@
+{
+ "id": "gruen-delee-charnley",
+ "name": "Gruen and DeLee–Charnley zones",
+ "joint": "hip",
+ "appliesTo": "Locating lucency and osteolysis around THA components",
+ "clinicalUse": "Describes where loosening or lysis is on follow-up radiographs.",
+ "grades": [
+  {
+   "grade": "Gruen 1–7",
+   "definition": "Seven zones around the femoral stem on the AP view: 1 greater trochanter, 2–3 lateral shaft, 4 stem tip, 5–6 medial shaft, 7 calcar"
+  },
+  {
+   "grade": "DeLee–Charnley I–III",
+   "definition": "Three acetabular zones on the AP view: I superolateral, II medial (dome), III inferomedial"
+  }
+ ],
+ "tags": [
+  "Gruen",
+  "DeLee",
+  "Charnley",
+  "zones",
+  "loosening",
+  "osteolysis"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.278.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Zones",
+ "notes": [
+  "Cemented cup: lucency ≥2 mm in all three zones, or a change in position, means loosening (Campbell p.280-281)."
+ ],
+ "relatedTopicIds": [
+  "revision-tha",
+  "primary-tha"
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "pcl-reconstruction",
+ "title": "PCL Reconstruction",
+ "shortTitle": "PCL Reconstruction",
+ "category": "arthroscopy",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Grading PCL injury, when to reconstruct, transtibial and all-inside techniques, and rehabilitation.",
+ "tags": [
+  "PCL",
+  "posterior cruciate ligament",
+  "posterior drawer",
+  "posterior sag",
+  "quadriceps active test",
+  "multiligament",
+  "transtibial PCL",
+  "all-inside PCL",
+  "tibial inlay"
+ ],
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-knee",
+   "type": "textbook",
+   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Isolated PCL tears are uncommon; most reconstructions are part of a multiligament injury. Missed posterolateral or posteromedial instability, varus malalignment and wrong tunnels are the usual reasons for failure [ref:aana-knee|p.405/408]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Indications: PCL-based multiligament injury; PCL tear with articular or meniscal injury; isolated chronic PCL tear with functional instability. Acute isolated tears are controversial [ref:aana-knee|p.406].",
+      "The PCL has two bundles: anterolateral (tighter in flexion) and posteromedial (tighter in extension) [ref:aana-knee|p.415-416].",
+      "Treat every component of the injury: PCL, corners and alignment [ref:aana-knee|p.413]."
+     ],
+     "title": "Key points"
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "Posterior drawer",
+       "purpose": "Grade PCL laxity.",
+       "howTo": "Knee at 90° flexion, push the tibia posteriorly and judge the tibial step-off.",
+       "positive": "Grade I 0–5 mm, grade II 6–10 mm, grade III >10 mm posterior displacement.",
+       "significance": "Grade III suggests a complete tear and raises suspicion of associated corner injury [ref:aana-knee|p.417].",
+       "limitations": "Start from the reduced position; a sagging tibia makes an anterior drawer look positive."
+      },
+      {
+       "name": "Quadriceps active test",
+       "purpose": "Confirm posterior subluxation.",
+       "howTo": "Supine, knee at 90°, the patient contracts the quadriceps.",
+       "positive": "The posteriorly sagging tibia translates forward and reduces.",
+       "significance": "Indicates PCL deficiency [ref:aana-knee|p.417].",
+       "limitations": "Needs a relaxed patient and comparison with the other knee."
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Examine both knees fully to set a baseline and find concomitant injuries [ref:aana-knee|p.417].",
+      "Classify associated posteromedial or posterolateral instability as type A (axial rotation only), B (plus varus or valgus laxity with a firm end point) or C (plus gross laxity) [ref:aana-knee|p.406]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Investigations & Imaging",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Radiographs and MRI; CT for revisions or fracture-dislocations [ref:aana-knee|p.406].",
+      "Stress radiographs (lateral view during a posterior drawer): about 8 mm of posterior displacement indicates a complete PCL tear; >12 mm suggests an associated posterolateral corner injury [ref:aana-knee|p.417]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Set-up",
+       "detail": "Supine on a fully extended table with a lateral post and no leg holder; gravity inflow [ref:aana-knee|p.407]"
+      },
+      {
+       "title": "Posteromedial safety incision",
+       "detail": "1.5–2 cm at the posteromedial tibial border about an inch below the joint line, between the medial gastrocnemius and the capsule. It protects the neurovascular bundle and lets your finger confirm the guide [ref:aana-knee|p.407-408]"
+      },
+      {
+       "title": "Tibial tunnel",
+       "detail": "Guide tip at the inferolateral part of the PCL footprint; confirm by finger and image; ream to the posterior cortex and finish by hand [ref:aana-knee|p.408-409]"
+      },
+      {
+       "title": "Femoral tunnel",
+       "detail": "Inside-out through a low anterolateral portal with the knee at 90–110°, which keeps a margin from the medial femoral condyle cartilage [ref:aana-knee|p.409]"
+      },
+      {
+       "title": "Tension and fix",
+       "detail": "Tension at 0° to restore the tibial step-off, cycle the knee, then fix the tibia at 70–90° flexion with interference screw and backup fixation [ref:aana-knee|p.412]"
+      }
+     ],
+     "title": "Transtibial technique (AANA Ch. 29)"
+    },
+    {
+     "type": "paragraph",
+     "text": "All-inside reconstruction uses retrograde-drilled sockets with no posterior incision, removing less bone; there is no proof of better clinical outcome [ref:aana-knee|p.417-418]."
+    },
+    {
+     "type": "pending",
+     "note": "Graft preparation and the all-inside and tibial inlay steps have not yet been summarised."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Injury to the posterior neurovascular structures",
+      "Articular damage from tunnels",
+      "Osteonecrosis",
+      "Peroneal nerve injury during posterolateral reconstruction",
+      "Infection and wound problems",
+      "DVT",
+      "Fracture",
+      "Arthrofibrosis",
+      "Persistent laxity",
+      "Compartment syndrome",
+      "Physeal injury"
+     ],
+     "title": "Potential complications [ref:aana-knee|p.411]"
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Protection",
+       "timing": "Weeks 0 to 3–5",
+       "weightBearing": "Non-weight-bearing",
+       "rom": "Knee held in full extension [ref:aana-knee|p.411]."
+      },
+      {
+       "phase": "Motion",
+       "timing": "From weeks 3–5",
+       "weightBearing": "Progressive weight bearing",
+       "rom": "Progressive range of motion [ref:aana-knee|p.411]."
+      },
+      {
+       "phase": "Strengthening",
+       "timing": "From week 12",
+       "exercises": [
+        "Closed-chain strengthening",
+        "Proprioceptive training [ref:aana-knee|p.411]"
+       ]
+      },
+      {
+       "phase": "Return",
+       "timing": "After 9–12 months",
+       "goals": [
+        "Sport and heavy labour once strength, motion and proprioception have returned [ref:aana-knee|p.411]"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "Chapter authors' protocol for complex multiligament cases; gentle manipulation under anaesthesia is used when needed. Follow the operating surgeon's plan.",
+     "title": "Protocol source"
+    }
+   ]
+  }
+ ]
+}

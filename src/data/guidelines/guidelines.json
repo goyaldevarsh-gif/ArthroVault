@@ -1,0 +1,154 @@
+[
+ {
+  "id": "aaos-smoak",
+  "kind": "guideline",
+  "org": "AAOS",
+  "title": "Surgical Management of Osteoarthritis of the Knee — Evidence-Based Clinical Practice Guideline",
+  "shortTitle": "AAOS SMOAK",
+  "organization": "American Academy of Orthopaedic Surgeons",
+  "year": 2022,
+  "topic": "Knee OA: surgical management",
+  "joint": "knee",
+  "summary": "Published 2 December 2022. Covers surgical treatment of knee OA, including arthroplasty. Individual recommendations are not summarised in ArthroVault yet; open the guideline for current recommendations and strength ratings.",
+  "url": "https://www.aaos.org/quality/quality-programs/surgical-management-of-osteoarthritis-of-the-knee",
+  "verification": "metadata",
+  "relatedTopicIds": [
+   "primary-tka",
+   "uka"
+  ],
+  "tags": [
+   "AAOS",
+   "knee OA",
+   "TKA",
+   "guideline"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "aaos-oak",
+  "kind": "guideline",
+  "org": "AAOS",
+  "title": "Management of Osteoarthritis of the Knee (Non-Arthroplasty) — Clinical Practice Guideline",
+  "shortTitle": "AAOS OAK",
+  "organization": "American Academy of Orthopaedic Surgeons",
+  "topic": "Knee OA: non-operative management",
+  "joint": "knee",
+  "summary": "Link checked only. Edition, date and recommendations not yet verified here.",
+  "url": "https://aaos.org/quality/quality-programs/osteoarthritis-of-the-knee",
+  "verification": "link",
+  "relatedTopicIds": [
+   "primary-tka"
+  ],
+  "tags": [
+   "AAOS",
+   "knee OA",
+   "non-operative",
+   "guideline"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "portal-aaos",
+  "kind": "portal",
+  "org": "AAOS",
+  "title": "AAOS Clinical Practice Guidelines",
+  "organization": "American Academy of Orthopaedic Surgeons",
+  "topic": "All AAOS guidelines",
+  "joint": "general",
+  "url": "https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/",
+  "verification": "link",
+  "tags": [
+   "AAOS",
+   "portal"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "portal-orthoguidelines",
+  "kind": "portal",
+  "org": "OrthoGuidelines",
+  "title": "OrthoGuidelines (AAOS guideline app and website)",
+  "organization": "AAOS",
+  "topic": "Searchable AAOS recommendations",
+  "joint": "general",
+  "url": "https://www.orthoguidelines.org/",
+  "verification": "link",
+  "tags": [
+   "OrthoGuidelines",
+   "AAOS",
+   "portal"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "portal-aahks",
+  "kind": "portal",
+  "org": "AAHKS",
+  "title": "AAHKS Clinical Practice Guidelines",
+  "organization": "American Association of Hip and Knee Surgeons",
+  "topic": "Hip and knee arthroplasty guidelines",
+  "joint": "general",
+  "url": "https://www.aahks.org/clinical-practice-guidelines/",
+  "verification": "link",
+  "tags": [
+   "AAHKS",
+   "arthroplasty",
+   "portal"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "portal-icm",
+  "kind": "portal",
+  "org": "ICM",
+  "title": "International Consensus Meeting on Musculoskeletal Infection",
+  "organization": "ICM",
+  "topic": "PJI and orthopaedic infection consensus",
+  "joint": "general",
+  "url": "https://icmphilly.com/",
+  "verification": "link",
+  "relatedTopicIds": [
+   "pji"
+  ],
+  "tags": [
+   "ICM",
+   "PJI",
+   "infection",
+   "portal"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "portal-esska",
+  "kind": "portal",
+  "org": "ESSKA",
+  "title": "ESSKA (European Society of Sports Traumatology, Knee Surgery and Arthroscopy)",
+  "organization": "ESSKA",
+  "topic": "European consensus projects",
+  "joint": "general",
+  "url": "https://www.esska.org/",
+  "verification": "link",
+  "tags": [
+   "ESSKA",
+   "portal",
+   "consensus"
+  ],
+  "lastVerified": "2026-11-28"
+ },
+ {
+  "id": "portal-isakos",
+  "kind": "portal",
+  "org": "ISAKOS",
+  "title": "ISAKOS",
+  "organization": "International Society of Arthroscopy, Knee Surgery and Orthopaedic Sports Medicine",
+  "topic": "Arthroscopy and sports medicine resources",
+  "joint": "general",
+  "url": "https://www.isakos.com/",
+  "verification": "link",
+  "tags": [
+   "ISAKOS",
+   "portal"
+  ],
+  "lastVerified": "2026-11-28"
+ }
+]

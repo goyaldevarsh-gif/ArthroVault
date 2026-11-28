@@ -1,0 +1,161 @@
+[
+ {
+  "id": "knee-arthroscopy-portals",
+  "kind": "portals",
+  "title": "Knee arthroscopy portals",
+  "joint": "knee",
+  "summary": "Where each knee portal goes and what it is used for.",
+  "blocks": [
+   {
+    "type": "table",
+    "headers": [
+     "Portal",
+     "Where",
+     "Use"
+    ],
+    "rows": [
+     [
+      "High anterolateral",
+      "Just above the lateral joint line, lateral to the patellar tendon",
+      "Standard viewing portal"
+     ],
+     [
+      "Patellofemoral axillary",
+      "Junction of the lateral patella and anterior lateral condyle",
+      "Lateral compartment, popliteal hiatus, gutter"
+     ],
+     [
+      "Anteromedial",
+      "Spinal needle just above the anterior horn of the medial meniscus",
+      "Main working portal"
+     ],
+     [
+      "Accessory low anterolateral",
+      "Just above the anterior horn of the lateral meniscus",
+      "Posterior horn of the lateral meniscus"
+     ],
+     [
+      "Transpatellar tendon",
+      "Through the tendon near the inferior pole, in line with its fibres",
+      "Notch; accessory viewing or working"
+     ],
+     [
+      "Accessory low anteromedial",
+      "Low and medial",
+      "Femoral tunnel drilling (ACL/PCL)"
+     ],
+     [
+      "Superomedial / superolateral",
+      "3–4 cm above the patella at its medial or lateral border",
+      "Suprapatellar pouch, patellar tracking (medial portal violates VMO)"
+     ],
+     [
+      "Posteromedial / posterolateral",
+      "Just above the posterior joint line behind the epicondyle; spinal needle and transillumination",
+      "Posterior horns, PCL, posterior compartment"
+     ]
+    ],
+    "caption": "Portal map [ref:aana-knee|p.14-18]"
+   },
+   {
+    "type": "pearl",
+    "text": "At 60° of flexion the inferior pole of the patella lies at about the level of the lateral joint line, a guide for the anterolateral portal. It is unreliable in patella alta, baja or dysplasia [ref:aana-knee|p.7].",
+    "title": "Landmark"
+   },
+   {
+    "type": "warning",
+    "text": "Nerves at risk: common peroneal (keep incisions anterior to biceps femoris), saphenous nerve and its infrapatellar branch (medial and posteromedial portals), tibial nerve and popliteal vessels (posterior portals) [ref:aana-knee|p.5-6].",
+    "title": "Safety"
+   }
+  ],
+  "relatedTopicIds": [
+   "acl-reconstruction",
+   "meniscus-repair",
+   "meniscal-root-repair",
+   "pcl-reconstruction"
+  ],
+  "tags": [
+   "portals",
+   "knee arthroscopy",
+   "anterolateral",
+   "anteromedial",
+   "posteromedial"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "aana-knee",
+    "type": "textbook",
+    "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+    "year": 2016,
+    "verified": true,
+    "note": "Checked against the copyright page of your copy."
+   }
+  ]
+ },
+ {
+  "id": "shoulder-instability-portals",
+  "kind": "portals",
+  "title": "Shoulder portals for Bankart repair",
+  "joint": "shoulder",
+  "summary": "Portals used for arthroscopic anterior stabilisation.",
+  "blocks": [
+   {
+    "type": "table",
+    "headers": [
+     "Portal",
+     "Where",
+     "Use"
+    ],
+    "rows": [
+     [
+      "Posterior (viewing)",
+      "About 2 cm inferior to the posterolateral acromion, slightly lateral to the usual posterior portal",
+      "Views anteromedially without levering on the glenoid"
+     ],
+     [
+      "Anterosuperior",
+      "In the rotator interval just behind the biceps",
+      "Viewing anteroinferior work; suture shuttling"
+     ],
+     [
+      "Anteroinferior",
+      "Lateral to the coracoid, above subscapularis",
+      "Anchor placement in the anteroinferior glenoid"
+     ],
+     [
+      "Accessory posterior (6 o'clock)",
+      "Posterior and lateral to the standard posterior portal",
+      "Posteroinferior anchor; protect the axillary nerve"
+     ]
+    ],
+    "caption": "Portals [ref:aana-shoulder|p.16-18]"
+   },
+   {
+    "type": "pearl",
+    "text": "Avoid cannula crowding: put the cannulas at the top and bottom of the rotator interval, the inferior one against the upper border of subscapularis [ref:aana-shoulder|p.28].",
+    "title": "Cannula placement"
+   }
+  ],
+  "relatedTopicIds": [
+   "bankart-repair"
+  ],
+  "tags": [
+   "portals",
+   "shoulder arthroscopy",
+   "Bankart",
+   "rotator interval"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "aana-shoulder",
+    "type": "textbook",
+    "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+    "year": 2016,
+    "verified": true,
+    "note": "Checked against the copyright page of your copy."
+   }
+  ]
+ }
+]

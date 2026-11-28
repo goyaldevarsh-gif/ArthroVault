@@ -1,0 +1,180 @@
+[
+ {
+  "id": "tha-femoral-stems",
+  "kind": "implants",
+  "title": "THA femoral stems",
+  "joint": "hip",
+  "summary": "Cemented philosophies and the Khanuja cementless stem types.",
+  "blocks": [
+   {
+    "type": "table",
+    "headers": [
+     "Feature",
+     "Composite beam",
+     "Taper-slip"
+    ],
+    "rows": [
+     [
+      "Surface",
+      "Rough / matt",
+      "Polished"
+     ],
+     [
+      "Subsidence",
+      "Should not occur",
+      "1–2 mm intended"
+     ],
+     [
+      "Failure",
+      "Debonding → micromotion → osteolysis",
+      "Poor mantle, malalignment"
+     ]
+    ],
+    "caption": "Cemented stems [ref:campbell-hip|p.186-188]"
+   },
+   {
+    "type": "table",
+    "headers": [
+     "Khanuja type",
+     "Design",
+     "Fixation zone"
+    ],
+    "rows": [
+     [
+      "1",
+      "Single wedge",
+      "Metaphysis"
+     ],
+     [
+      "2",
+      "Dual wedge",
+      "Metaphysis"
+     ],
+     [
+      "3",
+      "Tapered (conical, fluted, rectangular)",
+      "Metaphyseal–diaphyseal junction"
+     ],
+     [
+      "4",
+      "Cylindrical, extensively coated",
+      "Diaphysis"
+     ],
+     [
+      "5",
+      "Modular",
+      "Variable"
+     ],
+     [
+      "6",
+      "Anatomic",
+      "Metaphysis"
+     ]
+    ],
+    "caption": "Cementless stems [ref:campbell-hip|p.189-191]"
+   },
+   {
+    "type": "paragraph",
+    "text": "No implant brand is endorsed; examples in the source text are design categories only."
+   }
+  ],
+  "relatedTopicIds": [
+   "primary-tha",
+   "revision-tha"
+  ],
+  "tags": [
+   "stem",
+   "cemented",
+   "cementless",
+   "taper-slip",
+   "composite beam",
+   "Khanuja"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "campbell-hip",
+    "type": "textbook",
+    "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+    "year": 2021,
+    "verified": true,
+    "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+   }
+  ]
+ },
+ {
+  "id": "tka-constraint",
+  "kind": "implants",
+  "title": "TKA constraint levels",
+  "joint": "knee",
+  "summary": "Choosing the least constraint that gives a stable knee.",
+  "blocks": [
+   {
+    "type": "flowchart",
+    "title": "Instability: choose the least constraint",
+    "root": {
+     "label": "Which gap is unstable?",
+     "tone": "decision",
+     "branches": [
+      {
+       "label": "Flexion (AP)",
+       "node": {
+        "label": "Posterior-stabilised",
+        "tone": "action"
+       }
+      },
+      {
+       "label": "Varus–valgus",
+       "node": {
+        "label": "Varus–valgus constrained (CCK)",
+        "tone": "action"
+       }
+      },
+      {
+       "label": "Global, soft tissue cannot be rebuilt",
+       "node": {
+        "label": "Linked / rotating hinge",
+        "tone": "action"
+       }
+      }
+     ]
+    },
+    "source": "Campbell 14th ed. [ref:campbell-knee|p.471]"
+   },
+   {
+    "type": "paragraph",
+    "text": "Decide the level before surgery and have the next level available [ref:cora-notes][ref:campbell-knee|p.409-412]."
+   }
+  ],
+  "relatedTopicIds": [
+   "primary-tka",
+   "revision-tka"
+  ],
+  "tags": [
+   "constraint",
+   "PS",
+   "CCK",
+   "hinge",
+   "VVC"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "campbell-knee",
+    "type": "textbook",
+    "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+    "year": 2021,
+    "verified": true,
+    "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+   },
+   {
+    "id": "cora-notes",
+    "type": "personal-notes",
+    "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+    "year": 2026,
+    "verified": true,
+    "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+   }
+  ]
+ }
+]

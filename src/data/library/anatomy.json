@@ -1,0 +1,110 @@
+[
+ {
+  "id": "acetabular-screw-quadrants",
+  "kind": "anatomy",
+  "title": "Acetabular screw safe zones (Wasielewski quadrants)",
+  "joint": "hip",
+  "summary": "Which acetabular quadrants are safe for screws and which structures are at risk.",
+  "blocks": [
+   {
+    "type": "paragraph",
+    "text": "Draw a line from the ASIS through the centre of the acetabulum and a second line perpendicular to it to make four quadrants [ref:campbell-hip|p.256]."
+   },
+   {
+    "type": "table",
+    "headers": [
+     "Quadrant",
+     "At risk",
+     "Screw"
+    ],
+    "rows": [
+     [
+      "Posterosuperior",
+      "Sciatic notch: superior gluteal vessels, sciatic nerve",
+      "Safe; best bone; palpate the drill tip"
+     ],
+     [
+      "Posteroinferior",
+      "Sciatic nerve, inferior gluteal and pudendal vessels",
+      "Short screws only"
+     ],
+     [
+      "Anterosuperior",
+      "External iliac artery and vein",
+      "Danger"
+     ],
+     [
+      "Anteroinferior",
+      "Obturator nerve and vessels",
+      "Danger"
+     ]
+    ],
+    "caption": "Quadrants [ref:campbell-hip|p.256]"
+   }
+  ],
+  "relatedTopicIds": [
+   "primary-tha",
+   "revision-tha"
+  ],
+  "tags": [
+   "acetabular screws",
+   "safe zone",
+   "Wasielewski",
+   "quadrants",
+   "vascular injury"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "campbell-hip",
+    "type": "textbook",
+    "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+    "year": 2021,
+    "verified": true,
+    "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+   }
+  ]
+ },
+ {
+  "id": "knee-joint-line-landmarks",
+  "kind": "anatomy",
+  "title": "Knee joint line landmarks for revision TKA",
+  "joint": "knee",
+  "summary": "Restoring the joint line when the native one is lost.",
+  "blocks": [
+   {
+    "type": "bullets",
+    "items": [
+     "About one fingerbreadth above the tip of the fibular head [ref:campbell-knee|p.475].",
+     "About one fingerbreadth below the inferior pole of the patella [ref:campbell-knee|p.475].",
+     "About 23 mm from the lateral and 28 mm from the medial epicondyle [ref:campbell-knee|p.475]."
+    ]
+   },
+   {
+    "type": "pearl",
+    "text": "Tolerate no more than about 4 mm change in joint line in primary TKA [ref:campbell-knee|p.439/447]."
+   }
+  ],
+  "relatedTopicIds": [
+   "revision-tka",
+   "primary-tka"
+  ],
+  "tags": [
+   "joint line",
+   "revision TKA",
+   "epicondyle",
+   "fibular head"
+  ],
+  "status": "basic",
+  "references": [
+   {
+    "id": "campbell-knee",
+    "type": "textbook",
+    "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+    "year": 2021,
+    "verified": true,
+    "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+   }
+  ]
+ }
+]

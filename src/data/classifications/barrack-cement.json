@@ -1,0 +1,44 @@
+{
+ "id": "barrack-cement",
+ "name": "Barrack cement mantle grading",
+ "joint": "hip",
+ "appliesTo": "Quality of the femoral cement mantle on the post-operative AP radiograph",
+ "clinicalUse": "Predicts loosening risk of a cemented stem.",
+ "grades": [
+  {
+   "grade": "A",
+   "definition": "Complete filling, 'white-out' at the cement–bone interface"
+  },
+  {
+   "grade": "B",
+   "definition": "Slight radiolucency (<50%) at the cement–bone interface"
+  },
+  {
+   "grade": "C",
+   "definition": "Radiolucency of 50–99% or a defective mantle"
+  },
+  {
+   "grade": "D",
+   "definition": "Complete radiolucency on any projection, or a mantle defect at the stem tip"
+  }
+ ],
+ "tags": [
+  "Barrack",
+  "cement grade",
+  "cement mantle",
+  "cemented stem"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.278.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Grade",
+ "relatedTopicIds": [
+  "primary-tha"
+ ]
+}

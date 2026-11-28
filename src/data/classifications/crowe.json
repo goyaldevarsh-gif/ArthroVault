@@ -1,0 +1,47 @@
+{
+ "id": "crowe",
+ "name": "Crowe classification of hip dysplasia",
+ "joint": "hip",
+ "appliesTo": "Developmental dysplasia of the hip in adults, on an AP pelvis",
+ "clinicalUse": "Describes the degree of proximal femoral migration to plan THA in dysplasia.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "<50% subluxation"
+  },
+  {
+   "grade": "II",
+   "definition": "50–75% subluxation"
+  },
+  {
+   "grade": "III",
+   "definition": "75–100% subluxation"
+  },
+  {
+   "grade": "IV",
+   "definition": ">100% subluxation (high dislocation)"
+  }
+ ],
+ "tags": [
+  "Crowe",
+  "DDH",
+  "dysplasia",
+  "high dislocation"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.235.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "notes": [
+  "Subluxation = vertical distance from the inter-teardrop line to the medial head–neck junction, divided by the vertical diameter of the opposite femoral head (Campbell p.235)."
+ ],
+ "relatedTopicIds": [
+  "primary-tha"
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "id": "rotator-cuff-repair",
+ "title": "Arthroscopic Rotator Cuff Repair",
+ "shortTitle": "Rotator Cuff Repair",
+ "category": "arthroscopy",
+ "joint": "shoulder",
+ "group": "Shoulder",
+ "description": "Who to repair, examination and imaging, single-row repair steps, tension and suture management, rehabilitation and complications.",
+ "tags": [
+  "rotator cuff",
+  "RCR",
+  "cuff tear",
+  "supraspinatus",
+  "single-row",
+  "double-row",
+  "suture bridge",
+  "Goutallier",
+  "re-tear",
+  "shoulder arthroscopy"
+ ],
+ "illustration": "illustrations/shoulder-arthroscopy.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-shoulder",
+   "type": "textbook",
+   "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Repair a symptomatic cuff tear that reduces to the footprint without high tension. The commonest problem afterwards is re-tear, so selection and a tension-free repair matter most [ref:aana-shoulder|p.49-50/57]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Indications: symptomatic acute tear after injury; a tear with minimal tendon loss that reduces to the footprint and stays symptomatic after conservative care; symptomatic partial tears; retracted tears that need mobilisation [ref:aana-shoulder|p.49-50].",
+      "Controversial: chronic tears with fatty infiltration beyond Goutallier II, age >65, smokers, renal disease, diabetes, immune disorders, incidental tears in young active people [ref:aana-shoulder|p.50].",
+      "Rehearse the reduction before placing anchors. Avoid high tension at all costs [ref:aana-shoulder|p.53]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "image",
+     "src": "illustrations/shoulder-arthroscopy.svg",
+     "alt": "Illustration of shoulder arthroscopy",
+     "caption": "Schematic of shoulder arthroscopy portals and the subacromial space.",
+     "kind": "illustrative"
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Active motion lost to pain or weakness with passive motion preserved [ref:aana-shoulder|p.50].",
+      "Subacromial crepitus; tenderness anterosuperiorly or posterosuperiorly [ref:aana-shoulder|p.50].",
+      "Weakness of forward flexion, abduction (Jobe) and external rotation [ref:aana-shoulder|p.50].",
+      "Check the AC joint and the biceps [ref:aana-shoulder|p.50]."
+     ],
+     "title": "Examination"
+    },
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "Jobe (empty can) test",
+       "purpose": "Assess supraspinatus strength.",
+       "howTo": "Arm at 90° in the scapular plane with the thumb down; the patient resists downward pressure.",
+       "positive": "Weakness or pain compared with the other side.",
+       "significance": "Weakness of abduction supports a supraspinatus tear [ref:aana-shoulder|p.50].",
+       "limitations": "Pain inhibition can mimic weakness."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Investigations & Imaging",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Radiographs: AP, Grashey, axillary and scapular Y (± Zanca view) [ref:aana-shoulder|p.51].",
+      "MRI in three planes or ultrasound; CT arthrogram if MRI is not possible [ref:aana-shoulder|p.51].",
+      "Note fatty infiltration (Goutallier) and retraction when planning [ref:aana-shoulder|p.50]."
+     ]
+    },
+    {
+     "type": "image",
+     "alt": "Example MRI of a supraspinatus tear — licensed image to be added",
+     "caption": "Example MRI of a supraspinatus tear — licensed image to be added",
+     "kind": "placeholder"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Joint first",
+       "detail": "Posterior and anterior portals, full intra-articular examination; inspect the subscapularis (repair if torn); manage the biceps [ref:aana-shoulder|p.51-52]"
+      },
+      {
+       "title": "Bursectomy",
+       "detail": "Posterior viewing; lateral portal in line with the anterior acromial edge; clear the bursa; acromioplasty only if needed [ref:aana-shoulder|p.52]"
+      },
+      {
+       "title": "Prepare the footprint",
+       "detail": "Clear soft tissue and bleed the cortex but keep cortical bone for anchor hold. Classify the tear (crescent, U, reverse-L, delaminated). Release if retracted [ref:aana-shoulder|p.52-53]"
+      },
+      {
+       "title": "Rehearse the reduction",
+       "detail": "Pull the tendon to the footprint to choose anchor sites and pattern; place anchors more medially if the tendon is short [ref:aana-shoulder|p.53-54]"
+      },
+      {
+       "title": "Anchors and sutures",
+       "detail": "Anchors about 5–10 mm apart; pass sutures with bites 10–15 mm from the tear edge and manage pairs systematically [ref:aana-shoulder|p.54-56]"
+      },
+      {
+       "title": "Tie",
+       "detail": "Start at the smallest gap; test motion and check the repair from the joint [ref:aana-shoulder|p.56]"
+      },
+      {
+       "title": "Augment",
+       "detail": "Trephinate the tuberosity to release marrow elements [ref:aana-shoulder|p.57]"
+      }
+     ],
+     "title": "Single-row repair (AANA Ch. 5)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tear situation",
+      "Approach in the book"
+     ],
+     "rows": [
+      [
+       "Full-thickness, reaches the footprint",
+       "Single-row, or linked double-row / suture bridge"
+      ],
+      [
+       "Retracted or tight",
+       "Releases: bursal, intra-articular, posterior interval slide, then anterior slide (AANA Ch. 6)"
+      ],
+      [
+       "L-shaped or large U-shaped",
+       "Traction stitch with side-to-side sutures to lower tension [ref:aana-shoulder|p.58]"
+      ]
+     ],
+     "caption": "Matching the repair to the tear"
+    },
+    {
+     "type": "pending",
+     "note": "Double-row and suture-bridge steps, and mobilisation techniques, have not yet been summarised."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "complications",
+     "items": [
+      {
+       "name": "Re-tear",
+       "definition": "The commonest complication; reported rates range from 12% to 94% [ref:aana-shoulder|p.57].",
+       "riskFactors": [
+        "Tissue quality, chronicity, age, comorbidities [ref:aana-shoulder|p.57]"
+       ]
+      },
+      {
+       "name": "Stiffness",
+       "definition": "2–7% reported, probably more common than reported [ref:aana-shoulder|p.57].",
+       "riskFactors": [
+        "Single-tendon repair, partial articular-sided repair, calcific tendinitis, concomitant labral repair, pre-op adhesive capsulitis [ref:aana-shoulder|p.57]"
+       ]
+      },
+      {
+       "name": "Nerve injury",
+       "definition": "Axillary, musculocutaneous and suprascapular nerves; brachial plexus if portals go medial and inferior to the coracoid [ref:aana-shoulder|p.57]."
+      },
+      {
+       "name": "Infection",
+       "definition": "0.2–0.3% [ref:aana-shoulder|p.57]."
+      },
+      {
+       "name": "Venous thromboembolism",
+       "definition": "Rare, <0.1% [ref:aana-shoulder|p.57]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Protection",
+       "timing": "Weeks 0–4",
+       "goals": [
+        "Protect the repair"
+       ],
+       "exercises": [
+        "Abduction sling",
+        "Pendulums from week 1",
+        "Elbow, wrist and hand motion"
+       ]
+      },
+      {
+       "phase": "Active motion",
+       "timing": "Weeks 4–8",
+       "exercises": [
+        "Active supine motion from 4–6 weeks",
+        "Full active motion and scapular stabilisation at 6–8 weeks"
+       ]
+      },
+      {
+       "phase": "Strengthening",
+       "timing": "From 12 weeks",
+       "exercises": [
+        "Rotator cuff strengthening"
+       ]
+      },
+      {
+       "phase": "Recovery",
+       "timing": "≥6 months",
+       "goals": [
+        "Improvement plateaus at about 12 months"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "Chapter authors' plan, modified for age, tissue quality and tear size [ref:aana-shoulder|p.57]. Follow the operating surgeon's protocol.",
+     "title": "Protocol source"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Landmark trials and guideline summaries for rotator cuff repair are under development."
+    }
+   ]
+  }
+ ]
+}

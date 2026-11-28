@@ -1,0 +1,53 @@
+{
+ "id": "wera",
+ "name": "Wera classification of recurrent THA dislocation",
+ "joint": "hip",
+ "appliesTo": "Cause of recurrent dislocation after THA",
+ "clinicalUse": "Matches treatment to cause.",
+ "grades": [
+  {
+   "grade": "I",
+   "definition": "Acetabular component malposition: revise the cup"
+  },
+  {
+   "grade": "II",
+   "definition": "Femoral component malposition: revise the stem"
+  },
+  {
+   "grade": "III",
+   "definition": "Abductor deficiency: constrained liner or dual mobility"
+  },
+  {
+   "grade": "IV",
+   "definition": "Impingement: remove the source, restore offset, larger head"
+  },
+  {
+   "grade": "V",
+   "definition": "Late wear: head and liner exchange"
+  },
+  {
+   "grade": "VI",
+   "definition": "No cause found: constrained liner or dual mobility"
+  }
+ ],
+ "tags": [
+  "Wera",
+  "dislocation",
+  "instability THA",
+  "recurrent dislocation"
+ ],
+ "reference": {
+  "id": "campbell-hip",
+  "type": "textbook",
+  "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3, p.263.",
+  "year": 2021,
+  "verified": true,
+  "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+ },
+ "status": "basic",
+ "gradesTitle": "Type",
+ "relatedTopicIds": [
+  "primary-tha",
+  "revision-tha"
+ ]
+}

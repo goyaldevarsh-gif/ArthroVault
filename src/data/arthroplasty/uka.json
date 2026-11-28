@@ -1,0 +1,164 @@
+{
+ "id": "uka",
+ "title": "Unicompartmental Knee Arthroplasty",
+ "shortTitle": "UKA",
+ "category": "arthroplasty",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Patient selection, contraindications, fixed vs mobile bearing principles and outcomes for medial UKA, with patellofemoral arthroplasty notes.",
+ "tags": [
+  "UKA",
+  "UKR",
+  "unicondylar",
+  "partial knee replacement",
+  "Oxford",
+  "medial compartment",
+  "PFA",
+  "patellofemoral arthroplasty"
+ ],
+ "illustration": "illustrations/tka.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-knee",
+   "type": "textbook",
+   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "topkat",
+   "type": "paper",
+   "citation": "Beard DJ, Davies LJ, Cook JA, et al. The clinical and cost-effectiveness of total versus partial knee replacement in patients with medial compartment osteoarthritis (TOPKAT): 5-year outcomes of a randomised controlled trial. Lancet. 2019.",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31326135/",
+   "verified": false,
+   "note": "PubMed record located; volume/pages and findings not yet checked."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "UKA replaces one tibiofemoral compartment. It works well in the right patient and is technique-sensitive. Selection is everything [ref:campbell-knee|p.425-426]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Needs an intact ACL, single-compartment arthritis, a correctable deformity and reasonable weight [ref:campbell-knee|p.454].",
+      "Oxford meniscal-bearing series (>500 knees): 94% survival at 10 years and 91% at 20 years [ref:campbell-knee|p.425].",
+      "Community results are lower than designer series (one registry: 89% UKA vs 95% TKA at 10 years) [ref:campbell-knee|p.426].",
+      "Only about 6% of arthroplasty patients have no contraindication to UKA [ref:campbell-knee|p.426]."
+     ],
+     "title": "Key points"
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Selection",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Inflammatory arthritis",
+      "Flexion contracture ≥15°",
+      "Arc of motion <90°",
+      "Varus >10° or valgus >5°",
+      "ACL deficiency",
+      "Arthritis in the opposite compartment"
+     ],
+     "title": "Contraindications listed in Campbell [ref:campbell-knee|p.426]"
+    },
+    {
+     "type": "pearl",
+     "text": "Remove osteophytes first: they tent the MCL and block correction. After resection the knee often corrects passively, which confirms that the deformity is correctable and UKA is suitable [ref:campbell-knee|p.454].",
+     "title": "Correctable deformity"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Fixed bearing: cut the tibia first; an extension spacer sets the femoral cut. Avoid overstuffing the compartment [ref:campbell-knee|p.454].",
+      "Mobile bearing: the flexion and extension gaps must be equal or the bearing can dislocate [ref:campbell-knee|p.454]."
+     ]
+    },
+    {
+     "type": "pending",
+     "note": "Step-by-step UKA technique has not yet been written from a verified source."
+    }
+   ]
+  },
+  {
+   "id": "implants",
+   "title": "Patellofemoral Arthroplasty",
+   "kind": "implants",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Ideal candidate: <65 years, isolated disabling patellofemoral arthritis, minimal coronal deformity, localised pain [ref:campbell-knee|p.426].",
+      "Contraindications: tibiofemoral arthritis, inflammatory arthritis, valgus >8° or varus >5°, flexion <120° or flexion contracture >10°, patella baja, obesity (BMI >30 had higher revision) [ref:campbell-knee|p.427].",
+      "PFA does not correct malalignment [ref:campbell-knee|p.427].",
+      "≥70% survival at 8–10 years; the commonest reason for reoperation is progression of tibiofemoral arthritis [ref:campbell-knee|p.455-456]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications & Revision",
+   "kind": "complications",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Revision of early UKAs found major bone defects in 76%; modern conversions approach primary TKA results [ref:campbell-knee|p.426]."
+     ]
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "primary-tka",
+      "revision-tka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "TOPKAT randomised trial (Lancet 2019)",
+     "text": "Five-year RCT comparing total and partial knee replacement for medial compartment OA. The findings have not yet been checked against the paper, so no result is quoted here.",
+     "refIds": [
+      "topkat"
+     ]
+    }
+   ]
+  }
+ ]
+}

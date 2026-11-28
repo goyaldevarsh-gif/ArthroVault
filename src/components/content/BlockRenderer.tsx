@@ -145,6 +145,16 @@ export function BlockView({ block: b }: { block: Block }) {
     case 'citation':
       return <ReferenceList refs={refs} filter={b.refIds} />;
     case 'link':
+      if (b.url.startsWith('#/'))
+        return (
+          <Link to={b.url.slice(1)} className="card flex items-center gap-3 p-4 hover:ring-1 hover:ring-teal">
+            <ChevronRight size={18} className="shrink-0 text-teal-dark dark:text-teal" aria-hidden />
+            <span className="min-w-0 flex-1">
+              <span className="block font-semibold">{b.label}</span>
+              {b.note && <span className="block text-[13px] muted">{b.note}</span>}
+            </span>
+          </Link>
+        );
       return (
         <a href={b.url} target="_blank" rel="noopener noreferrer" className="card flex items-center gap-3 p-4 hover:ring-1 hover:ring-teal">
           <ExternalLink size={18} className="shrink-0 text-teal-dark dark:text-teal" aria-hidden />

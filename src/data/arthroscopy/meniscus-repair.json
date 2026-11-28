@@ -1,0 +1,280 @@
+{
+ "id": "meniscus-repair",
+ "title": "Meniscus Repair",
+ "shortTitle": "Meniscus Repair",
+ "category": "arthroscopy",
+ "joint": "knee",
+ "group": "Knee",
+ "description": "Repair vs resection, choosing inside-out, outside-in or all-inside technique, bed preparation, rehabilitation and evidence on degenerative tears.",
+ "tags": [
+  "meniscus",
+  "meniscal tear",
+  "meniscus repair",
+  "bucket handle",
+  "inside-out",
+  "outside-in",
+  "all-inside",
+  "radial tear",
+  "APM",
+  "partial meniscectomy"
+ ],
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-knee",
+   "type": "textbook",
+   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  },
+  {
+   "id": "fidelity",
+   "type": "paper",
+   "citation": "Sihvonen R, Paavola M, Malmivaara A, et al. Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear. N Engl J Med. 2013;369(26):2515-2524.",
+   "year": 2013,
+   "doi": "10.1056/NEJMoa1305189",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24369076/",
+   "verified": true
+  },
+  {
+   "id": "escape",
+   "type": "paper",
+   "citation": "van de Graaf VA, Noorduyn JCA, Willigenburg NW, et al. Effect of early surgery vs physical therapy on knee function among patients with nonobstructive meniscal tears: the ESCAPE randomized clinical trial. JAMA. 2018.",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30285177/",
+   "verified": false,
+   "note": "PubMed record located; volume/pages and findings not yet checked."
+  },
+  {
+   "id": "essk-meniscus",
+   "type": "consensus",
+   "citation": "Beaufils P, Becker R, Kopf S, et al. Surgical management of degenerative meniscus lesions: the 2016 ESSKA meniscus consensus. Knee Surg Sports Traumatol Arthrosc. 2017;25(2):335-346.",
+   "year": 2017,
+   "doi": "10.1007/s00167-016-4407-4",
+   "url": "https://link.springer.com/article/10.1007/s00167-016-4407-4",
+   "verified": false,
+   "note": "DOI taken from the publisher link; content not yet checked."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Save meniscus whenever the tear and the patient allow. The repair decision weighs tear location, pattern, vascularity, tissue quality, associated injuries, age and activity, and the patient's ability to follow a strict rehabilitation programme [ref:aana-knee|p.89]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Cooper's zones (red-red, red-white, white-white) once limited repair to peripheral red-red tears; vertical red-white, radial and horizontal cleavage tears in young athletes are now repaired too [ref:aana-knee|p.89-90].",
+      "Controversial: age over 40, chronic displaced tears with deformed tissue, central red-white tears [ref:aana-knee|p.90].",
+      "Counsel about failure and re-operation risk [ref:aana-knee|p.89]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "link",
+     "label": "Meniscal root repair",
+     "url": "#/t/meniscal-root-repair"
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Investigations & Imaging",
+   "kind": "investigations",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Four standard radiographs and MRI; MRI sensitivity and specificity for meniscal tears are about 96% and 97% [ref:aana-knee|p.92]."
+     ]
+    },
+    {
+     "type": "image",
+     "alt": "Example MRI of a meniscal tear — licensed image to be added",
+     "caption": "Example MRI of a meniscal tear — licensed image to be added",
+     "kind": "placeholder"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Surgical Technique",
+   "kind": "technique",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Technique",
+      "Best for",
+      "Key tip"
+     ],
+     "rows": [
+      [
+       "Inside-out",
+       "Middle and posterior horn tears",
+       "Posteromedial or posterolateral incision to catch needles; vertical mattress sutures"
+      ],
+      [
+       "Outside-in",
+       "Anterior and middle third; radial tears",
+       "Needles 3–5 mm apart; tie over the capsule through a small incision without trapping soft tissue"
+      ],
+      [
+       "All-inside",
+       "Most tears",
+       "Devices perpendicular to the tear, 4–5 mm apart; do not pucker the meniscus"
+      ]
+     ],
+     "caption": "Choosing the technique [ref:aana-knee|p.95]"
+    },
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Portals",
+       "detail": "Anterolateral at the soft spot; anteromedial under vision with valgus. Pie-crust a tight MCL with a needle if needed [ref:aana-knee|p.94]"
+      },
+      {
+       "title": "Prepare the tear",
+       "detail": "Document location, pattern, length and quality. Rasp the edges and meniscosynovial junction and trephinate to stimulate healing [ref:aana-knee|p.95]"
+      },
+      {
+       "title": "Repair",
+       "detail": "Vertical mattress sutures give perpendicular compression at the meniscocapsular junction; add portals if needed [ref:aana-knee|p.95-97]"
+      },
+      {
+       "title": "Augment an isolated repair",
+       "detail": "Notch microfracture, fibrin clot or PRP/fibrin matrix [ref:aana-knee|p.98]"
+      }
+     ],
+     "title": "Repair steps (AANA Ch. 7)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Posteromedial",
+      "Posterolateral"
+     ],
+     "rows": [
+      [
+       "Knee flexion",
+       "20–30° (avoids tethering the capsule; protects the saphenous nerve)",
+       "90° (peroneal nerve, popliteus and lateral inferior geniculate fall posteriorly)"
+      ],
+      [
+       "Incision",
+       "Along the posterior border of the MCL",
+       "Behind the LCL, in front of biceps femoris"
+      ],
+      [
+       "Plane",
+       "Anterior to sartorius and semimembranosus; retract the medial gastrocnemius",
+       "Between ITB and biceps to the lateral gastrocnemius head"
+      ]
+     ],
+     "caption": "Inside-out safety incisions [ref:aana-knee|p.95-96]"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Overall complication rate up to 18% after repair, higher than after resection [ref:aana-knee|p.100].",
+      "Infection 0.23–0.42%; DVT 1.8–41.2% (average 6.8%); vascular 0.54–1.0%; neurological 0.06–2.0% [ref:aana-knee|p.100].",
+      "If infection is suspected after repair, urgent washout with the sutures left in place is appropriate, though failure is more likely [ref:aana-knee|p.100]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Protection",
+       "timing": "Weeks 0–3 (non-displaced) or 4–6 (displaced bucket handle)",
+       "weightBearing": "Early weight bearing with crutches; radial repairs: restricted for 6–8 weeks",
+       "rom": "Hinged brace locked in extension; early passive motion; weight-bearing flexion limited to 90° [ref:aana-knee|p.99]."
+      },
+      {
+       "phase": "Discontinue aids",
+       "timing": "When ready",
+       "criteria": [
+        "Good quadriceps control and no limp [ref:aana-knee|p.99]"
+       ]
+      },
+      {
+       "phase": "Return to pivoting sport",
+       "timing": "4–6 months",
+       "criteria": [
+        "No joint-line tenderness or effusion, full extension, painless terminal flexion [ref:aana-knee|p.99]"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "Post-operative care is individualised to tear pattern, construct and associated surgery. This is the chapter authors' protocol [ref:aana-knee|p.99].",
+     "title": "Protocol source"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "FIDELITY (NEJM 2013)",
+     "text": "In patients with a degenerative medial meniscal tear and no knee osteoarthritis, arthroscopic partial meniscectomy gave no better outcome than sham surgery at 12 months.",
+     "refIds": [
+      "fidelity"
+     ]
+    },
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "ESCAPE (JAMA 2018)",
+     "text": "RCT of early surgery vs physical therapy for non-obstructive meniscal tears. The findings have not yet been checked against the paper, so no result is quoted here.",
+     "refIds": [
+      "escape"
+     ]
+    },
+    {
+     "type": "evidence",
+     "kind": "consensus",
+     "source": "ESSKA meniscus consensus (2016)",
+     "text": "European consensus on degenerative meniscal lesions. Content not yet checked, so no recommendation is quoted here.",
+     "refIds": [
+      "essk-meniscus"
+     ]
+    }
+   ]
+  }
+ ]
+}
