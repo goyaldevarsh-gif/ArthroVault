@@ -3,10 +3,10 @@ import type { Section, Topic } from '../types/content';
 import { sortedSections } from './topic';
 
 export const PILLAR_ART: Record<string, string> = {
-  tha: 'figures/tha-hero-sq.webp',
-  tka: 'figures/tka-hero-sq.webp',
-  'knee-scope': 'figures/knee-anatomy-sq.webp',
-  'shoulder-scope': 'figures/shoulder-scope-sq.webp'
+  tha: 'figures/tha-hero.webp',
+  tka: 'figures/tka-hero.webp',
+  'knee-scope': 'figures/knee-anatomy.webp',
+  'shoulder-scope': 'figures/shoulder-scope.webp'
 };
 
 export interface ChapterContent {

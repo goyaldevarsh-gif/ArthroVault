@@ -55,7 +55,7 @@ export default function TopicOverview() {
               {t.description && <p className="mt-2 text-[15px] leading-relaxed text-ink dark:text-slate-300">{t.description}</p>}
               {t.lastReviewed && <p className="mt-2 text-[12px] muted">Last reviewed {formatDate(t.lastReviewed)}</p>}
             </div>
-            <img src={assetUrl(topicIllustration(t))} alt={`Illustration: ${t.title}`} className="h-28 w-28 shrink-0 rounded-2xl object-cover dark:bg-white/90 sm:h-36 sm:w-28" />
+            <img src={assetUrl(topicIllustration(t))} alt={`Illustration: ${t.title}`} className="h-16 w-24 shrink-0 rounded-xl bg-white object-contain p-1 sm:h-32 sm:w-48 dark:bg-white/90" />
           </div>
         </section>
 
