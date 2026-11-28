@@ -26,7 +26,7 @@ export default function Onboarding() {
   const last = i === SLIDES.length;
   return (
     <div className="flex min-h-[100dvh] flex-col bg-white dark:bg-[#0B1C26]">
-      <div className="safe-top flex items-center justify-between px-5 pt-4">
+      <div className="flex items-center justify-between px-5 pt-[calc(env(safe-area-inset-top)+16px)]">
         <span className="inline-flex items-center gap-2"><LogoMark size={30} tone="auto" /><Wordmark size="sm" /></span>
         {!last && <button className="btn-ghost" onClick={finish}>Skip</button>}
       </div>
