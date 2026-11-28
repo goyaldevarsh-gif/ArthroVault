@@ -158,6 +158,53 @@
         {
           "type": "table",
           "headers": [
+            "Situation in OPD",
+            "What the book supports",
+            "Source"
+          ],
+          "rows": [
+            [
+              "ACL-deficient knee with functional instability",
+              "Reconstruction is indicated [ref:aana-knee|p.342]",
+              "Single-bundle is the most widely performed [ref:aana-knee|p.342]"
+            ],
+            [
+              "Acute tear in a young active athlete",
+              "Reconstruction is an indication; but two RCTs (KANON, COMPARE) found rehabilitation with optional delayed surgery is a reasonable alternative, and many in the rehab group never needed surgery [ref:aana-knee|p.342]",
+              "See the evidence block below"
+            ],
+            [
+              "ACL tear inside a multiligament injury",
+              "Reconstruction is an indication; allograft is an option for these knees [ref:aana-knee|p.341/342]",
+              "Graft algorithm below"
+            ],
+            [
+              "Proximal ('off-the-wall') tear with good tissue",
+              "Primary repair with augmentation is described [ref:aana-knee|p.315-322]",
+              "AANA Ch. 23"
+            ],
+            [
+              "Complete two-bundle tear or tibial insertion over 18 mm",
+              "Anatomic double-bundle is an option; avoid it with a small notch, open physes or a multiligament knee [ref:aana-knee|p.355-372]",
+              "AANA Ch. 26"
+            ],
+            [
+              "Skeletally immature or soft-tissue graft",
+              "All-inside technique with suspensory fixation is described [ref:aana-knee|p.373-388]",
+              "AANA Ch. 27"
+            ],
+            [
+              "Failed ACL reconstruction",
+              "Find the cause first; most failures are tunnel malposition [ref:aana-knee|p.389-404]",
+              "AANA Ch. 28"
+            ]
+          ],
+          "caption": "ACL: who gets what (decision aid, not a guideline)",
+          "note": "Final choice rests on the knee exam, the patient's sport and the surgeon's judgement."
+        },
+        {
+          "type": "table",
+          "headers": [
             "Graft",
             "Advantages",
             "Disadvantages"

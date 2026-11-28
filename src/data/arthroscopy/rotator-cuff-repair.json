@@ -1,419 +1,469 @@
 {
- "id": "rotator-cuff-repair",
- "title": "Arthroscopic Rotator Cuff Repair",
- "shortTitle": "Rotator Cuff Repair",
- "category": "arthroscopy",
- "joint": "shoulder",
- "group": "Shoulder",
- "description": "Who to repair, examination and imaging, single-row repair steps, tension and suture management, rehabilitation and complications.",
- "tags": [
-  "rotator cuff",
-  "RCR",
-  "cuff tear",
-  "supraspinatus",
-  "single-row",
-  "double-row",
-  "suture bridge",
-  "Goutallier",
-  "re-tear",
-  "shoulder arthroscopy"
- ],
- "illustration": "illustrations/shoulder-arthroscopy.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "aana-shoulder",
-   "type": "textbook",
-   "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
-   "year": 2016,
-   "verified": true,
-   "note": "Checked against the copyright page of your copy."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "rotator-cuff-repair",
+  "title": "Arthroscopic Rotator Cuff Repair",
+  "shortTitle": "Rotator Cuff Repair",
+  "category": "arthroscopy",
+  "joint": "shoulder",
+  "group": "Shoulder",
+  "description": "Who to repair, examination and imaging, single-row repair steps, tension and suture management, rehabilitation and complications.",
+  "tags": [
+    "rotator cuff",
+    "RCR",
+    "cuff tear",
+    "supraspinatus",
+    "single-row",
+    "double-row",
+    "suture bridge",
+    "Goutallier",
+    "re-tear",
+    "shoulder arthroscopy"
+  ],
+  "illustration": "illustrations/shoulder-arthroscopy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Repair a symptomatic cuff tear that reduces to the footprint without high tension. The commonest problem afterwards is re-tear, so selection and a tension-free repair matter most [ref:aana-shoulder|p.49-50/57]."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Indications: symptomatic acute tear after injury; a tear with minimal tendon loss that reduces to the footprint and stays symptomatic after conservative care; symptomatic partial tears; retracted tears that need mobilisation [ref:aana-shoulder|p.49-50].",
-      "Controversial: chronic tears with fatty infiltration beyond Goutallier II, age >65, smokers, renal disease, diabetes, immune disorders, incidental tears in young active people [ref:aana-shoulder|p.50].",
-      "Rehearse the reduction before placing anchors. Avoid high tension at all costs [ref:aana-shoulder|p.53]."
-     ],
-     "title": "Key points"
-    },
-    {
-     "type": "image",
-     "src": "illustrations/shoulder-arthroscopy.svg",
-     "alt": "Illustration of shoulder arthroscopy",
-     "caption": "Schematic of shoulder arthroscopy portals and the subacromial space.",
-     "kind": "illustrative"
+      "id": "aana-shoulder",
+      "type": "textbook",
+      "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
     }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "bullets",
-     "items": [
-      "Active motion lost to pain or weakness with passive motion preserved [ref:aana-shoulder|p.50].",
-      "Subacromial crepitus; tenderness anterosuperiorly or posterosuperiorly [ref:aana-shoulder|p.50].",
-      "Weakness of forward flexion, abduction (Jobe) and external rotation [ref:aana-shoulder|p.50].",
-      "Check the AC joint and the biceps [ref:aana-shoulder|p.50]."
-     ],
-     "title": "Examination"
-    },
-    {
-     "type": "tests",
-     "tests": [
-      {
-       "name": "Jobe (empty can) test",
-       "purpose": "Assess supraspinatus strength.",
-       "howTo": "Arm at 90° in the scapular plane with the thumb down; the patient resists downward pressure.",
-       "positive": "Weakness or pain compared with the other side.",
-       "significance": "Weakness of abduction supports a supraspinatus tear [ref:aana-shoulder|p.50].",
-       "limitations": "Pain inhibition can mimic weakness."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Investigations & Imaging",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Radiographs: AP, Grashey, axillary and scapular Y (± Zanca view) [ref:aana-shoulder|p.51].",
-      "MRI in three planes or ultrasound; CT arthrogram if MRI is not possible [ref:aana-shoulder|p.51].",
-      "Note fatty infiltration (Goutallier) and retraction when planning [ref:aana-shoulder|p.50]."
-     ]
-    },
-    {
-     "type": "image",
-     "alt": "Example MRI of a supraspinatus tear — licensed image to be added",
-     "caption": "Example MRI of a supraspinatus tear — licensed image to be added",
-     "kind": "placeholder"
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Surgical Technique",
-   "kind": "technique",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Joint first",
-       "detail": "Posterior and anterior portals, full intra-articular examination; inspect the subscapularis (repair if torn); manage the biceps [ref:aana-shoulder|p.51-52]"
-      },
-      {
-       "title": "Bursectomy",
-       "detail": "Posterior viewing; lateral portal in line with the anterior acromial edge; clear the bursa; acromioplasty only if needed [ref:aana-shoulder|p.52]"
-      },
-      {
-       "title": "Prepare the footprint",
-       "detail": "Clear soft tissue and bleed the cortex but keep cortical bone for anchor hold. Classify the tear (crescent, U, reverse-L, delaminated). Release if retracted [ref:aana-shoulder|p.52-53]"
-      },
-      {
-       "title": "Rehearse the reduction",
-       "detail": "Pull the tendon to the footprint to choose anchor sites and pattern; place anchors more medially if the tendon is short [ref:aana-shoulder|p.53-54]"
-      },
-      {
-       "title": "Anchors and sutures",
-       "detail": "Anchors about 5–10 mm apart; pass sutures with bites 10–15 mm from the tear edge and manage pairs systematically [ref:aana-shoulder|p.54-56]"
-      },
-      {
-       "title": "Tie",
-       "detail": "Start at the smallest gap; test motion and check the repair from the joint [ref:aana-shoulder|p.56]"
-      },
-      {
-       "title": "Augment",
-       "detail": "Trephinate the tuberosity to release marrow elements [ref:aana-shoulder|p.57]"
-      }
-     ],
-     "title": "Single-row repair (AANA Ch. 5)"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Tear situation",
-      "Approach in the book"
-     ],
-     "rows": [
-      [
-       "Full-thickness, reaches the footprint",
-       "Single-row, or linked double-row / suture bridge"
-      ],
-      [
-       "Retracted or tight",
-       "Releases: bursal, intra-articular, posterior interval slide, then anterior slide (AANA Ch. 6)"
-      ],
-      [
-       "L-shaped or large U-shaped",
-       "Traction stitch with side-to-side sutures to lower tension [ref:aana-shoulder|p.58]"
-      ]
-     ],
-     "caption": "Matching the repair to the tear"
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Prepare",
-       "detail": "Complete bursectomy to see the whole tear margin and the musculotendinous junction; clear bursal leaders; light burr 'dusting' of the tuberosity, because most healing blood supply comes from bone [ref:aana-shoulder|p.138]"
-      },
-      {
-       "title": "Medial anchors",
-       "detail": "Spinal needle to find the angle from the lateral acromion; bone socket just lateral to the articular margin and about 5 mm posterior to the bicipital groove; anchor at or just below bone surface [ref:aana-shoulder|p.138]"
-      },
-      {
-       "title": "Pass medial sutures",
-       "detail": "Place 2–3 mm lateral to the musculotendinous junction. Too medial overtensions the repair and may cause medial failure; too lateral undertensions it [ref:aana-shoulder|p.138-139]"
-      },
-      {
-       "title": "Medial mattress",
-       "detail": "A double-pulley medial mattress stitch seals the joint and supports the knotless repair; use a six-throw surgeon's knot, second knot static [ref:aana-shoulder|p.140]"
-      },
-      {
-       "title": "Rotator cable and dog ears",
-       "detail": "Cinch-loop sutures at the anterior and posterior margins reduce dog ears and reinforce the cable attachments [ref:aana-shoulder|p.140]"
-      },
-      {
-       "title": "Lateral row",
-       "detail": "Cross the tape limbs and fix with two lateral anchors, at least 5 mm distal to the lateral corner of the greater tuberosity; use a 70° scope to see the lateral gutter; remove all slack before seating [ref:aana-shoulder|p.141/143-144]"
-      }
-     ],
-     "title": "Linked double-row (suture-bridge) repair (AANA Ch. 12)"
-    },
-    {
-     "type": "warning",
-     "text": "If tendon mobility or length does not allow a reasonably tension-free repair, the authors do not reconstruct the footprint [ref:aana-shoulder|p.137].",
-     "title": "Do not force it"
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "complications",
-     "items": [
-      {
-       "name": "Re-tear",
-       "definition": "The commonest complication; reported rates range from 12% to 94% [ref:aana-shoulder|p.57].",
-       "riskFactors": [
-        "Tissue quality, chronicity, age, comorbidities [ref:aana-shoulder|p.57]"
-       ]
-      },
-      {
-       "name": "Stiffness",
-       "definition": "2–7% reported, probably more common than reported [ref:aana-shoulder|p.57].",
-       "riskFactors": [
-        "Single-tendon repair, partial articular-sided repair, calcific tendinitis, concomitant labral repair, pre-op adhesive capsulitis [ref:aana-shoulder|p.57]"
-       ]
-      },
-      {
-       "name": "Nerve injury",
-       "definition": "Axillary, musculocutaneous and suprascapular nerves; brachial plexus if portals go medial and inferior to the coracoid [ref:aana-shoulder|p.57]."
-      },
-      {
-       "name": "Infection",
-       "definition": "0.2–0.3% [ref:aana-shoulder|p.57]."
-      },
-      {
-       "name": "Venous thromboembolism",
-       "definition": "Rare, <0.1% [ref:aana-shoulder|p.57]."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Protection",
-       "timing": "Weeks 0–4",
-       "goals": [
-        "Protect the repair"
-       ],
-       "exercises": [
-        "Abduction sling",
-        "Pendulums from week 1",
-        "Elbow, wrist and hand motion"
-       ]
-      },
-      {
-       "phase": "Active motion",
-       "timing": "Weeks 4–8",
-       "exercises": [
-        "Active supine motion from 4–6 weeks",
-        "Full active motion and scapular stabilisation at 6–8 weeks"
-       ]
-      },
-      {
-       "phase": "Strengthening",
-       "timing": "From 12 weeks",
-       "exercises": [
-        "Rotator cuff strengthening"
-       ]
-      },
-      {
-       "phase": "Recovery",
-       "timing": "≥6 months",
-       "goals": [
-        "Improvement plateaus at about 12 months"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "warning",
-     "text": "Chapter authors' plan, modified for age, tissue quality and tear size [ref:aana-shoulder|p.57]. Follow the operating surgeon's protocol.",
-     "title": "Protocol source"
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "AANA Shoulder, Ch. 12",
-     "text": "Re-tear rates fall with double-row repair in pooled data. The chapter also cites Denard et al.: a traditional double-row repair of a massive tear was 4.9 times more likely to give a good or excellent result than single-row at a mean of 99 months. Original papers not yet checked [ref:aana-shoulder|p.135].",
-     "refIds": [
-      "aana-shoulder"
-     ]
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Item",
-      "Chapter figure"
-     ],
-     "rows": [
-      [
-       "Healing after suture-bridge (Frank et al.)",
-       "88% of 25 tears [ref:aana-shoulder|p.135]"
-      ],
-      [
-       "Healing after suture-bridge (Toussaint et al.)",
-       "92% small tears, 84% massive tears, 154 repairs [ref:aana-shoulder|p.135]"
-      ],
-      [
-       "Medial failure when MT junction visualised (Neyton et al.)",
-       "1 in 107 [ref:aana-shoulder|p.143]"
-      ]
-     ],
-     "caption": "Figures as quoted in the chapter"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Single-row or Double-row? Choosing the Repair",
-   "kind": "management",
-   "order": 3.5,
-   "blocks": [
-    {
-     "type": "flowchart",
-     "title": "Full-thickness cuff tear: planning the repair",
-     "root": {
-      "label": "Symptomatic full-thickness tear, MRI reviewed",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "Tendon reaches within 3–4 mm of the lateral tuberosity edge",
-        "node": {
-         "label": "Repair with a double-row suture bridge",
-         "tone": "action",
-         "note": "Adequate length and mobility is the indication [ref:aana-shoulder|p.135]"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Repair a symptomatic cuff tear that reduces to the footprint without high tension. The commonest problem afterwards is re-tear, so selection and a tension-free repair matter most [ref:aana-shoulder|p.49-50/57]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Indications: symptomatic acute tear after injury; a tear with minimal tendon loss that reduces to the footprint and stays symptomatic after conservative care; symptomatic partial tears; retracted tears that need mobilisation [ref:aana-shoulder|p.49-50].",
+            "Controversial: chronic tears with fatty infiltration beyond Goutallier II, age >65, smokers, renal disease, diabetes, immune disorders, incidental tears in young active people [ref:aana-shoulder|p.50].",
+            "Rehearse the reduction before placing anchors. Avoid high tension at all costs [ref:aana-shoulder|p.53]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "image",
+          "src": "illustrations/shoulder-arthroscopy.svg",
+          "alt": "Illustration of shoulder arthroscopy",
+          "caption": "Schematic of shoulder arthroscopy portals and the subacromial space.",
+          "kind": "illustrative"
         }
-       },
-       {
-        "label": "Tendon retracted or tight",
-        "node": {
-         "label": "Release first",
-         "tone": "action",
-         "note": "Bursal, intra-articular, posterior interval slide, then anterior slide, then re-assess [ref:aana-shoulder|p.49-58]"
-        }
-       },
-       {
-        "label": "No reasonably tension-free repair",
-        "node": {
-         "label": "Do not force a footprint repair",
-         "tone": "stop",
-         "note": "[ref:aana-shoulder|p.137]"
-        }
-       }
       ]
-     },
-     "source": "AANA Shoulder, Ch. 5 and 12"
     },
     {
-     "type": "table",
-     "headers": [
-      "",
-      "Single-row",
-      "Linked double-row"
-     ],
-     "rows": [
-      [
-       "Re-tear, tears under 3 cm",
-       "19%",
-       "7%"
-      ],
-      [
-       "Re-tear, tears over 3 cm",
-       "45%",
-       "26%"
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Active motion lost to pain or weakness with passive motion preserved [ref:aana-shoulder|p.50].",
+            "Subacromial crepitus; tenderness anterosuperiorly or posterosuperiorly [ref:aana-shoulder|p.50].",
+            "Weakness of forward flexion, abduction (Jobe) and external rotation [ref:aana-shoulder|p.50].",
+            "Check the AC joint and the biceps [ref:aana-shoulder|p.50]."
+          ],
+          "title": "Examination"
+        },
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Jobe (empty can) test",
+              "purpose": "Assess supraspinatus strength.",
+              "howTo": "Arm at 90° in the scapular plane with the thumb down; the patient resists downward pressure.",
+              "positive": "Weakness or pain compared with the other side.",
+              "significance": "Weakness of abduction supports a supraspinatus tear [ref:aana-shoulder|p.50].",
+              "limitations": "Pain inhibition can mimic weakness."
+            }
+          ]
+        }
       ]
-     ],
-     "caption": "Pooled re-tear rates, Duquin et al., 23 articles, 1252 repairs (as cited in the chapter) [ref:aana-shoulder|p.135]"
     },
     {
-     "type": "pearl",
-     "text": "The chapter authors regard suture-bridging double-row as the current standard of care. A healed repair is linked to better mid- and long-term function [ref:aana-shoulder|p.135]. This is the chapter's view and the cited data are not yet checked against the original papers.",
-     "title": "What the book says"
+      "id": "investigations",
+      "title": "Investigations & Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Radiographs: AP, Grashey, axillary and scapular Y (± Zanca view) [ref:aana-shoulder|p.51].",
+            "MRI in three planes or ultrasound; CT arthrogram if MRI is not possible [ref:aana-shoulder|p.51].",
+            "Note fatty infiltration (Goutallier) and retraction when planning [ref:aana-shoulder|p.50]."
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Example MRI of a supraspinatus tear — licensed image to be added",
+          "caption": "Example MRI of a supraspinatus tear — licensed image to be added",
+          "kind": "placeholder"
+        }
+      ]
     },
     {
-     "type": "pending",
-     "note": "Partial-thickness transtendon repair (Ch. 20) and the extra-articular subscapularis repair (Ch. 19) are not yet summarised."
+      "id": "decision",
+      "title": "Medical or surgical?",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Situation in OPD",
+            "What the book supports"
+          ],
+          "rows": [
+            [
+              "Symptomatic acute tear after injury",
+              "Repair is indicated [ref:aana-shoulder|p.49/50]"
+            ],
+            [
+              "Tear with minimal tendon loss that reduces to the footprint but stays symptomatic after conservative care (physio, NSAIDs, with or without subacromial steroid)",
+              "Repair is indicated [ref:aana-shoulder|p.49/50]"
+            ],
+            [
+              "Symptomatic partial tear",
+              "Repair is indicated; a transtendon technique exists for partial-thickness tears [ref:aana-shoulder|p.49-50/245-256]"
+            ],
+            [
+              "Retracted, tight tear",
+              "Repair after releases (mobilisation) [ref:aana-shoulder|p.61-70]"
+            ],
+            [
+              "Subscapularis tear",
+              "Repair is a separate technique [ref:aana-shoulder|p.233-244]"
+            ],
+            [
+              "Chronic tear with fatty infiltration beyond Goutallier II, age over 65, smoker, renal disease, diabetes or immune disorder",
+              "Controversial for repair; weigh the risk of re-tear [ref:aana-shoulder|p.50]"
+            ],
+            [
+              "Small partial tear with little pain, or an incidental tear in a young active person",
+              "Controversial for repair [ref:aana-shoulder|p.50]"
+            ],
+            [
+              "Stiff shoulder with a cuff tear",
+              "Capsular release can be combined with repair [ref:aana-shoulder|p.181-188]"
+            ]
+          ],
+          "caption": "Rotator cuff: repair or not (decision aid, not a guideline)"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Surgical Technique",
+      "kind": "technique",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Joint first",
+              "detail": "Posterior and anterior portals, full intra-articular examination; inspect the subscapularis (repair if torn); manage the biceps [ref:aana-shoulder|p.51-52]"
+            },
+            {
+              "title": "Bursectomy",
+              "detail": "Posterior viewing; lateral portal in line with the anterior acromial edge; clear the bursa; acromioplasty only if needed [ref:aana-shoulder|p.52]"
+            },
+            {
+              "title": "Prepare the footprint",
+              "detail": "Clear soft tissue and bleed the cortex but keep cortical bone for anchor hold. Classify the tear (crescent, U, reverse-L, delaminated). Release if retracted [ref:aana-shoulder|p.52-53]"
+            },
+            {
+              "title": "Rehearse the reduction",
+              "detail": "Pull the tendon to the footprint to choose anchor sites and pattern; place anchors more medially if the tendon is short [ref:aana-shoulder|p.53-54]"
+            },
+            {
+              "title": "Anchors and sutures",
+              "detail": "Anchors about 5–10 mm apart; pass sutures with bites 10–15 mm from the tear edge and manage pairs systematically [ref:aana-shoulder|p.54-56]"
+            },
+            {
+              "title": "Tie",
+              "detail": "Start at the smallest gap; test motion and check the repair from the joint [ref:aana-shoulder|p.56]"
+            },
+            {
+              "title": "Augment",
+              "detail": "Trephinate the tuberosity to release marrow elements [ref:aana-shoulder|p.57]"
+            }
+          ],
+          "title": "Single-row repair (AANA Ch. 5)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tear situation",
+            "Approach in the book"
+          ],
+          "rows": [
+            [
+              "Full-thickness, reaches the footprint",
+              "Single-row, or linked double-row / suture bridge"
+            ],
+            [
+              "Retracted or tight",
+              "Releases: bursal, intra-articular, posterior interval slide, then anterior slide (AANA Ch. 6)"
+            ],
+            [
+              "L-shaped or large U-shaped",
+              "Traction stitch with side-to-side sutures to lower tension [ref:aana-shoulder|p.58]"
+            ]
+          ],
+          "caption": "Matching the repair to the tear"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Prepare",
+              "detail": "Complete bursectomy to see the whole tear margin and the musculotendinous junction; clear bursal leaders; light burr 'dusting' of the tuberosity, because most healing blood supply comes from bone [ref:aana-shoulder|p.138]"
+            },
+            {
+              "title": "Medial anchors",
+              "detail": "Spinal needle to find the angle from the lateral acromion; bone socket just lateral to the articular margin and about 5 mm posterior to the bicipital groove; anchor at or just below bone surface [ref:aana-shoulder|p.138]"
+            },
+            {
+              "title": "Pass medial sutures",
+              "detail": "Place 2–3 mm lateral to the musculotendinous junction. Too medial overtensions the repair and may cause medial failure; too lateral undertensions it [ref:aana-shoulder|p.138-139]"
+            },
+            {
+              "title": "Medial mattress",
+              "detail": "A double-pulley medial mattress stitch seals the joint and supports the knotless repair; use a six-throw surgeon's knot, second knot static [ref:aana-shoulder|p.140]"
+            },
+            {
+              "title": "Rotator cable and dog ears",
+              "detail": "Cinch-loop sutures at the anterior and posterior margins reduce dog ears and reinforce the cable attachments [ref:aana-shoulder|p.140]"
+            },
+            {
+              "title": "Lateral row",
+              "detail": "Cross the tape limbs and fix with two lateral anchors, at least 5 mm distal to the lateral corner of the greater tuberosity; use a 70° scope to see the lateral gutter; remove all slack before seating [ref:aana-shoulder|p.141/143-144]"
+            }
+          ],
+          "title": "Linked double-row (suture-bridge) repair (AANA Ch. 12)"
+        },
+        {
+          "type": "warning",
+          "text": "If tendon mobility or length does not allow a reasonably tension-free repair, the authors do not reconstruct the footprint [ref:aana-shoulder|p.137].",
+          "title": "Do not force it"
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "complications",
+          "items": [
+            {
+              "name": "Re-tear",
+              "definition": "The commonest complication; reported rates range from 12% to 94% [ref:aana-shoulder|p.57].",
+              "riskFactors": [
+                "Tissue quality, chronicity, age, comorbidities [ref:aana-shoulder|p.57]"
+              ]
+            },
+            {
+              "name": "Stiffness",
+              "definition": "2–7% reported, probably more common than reported [ref:aana-shoulder|p.57].",
+              "riskFactors": [
+                "Single-tendon repair, partial articular-sided repair, calcific tendinitis, concomitant labral repair, pre-op adhesive capsulitis [ref:aana-shoulder|p.57]"
+              ]
+            },
+            {
+              "name": "Nerve injury",
+              "definition": "Axillary, musculocutaneous and suprascapular nerves; brachial plexus if portals go medial and inferior to the coracoid [ref:aana-shoulder|p.57]."
+            },
+            {
+              "name": "Infection",
+              "definition": "0.2–0.3% [ref:aana-shoulder|p.57]."
+            },
+            {
+              "name": "Venous thromboembolism",
+              "definition": "Rare, <0.1% [ref:aana-shoulder|p.57]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Protection",
+              "timing": "Weeks 0–4",
+              "goals": [
+                "Protect the repair"
+              ],
+              "exercises": [
+                "Abduction sling",
+                "Pendulums from week 1",
+                "Elbow, wrist and hand motion"
+              ]
+            },
+            {
+              "phase": "Active motion",
+              "timing": "Weeks 4–8",
+              "exercises": [
+                "Active supine motion from 4–6 weeks",
+                "Full active motion and scapular stabilisation at 6–8 weeks"
+              ]
+            },
+            {
+              "phase": "Strengthening",
+              "timing": "From 12 weeks",
+              "exercises": [
+                "Rotator cuff strengthening"
+              ]
+            },
+            {
+              "phase": "Recovery",
+              "timing": "≥6 months",
+              "goals": [
+                "Improvement plateaus at about 12 months"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Chapter authors' plan, modified for age, tissue quality and tear size [ref:aana-shoulder|p.57]. Follow the operating surgeon's protocol.",
+          "title": "Protocol source"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 8,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "AANA Shoulder, Ch. 12",
+          "text": "Re-tear rates fall with double-row repair in pooled data. The chapter also cites Denard et al.: a traditional double-row repair of a massive tear was 4.9 times more likely to give a good or excellent result than single-row at a mean of 99 months. Original papers not yet checked [ref:aana-shoulder|p.135].",
+          "refIds": [
+            "aana-shoulder"
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Chapter figure"
+          ],
+          "rows": [
+            [
+              "Healing after suture-bridge (Frank et al.)",
+              "88% of 25 tears [ref:aana-shoulder|p.135]"
+            ],
+            [
+              "Healing after suture-bridge (Toussaint et al.)",
+              "92% small tears, 84% massive tears, 154 repairs [ref:aana-shoulder|p.135]"
+            ],
+            [
+              "Medial failure when MT junction visualised (Neyton et al.)",
+              "1 in 107 [ref:aana-shoulder|p.143]"
+            ]
+          ],
+          "caption": "Figures as quoted in the chapter"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Single-row or Double-row? Choosing the Repair",
+      "kind": "management",
+      "order": 9,
+      "blocks": [
+        {
+          "type": "flowchart",
+          "title": "Full-thickness cuff tear: planning the repair",
+          "root": {
+            "label": "Symptomatic full-thickness tear, MRI reviewed",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "Tendon reaches within 3–4 mm of the lateral tuberosity edge",
+                "node": {
+                  "label": "Repair with a double-row suture bridge",
+                  "tone": "action",
+                  "note": "Adequate length and mobility is the indication [ref:aana-shoulder|p.135]"
+                }
+              },
+              {
+                "label": "Tendon retracted or tight",
+                "node": {
+                  "label": "Release first",
+                  "tone": "action",
+                  "note": "Bursal, intra-articular, posterior interval slide, then anterior slide, then re-assess [ref:aana-shoulder|p.49-58]"
+                }
+              },
+              {
+                "label": "No reasonably tension-free repair",
+                "node": {
+                  "label": "Do not force a footprint repair",
+                  "tone": "stop",
+                  "note": "[ref:aana-shoulder|p.137]"
+                }
+              }
+            ]
+          },
+          "source": "AANA Shoulder, Ch. 5 and 12"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Single-row",
+            "Linked double-row"
+          ],
+          "rows": [
+            [
+              "Re-tear, tears under 3 cm",
+              "19%",
+              "7%"
+            ],
+            [
+              "Re-tear, tears over 3 cm",
+              "45%",
+              "26%"
+            ]
+          ],
+          "caption": "Pooled re-tear rates, Duquin et al., 23 articles, 1252 repairs (as cited in the chapter) [ref:aana-shoulder|p.135]"
+        },
+        {
+          "type": "pearl",
+          "text": "The chapter authors regard suture-bridging double-row as the current standard of care. A healed repair is linked to better mid- and long-term function [ref:aana-shoulder|p.135]. This is the chapter's view and the cited data are not yet checked against the original papers.",
+          "title": "What the book says"
+        },
+        {
+          "type": "pending",
+          "note": "Partial-thickness transtendon repair (Ch. 20) and the extra-articular subscapularis repair (Ch. 19) are not yet summarised."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
