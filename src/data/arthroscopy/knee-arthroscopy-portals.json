@@ -28,6 +28,14 @@
       "year": 2016,
       "verified": true,
       "note": "Checked against the copyright page of your copy."
+    },
+    {
+      "id": "atlas-knee-scope",
+      "type": "textbook",
+      "citation": "Prejbeanu R, ed. Atlas of Knee Arthroscopy. London: Springer-Verlag; 2015. Chapter 1: Vermesan D, Prejbeanu R. Operating Setup and Normal Anatomy.",
+      "year": 2015,
+      "verified": true,
+      "note": "Checked against the copyright footer of your copy (DOI 10.1007/978-1-4471-6593-4)."
     }
   ],
   "sections": [
@@ -213,6 +221,80 @@
           "src": "figures/book/posteromedial-portal-needle.webp",
           "alt": "Posteromedial portal technique",
           "caption": "Fig 2-6. Illustration of the technique for making a posteromedial portal; a spinal needle marks the entry point first. [ref:aana-knee|p.33]",
+          "kind": "book"
+        },
+        {
+          "type": "steps",
+          "title": "Diagnostic arthroscopy: standard sequence",
+          "steps": [
+            {
+              "title": "1. Medial meniscus first look",
+              "detail": "Scope in; tibia externally rotated with valgus stress to see the medial meniscus [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "2. Knee extended: medial gutter and suprapatellar pouch",
+              "detail": "Look for loose bodies, synovitis and plicae [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "3. Patellofemoral joint",
+              "detail": "Twist the light cord 180°. Assess cartilage damage and patellar tracking in the trochlear groove [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "4. Lateral gutter",
+              "detail": "Check the popliteus tendon insertion and any plicae [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "5. Lateral compartment (first view)",
+              "detail": "Anterior horn of the lateral meniscus and a small part of the lateral tibiofemoral joint; test meniscal integrity with a probe [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "6. Knee at 90°: medial compartment",
+              "detail": "Medial meniscus and medial tibiofemoral cartilage in full; usually where most time is spent [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "7. Intercondylar notch",
+              "detail": "Check ACL and PCL by pulling with a probe; the anterior drawer can be done under vision. The ligamentum mucosum may be excised if it blocks the view [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "8. Posteromedial corner",
+              "detail": "Advance through the notch, light facing medially; a 70° scope through the notch (modified Gillquist view) gives the best view [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "9. Lateral compartment in figure-four",
+              "detail": "90° flexion, adduction, maximum external rotation. Opens the compartment to see the whole lateral meniscus, popliteal hiatus and lateral cartilage [ref:atlas-knee-scope|p.14]"
+            },
+            {
+              "title": "10. Finish",
+              "detail": "Wash out and remove any loose bodies; release the tourniquet to check for active bleeding before closure [ref:atlas-knee-scope|p.14]"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/atlas-medial-meniscus-probe.webp",
+          "alt": "Probing the medial meniscus",
+          "caption": "Fig 1.11. Probing the medial meniscus on its tibial and femoral surfaces. Every surface is palpated, not just viewed. [ref:atlas-knee-scope|p.14]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/atlas-pf-medial-gutter.webp",
+          "alt": "Medial gutter and patellofemoral joint",
+          "caption": "Fig 1.13. Medial gutter and patellofemoral joint through the anteromedial portal: check cartilage damage and patellar tracking. [ref:atlas-knee-scope|p.15]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/atlas-lateral-meniscus.webp",
+          "alt": "Lateral meniscus",
+          "caption": "Fig 1.14. Anterior horn of the lateral meniscus; the popliteus tendon is seen behind the outer rim. Probe the superior surface for tears. [ref:atlas-knee-scope|p.15]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/atlas-notch-acl.webp",
+          "alt": "Intercondylar notch",
+          "caption": "Fig 1.15. Normal ACL seen from anterolateral and medial portals, near extension and at 90° flexion. [ref:atlas-knee-scope|p.16]",
           "kind": "book"
         },
         {
