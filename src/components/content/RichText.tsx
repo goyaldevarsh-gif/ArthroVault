@@ -1,5 +1,21 @@
 import { Fragment, type ReactNode } from 'react';
+import { keyForTerm, termRegex } from '../../lib/glossary';
+import { Term } from './Term';
 import { useRefs } from './RefContext';
+
+function withTerms(str: string, kb: { n: number }): ReactNode[] {
+  const out: ReactNode[] = [];
+  let last = 0;
+  for (const m of str.matchAll(termRegex)) {
+    const key = keyForTerm(m[0]);
+    if (!key) continue;
+    if (m.index! > last) out.push(str.slice(last, m.index));
+    out.push(<Term key={`t${kb.n++}`} k={key}>{m[0]}</Term>);
+    last = m.index! + m[0].length;
+  }
+  if (last < str.length) out.push(str.slice(last));
+  return out;
+}
 
 /** Renders **bold** and inline citations written as [ref:id] (shown as numbered superscripts). */
 export function RichText({ text }: { text: string }) {
@@ -9,9 +25,10 @@ export function RichText({ text }: { text: string }) {
   let last = 0;
   let m: RegExpExecArray | null;
   let k = 0;
+  const kb = { n: 0 };
   let lastRefEnd = -1;
   while ((m = re.exec(text))) {
-    if (m.index > last) parts.push(<Fragment key={k++}>{text.slice(last, m.index)}</Fragment>);
+    if (m.index > last) parts.push(<Fragment key={k++}>{withTerms(text.slice(last, m.index), kb)}</Fragment>);
     const tok = m[0];
     if (tok.startsWith('**')) parts.push(<strong key={k++} className="font-semibold text-ink dark:text-white">{tok.slice(2, -2)}</strong>);
     else {
@@ -39,6 +56,6 @@ export function RichText({ text }: { text: string }) {
     last = m.index + tok.length;
     if (!tok.startsWith('**')) lastRefEnd = last;
   }
-  if (last < text.length) parts.push(<Fragment key={k++}>{text.slice(last)}</Fragment>);
+  if (last < text.length) parts.push(<Fragment key={k++}>{withTerms(text.slice(last), kb)}</Fragment>);
   return <>{parts}</>;
 }

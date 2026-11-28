@@ -1,5 +1,5 @@
 import { AlertTriangle, ChevronRight, ExternalLink, ImageIcon, Lightbulb, Maximize2, Scale, ShieldCheck, Users } from 'lucide-react';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { getTopic } from '../../data/registry';
 import type { Block, ComplicationItem, EvidenceKind, RehabPhase, SpecialTest } from '../../types/content';
@@ -12,14 +12,36 @@ import { ReferenceList } from './ReferenceList';
 import { RichText } from './RichText';
 import { useRefs } from './RefContext';
 
+const isFig = (b: Block) => b.type === 'image' && !!b.src && b.kind !== 'placeholder';
+
 export function Blocks({ blocks }: { blocks: Block[] }) {
-  return (
-    <div className="reader space-y-4">
-      {blocks.map((b, i) => (
-        <BlockView key={i} block={b} />
-      ))}
-    </div>
-  );
+  const out: ReactNode[] = [];
+  let i = 0;
+  while (i < blocks.length) {
+    if (isFig(blocks[i])) {
+      let j = i;
+      while (j < blocks.length && isFig(blocks[j])) j++;
+      const run = blocks.slice(i, j);
+      if (run.length >= 2) {
+        out.push(
+          <section key={i} className="space-y-3 rounded-2xl border border-teal/30 bg-teal-light/40 p-3 dark:bg-teal/5">
+            <div>
+              <h4 className="text-[15px] font-semibold">Figures ({run.length})</h4>
+              <p className="text-[12.5px] muted">Shown in the order the book presents them. Each caption says what the picture shows. Tap a figure to enlarge.</p>
+            </div>
+            {run.map((b, k) => (
+              <ImageBlock key={k} src={(b as any).src} alt={(b as any).alt} caption={(b as any).caption} kind={(b as any).kind} badge={`Figure ${k + 1} of ${run.length}`} />
+            ))}
+          </section>
+        );
+        i = j;
+        continue;
+      }
+    }
+    out.push(<BlockView key={i} block={blocks[i]} />);
+    i++;
+  }
+  return <div className="reader space-y-4">{out}</div>;
 }
 
 const EVIDENCE: Record<EvidenceKind, { label: string; cls: string; Icon: typeof Scale }> = {
@@ -185,7 +207,7 @@ export function BlockView({ block: b }: { block: Block }) {
   }
 }
 
-function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' | 'book' }) {
+function ImageBlock({ src, alt, caption, kind, badge }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' | 'book'; badge?: string }) {
   const [open, setOpen] = useState(false);
   if (!src || kind === 'placeholder')
     return (
@@ -199,7 +221,8 @@ function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; ca
   return (
     <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-white/10">
       <button onClick={() => setOpen(true)} className="group relative block w-full" aria-label={`Enlarge: ${alt}`}>
-        <img src={url} alt={alt} loading="lazy" className="mx-auto max-h-80 w-full object-contain p-3" />
+        <img src={url} alt={alt} loading="lazy" className="mx-auto max-h-96 max-w-full object-contain p-3" />
+        {badge && <span className="absolute left-2 top-2 rounded-full bg-navy/80 px-2 py-0.5 text-[11px] font-semibold text-white">{badge}</span>}
         <span className="absolute right-2 top-2 rounded-full bg-navy/80 p-1.5 text-white opacity-80 group-hover:opacity-100"><Maximize2 size={14} /></span>
       </button>
       <figcaption className="border-t border-slate-100 px-4 py-2.5 text-[13px] dark:border-white/5 dark:bg-[#12303D]">

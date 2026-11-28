@@ -1,0 +1,30 @@
+[
+  {
+    "id": "hodgkinson",
+    "term": "Hodgkinson",
+    "match": ["Hodgkinson"],
+    "meaning": "Radiolucent lines around a cemented cup: lucency of 2 mm or more in all three DeLee–Charnley zones, or a change in cup position, means the cup is loose. In Hodgkinson's series, lucency in 3 zones was loose in 94%, in 2 zones 71% and in 1 zone 7%. So the extent of the line matters more than its width.",
+    "source": "Campbell hip, p.280-281"
+  },
+  {
+    "id": "kohler",
+    "term": "Köhler line (ilioischial line)",
+    "match": ["Kohler(?:'s)? line", "Köhler(?:'s)? line", "ilioischial line", "ilioischial \\(Kohler\\) line"],
+    "meaning": "A line on the AP pelvis along the inner edge of the pelvis (the ilioischial line). It tells you where the medial wall of the acetabulum is: if the femoral head lies medial to this line, it is protrusio. In the Paprosky acetabular grades, 'Kohler's line intact' means the medial wall is still there; 'not intact' means it is lost.",
+    "source": "Campbell hip, Fig 3.81 and Paprosky table; see Paprosky acetabular classification"
+  },
+  {
+    "id": "albert",
+    "term": "Albert (limb rotation)",
+    "match": ["Albert"],
+    "meaning": "On a follow-up AP pelvis, a rotated leg can make the stem look as though it has moved. About 10 degrees of rotation can fake migration, so compare films taken in the same standard limb position.",
+    "source": "Campbell hip, p.278"
+  },
+  {
+    "id": "khanuja",
+    "term": "Khanuja stem types",
+    "match": ["Khanuja"],
+    "meaning": "Groups femoral stems by where they fix in the femur: types 1, 2 and 6 fix in the metaphysis; type 3 at the metaphyseal-diaphyseal junction; type 4 in the diaphysis; type 5 is modular.",
+    "source": "Campbell hip and course notes (hip master)"
+  }
+]
