@@ -1,139 +1,180 @@
 {
- "id": "stiff-tka",
- "title": "Stiff Knee after TKA",
- "shortTitle": "Stiff TKA",
- "category": "arthroplasty",
- "joint": "knee",
- "group": "Knee",
- "description": "Recognising poor motion after TKA, causes to exclude, and when to consider manipulation under anaesthesia.",
- "tags": [
-  "stiff TKA",
-  "stiff TKR",
-  "stiff knee",
-  "arthrofibrosis",
-  "MUA",
-  "manipulation under anaesthesia",
-  "poor flexion",
-  "arthrolysis"
- ],
- "illustration": "illustrations/tka.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-knee",
-   "type": "textbook",
-   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "cora-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "stiff-tka",
+  "title": "Stiff Knee after TKA",
+  "shortTitle": "Stiff TKA",
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Recognising poor motion after TKA, causes to exclude, and when to consider manipulation under anaesthesia.",
+  "tags": [
+    "stiff TKA",
+    "stiff TKR",
+    "stiff knee",
+    "arthrofibrosis",
+    "MUA",
+    "manipulation under anaesthesia",
+    "poor flexion",
+    "arthrolysis"
+  ],
+  "illustration": "illustrations/tka.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "A knee that is not reaching functional flexion in the first weeks after TKA needs attention early, while manipulation is still an option."
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Functional flexion targets: stairs up 83°, stairs down 90°, rising from a chair 93° [ref:campbell-knee|p.414].",
-      "Flexion <90° at 6 weeks: think arthrofibrosis, pain inhibition or poor rehabilitation; intensify physiotherapy and consider manipulation under anaesthesia or arthrolysis, usually at 6–12 weeks [ref:cora-notes].",
-      "Arthrofibrosis accounted for 4.5% of revisions in Sharkey's series [ref:campbell-knee|p.432]."
-     ],
-     "title": "Key points"
+      "id": "cora-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+    },
+    {
+      "id": "haffar-2022",
+      "type": "systematic-review",
+      "citation": "Haffar A, Goh GS, Fillingham YA, Torchia MT, Lonner JH. Treatment of arthrofibrosis and stiffness after total knee arthroplasty: an updated review of the literature. Int Orthop. 2022;46(6):1253-1279.",
+      "year": 2022,
+      "doi": "10.1007/s00264-022-05344-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35301559/",
+      "verified": true,
+      "note": "Only the abstract was read; full text not available to us."
     }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "bullets",
-     "items": [
-      "Infection (always exclude: CRP, ESR, aspiration) [ref:campbell-knee|p.460].",
-      "Arthrofibrosis, pain inhibition and poor rehabilitation [ref:cora-notes]."
-     ],
-     "title": "Causes to consider"
-    },
-    {
-     "type": "pending",
-     "note": "Other causes (component sizing, rotation, patellofemoral overstuffing) and pre-operative predictors have not yet been written from a verified source."
-    },
-    {
-     "type": "warning",
-     "text": "Avoid manipulation if the anterior femoral cortex was notched: notching was associated with about 30% of supracondylar fractures in one review [ref:campbell-knee|p.468].",
-     "title": "Before manipulation"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Management",
-   "kind": "management",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "flowchart",
-     "title": "Poor flexion after TKA",
-     "root": {
-      "label": "Flexion <90° at ~6 weeks",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "Exclude infection and component problems",
-        "node": {
-         "label": "Intensify physiotherapy and pain control",
-         "tone": "action",
-         "branches": [
-          {
-           "label": "Still stiff",
-           "node": {
-            "label": "Consider MUA or arthrolysis, usually at 6–12 weeks",
-            "tone": "action"
-           }
-          }
-         ]
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A knee that is not reaching functional flexion in the first weeks after TKA needs attention early, while manipulation is still an option."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Functional flexion targets: stairs up 83°, stairs down 90°, rising from a chair 93° [ref:campbell-knee|p.414].",
+            "Flexion <90° at 6 weeks: think arthrofibrosis, pain inhibition or poor rehabilitation; intensify physiotherapy and consider manipulation under anaesthesia or arthrolysis, usually at 6–12 weeks [ref:cora-notes].",
+            "Arthrofibrosis accounted for 4.5% of revisions in Sharkey's series [ref:campbell-knee|p.432]."
+          ],
+          "title": "Key points"
         }
-       }
       ]
-     },
-     "source": "Personal course notes [ref:cora-notes]"
     },
     {
-     "type": "pending",
-     "note": "MUA technique, late arthrolysis and revision for stiffness have not yet been written from a verified source."
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 4,
-   "blocks": [
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Infection (always exclude: CRP, ESR, aspiration) [ref:campbell-knee|p.460].",
+            "Arthrofibrosis, pain inhibition and poor rehabilitation [ref:cora-notes]."
+          ],
+          "title": "Causes to consider"
+        },
+        {
+          "type": "pending",
+          "note": "Other causes (component sizing, rotation, patellofemoral overstuffing) and pre-operative predictors have not yet been written from a verified source."
+        },
+        {
+          "type": "warning",
+          "text": "Avoid manipulation if the anterior femoral cortex was notched: notching was associated with about 30% of supracondylar fractures in one review [ref:campbell-knee|p.468].",
+          "title": "Before manipulation"
+        }
+      ]
+    },
     {
-     "type": "paragraph",
-     "text": "Timing thresholds here come from personal course notes and need checking against published evidence before they are cited. A literature summary is under development."
+      "id": "management",
+      "title": "Management",
+      "kind": "management",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "flowchart",
+          "title": "Poor flexion after TKA",
+          "root": {
+            "label": "Flexion <90° at ~6 weeks",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "Exclude infection and component problems",
+                "node": {
+                  "label": "Intensify physiotherapy and pain control",
+                  "tone": "action",
+                  "branches": [
+                    {
+                      "label": "Still stiff",
+                      "node": {
+                        "label": "Consider MUA or arthrolysis, usually at 6–12 weeks",
+                        "tone": "action"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "source": "Personal course notes [ref:cora-notes]"
+        },
+        {
+          "type": "table",
+          "title": "Treatment options compared (systematic review, 40 studies)",
+          "headers": [
+            "Option",
+            "Studies",
+            "Mean arc >90 degrees in",
+            "Needed further care"
+          ],
+          "rows": [
+            [
+              "Revision TKA",
+              "21",
+              "6 of 20 studies (30%)",
+              "up to 43%"
+            ],
+            [
+              "Arthroscopic or open lysis (aLOA)",
+              "7",
+              "5 of 7 studies (71%)",
+              "25%"
+            ],
+            [
+              "Manipulation under anaesthesia (MUA)",
+              "14",
+              "7 of 10 studies (70%)",
+              "17%"
+            ]
+          ],
+          "source": "Haffar et al., Int Orthop 2022, abstract [ref:haffar-2022]. Mostly retrospective studies. Revision TKA patients had poorer clinical outcomes and more further treatment than MUA or lysis. Timing windows, technique and complications were not in the abstract: not yet verified."
+        },
+        {
+          "type": "pending",
+          "note": "MUA timing window, technique and complications, and revision indications: awaiting full-text verification."
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Timing thresholds here come from personal course notes and need checking against published evidence before they are cited. A literature summary is under development."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

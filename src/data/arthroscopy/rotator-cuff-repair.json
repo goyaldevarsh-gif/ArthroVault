@@ -29,6 +29,16 @@
       "year": 2016,
       "verified": true,
       "note": "Checked against the copyright page of your copy."
+    },
+    {
+      "id": "hu-2023-mobilization",
+      "type": "meta-analysis",
+      "citation": "Hu CW, Tsai SHL, Chen CH, et al. Early versus delayed mobilization for arthroscopic rotator cuff repair (small to large sized tear): a meta-analysis of randomized controlled trials. BMC Musculoskelet Disord. 2023;24:938.",
+      "year": 2023,
+      "doi": "10.1186/s12891-023-07075-5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10694899/",
+      "verified": true,
+      "note": "Methods and results read; the page notes a later correction (BMC Musculoskelet Disord 2024;25:974) which was not read. Patient total is given as 1,082 in the abstract and 1,406 in the results."
     }
   ],
   "sections": [
@@ -415,6 +425,43 @@
               ]
             }
           ]
+        },
+        {
+          "type": "table",
+          "title": "Early vs delayed mobilisation: meta-analysis of 13 RCTs",
+          "headers": [
+            "Outcome",
+            "Early vs delayed",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Definition",
+              "Early = active or passive motion started within 3 weeks",
+              "Delayed timings varied by trial (about 4-12 weeks)"
+            ],
+            [
+              "Forward flexion (passive protocols)",
+              "MD 1.40 degrees, 95% CI 0.55 to 2.25",
+              "Small gain with early"
+            ],
+            [
+              "External rotation (active protocols)",
+              "MD 1.59 degrees, 95% CI 0.36 to 2.82",
+              "Small gain with early"
+            ],
+            [
+              "Retear",
+              "No significant difference (passive: 5 studies; active: 5 studies)",
+              "Early did not raise retear"
+            ],
+            [
+              "Pain (VAS), function scores",
+              "No significant difference",
+              "-"
+            ]
+          ],
+          "source": "Hu et al., BMC Musculoskelet Disord 2023 [ref:hu-2023-mobilization]. Differences of 1-2 degrees are statistically but not clinically meaningful; the point is that early motion did not increase retear. Large-tear subgroup retear also not significantly different."
         },
         {
           "type": "warning",

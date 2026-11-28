@@ -53,6 +53,16 @@
       "url": "https://www.aaos.org/quality/quality-programs/surgical-management-of-osteoarthritis-of-the-knee",
       "verified": true,
       "note": "Publication date checked on the AAOS page. Individual recommendations not yet summarised here."
+    },
+    {
+      "id": "apta-tka-2020",
+      "type": "guideline",
+      "citation": "Jette DU, Hunter SJ, Burkett L, et al. Physical Therapist Management of Total Knee Arthroplasty. Phys Ther. 2020;100(9):1603-1631 (APTA clinical practice guideline).",
+      "year": 2020,
+      "doi": "10.1093/ptj/pzaa099",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462050",
+      "verified": true,
+      "note": "Open-access full text read (recommendations section). Table of grades as printed in the guideline."
     }
   ],
   "sections": [
@@ -1110,6 +1120,68 @@
               ]
             }
           ]
+        },
+        {
+          "type": "table",
+          "title": "APTA 2020 physiotherapy guideline: what it says",
+          "headers": [
+            "Topic",
+            "Recommendation",
+            "Grade"
+          ],
+          "rows": [
+            [
+              "PT timing",
+              "Start physiotherapy within 24 hours of surgery and before discharge",
+              "Moderate"
+            ],
+            [
+              "CPM",
+              "Do NOT use CPM after primary uncomplicated TKA",
+              "Moderate"
+            ],
+            [
+              "Cryotherapy",
+              "Teach and encourage for early pain control (no set duration given)",
+              "Moderate"
+            ],
+            [
+              "NMES",
+              "Use for quadriceps strength, gait and function; at least 3 weeks",
+              "Moderate"
+            ],
+            [
+              "Strengthening",
+              "High-intensity strength training in the early post-acute period (within 7 days of surgery), with progression criteria",
+              "Moderate"
+            ],
+            [
+              "Motor training",
+              "Include balance, walking and movement-symmetry training",
+              "Strong"
+            ],
+            [
+              "Rest position",
+              "May rest the knee in 30-90 degrees flexion in the first 7 days to reduce blood loss and swelling; benefit did not persist beyond 6 weeks",
+              "Weak"
+            ],
+            [
+              "Pre-op exercise",
+              "Design pre-operative exercise programmes (strength and flexibility)",
+              "Moderate"
+            ],
+            [
+              "Outcome measures",
+              "KOOS JR, 30-second sit-to-stand and Timed Up and Go at first visit and at end of care",
+              "Best practice"
+            ]
+          ],
+          "source": "Jette et al., Phys Ther 2020 [ref:apta-tka-2020]. Grades are the guideline's own."
+        },
+        {
+          "type": "warning",
+          "title": "Sources differ on CPM",
+          "text": "Campbell says CPM gives earlier flexion without proven long-term benefit [ref:campbell-knee|p.456]; the APTA guideline recommends against routine use after primary TKA [ref:apta-tka-2020]. Follow your unit's protocol."
         },
         {
           "type": "bullets",
