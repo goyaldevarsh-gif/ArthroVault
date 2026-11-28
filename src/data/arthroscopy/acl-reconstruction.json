@@ -296,6 +296,20 @@
       "blocks": [
         {
           "type": "image",
+          "src": "figures/book/acl-leg-holder.webp",
+          "alt": "Fig 25-2. Leg in a leg holder so the knee can flex to 120° for drilling and fixing the femoral socket.",
+          "caption": "Fig 25-2. Leg in a leg holder so the knee can flex to 120° for drilling and fixing the femoral socket. [ref:aana-knee|p.340]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/acl-coronal-angle.webp",
+          "alt": "Fig 25-1. AP X-ray showing the coronal tunnel angle (red arrow); aim for 70° or less.",
+          "caption": "Fig 25-1. AP X-ray showing the coronal tunnel angle (red arrow); aim for 70° or less. [ref:aana-knee|p.340]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
           "src": "figures/book/acl-femoral-footprint.webp",
           "alt": "ACL femoral footprint",
           "caption": "Fig 25-4. Medial-portal view of the femoral footprint of the ACL, right knee at 90° flexion. [ref:aana-knee|p.345]",
@@ -317,9 +331,37 @@
         },
         {
           "type": "image",
+          "src": "figures/book/acl-femoral-socket-120.webp",
+          "alt": "Fig 25-6 (B). The same socket at 120° flexion.",
+          "caption": "Fig 25-6 (B). The same socket at 120° flexion. [ref:aana-knee|p.348]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
           "src": "figures/book/acl-graft-triangle.webp",
           "alt": "Graft and PCL triangle",
           "caption": "Fig 25-7. Lateral-portal view after femoral fixation at 90°: a wide triangle of space between graft and PCL indicates a correct femoral socket in the coronal plane (Howell). [ref:aana-knee|p.349]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/acl-graft-fixed.webp",
+          "alt": "Fig 25-8. Graft at 90° after cycling, tensioning and tibial fixation.",
+          "caption": "Fig 25-8. Graft at 90° after cycling, tensioning and tibial fixation. [ref:aana-knee|p.350]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/acl-allograft-prep.webp",
+          "alt": "Fig 25-3. Soft tissue allograft prepared and held under tension on the back table.",
+          "caption": "Fig 25-3. Soft tissue allograft prepared and held under tension on the back table. [ref:aana-knee|p.344]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/acl-bptb-graft.webp",
+          "alt": "Fig 25-9. Patellar tendon graft with the tibial bone block; extra bone lets the graft be recessed into the femur.",
+          "caption": "Fig 25-9. Patellar tendon graft with the tibial bone block; extra bone lets the graft be recessed into the femur. [ref:aana-knee|p.350]",
           "kind": "book"
         },
         {
