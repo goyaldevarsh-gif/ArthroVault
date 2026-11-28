@@ -14,7 +14,7 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
-      registerType: 'prompt',
+      registerType: 'autoUpdate',
       injectRegister: false,
       includeAssets: ['apple-touch-icon.png', 'icons/*.png', 'brand/*.webp', 'illustrations/*.svg'],
       manifestFilename: 'manifest.webmanifest',
@@ -42,7 +42,9 @@ export default defineConfig({
         // sites are never cached by the service worker.
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,webmanifest}'],
         navigateFallback: 'index.html',
-        cleanupOutdatedCaches: true
+        cleanupOutdatedCaches: true,
+        skipWaiting: true,
+        clientsClaim: true
       }
     })
   ],
