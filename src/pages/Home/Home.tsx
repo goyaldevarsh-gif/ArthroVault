@@ -19,11 +19,11 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-6 sm:px-6">
-      <header className="safe-top flex items-center justify-between py-3 lg:hidden">
+      <header className="safe-top sticky top-0 z-20 -mx-4 flex items-center justify-between border-b border-slate-200/70 bg-bg px-4 py-3 dark:border-white/5 dark:bg-[#0B1C26] sm:-mx-6 sm:px-6 lg:hidden">
         <LogoLockup />
         <Link to="/settings" className="icon-btn" aria-label="Settings and updates"><Bell size={22} className="text-navy dark:text-white" /></Link>
       </header>
-      <section className="mt-1 rounded-3xl bg-gradient-to-br from-navy to-navy-2 p-5 text-white lg:mt-6">
+      <section className="mt-3 rounded-3xl bg-gradient-to-br from-navy to-navy-2 p-5 text-white lg:mt-6">
         <h1 className="text-[22px] font-bold tracking-tight">{greeting()}</h1>
         <p className="mt-0.5 text-[14px] text-white/70">Search a condition, procedure, implant or topic</p>
         <button
