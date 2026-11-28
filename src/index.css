@@ -20,6 +20,8 @@
 @layer base {
   html { -webkit-text-size-adjust: 100%; }
   body {
+    background-image: linear-gradient(180deg, #E9F4F3 0%, #F4F6F8 260px);
+    background-attachment: fixed;
     @apply bg-bg text-ink font-sans antialiased dark:bg-[#0B1C26] dark:text-slate-100;
     font-feature-settings: 'cv11', 'ss01';
   }
@@ -28,7 +30,7 @@
 }
 
 @layer components {
-  .card { @apply rounded-2xl bg-white shadow-card dark:bg-[#12303D] dark:shadow-none; }
+  .card { @apply rounded-2xl border border-slate-200/70 bg-white shadow-card dark:border-white/5 dark:bg-[#12303D] dark:shadow-none; }
   .card-row { @apply flex items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-teal-light/60 dark:hover:bg-white/5; }
   .divider > * + * { @apply border-t border-slate-100 dark:border-white/5; }
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50; }
@@ -41,7 +43,8 @@
   .chip-active { @apply border-teal bg-teal-light text-navy dark:bg-teal/20 dark:text-teal; }
   .input { @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 dark:border-white/10 dark:bg-[#12303D] dark:text-slate-100; }
   .h-page { @apply text-[22px] font-bold tracking-tight text-ink dark:text-white; }
-  .h-sec { @apply text-[13px] font-semibold uppercase tracking-wider text-ink-muted dark:text-slate-400; }
+  .h-sec { @apply flex items-center gap-2 text-[13px] font-bold uppercase tracking-wider text-navy dark:text-teal; }
+  .h-sec::before { content: ''; @apply inline-block h-4 w-1 rounded-full bg-teal; }
   .muted { @apply text-ink-muted dark:text-slate-400; }
   .reader p, .reader li { @apply text-[16px]; line-height: var(--av-lh, 1.7); }
   .no-scrollbar::-webkit-scrollbar { display: none; }

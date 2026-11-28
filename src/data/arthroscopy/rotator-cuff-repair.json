@@ -259,6 +259,76 @@
           "type": "warning",
           "text": "If tendon mobility or length does not allow a reasonably tension-free repair, the authors do not reconstruct the footprint [ref:aana-shoulder|p.137].",
           "title": "Do not force it"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-portals.webp",
+          "alt": "Fig 5-1. Anterolateral, midlateral and posterolateral portal placement.",
+          "caption": "Fig 5-1. Anterolateral, midlateral and posterolateral portal placement. [ref:aana-shoulder|p.53]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-view.webp",
+          "alt": "Fig 5-2. Cuff tear seen from the posterolateral portal.",
+          "caption": "Fig 5-2. Cuff tear seen from the posterolateral portal. [ref:aana-shoulder|p.53]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-rehearse.webp",
+          "alt": "Fig 5-3. Mobilise the tear and rehearse the repair before placing anchors.",
+          "caption": "Fig 5-3. Mobilise the tear and rehearse the repair before placing anchors. [ref:aana-shoulder|p.54]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-anchors.webp",
+          "alt": "Fig 5-4. Suture anchors placed within the footprint.",
+          "caption": "Fig 5-4. Suture anchors placed within the footprint. [ref:aana-shoulder|p.54]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-needle.webp",
+          "alt": "Fig 5-5. Spinal needle finds the superolateral stab incision for the best anchor angle.",
+          "caption": "Fig 5-5. Spinal needle finds the superolateral stab incision for the best anchor angle. [ref:aana-shoulder|p.55]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-pass.webp",
+          "alt": "Fig 5-6. Suture passed through the cuff; sutures parked in the anterior portal.",
+          "caption": "Fig 5-6. Suture passed through the cuff; sutures parked in the anterior portal. [ref:aana-shoulder|p.55]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-clamp.webp",
+          "alt": "Fig 5-7. Clamp and separate the sutures to keep suture management clean.",
+          "caption": "Fig 5-7. Clamp and separate the sutures to keep suture management clean. [ref:aana-shoulder|p.56]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-tied.webp",
+          "alt": "Fig 5-8. Tied and reduced cuff with triple-loaded anchors.",
+          "caption": "Fig 5-8. Tied and reduced cuff with triple-loaded anchors. [ref:aana-shoulder|p.56]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-s2s-a.webp",
+          "alt": "Fig 5-9 (first panel). Side-to-side repair with triple-loaded anchors.",
+          "caption": "Fig 5-9 (first panel). Side-to-side repair with triple-loaded anchors. [ref:aana-shoulder|p.58]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-cuff-s2s-b.webp",
+          "alt": "Fig 5-9 (second panel).",
+          "caption": "Fig 5-9 (second panel). [ref:aana-shoulder|p.58]",
+          "kind": "book"
         }
       ]
     },

@@ -12,6 +12,14 @@ const SECONDARY = [
   { to: '/papers', title: 'Guidelines & Papers', sub: 'AAOS · ICM · ESSKA', icon: 'papers' }
 ];
 
+const TINT: Record<string, string> = {
+  'hip-arthroplasty': 'border-sky-200 from-sky-50 to-sky-100/70 dark:border-sky-400/20 dark:from-sky-400/10 dark:to-sky-400/5',
+  'knee-arthroplasty': 'border-indigo-200 from-indigo-50 to-indigo-100/70 dark:border-indigo-400/20 dark:from-indigo-400/10 dark:to-indigo-400/5',
+  'knee-arthroscopy': 'border-teal-200 from-teal-50 to-emerald-100/70 dark:border-teal-400/20 dark:from-teal-400/10 dark:to-teal-400/5',
+  'shoulder-arthroscopy': 'border-amber-200 from-amber-50 to-orange-100/70 dark:border-amber-400/20 dark:from-amber-400/10 dark:to-amber-400/5',
+  default: 'border-teal-200 from-teal-50 to-teal-100/70'
+};
+
 export default function Home() {
   const nav = useNavigate();
   const { data: recent } = useLiveQuery(() => db.recent.orderBy('viewedAt').reverse().limit(5).toArray(), [], []);
@@ -37,7 +45,7 @@ export default function Home() {
 
       <nav aria-label="Main areas" className="mt-5 grid grid-cols-2 gap-3">
         {pillars.map((p) => (
-          <Link key={p.id} to={`/p/${p.id}`} className="group flex flex-col items-center rounded-2xl bg-teal-light px-3 py-4 text-center transition hover:shadow-card dark:bg-[#12303D]">
+          <Link key={p.id} to={`/p/${p.id}`} className={`group flex flex-col items-center rounded-2xl border bg-gradient-to-b px-3 py-4 text-center shadow-card transition active:scale-[0.98] ${TINT[p.id] ?? TINT.default}`}>
             <span className="block aspect-[16/10] w-full overflow-hidden rounded-2xl bg-white dark:bg-[#EEF5F7]">
               <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full object-cover" />
             </span>
