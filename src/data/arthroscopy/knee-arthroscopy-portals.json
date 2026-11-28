@@ -202,6 +202,20 @@
           "kind": "book"
         },
         {
+          "type": "image",
+          "src": "figures/book/gillquist-view.webp",
+          "alt": "Posteromedial compartment view",
+          "caption": "Fig 2-5. Posteromedial compartment seen with the Gillquist manoeuvre (scope passed through the intercondylar notch). Shows what you see before making the posteromedial portal. [ref:aana-knee|p.32]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/posteromedial-portal-needle.webp",
+          "alt": "Posteromedial portal technique",
+          "caption": "Fig 2-6. Illustration of the technique for making a posteromedial portal; a spinal needle marks the entry point first. [ref:aana-knee|p.33]",
+          "kind": "book"
+        },
+        {
           "type": "table",
           "headers": [
             "No.",
