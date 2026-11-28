@@ -64,7 +64,7 @@ export function BlockView({ block: b }: { block: Block }) {
     case 'table':
       return (
         <figure className="my-2">
-          {b.caption && <figcaption className="mb-2 text-[14px] font-semibold">{b.caption}</figcaption>}
+          {b.caption && <figcaption className="mb-2 text-[14px] font-semibold"><RichText text={b.caption} /></figcaption>}
           <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10">
             <table className="w-full border-collapse text-left text-[14px]">
               <thead className="bg-teal-light/70 text-navy dark:bg-teal/10 dark:text-teal">
@@ -204,7 +204,7 @@ function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; ca
       </button>
       <figcaption className="border-t border-slate-100 px-4 py-2.5 text-[13px] dark:border-white/5 dark:bg-[#12303D]">
         {caption}
-        <span className="mt-0.5 block text-[11px] muted">Original illustrative diagram — not to scale, not a patient image.</span>
+        <span className="mt-0.5 block text-[11px] muted">Illustration — not to scale, not a patient image.</span>
       </figcaption>
       {open && <Lightbox src={url} alt={alt} caption={caption} onClose={() => setOpen(false)} />}
     </figure>
