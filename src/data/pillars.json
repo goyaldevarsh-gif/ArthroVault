@@ -125,7 +125,8 @@
      "blurb": "Examine and plan the approach",
      "ids": [
       "hip-clinical-examination",
-      "hip-surgical-approaches"
+      "hip-surgical-approaches",
+      "hip-imaging"
      ]
     },
     {
@@ -184,7 +185,8 @@
      "blurb": "Examine and plan the approach",
      "ids": [
       "knee-clinical-examination",
-      "knee-surgical-approaches"
+      "knee-surgical-approaches",
+      "tka-imaging"
      ]
     },
     {
@@ -253,7 +255,8 @@
      "blurb": "Examine, set up and look around",
      "ids": [
       "knee-clinical-examination",
-      "knee-arthroscopy-portals"
+      "knee-arthroscopy-portals",
+      "knee-imaging"
      ]
     },
     {
@@ -312,7 +315,8 @@
      "ids": [
       "shoulder-clinical-examination",
       "diagnostic-shoulder-arthroscopy",
-      "shoulder-surgical-approaches"
+      "shoulder-surgical-approaches",
+      "shoulder-imaging"
      ]
     },
     {

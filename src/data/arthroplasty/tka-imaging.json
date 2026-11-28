@@ -1,0 +1,84 @@
+{
+  "id": "tka-imaging",
+  "title": "Knee Replacement X-ray Reading",
+  "shortTitle": "Knee replacement imaging",
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Standing films, mechanical axis, skyline and the five features to read before a knee replacement.",
+  "tags": [
+    "knee x-ray",
+    "long leg film",
+    "mechanical axis",
+    "skyline",
+    "templating",
+    "TKA"
+  ],
+  "illustration": "illustrations/tka.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+    },
+    {
+      "id": "cora-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "investigations",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before a knee replacement, the films answer three questions: where is the mechanical axis, is there extra-articular deformity, and what does the patella and trochlea look like."
+        }
+      ]
+    },
+    {
+      "id": "preop",
+      "title": "Films and what to read",
+      "kind": "investigations",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Weight-bearing AP, lateral and skyline views; Rosenberg (PA flexion) view for joint-space narrowing [ref:cora-notes].",
+            "**Full-length standing AP** for mechanical axis, VCA, femoral/tibial bowing and extra-articular deformity [ref:campbell-knee|p.434].",
+            "Skyline is essential in valgus knees: lateral condyle hypoplasia, flat trochlea, patellar tilt [ref:cora-notes]."
+          ],
+          "title": "Radiographs"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Five features to read on a severe-deformity film: mechanical deformity (HKA); joint divergence angle and lateral translation; extra-articular deformity (bowing); depth of medial bone defect; osteophyte burden [ref:cora-notes]."
+          ],
+          "title": "Pre-operative templating"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka",
+            "pji",
+            "revision-tha"
+          ]
+        }
+      ]
+    }
+  ]
+}

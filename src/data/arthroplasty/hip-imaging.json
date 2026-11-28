@@ -1,0 +1,152 @@
+{
+  "id": "hip-imaging",
+  "title": "Hip X-ray Reading and Templating",
+  "shortTitle": "Hip imaging",
+  "category": "arthroplasty",
+  "joint": "hip",
+  "group": "Hip",
+  "description": "True AP pelvis, templating steps, and how to read loosening on a painful hip replacement.",
+  "tags": [
+    "hip x-ray",
+    "AP pelvis",
+    "templating",
+    "Gruen",
+    "DeLee Charnley",
+    "loosening",
+    "Engh",
+    "Hodgkinson"
+  ],
+  "illustration": "illustrations/tha.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "campbell-hip",
+      "type": "textbook",
+      "citation": "Harkess JW, Crockarell JR Jr. Arthroplasty of the hip. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 3.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+    },
+    {
+      "id": "hip-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Hip Arthroplasty Master Book — personal notes from the CORA course (speaker slides and the author's additions), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal notes. Not peer-reviewed; confirm before citing."
+    },
+    {
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "investigations",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hip arthroplasty reading has three jobs: get a true film, template the case, and read a painful replacement for loosening or infection. Everything below is taken from the book sources already cited in the primary and revision hip topics."
+        }
+      ]
+    },
+    {
+      "id": "preop",
+      "title": "Pre-op films and templating",
+      "kind": "investigations",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "**True AP pelvis**, hips in ~15° internal rotation, with a calibration marker, plus a lateral of the hip [ref:campbell-hip|p.203][ref:hip-notes].",
+            "Signs of a true AP: symmetrical obturator foramina and iliac wings; coccyx tip in line with, and ~1–3 cm above, the symphysis [ref:hip-notes].",
+            "External rotation underestimates offset: cross-check against the normal side [ref:campbell-hip|p.203-204].",
+            "Do not template on inlet/outlet views [ref:hip-notes].",
+            "Spinal fusion or stiff spine: add standing and sitting lateral spine–pelvis films [ref:campbell-hip|p.205]."
+          ],
+          "title": "Imaging"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Calibrate",
+              "detail": "Marker on the film (about 20% magnification). True size = measured ÷ 1.2 [ref:campbell-hip|p.203]"
+            },
+            {
+              "title": "Leg length",
+              "detail": "Line through the ischial tuberosities or teardrops to the lesser trochanters [ref:campbell-hip|p.203-204]"
+            },
+            {
+              "title": "Cup",
+              "detail": "Medial edge at the teardrop, inferior edge at the level of the obturator foramen: this sets the new centre of rotation [ref:campbell-hip|p.203-204]"
+            },
+            {
+              "title": "Stem",
+              "detail": "Best canal fill, cement mantle if cemented, and neck length to restore length and offset"
+            },
+            {
+              "title": "Neck cut",
+              "detail": "Mark its height above the lesser trochanter as the intra-op reference"
+            }
+          ],
+          "title": "Templating (Campbell Technique 3.1)"
+        }
+      ]
+    },
+    {
+      "id": "loosening",
+      "title": "Reading a painful replacement",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Femur (Gruen, 7 zones) and acetabulum (DeLee–Charnley, 3 zones) [ref:campbell-hip|p.278].",
+            "Cemented stem: debonding (zone 1 lucency), cement–bone lucency, subsidence, varus shift, cement fracture, stem deformation or fracture [ref:campbell-hip|p.278].",
+            "Cemented cup: lucency ≥2 mm in all three zones or a change in position means loosening (Hodgkinson: 3 zones 94% loose, 2 zones 71%, 1 zone 7%) [ref:campbell-hip|p.280-281].",
+            "Cementless stem (Engh): bone ingrowth vs stable fibrous vs unstable (progressive subsidence, divergent lines, pedestal) [ref:campbell-hip|p.278-280]."
+          ],
+          "title": "Reading loosening"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Radiographs of the whole pelvis and the entire femur with a magnification marker, plus a lateral of the femur for bow [ref:campbell-hip|p.287-288].",
+            "CT for acetabular bone stock; vascular study if cement is intrapelvic or the cup has migrated far medially [ref:campbell-hip|p.287-288].",
+            "Identify the implants from X-ray and the operation note so that matching liners, heads and extraction tools are available [ref:campbell-hip|p.288].",
+            "Routine pre-revision aspiration has poor sensitivity; aspirate on clinical or laboratory suspicion [ref:campbell-hip|p.287]."
+          ],
+          "title": "Work-up"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Serum: ESR >30 mm/h and CRP >10 mg/L in chronic PJI; D-dimer is also used. Peripheral WBC is not sensitive [ref:campbell-hip|p.272].",
+            "CRP is more reliable than ESR or WBC [ref:campbell-knee|p.460].",
+            "Plain films are usually normal or look like aseptic loosening [ref:campbell-hip|p.272]."
+          ],
+          "title": "Blood tests and imaging"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "revision-tha",
+            "pji",
+            "primary-tha"
+          ]
+        }
+      ]
+    }
+  ]
+}

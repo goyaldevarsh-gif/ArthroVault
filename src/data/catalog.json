@@ -17,6 +17,15 @@
           ]
         },
         {
+          "id": "hip-imaging",
+          "title": "Hip X-ray Reading and Templating",
+          "shortTitle": "Hip imaging",
+          "tags": [
+            "hip x-ray",
+            "templating"
+          ]
+        },
+        {
           "id": "primary-tha",
           "title": "Primary Total Hip Arthroplasty",
           "shortTitle": "Primary THA",
@@ -112,6 +121,15 @@
             "TKA",
             "TKR",
             "knee replacement"
+          ]
+        },
+        {
+          "id": "tka-imaging",
+          "title": "Knee Replacement X-ray Reading",
+          "shortTitle": "Knee replacement imaging",
+          "tags": [
+            "knee x-ray",
+            "mechanical axis"
           ]
         },
         {
@@ -238,6 +256,15 @@
           ]
         },
         {
+          "id": "knee-imaging",
+          "title": "Knee X-ray and MRI Reading",
+          "shortTitle": "Knee imaging",
+          "tags": [
+            "knee mri",
+            "Rosenberg"
+          ]
+        },
+        {
           "id": "acl-reconstruction",
           "title": "ACL Reconstruction",
           "shortTitle": "ACLR",
@@ -352,6 +379,15 @@
             "apprehension",
             "full can",
             "lift-off"
+          ]
+        },
+        {
+          "id": "shoulder-imaging",
+          "title": "Shoulder X-ray and MRI Reading",
+          "shortTitle": "Shoulder imaging",
+          "tags": [
+            "shoulder mri",
+            "Grashey"
           ]
         },
         {

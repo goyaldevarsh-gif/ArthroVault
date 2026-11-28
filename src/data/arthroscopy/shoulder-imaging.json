@@ -1,0 +1,143 @@
+{
+  "id": "shoulder-imaging",
+  "title": "Shoulder X-ray and MRI Reading",
+  "shortTitle": "Shoulder imaging",
+  "category": "arthroscopy",
+  "joint": "shoulder",
+  "group": "Shoulder",
+  "description": "Which view and which scan for each shoulder scopy problem, with the findings to look for.",
+  "tags": [
+    "shoulder x-ray",
+    "Grashey",
+    "Bernageau",
+    "Stryker notch",
+    "West Point",
+    "Zanca",
+    "MRI shoulder",
+    "Hill-Sachs",
+    "glenoid bone loss"
+  ],
+  "illustration": "illustrations/shoulder-arthroscopy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "aana-shoulder",
+      "type": "textbook",
+      "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "investigations",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The standard set is Grashey AP, scapular Y and axillary. Add the special view for the question: Stryker notch or West Point for instability, Zanca for the AC joint, Bernageau for glenoid bone loss. MRI for soft tissue, CT with 3D for bone."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "Views and scan findings"
+          ],
+          "rows": [
+            [
+              "Instability (anterior)",
+              "AP, glenoid, scapular Y and axillary; Stryker notch (Hill-Sachs); West Point (anteroinferior glenoid rim). MRI or MR arthrography for labrum, cuff and glenoid bone; CT if bone loss is suspected [ref:aana-shoulder|p.15/16]"
+            ],
+            [
+              "Bone loss and glenoid track",
+              "Modified Bernageau (lying on the affected axilla, beam 30 degrees caudal toward the scapular spine) is the most reliable plain film; 3D CT is the most accurate to separate attritional loss from a bony Bankart [ref:aana-shoulder|p.190]"
+            ],
+            [
+              "Shoulder dislocation, first episode",
+              "Pre and post reduction films, IR AP and Stryker notch (Hill-Sachs), Bernageau, MRI or MR arthrogram, 3D CT with humeral head subtraction. Concept: glenoid track and Hill-Sachs interval [ref:aana-shoulder|p.113]"
+            ],
+            [
+              "Multidirectional",
+              "Radiographs (glenoid dysplasia or hypoplasia); CT if bone loss; MRI for labral injury and capsular volume [ref:aana-shoulder|p.123]"
+            ],
+            [
+              "Posterior instability",
+              "Three views for subluxation, reverse Hill-Sachs, posterior glenoid deficiency, retroversion; MRI or CT as needed [ref:aana-shoulder|p.258]"
+            ],
+            [
+              "Rotator cuff tear",
+              "AP, Grashey, axillary, scapular Y (with Zanca if needed); MRI in three planes or ultrasound; CT arthrogram if MRI is not possible [ref:aana-shoulder|p.51]"
+            ],
+            [
+              "Cuff, big tear",
+              "Five views (AP in IR and ER, axillary, outlet, 30 degree caudal tilt); MRI without contrast. For retraction, atrophy and fatty infiltration use MRI or MR arthrogram [ref:aana-shoulder|p.62/136]"
+            ],
+            [
+              "Partial cuff tear",
+              "MRI and MRA are only fair to good for articular-sided partial tears, with poor inter-observer agreement. Abduction and ER (ABER) improves sensitivity [ref:aana-shoulder|p.246]"
+            ],
+            [
+              "Revision cuff / graft",
+              "Four radiographs (AP, Zanca, axillary lateral, scapular outlet): arthritis, acromial shape, cystic tuberosity, head elevation, old anchors; then MRI [ref:aana-shoulder|p.97]"
+            ],
+            [
+              "Revision instability",
+              "Old films, index arthroscopy images, operative notes; MR arthrogram; 3D CT with humeral head subtraction for glenoid loss and old anchors [ref:aana-shoulder|p.41]"
+            ],
+            [
+              "Biceps",
+              "AP, axillary, outlet; MRI (fluid in the anterior bursa or groove, thick bright tendon, subluxation out of the groove); ultrasound compared with the other side [ref:aana-shoulder|p.167/168]"
+            ],
+            [
+              "SLAP / labrum",
+              "Grashey, Y, axillary for AC and GH arthrosis; MRI at 1.5 T or higher (closed scanner) [ref:aana-shoulder|p.299]"
+            ],
+            [
+              "AC joint",
+              "AP, scapular Y, axillary (detects type IV: clavicle displaced posteriorly); Zanca is the most accurate AC view; compare both sides for the CC distance (normal about 1.1 to 1.3 cm, variable) [ref:aana-shoulder|p.73/74/82/83]"
+            ],
+            [
+              "Greater tuberosity fracture",
+              "True AP in neutral or ER (tuberosity profile), scapular Y, axillary; CT if needed [ref:aana-shoulder|p.270/271]"
+            ],
+            [
+              "Stiff shoulder",
+              "X-ray normal; MRI not needed [ref:aana-shoulder|p.182]"
+            ]
+          ],
+          "caption": "Shoulder imaging by problem [ref:aana-shoulder]"
+        }
+      ]
+    },
+    {
+      "id": "pearls",
+      "title": "Reading tips",
+      "kind": "investigations",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Always ask first: is there glenoid bone loss or an engaging Hill-Sachs? That decides soft-tissue vs bone procedure [ref:aana-shoulder|p.113/190].",
+            "Hill-Sachs is best seen on IR Grashey or Stryker notch [ref:aana-shoulder|p.15/16/287].",
+            "Axillary view is essential: it shows posterior migration, osseous Bankart and type IV AC injury [ref:aana-shoulder|p.82/83/287]."
+          ],
+          "title": "Quick tips"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "shoulder-clinical-examination",
+            "rotator-cuff-repair",
+            "shoulder-instability",
+            "bankart-repair"
+          ]
+        }
+      ]
+    }
+  ]
+}
