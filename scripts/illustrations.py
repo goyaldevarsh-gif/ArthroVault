@@ -154,15 +154,64 @@ def tka():
     g+=f'<rect x="58" y="190" width="144" height="13" rx="3" fill="#F8FAFC" stroke="{INK}" stroke-width="1.6"/>'
     g+=f'<rect x="54" y="203" width="152" height="7" rx="2" fill="url(#metal)" stroke="{INK}" stroke-width="1.6"/>'
     g+=f'<path d="M122 210 L122 256 L138 256 L138 210 Z" fill="url(#metal)" stroke="{INK}" stroke-width="1.6"/>'
-    body=f'<g transform="translate(100,14)">{g}</g>'
-    T=lambda x,y:(x+100,y+14)
+    body=f'<g transform="translate(110,14)">{g}</g>'
+    T=lambda x,y:(x+110,y+14)
     L=[('Femur',6,40,*T(108,60),'start'),('Femoral component',6,134,*T(60,166),'start'),('Fibula',6,300,*T(52,290),'start'),
-       ('Polyethylene insert',394,196,*T(196,196),'end'),('Tibial tray',394,232,*T(200,207),'end'),('Stem / keel',394,274,*T(130,238),'end'),('Tibia',394,330,*T(150,300),'end')]
+       ('Polyethylene insert',434,196,*T(196,196),'end'),('Tibial tray',434,232,*T(200,207),'end'),('Stem / keel',434,274,*T(130,238),'end'),('Tibia',434,330,*T(150,300),'end')]
     for t,x,y,tx,ty,a in L: body+=label(x,y,t,tx,ty,a)
-    body+=note(150,12,'LATERAL',size=9)+note(290,12,'MEDIAL',size=9)+note(200,372,'Right knee, AP view (schematic); designs vary')
-    return svg(400,380,body,'Schematic of a total knee arthroplasty: femoral component, polyethylene insert, tibial tray and stem')
+    body+=note(200,12,'LATERAL',size=9)+note(340,12,'MEDIAL',size=9)+note(220,372,'Right knee, AP view (schematic); designs vary')
+    return svg(440,380,body,'Schematic of a total knee arthroplasty: femoral component, polyethylene insert, tibial tray and stem')
 
-JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'130 8 186 350'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
+def knee_portals():
+    g=bone('M72 0 L190 0 L192 70 C200 96 232 108 234 138 C236 160 222 170 204 170 C190 170 180 164 174 150 C168 142 154 142 148 150 C142 164 132 170 118 170 C100 170 86 160 88 138 C90 108 70 96 72 70 Z'.replace('M72','M60').replace('L190 0','L178 0'),0)
+    # simple anterior knee: femur, patella, tendon, tibia, fibula
+    g=''
+    g+=bone('M62 0 L180 0 L182 74 C190 100 214 112 216 142 C218 164 204 174 186 174 L72 174 C54 174 40 164 42 142 C44 112 60 100 62 74 Z')
+    g+=bone('M52 196 L206 196 C210 196 214 200 214 206 C214 228 200 244 184 252 C172 260 168 280 168 340 L96 340 C96 280 90 260 76 252 C60 244 46 228 46 206 C46 200 48 196 52 196 Z')
+    g+=bone('M22 238 C22 226 36 220 46 226 C54 232 54 246 48 254 L44 340 L30 340 L30 256 C24 252 22 246 22 238 Z')
+    g+=f'<path d="M110 178 L152 178 L148 262 L114 262 Z" fill="#EFE3CF" stroke="{INK}" stroke-width="1.6"/>'
+    g+=f'<path d="M92 106 C92 88 112 82 131 82 C150 82 170 88 170 106 L170 168 C170 184 154 192 131 192 C108 192 92 184 92 168 Z" fill="#FFF8EA" stroke="{INK}" stroke-width="2"/>'
+    g+=f'<ellipse cx="131" cy="266" rx="14" ry="7" fill="#E7DAC4" stroke="{INK}" stroke-width="1.2"/>'
+    g+=f'<path d="M46 196 L216 196" stroke="#14B8A6" stroke-width="1.4" stroke-dasharray="4 3"/>'
+    pts=[(1,'High anterolateral',108,194),(2,'Anteromedial',156,204),(3,'Low anterolateral (accessory)',108,208),(4,'Low anteromedial (accessory)',152,214),(5,'Transpatellar tendon',131,202),(6,'Superomedial',170,60),(7,'Superolateral',92,60),(8,'Patellofemoral axillary',82,128)]
+    for n,_,x,y in pts:
+        g+=f'<circle cx="{x}" cy="{y}" r="8" fill="#14B8A6" stroke="#FFFFFF" stroke-width="1.5"/><text x="{x}" y="{y+4}" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">{n}</text>'
+    body=f'<g transform="translate(40,24)">{g}</g>'
+    body+=note(150,16,'LATERAL',size=9)+note(280,16,'MEDIAL',size=9)
+    body+=note(180,382,'Right knee, anterior view (schematic)')
+    return svg(360,392,body,'Schematic of the anterior right knee with the common arthroscopy portals numbered 1 to 8')
+
+def meniscus_tears():
+    def P(cx,cy,r,a): a=math.radians(a); return (cx+r*math.cos(a), cy+r*math.sin(a))
+    def arc(cx,cy,r,a1,a2,col,w,extra=''):
+        p1=P(cx,cy,r,a1);p2=P(cx,cy,r,a2);large=1 if (a2-a1)%360>180 else 0
+        return f'<path d="M{p1[0]:.1f} {p1[1]:.1f} A{r} {r} 0 {large} 1 {p2[0]:.1f} {p2[1]:.1f}" fill="none" stroke="{col}" stroke-width="{w}" {extra}/>'
+    TEAR='#D9534F'
+    def base(cx,cy): return arc(cx,cy,45,35,325,'#CFE9E5',18)+arc(cx,cy,54,35,325,INK,1.2)+arc(cx,cy,36,35,325,INK,1.2)
+    cells=[]
+    # 1 vertical longitudinal
+    cells.append(('Vertical longitudinal',base(0,0)+arc(0,0,45,120,235,TEAR,2.4)))
+    # 2 bucket handle: inner fragment displaced towards notch
+    cells.append(('Bucket handle',arc(0,0,50,35,325,'#CFE9E5',9)+arc(0,0,54,35,325,INK,1.2)+arc(0,0,45.5,60,300,TEAR,2)+f'<g transform="translate(16,-2)">{arc(0,0,40,75,285,"#E7F6F3",9)}{arc(0,0,36,75,285,INK,1.2)}</g>'))
+    # 3 radial
+    a=P(0,0,36,270);b=P(0,0,54,270)
+    cells.append(('Radial',base(0,0)+f'<path d="M{a[0]:.1f} {a[1]:.1f} L{b[0]:.1f} {b[1]:.1f}" stroke="{TEAR}" stroke-width="2.4"/>'))
+    # 4 flap
+    f1=P(0,0,36,140);f2=P(0,0,45,160);f3=P(0,0,36,175)
+    cells.append(('Flap',base(0,0)+f'<path d="M{f1[0]:.1f} {f1[1]:.1f} L{f2[0]:.1f} {f2[1]:.1f} L{f3[0]:.1f} {f3[1]:.1f}" fill="#F6C7C5" stroke="{TEAR}" stroke-width="2"/>'))
+    # 5 horizontal cleavage (coronal cross-section)
+    cells.append(('Horizontal cleavage (section)',f'<path d="M-40 -14 L40 -2 L40 4 L-40 20 Z" fill="#CFE9E5" stroke="{INK}" stroke-width="1.2"/><path d="M-34 3 L40 1" stroke="{TEAR}" stroke-width="2.4"/>'))
+    # 6 complex
+    c1=P(0,0,36,130);c2=P(0,0,54,130);c3=P(0,0,45,200);c4=P(0,0,45,255)
+    cells.append(('Complex',base(0,0)+arc(0,0,45,175,255,TEAR,2.2)+f'<path d="M{c1[0]:.1f} {c1[1]:.1f} L{c2[0]:.1f} {c2[1]:.1f}" stroke="{TEAR}" stroke-width="2.2"/>'+f'<path d="M{c3[0]:.1f} {c3[1]:.1f} L{c4[0]+10:.1f} {c4[1]-12:.1f}" stroke="{TEAR}" stroke-width="2.2"/>'))
+    body=''
+    for i,(t,g) in enumerate(cells):
+        cx=70+(i%3)*130; cy=70+(i//3)*150
+        body+=f'<g transform="translate({cx},{cy})">{g}</g><text x="{cx}" y="{cy+76}" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="{LBL}" text-anchor="middle">{t}</text>'
+    body+=note(200,326,'Meniscus from above (schematic); red = tear',size=10)
+    return svg(400,336,body,'Schematic of common meniscal tear patterns: vertical longitudinal, bucket handle, radial, flap, horizontal cleavage and complex')
+
+JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
 for name,fn,vb in JOBS:
     PLAIN=False; open(os.path.join(OUT,name+'.svg'),'w').write(fn())
     PLAIN=True; CROP['vb']=vb; open(os.path.join(OUT,name+'-thumb.svg'),'w').write(fn())
