@@ -11,7 +11,11 @@ export function UpdatePrompt() {
   } = useRegisterSW({
     onRegisteredSW(_url, reg) {
       // Check for a new version every hour while the app is open.
-      if (reg) setInterval(() => reg.update().catch(() => undefined), 60 * 60 * 1000);
+      if (!reg) return;
+      const check = () => reg.update().catch(() => undefined);
+      setInterval(check, 30 * 60 * 1000);
+      // Also check whenever the app comes back to the foreground.
+      document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
     }
   });
   // The offline-ready note is informational: hide it after a few seconds.

@@ -30,6 +30,18 @@ export default function Settings() {
   const [swReady, setSwReady] = useState<boolean | null>(null);
   const [storage, setStorage] = useState<string>('');
   const [confirm, setConfirm] = useState(false);
+  const [upd, setUpd] = useState('');
+  const checkUpdate = async () => {
+    setUpd('Checking…');
+    try {
+      const reg = await navigator.serviceWorker?.getRegistration();
+      if (!reg) return setUpd('Updates are checked when you are online and the app is installed.');
+      await reg.update();
+      setUpd(reg.installing || reg.waiting ? 'A new version is ready. Use Update on the banner.' : 'You are on the latest version.');
+    } catch {
+      setUpd('Could not check. Connect to the internet and try again.');
+    }
+  };
   const [cleared, setCleared] = useState(false);
 
   useEffect(() => {
@@ -99,7 +111,13 @@ export default function Settings() {
 
         <section>
           <h2 className="h-sec mb-2 px-1">App version</h2>
-          <div className="card p-4 text-[14px]">ArthroVault {APP_VERSION} · built {BUILD_DATE}</div>
+          <div className="card flex items-center justify-between gap-3 p-4 text-[14px]">
+            <div>
+              <p>ArthroVault {APP_VERSION} · built {BUILD_DATE}</p>
+              {upd && <p className="mt-1 text-[13px] muted">{upd}</p>}
+            </div>
+            <button className="btn-ghost shrink-0 border border-slate-200 dark:border-white/10" onClick={checkUpdate}>Check for updates</button>
+          </div>
         </section>
       </Page>
       <ConfirmDialog
