@@ -365,6 +365,19 @@
           ]
         },
         {
+          "id": "shoulder-surgical-approaches",
+          "title": "Shoulder Surgical Approaches",
+          "shortTitle": "Shoulder approaches",
+          "tags": [
+            "shoulder approach",
+            "deltopectoral",
+            "posterior approach",
+            "open Bankart",
+            "subscapularis",
+            "axillary nerve"
+          ]
+        },
+        {
           "id": "rotator-cuff-repair",
           "title": "Rotator Cuff Repair",
           "shortTitle": "RCR",

@@ -1,0 +1,332 @@
+{
+  "id": "shoulder-surgical-approaches",
+  "title": "Shoulder Surgical Approaches",
+  "shortTitle": "Shoulder approaches",
+  "category": "arthroscopy",
+  "joint": "shoulder",
+  "group": "Shoulder",
+  "description": "Open anterior (deltopectoral) and posterior approaches to the shoulder: position, incision, planes, dangers and how to enlarge. For when an arthroscopic case turns open.",
+  "tags": [
+    "shoulder approach",
+    "deltopectoral",
+    "posterior approach",
+    "open Bankart",
+    "subscapularis",
+    "axillary nerve"
+  ],
+  "illustration": "illustrations/shoulder-arthroscopy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "hoppenfeld",
+      "type": "textbook",
+      "citation": "Hoppenfeld S, de Boer P, Buckley R. Surgical Exposures in Orthopaedics: The Anatomic Approach. 5th ed. Philadelphia: Wolters Kluwer; 2017.",
+      "year": 2017,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Open shoulder surgery goes through two muscle sleeves: the deltoid outside and the rotator cuff inside. Most open work is done from the front (deltopectoral). The posterior approach is rarely needed. [ref:hoppenfeld|p.63]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Anterior (deltopectoral)",
+            "Posterior"
+          ],
+          "rows": [
+            [
+              "Use",
+              "Recurrent anterior dislocation repair, sepsis drainage, tumour biopsy or excision, long head of biceps repair, arthroplasty, proximal humerus fracture fixation [ref:hoppenfeld|p.42/43]",
+              "Recurrent posterior dislocation or subluxation repair, glenoid osteotomy, tumour, sepsis (dependent drainage), scapular neck fracture, posterior fracture dislocation [ref:hoppenfeld|p.130]"
+            ],
+            [
+              "Position",
+              "Supine, head up 30 to 45 degrees, sandbag under the medial scapula, arm draped free [ref:hoppenfeld|p.44]",
+              "Lateral, affected side up, arm draped free [ref:hoppenfeld|p.131]"
+            ],
+            [
+              "Internervous plane",
+              "Deltoid (axillary nerve) and pectoralis major (pectoral nerves) [ref:hoppenfeld|p.48]",
+              "Teres minor (axillary nerve) and infraspinatus (suprascapular nerve) [ref:hoppenfeld|p.135]"
+            ],
+            [
+              "Deep layer",
+              "Subscapularis, divided 2 to 3 cm from its insertion [ref:hoppenfeld|p.54]",
+              "Capsule, opened close to the scapula edge [ref:hoppenfeld|p.137]"
+            ],
+            [
+              "Main danger",
+              "Musculocutaneous and axillary nerves; cephalic vein [ref:hoppenfeld|p.58/59]",
+              "Axillary nerve and posterior circumflex humeral artery below teres minor; suprascapular nerve [ref:hoppenfeld|p.138/139]"
+            ]
+          ],
+          "caption": "Shoulder open approaches compared [ref:hoppenfeld|p.42/130]"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Approaches",
+      "kind": "technique",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Anterior (deltopectoral) approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "Supine, sandbag under the spine and medial scapula so the shoulder falls forward and the arm backward. Head of table up 30 to 45 degrees to cut venous bleeding. Drape the arm free [ref:hoppenfeld|p.44]"
+            },
+            {
+              "title": "Incision",
+              "detail": "10 to 15 cm straight along the deltopectoral groove starting just above the coracoid. An axillary incision (8 to 10 cm from the midpoint of the anterior axillary fold) is the cosmetic option but is not advised for fracture fixation [ref:hoppenfeld|p.45/47]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Find the groove and the cephalic vein. Retract pectoralis major medially and deltoid laterally. Try to preserve the vein to lower the risk of arm oedema. Control skin and subcutaneous bleeding before going deeper [ref:hoppenfeld|p.43/51]"
+            },
+            {
+              "title": "Deep",
+              "detail": "Divide the fascia on the lateral side of the conjoint tendon and retract it medially. Keep the arm adducted around the coracoid. Coracoid tip osteotomy (pre-drilled) is for more exposure [ref:hoppenfeld|p.52/54]"
+            },
+            {
+              "title": "Subscapularis",
+              "detail": "Externally rotate to move the axillary nerve away. Use the leash of small vessels (artery with two veins) at the lower border as the landmark. Tag the muscle and divide it 2 to 3 cm from the insertion, or take a flake of bone [ref:hoppenfeld|p.54]"
+            },
+            {
+              "title": "Capsule",
+              "detail": "Incise longitudinally at the site needed for the planned repair; a humeral head retractor (Bankart skid) gives the glenoid view [ref:hoppenfeld|p.54/60]"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-incision.webp",
+          "alt": "Fig 1-5. Straight incision in the deltopectoral groove, starting at the level of the coracoid.",
+          "caption": "Fig 1-5. Straight incision in the deltopectoral groove, starting at the level of the coracoid. [ref:hoppenfeld|p.46]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-groove.webp",
+          "alt": "Fig 1-9. Develop the groove between the fascia over pectoralis major and over deltoid; the cephalic vein guides you.",
+          "caption": "Fig 1-9. Develop the groove between the fascia over pectoralis major and over deltoid; the cephalic vein guides you. [ref:hoppenfeld|p.50]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-conjoint.webp",
+          "alt": "Fig 1-10. Retract pectoralis major medially and deltoid laterally to show the conjoint tendon. Incise the fascia on its lateral side.",
+          "caption": "Fig 1-10. Retract pectoralis major medially and deltoid laterally to show the conjoint tendon. Incise the fascia on its lateral side. [ref:hoppenfeld|p.52/53]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-coracoid-cut.webp",
+          "alt": "Fig 1-11. If more exposure is needed, cut through the pre-drilled coracoid and retract the conjoint tendon medially.",
+          "caption": "Fig 1-11. If more exposure is needed, cut through the pre-drilled coracoid and retract the conjoint tendon medially. [ref:hoppenfeld|p.53]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-subscap-er.webp",
+          "alt": "Fig 1-14. Subscapularis incised perpendicular to its fibres. External rotation draws the incision away from the axillary nerve.",
+          "caption": "Fig 1-14. Subscapularis incised perpendicular to its fibres. External rotation draws the incision away from the axillary nerve. [ref:hoppenfeld|p.56]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-subscap-clamp.webp",
+          "alt": "Fig 1-15. A curved clamp under subscapularis; the leash of vessels marks its lower border.",
+          "caption": "Fig 1-15. A curved clamp under subscapularis; the leash of vessels marks its lower border. [ref:hoppenfeld|p.56/57]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-subscap-incise.webp",
+          "alt": "Fig 1-16. Tag the subscapularis with stay sutures before it retracts medially.",
+          "caption": "Fig 1-16. Tag the subscapularis with stay sutures before it retracts medially. [ref:hoppenfeld|p.57]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-capsule.webp",
+          "alt": "Fig 1-17. Longitudinal capsulotomy exposes the humeral head and glenoid.",
+          "caption": "Fig 1-17. Longitudinal capsulotomy exposes the humeral head and glenoid. [ref:hoppenfeld|p.58]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-ant-skid.webp",
+          "alt": "Fig 1-19. A Bankart skid retracts the humeral head to show the glenoid and labrum.",
+          "caption": "Fig 1-19. A Bankart skid retracts the humeral head to show the glenoid and labrum. [ref:hoppenfeld|p.61]",
+          "kind": "book"
+        },
+        {
+          "type": "steps",
+          "title": "Posterior approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "Lateral on the table edge, affected side up, arm draped free. Do not fold the ear under the head [ref:hoppenfeld|p.131]"
+            },
+            {
+              "title": "Incision",
+              "detail": "Along the whole length of the scapular spine to the posterior corner of the acromion, or 10 to 15 cm longitudinal centred 2 cm inferomedial to that corner [ref:hoppenfeld|p.132]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Detach the deltoid origin from the scapular spine, working lateral to medial. The plane to infraspinatus is easier to find at the lateral end; avoid stripping infraspinatus off the bone [ref:hoppenfeld|p.136]"
+            },
+            {
+              "title": "Deep",
+              "detail": "Find the interval between infraspinatus and teres minor with a finger. Retract infraspinatus up and teres minor down to reach the posterior capsule [ref:hoppenfeld|p.137]"
+            },
+            {
+              "title": "Capsule",
+              "detail": "Open longitudinally close to the scapula edge. For a posterior bone block, detach infraspinatus 1 cm from the greater tuberosity and retract medially [ref:hoppenfeld|p.137/141]"
+            },
+            {
+              "title": "Extension",
+              "detail": "This incision cannot usefully be extended [ref:hoppenfeld|p.144]"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-position.webp",
+          "alt": "Fig 1-61. Lateral position for the posterior approach; arm draped free.",
+          "caption": "Fig 1-61. Lateral position for the posterior approach; arm draped free. [ref:hoppenfeld|p.132]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-incision.webp",
+          "alt": "Fig 1-62. Incision along the scapular spine to the posterior corner of the acromion.",
+          "caption": "Fig 1-62. Incision along the scapular spine to the posterior corner of the acromion. [ref:hoppenfeld|p.133]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-plane.webp",
+          "alt": "Fig 1-63. Internervous plane: teres minor (axillary nerve) and infraspinatus (suprascapular nerve).",
+          "caption": "Fig 1-63. Internervous plane: teres minor (axillary nerve) and infraspinatus (suprascapular nerve). [ref:hoppenfeld|p.134]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-deltoid.webp",
+          "alt": "Fig 1-64. Detach the deltoid from the spine of the scapula, lateral to medial.",
+          "caption": "Fig 1-64. Detach the deltoid from the spine of the scapula, lateral to medial. [ref:hoppenfeld|p.138]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-infra-teres.webp",
+          "alt": "Fig 1-65. The infraspinatus and teres minor interval is hard to define.",
+          "caption": "Fig 1-65. The infraspinatus and teres minor interval is hard to define. [ref:hoppenfeld|p.139]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-retract.webp",
+          "alt": "Fig 1-66. Infraspinatus up, teres minor down to the posterior capsule.",
+          "caption": "Fig 1-66. Infraspinatus up, teres minor down to the posterior capsule. [ref:hoppenfeld|p.141]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-capsule.webp",
+          "alt": "Fig 1-67. Incise the capsule close to the glenoid.",
+          "caption": "Fig 1-67. Incise the capsule close to the glenoid. [ref:hoppenfeld|p.142]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-sh-post-glenoid.webp",
+          "alt": "Fig 1-68. Retract the capsule to see the posterior glenoid, scapular neck and humeral head.",
+          "caption": "Fig 1-68. Retract the capsule to see the posterior glenoid, scapular neck and humeral head. [ref:hoppenfeld|p.143]",
+          "kind": "book"
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Dangers",
+      "kind": "complications",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Approach",
+            "Danger",
+            "How to avoid"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "Musculocutaneous nerve enters coracobrachialis from its medial side 5 to 8 cm below the coracoid [ref:hoppenfeld|p.58]",
+              "Stay on the lateral side of the muscle; do not pull it down or medially hard [ref:hoppenfeld|p.54/58]"
+            ],
+            [
+              "Anterior",
+              "Axillary nerve lies just below subscapularis; also at risk from retractors round the humerus [ref:hoppenfeld|p.58/59]",
+              "Externally rotate before dividing the tendon; stay above the vessel leash [ref:hoppenfeld|p.58/59]"
+            ],
+            [
+              "Anterior",
+              "Cephalic vein [ref:hoppenfeld|p.59]",
+              "Preserve it; ligate only if it is traumatised (no valves to the SVC) [ref:hoppenfeld|p.59]"
+            ],
+            [
+              "Posterior",
+              "Axillary nerve and posterior circumflex humeral artery in the quadrangular space under teres minor [ref:hoppenfeld|p.150]",
+              "Stay in the interval between infraspinatus and teres minor [ref:hoppenfeld|p.138/139]"
+            ],
+            [
+              "Posterior",
+              "Suprascapular nerve winds round the spine of the scapula [ref:hoppenfeld|p.138/139]",
+              "Do not retract infraspinatus forcefully medially; infraspinatus wasting is common after this approach [ref:hoppenfeld|p.138/139]"
+            ],
+            [
+              "Posterior",
+              "Circumflex scapular vessels between teres minor and major [ref:hoppenfeld|p.151]",
+              "Do not dissect below teres minor in elective surgery [ref:hoppenfeld|p.151]"
+            ]
+          ],
+          "caption": "Dangers by approach"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Related",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "related",
+          "topicIds": [
+            "bankart-repair",
+            "shoulder-instability",
+            "diagnostic-shoulder-arthroscopy"
+          ]
+        }
+      ]
+    }
+  ]
+}

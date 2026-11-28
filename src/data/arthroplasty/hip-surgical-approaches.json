@@ -39,7 +39,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Four approaches cover most hip replacements. They differ in the muscle plane used, what they put at risk and how much exposure they give."
+          "text": "Five approaches cover most hip replacements. They differ in the muscle plane used, what they put at risk and how much exposure they give."
         },
         {
           "type": "table",
@@ -73,6 +73,12 @@
               "Between tensor fasciae latae and gluteus medius; no true internervous plane [ref:hoppenfeld|p.984]",
               "Excellent acetabular view with safe femoral reaming; most commonly used for total joint replacement in this book [ref:hoppenfeld|p.979]",
               "Needs partial or full release of the abductor mechanism [ref:hoppenfeld|p.979]"
+            ],
+            [
+              "Direct lateral (transgluteal, Hardinge type)",
+              "No true internervous plane; gluteus medius is split in line with its fibres and vastus lateralis in line with its own [ref:hoppenfeld|p.1002]",
+              "Excellent joint exposure for replacement without trochanteric osteotomy; bulk of gluteus medius stays intact, so early mobilisation [ref:hoppenfeld|p.999]",
+              "Narrower exposure than the anterolateral approach with osteotomy, so revision is difficult; cannot be extended proximally [ref:hoppenfeld|p.999/1010]"
             ]
           ],
           "caption": "Hip approaches compared [ref:hoppenfeld|p.979/1022]"
@@ -236,6 +242,89 @@
               "detail": "Partial or full release of the abductor mechanism to allow adduction for femoral reaming and a fuller acetabular view [ref:hoppenfeld|p.979]"
             }
           ]
+        },
+        {
+          "type": "steps",
+          "title": "Direct lateral (transgluteal) approach",
+          "steps": [
+            {
+              "title": "Position",
+              "detail": "Supine with the greater trochanter at the table edge so the buttock muscles and fat fall posteriorly [ref:hoppenfeld|p.1000]"
+            },
+            {
+              "title": "Incision",
+              "detail": "Starts 5 cm above the tip of the greater trochanter, passes over the centre of the tip and runs down the line of the femoral shaft for about 8 cm [ref:hoppenfeld|p.1001]"
+            },
+            {
+              "title": "Superficial",
+              "detail": "Incise fat and fascia in line; retract tensor fasciae latae forwards and gluteus maximus backwards. Free any gluteus medius fibres attached to the fascia [ref:hoppenfeld|p.1003]"
+            },
+            {
+              "title": "Split",
+              "detail": "Split gluteus medius in line with its fibres from the middle of the trochanter, never more than 3 cm above its upper border. Split vastus lateralis over the base of the trochanter [ref:hoppenfeld|p.1004]"
+            },
+            {
+              "title": "Anterior flap",
+              "detail": "Lift gluteus medius with minimus and the anterior vastus lateralis as one flap (sharp release or a small flake of bone). Detach the gluteus minimus tendon from the anterior trochanter to expose the anterior capsule [ref:hoppenfeld|p.1004]"
+            },
+            {
+              "title": "Capsule and neck",
+              "detail": "T-shaped capsulotomy, oscillating saw neck cut, corkscrew for the head, retractors around the acetabulum [ref:hoppenfeld|p.1004/1010]"
+            },
+            {
+              "title": "Extension",
+              "detail": "Easily extended distally by splitting vastus lateralis; cannot be extended proximally [ref:hoppenfeld|p.1010]"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-incision.webp",
+          "alt": "Fig 8-39. Longitudinal incision centred on the tip of the greater trochanter, in line with the femoral shaft.",
+          "caption": "Fig 8-39. Longitudinal incision centred on the tip of the greater trochanter, in line with the femoral shaft. [ref:hoppenfeld|p.1003]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-fascia.webp",
+          "alt": "Fig 8-40. Divide the deep fascia in line; tensor fasciae latae goes forwards.",
+          "caption": "Fig 8-40. Divide the deep fascia in line; tensor fasciae latae goes forwards. [ref:hoppenfeld|p.1005]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-split.webp",
+          "alt": "Fig 8-41. Split gluteus medius above the trochanter tip and extend the split distally, with 2 cm of vastus lateralis.",
+          "caption": "Fig 8-41. Split gluteus medius above the trochanter tip and extend the split distally, with 2 cm of vastus lateralis. [ref:hoppenfeld|p.1006]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-flap.webp",
+          "alt": "Fig 8-42. Anterior flap developed; gluteus minimus tendon divided to show the anterior capsule.",
+          "caption": "Fig 8-42. Anterior flap developed; gluteus minimus tendon divided to show the anterior capsule. [ref:hoppenfeld|p.1007]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-capsule.webp",
+          "alt": "Fig 8-43. Longitudinal T-shaped capsulotomy.",
+          "caption": "Fig 8-43. Longitudinal T-shaped capsulotomy. [ref:hoppenfeld|p.1008]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-neckcut.webp",
+          "alt": "Fig 8-44. Femoral neck osteotomy with an oscillating saw.",
+          "caption": "Fig 8-44. Femoral neck osteotomy with an oscillating saw. [ref:hoppenfeld|p.1009]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/hop-hip-lat-exposure.webp",
+          "alt": "Fig 8-45. Head removed; retractors reveal the acetabulum.",
+          "caption": "Fig 8-45. Head removed; retractors reveal the acetabulum. [ref:hoppenfeld|p.1010]",
+          "kind": "book"
         }
       ]
     },
@@ -282,6 +371,21 @@
               "Anterolateral",
               "Superior gluteal nerve: enters the tensor close to its origin [ref:hoppenfeld|p.984]",
               "Do not develop the plane up to the iliac origins of both muscles [ref:hoppenfeld|p.984]"
+            ],
+            [
+              "Direct lateral",
+              "Superior gluteal nerve runs between gluteus medius and minimus 3 to 5 cm above the trochanter tip [ref:hoppenfeld|p.1004]",
+              "Do not split gluteus medius more than 3 cm above the upper border of the trochanter; put a stay suture at the apex of the split [ref:hoppenfeld|p.1004]"
+            ],
+            [
+              "Direct lateral",
+              "Femoral nerve, artery and vein: injured by anterior retractors [ref:hoppenfeld|p.1004/1009]",
+              "Place the anterior retractor on bone of the anterior acetabulum, not into psoas [ref:hoppenfeld|p.1004/1009]"
+            ],
+            [
+              "Direct lateral",
+              "Transverse branch of the lateral circumflex femoral artery is cut when vastus lateralis is mobilised [ref:hoppenfeld|p.1009]",
+              "Cauterise it during the approach [ref:hoppenfeld|p.1009]"
             ]
           ],
           "caption": "Dangers by approach"
