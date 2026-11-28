@@ -18,7 +18,7 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-6 sm:px-6">
-      <header className="sticky top-0 z-20 -mx-4 flex items-center justify-between border-b border-slate-200/70 bg-bg px-4 pb-3 pt-[calc(env(safe-area-inset-top)+12px)] dark:border-white/5 dark:bg-[#0B1C26] sm:-mx-6 sm:px-6 lg:hidden">
+      <header className="sticky top-0 z-20 -mx-4 flex items-center justify-between border-b border-slate-200/70 bg-bg px-4 pb-3 pt-[calc(env(safe-area-inset-top)+22px)] dark:border-white/5 dark:bg-[#0B1C26] sm:-mx-6 sm:px-6 lg:hidden">
         <LogoLockup />
         <Link to="/settings" className="icon-btn" aria-label="Settings and updates"><Bell size={22} className="text-navy dark:text-white" /></Link>
       </header>
