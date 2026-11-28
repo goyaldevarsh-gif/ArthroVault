@@ -112,13 +112,13 @@ export function BlockView({ block: b }: { block: Block }) {
       return (
         <div>
           {b.title && <h4 className="mb-2 text-[15px] font-semibold">{b.title}</h4>}
-          <ol className="space-y-3">
+          <ol className="relative space-y-2.5">
             {b.steps.map((s, i) => (
-              <li key={i} className="flex gap-3">
-                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-navy text-[13px] font-bold text-white dark:bg-teal dark:text-navy-2">{i + 1}</span>
-                <div className="pt-0.5">
-                  <p className="font-semibold leading-snug"><RichText text={s.title} /></p>
-                  {s.detail && <p className="mt-0.5 text-[15px] muted"><RichText text={s.detail} /></p>}
+              <li key={i} className="relative flex gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-sm dark:border-white/10 dark:bg-[#12303D]">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-navy to-teal-dark text-[13px] font-bold text-white dark:from-teal dark:to-teal-dark dark:text-navy-2">{i + 1}</span>
+                <div className="min-w-0 pt-0.5">
+                  <p className="font-semibold leading-snug"><RichText text={s.title.replace(/^(step\s*)?\d+[.:)]\s*/i, '')} /></p>
+                  {s.detail && <p className="mt-1 text-[14.5px] leading-relaxed muted"><RichText text={s.detail} /></p>}
                 </div>
               </li>
             ))}

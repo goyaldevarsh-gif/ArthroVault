@@ -24,14 +24,14 @@ export default function Home() {
       </header>
       <section className="mt-3 rounded-3xl bg-gradient-to-br from-navy to-navy-2 p-5 text-white lg:mt-6">
         <h1 className="text-[22px] font-bold tracking-tight">{greeting()}</h1>
-        <p className="mt-0.5 text-[14px] text-white/70">Search a condition, procedure, implant or topic</p>
+        <p className="mt-0.5 text-[14px] text-white/70">Hip · Knee · Shoulder. From OPD to OT, works offline.</p>
         <button
           onClick={() => nav('/search')}
           className="mt-4 flex w-full items-center gap-3 rounded-2xl bg-white px-4 py-3.5 text-left text-[15px] text-ink-muted shadow-sm"
           aria-label="Open search"
         >
           <Search size={20} className="text-navy" aria-hidden />
-          Search a condition, procedure, implant or topic...
+          Search topics, tests, portals
         </button>
       </section>
 
