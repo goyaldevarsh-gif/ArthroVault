@@ -1,0 +1,211 @@
+{
+ "id": "patellofemoral-arthroplasty",
+ "title": "Patellofemoral Arthroplasty",
+ "shortTitle": "Patellofemoral arthroplasty",
+ "description": "Isolated patellofemoral arthritis: ideal candidates, contraindications, malalignment rules, and reported results.",
+ "tags": [
+  "patellofemoral arthroplasty",
+  "isolated PF arthritis",
+  "Q angle",
+  "trochlear dysplasia",
+  "conversion to TKA"
+ ],
+ "illustration": "figures/tka-hero.webp",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A bone-sparing alternative to TKA for carefully selected patients with isolated patellofemoral osteoarthritis. First-generation designs failed from narrow trochlear grooves and high constraint; the main reason second-generation implants fail is progression of tibiofemoral arthritis, so selection is the key [ref:campbell-knee|p.426]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Ideal candidate",
+      "Not suitable"
+     ],
+     "rows": [
+      [
+       "Patient",
+       "Under 65 years, debilitating isolated patellofemoral arthritis, minimal coronal deformity, pain localised to the patellofemoral joint, no response to NSAIDs or injection [ref:campbell-knee|p.426]",
+       "Obesity (BMI over 30: higher revision to TKA) [ref:campbell-knee|p.427]"
+      ],
+      [
+       "Joint",
+       "Post-traumatic arthritis, primary PF OA (Outerbridge IV), PF dysplasia without malalignment [ref:campbell-knee|p.427]",
+       "Tibiofemoral arthritis; inflammatory arthropathy including chondrocalcinosis; patella baja [ref:campbell-knee|p.427]"
+      ],
+      [
+       "Deformity and motion",
+       "Flexion 120° with under 10° flexion contracture [ref:campbell-knee|p.427]",
+       "Valgus over 8° or varus over 5° unless corrected by osteotomy first [ref:campbell-knee|p.427]"
+      ]
+     ],
+     "caption": "Selection"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "primary-tka",
+      "patellar-instability",
+      "uka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Check for tibiofemoral arthritis; it is the principal contraindication and the commonest cause of revision [ref:campbell-knee|p.427].",
+      "Check patellar height (patella baja is a contraindication) [ref:campbell-knee|p.427].",
+      "Q angle over 15° in men or 20° in women is abnormal; any condition that increases it raises lateral patellar forces [ref:campbell-knee|p.427]."
+     ]
+    },
+    {
+     "type": "pending",
+     "note": "Specific radiographic views and measurements are not listed in this part of Campbell."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Is patellofemoral arthroplasty an option?",
+     "root": {
+      "label": "Isolated PF arthritis, failed non-operative care",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Tibiofemoral arthritis, inflammatory disease, severe deformity, BMI over 30",
+        "node": {
+         "label": "Choose TKA instead",
+         "tone": "stop",
+         "note": "[ref:campbell-knee|p.427]"
+        }
+       },
+       {
+        "label": "Isolated PF disease, acceptable alignment",
+        "node": {
+         "label": "Patellofemoral arthroplasty",
+         "tone": "action",
+         "note": "[ref:campbell-knee|p.426]"
+        }
+       },
+       {
+        "label": "Mild tilt or subluxation",
+        "node": {
+         "label": "Correct at the same time",
+         "tone": "action",
+         "note": "Lateral release, medialise the patellar component, partial lateral facetectomy [ref:campbell-knee|p.427]"
+        }
+       }
+      ]
+     },
+     "source": "Campbell 14th ed., pp. 426-427"
+    },
+    {
+     "type": "warning",
+     "text": "Patellofemoral malalignment or instability is not an indication. The arthroplasty alone cannot correct it; correct it before or during surgery [ref:campbell-knee|p.427].",
+     "title": "Rule"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "pending",
+     "note": "Technique is not described in the section we hold."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Results and Failure",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Good-to-excellent results in 66% to 100% at 3 to 17 years [ref:campbell-knee|p.427].",
+      "Less blood loss, shorter stay and better function than TKA in some reports; but revision rates after conversion to TKA are higher than for primary TKA in recent studies [ref:campbell-knee|p.427].",
+      "In one comparison (Parratte et al., 21 conversions vs 21 primary and revision TKAs), conversions had more complications but not at the level of revisions [ref:campbell-knee|p.427]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  }
+ ],
+ "category": "arthroplasty",
+ "joint": "knee",
+ "group": "Knee",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-knee",
+   "type": "textbook",
+   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "cora-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+  }
+ ]
+}

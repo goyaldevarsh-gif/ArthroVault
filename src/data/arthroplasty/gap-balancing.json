@@ -1,0 +1,198 @@
+{
+ "id": "gap-balancing",
+ "title": "Flexion and Extension Gap Balancing in TKA",
+ "shortTitle": "Gap balancing",
+ "description": "Balancing flexion and extension gaps, what to change when one gap is tight or loose, and soft-tissue and computer-assisted aids.",
+ "tags": [
+  "gap balancing",
+  "flexion gap",
+  "extension gap",
+  "spacer block",
+  "soft-tissue release",
+  "posterior cruciate",
+  "navigation"
+ ],
+ "illustration": "figures/tka-hero.webp",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The flexion and extension gaps must be roughly equal. A tight extension gap limits extension, a tight flexion gap limits flexion, and laxity in either gives instability [ref:campbell-knee|p.441]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Fix",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Extension gap smaller than flexion",
+       "Remove more distal femur, or release the posterior capsule off the femur. First clear all posterior condylar osteophytes before raising the joint line",
+       "[ref:campbell-knee|p.441]"
+      ],
+      [
+       "Flexion gap smaller than extension",
+       "Cut more posterior condyle (next smaller femoral size, anterior referencing to avoid notching)",
+       "[ref:campbell-knee|p.441]"
+      ],
+      [
+       "Gaps equal but too small for the implant",
+       "Resect more proximal tibia, which affects both gaps equally",
+       "[ref:campbell-knee|p.441]"
+      ],
+      [
+       "Gaps equal but lax",
+       "Larger spacer and thicker polyethylene insert",
+       "[ref:campbell-knee|p.441]"
+      ]
+     ],
+     "caption": "Gap problems and fixes"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "primary-tka",
+      "knee-alignment",
+      "failed-tka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Planning",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Gap balancing is a surgical technique; there is no separate imaging step in this section. See the alignment topic for long-leg film reading."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Numbers to Remember",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Distal femoral cut at 5–7° valgus. With a flexion contracture you may cut more, but avoid raising the joint line more than 4 mm [ref:campbell-knee|p.439].",
+      "If a posterior-stabilised design is used, an extra 2 mm distal femoral resection matches the larger flexion gap after the PCL is sacrificed [ref:campbell-knee|p.439].",
+      "Tibial resection: about the implant thickness (typically 8–10 mm) measured off the unaffected side, or 2 mm or less when measured off the more arthritic side [ref:campbell-knee|p.440/441]."
+     ],
+     "title": "Resection amounts"
+    },
+    {
+     "type": "paragraph",
+     "text": "Remove medial and lateral osteophytes before any soft-tissue release; osteophyte removal alone may balance a coronal deformity. Remove posterior osteophytes because they block flexion and cause a flexion contracture [ref:campbell-knee|p.441]."
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Cut the distal femur",
+       "detail": "At the planned valgus angle; amount equals the thickness replaced [ref:campbell-knee|p.439]"
+      },
+      {
+       "title": "Set femoral rotation",
+       "detail": "Use epicondylar, AP axis and posterior condyle references; gap technique cuts parallel to the balanced tibia [ref:campbell-knee|p.440]"
+      },
+      {
+       "title": "Cut the tibia",
+       "detail": "Perpendicular to the tibial mechanical axis [ref:campbell-knee|p.440/441]"
+      },
+      {
+       "title": "Check both gaps",
+       "detail": "Spacer blocks or a tensioner in flexion and extension; fine-tune varus-valgus with releases [ref:campbell-knee|p.441]"
+      },
+      {
+       "title": "Adjust",
+       "detail": "Apply the table above until gaps are equal and stable [ref:campbell-knee|p.441]"
+      }
+     ],
+     "title": "Gap-balancing sequence (Campbell Technique 7.2)"
+    },
+    {
+     "type": "warning",
+     "text": "The gap technique relies on ligaments of non-anatomic length and can give poor femoral rotation. Know all reference points [ref:campbell-knee|p.440].",
+     "title": "Caution"
+    },
+    {
+     "type": "paragraph",
+     "text": "Computer navigation gives objective gap measurement. In the cited work, gap balancing gave better flexion at 1 to 4 years but no difference in patient-reported outcomes; imageless navigation reduces coronal outliers, but adoption in primary TKA has been limited [ref:campbell-knee|p.441/442]."
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this section. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  }
+ ],
+ "category": "arthroplasty",
+ "joint": "knee",
+ "group": "Knee",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "campbell-knee",
+   "type": "textbook",
+   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+   "year": 2021,
+   "verified": true,
+   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+  },
+  {
+   "id": "cora-notes",
+   "type": "personal-notes",
+   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+   "year": 2026,
+   "verified": true,
+   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+  }
+ ]
+}
