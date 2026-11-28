@@ -1,0 +1,343 @@
+{
+ "id": "diagnostic-shoulder-arthroscopy",
+ "title": "Diagnostic Shoulder Arthroscopy",
+ "shortTitle": "Diagnostic scopy",
+ "category": "arthroscopy",
+ "joint": "shoulder",
+ "group": "Shoulder",
+ "description": "Set-up, standard portals, and a stepwise 14-position systematic examination of the glenohumeral joint and subacromial space.",
+ "tags": [
+  "diagnostic arthroscopy",
+  "portals",
+  "beach chair",
+  "lateral decubitus",
+  "15-point exam",
+  "Buford",
+  "ALPSA",
+  "bare area"
+ ],
+ "illustration": "figures/shoulder-scope.webp",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A systematic order makes sure nothing is missed. The technique described here is a two-circle approach, a glenoid circle (positions 1–9) and a humeral circle (10–13), then the subacromial space (14) [ref:crimmins-2019]. It can be done in the beach chair or the lateral decubitus position; the choice is mostly surgeon preference [ref:crimmins-2019]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Position",
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Beach chair",
+       "Arm can be moved during surgery; easier conversion to open surgery; lower traction injury risk",
+       "Risk of cerebral hypoperfusion"
+      ],
+      [
+       "Lateral decubitus",
+       "Helps prevent cerebral hypoperfusion; balanced suspension distracts the joint",
+       "Risk of traction neuropathy"
+      ]
+     ],
+     "caption": "Patient position (paraphrased from the technical note) [ref:crimmins-2019]"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Secure the head and pad bony prominences in either position to avoid pressure sores and neuropraxia [ref:crimmins-2019].",
+      "Mark surface landmarks and portal sites before insufflation [ref:crimmins-2019]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "rotator-cuff-repair",
+      "bankart-repair",
+      "slap-repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "This source is a surgical technique note and does not cover the OPD examination. See the specific topic (cuff, instability, biceps). Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Imaging",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered in this source. Review the MRI before going in so you know what to look for. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Portals and Systematic Examination",
+   "kind": "technique",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Portal",
+      "Position",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Posterior (viewing)",
+       "The soft spot in the infraspinatus raphe, typically 2 cm inferior and 2 cm medial to the posterolateral acromial corner; blunt trocar aimed toward the coracoid",
+       "Standard viewing portal"
+      ],
+      [
+       "Anterior",
+       "Centre of the rotator interval, just above the subscapularis",
+       "Cuff repair, biceps tenodesis"
+      ],
+      [
+       "Anteroinferior",
+       "Just above the subscapularis tendon",
+       "Labral work, usual working portal"
+      ],
+      [
+       "Anterosuperior",
+       "At or just anterior to the biceps, away from the supraspinatus",
+       "Accessory labral portal"
+      ],
+      [
+       "5 o'clock",
+       "Anteroinferior, through the subscapularis",
+       "Bankart repair"
+      ],
+      [
+       "7 o'clock",
+       "Posteroinferior",
+       "Posterior labral repair, loose bodies"
+      ],
+      [
+       "Neviaser",
+       "Superior, behind the AC joint",
+       "SLAP and cuff suture passage"
+      ],
+      [
+       "Wilmington",
+       "About 1 cm lateral to the posterolateral acromion",
+       "Anchor insertion"
+      ]
+     ],
+     "caption": "Portals [ref:crimmins-2019]"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "#",
+      "Structure",
+      "What to check"
+     ],
+     "rows": [
+      [
+       "1",
+       "Superior labrum and biceps anchor",
+       "SLAP, instability. Rotator interval visible"
+      ],
+      [
+       "2",
+       "Long head of biceps",
+       "Probe into the joint: pathology, subluxation"
+      ],
+      [
+       "3",
+       "Superior glenohumeral ligament",
+       "Runs with the biceps"
+      ],
+      [
+       "4",
+       "Middle glenohumeral ligament",
+       "May be absent, cord-like or well defined. Buford complex: cord-like MGHL inserting on the biceps with absent anterosuperior labrum"
+      ],
+      [
+       "5",
+       "Subscapularis tendon",
+       "Rotate the arm; posterior force on the humerus tensions it"
+      ],
+      [
+       "6",
+       "Anteroinferior labrum",
+       "Bankart: labrum and AIGHL detached from the rim. ALPSA: periosteum intact, labrum displaced medially so it can look absent"
+      ],
+      [
+       "7",
+       "Inferior glenohumeral ligament and axillary recess",
+       "Tightens with abduction. Posterior recess is a common loose-body site"
+      ],
+      [
+       "8",
+       "Posterior labrum",
+       "Bennett lesion, reverse Bankart, reverse HAGL"
+      ],
+      [
+       "9",
+       "Posterosuperior labrum",
+       "Some SLAPs extend posteriorly. Take the arm out of traction into abduction and external rotation for a peel-back lesion"
+      ],
+      [
+       "10",
+       "Supraspinatus footprint",
+       "Tendinitis, tears"
+      ],
+      [
+       "11",
+       "Infraspinatus footprint",
+       "Tendinitis, tears, fraying"
+      ],
+      [
+       "12",
+       "Humeral head articular surface and bare area",
+       "Do not mistake the bare area for a Hill-Sachs lesion"
+      ],
+      [
+       "13",
+       "Capsule",
+       "Adhesive capsulitis (contracture, fibrinous synovitis); check anterior and posterior attachment for HAGL"
+      ],
+      [
+       "14",
+       "Subacromial space",
+       "Enter toward the anterolateral acromion and coracoid; check the acromion undersurface and coracoacromial ligament, then bursa and cuff"
+      ]
+     ],
+     "caption": "The 14-position examination [ref:crimmins-2019]"
+    },
+    {
+     "type": "warning",
+     "text": "Avoid damaging articular cartilage with the trocar, recognise anatomic variants, and respect neurovascular structures nearby [ref:crimmins-2019].",
+     "title": "Pitfalls"
+    },
+    {
+     "type": "flowchart",
+     "title": "Order of the examination",
+     "root": {
+      "label": "Posterior portal, 30° scope, probe via the anterior portal",
+      "tone": "action",
+      "branches": [
+       {
+        "label": "Glenoid circle",
+        "node": {
+         "label": "Positions 1–9",
+         "tone": "action",
+         "note": "Superior labrum, biceps, SGHL, MGHL, subscapularis, anteroinferior labrum, IGHL, posterior labrum, posterosuperior labrum",
+         "branches": [
+          {
+           "label": "Then",
+           "node": {
+            "label": "Humeral circle: positions 10–13",
+            "tone": "action",
+            "note": "Supraspinatus, infraspinatus, bare area, capsule",
+            "branches": [
+             {
+              "label": "Then",
+              "node": {
+               "label": "Subacromial space: position 14",
+               "tone": "action",
+               "note": "Bursa, cuff bursal side, acromion undersurface"
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "source": "Crimmins et al., Arthrosc Tech 2019 (summarised)"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not detailed in this source beyond positioning risks (traction neuropathy, cerebral hypoperfusion) and the pitfalls above. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not applicable to a diagnostic procedure alone."
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "kind": "evidence",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "Crimmins et al., Arthrosc Tech 2019",
+     "text": "A technical note describing one group's systematic examination. It is expert description, not a comparative study.",
+     "refIds": [
+      "crimmins-2019"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "crimmins-2019",
+   "type": "paper",
+   "citation": "Crimmins IM, Mulcahey MK, O'Brien MJ. Diagnostic shoulder arthroscopy: surgical technique. Arthrosc Tech. 2019;8(5):e443-e449.",
+   "year": 2019,
+   "doi": "10.1016/j.eats.2018.12.003",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6551420/",
+   "verified": true,
+   "note": "Full text read on PubMed Central (open access). Technical note, expert description; not a trial."
+  }
+ ],
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic"
+}

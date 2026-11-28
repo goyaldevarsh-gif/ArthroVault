@@ -1,0 +1,244 @@
+{
+ "id": "subacromial-decompression",
+ "title": "Subacromial Decompression: Evidence and Role",
+ "shortTitle": "Subacromial decompression",
+ "category": "arthroscopy",
+ "joint": "shoulder",
+ "group": "Shoulder",
+ "description": "What randomised placebo-controlled trials show about arthroscopic subacromial decompression for subacromial shoulder pain.",
+ "tags": [
+  "subacromial decompression",
+  "acromioplasty",
+  "impingement",
+  "CSAW",
+  "FIMPACT",
+  "placebo surgery"
+ ],
+ "illustration": "figures/shoulder-scope.webp",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Two placebo-surgery trials found no clinically important benefit from arthroscopic subacromial decompression (ASD) over arthroscopy alone. ASD should not be offered routinely for isolated subacromial pain. This topic is evidence-only; the operation itself is not described step by step."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Trial",
+      "Population and design",
+      "Result"
+     ],
+     "rows": [
+      [
+       "CSAW (UK), Lancet 2018 [ref:csaw]",
+       "313 adults with subacromial pain, 32 hospitals; ASD vs arthroscopy only (placebo) vs no treatment; primary outcome Oxford Shoulder Score at 6 months",
+       "ASD 32.7 vs arthroscopy only 34.2 (difference −1.3, 95% CI −3.9 to 1.3). Both surgical groups beat no treatment (29.4) but the difference was not clinically important. Six study-related complications, all frozen shoulder (two per group)"
+      ],
+      [
+       "FIMPACT (Finland), 5-year follow-up, BJSM 2021 [ref:fimpact-5y]",
+       "210 patients aged 35–65 with impingement symptoms over 3 months; ASD vs diagnostic arthroscopy vs exercise therapy; 175 (83%) followed to 5 years",
+       "VAS pain at rest 6.2 vs 8.2 (difference −2.0, 95% CI −8.5 to 4.6); on arm activity 12.4 vs 20.4 (−8.0, −17.3 to 1.3). The authors conclude ASD gave no benefit over diagnostic arthroscopy or exercise therapy at 5 years"
+      ],
+      [
+       "FIMPACT, 2-year report, BMJ 2018 [ref:fimpact-2y]",
+       "Same trial; only partial tears not needing repair were included",
+       "Reported as no benefit of ASD over diagnostic arthroscopy at 2 years (summary-page wording; the paper itself was not read)"
+      ]
+     ],
+     "caption": "Placebo-controlled trials"
+    },
+    {
+     "type": "pearl",
+     "text": "Both trials compare ASD with an arthroscopy that did not decompress. In CSAW, 'investigational arthroscopy' meant a diagnostic scope without decompression; surgery of both kinds beat no treatment, but the gap was small [ref:csaw].",
+     "title": "How to read the trials"
+    },
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "CSAW and FIMPACT randomised trials",
+     "text": "Two randomised, placebo-controlled surgical trials report no clinically important advantage of ASD over arthroscopy only. A BMJ clinical practice guideline on ASD exists (see references) but its recommendation text could not be read, so it is not summarised.",
+     "refIds": [
+      "csaw",
+      "fimpact-5y",
+      "fimpact-2y",
+      "bmj-sad-guideline"
+     ]
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "rotator-cuff-repair",
+      "diagnostic-shoulder-arthroscopy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered by these sources. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "Imaging",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered by these sources. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "flowchart",
+     "title": "Subacromial pain: where does ASD fit?",
+     "root": {
+      "label": "Subacromial shoulder pain",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Isolated subacromial pain, no tear needing repair",
+        "node": {
+         "label": "Do not offer ASD routinely",
+         "tone": "stop",
+         "note": "Placebo-controlled trials found no clinically important benefit [ref:csaw][ref:fimpact-5y]"
+        }
+       },
+       {
+        "label": "Full-thickness cuff tear needing repair",
+        "node": {
+         "label": "Treat the tear",
+         "tone": "action",
+         "note": "Acromioplasty during cuff repair is not routine; the AANA cuff chapter says it can be done to remove spurs and create space. See rotator cuff repair"
+        }
+       }
+      ]
+     },
+     "source": "Evidence summary; cuff branch follows the AANA Shoulder text cited in the rotator cuff topic"
+    },
+    {
+     "type": "pending",
+     "note": "Non-operative care (exercise, injection) comparators, and the BMJ guideline's wording and strength, are to be added after those sources are read."
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Subacromial space entry, bursectomy and acromioplasty are shown as position 14 in the diagnostic arthroscopy topic [ref:crimmins-2019]. A dedicated technique is not described here because the evidence does not support routine use. Content under development — source verification pending."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "In CSAW, six study-related complications, all frozen shoulder, two in each group [ref:csaw]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Not covered by these sources. Content under development — source verification pending."
+    },
+    {
+     "type": "pending"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "csaw",
+   "type": "paper",
+   "citation": "Beard DJ, Rees JL, Cook JA, et al. Arthroscopic subacromial decompression for subacromial shoulder pain (CSAW): a multicentre, pragmatic, parallel group, placebo-controlled, three-group, randomised surgical trial. Lancet. 2018;391(10118):329-338.",
+   "year": 2018,
+   "doi": "10.1016/S0140-6736(17)32457-1",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10064005/",
+   "verified": true,
+   "note": "Abstract read in the UCL repository record. Full text not read."
+  },
+  {
+   "id": "fimpact-5y",
+   "type": "paper",
+   "citation": "Paavola M, Malmivaara A, Taimela S, et al; FIMPACT Investigators. Subacromial decompression versus diagnostic arthroscopy for shoulder impingement: a 5-year follow-up of a randomised, placebo surgery controlled clinical trial. Br J Sports Med. 2021;55(2):99-107.",
+   "year": 2021,
+   "doi": "10.1136/bjsports-2020-102216",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788208/",
+   "verified": true,
+   "note": "Open-access full text read on PubMed Central."
+  },
+  {
+   "id": "fimpact-2y",
+   "type": "paper",
+   "citation": "Paavola M, Malmivaara A, Taimela S, et al. Subacromial decompression versus diagnostic arthroscopy for shoulder impingement: randomised, placebo surgery controlled clinical trial. BMJ. 2018.",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30026230/",
+   "verified": false,
+   "note": "Title and authors seen in a summary page; volume and pages not confirmed, so none are given. PubMed page not readable here."
+  },
+  {
+   "id": "bmj-sad-guideline",
+   "type": "guideline",
+   "citation": "Subacromial decompression surgery for adults with shoulder pain: a clinical practice guideline. BMJ (Rapid Recommendations). 2019.",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30728120/",
+   "verified": false,
+   "note": "Title found by search. The recommendation text could not be read, so no recommendation is summarised here."
+  },
+  {
+   "id": "crimmins-2019",
+   "type": "paper",
+   "citation": "Crimmins IM, Mulcahey MK, O'Brien MJ. Diagnostic shoulder arthroscopy: surgical technique. Arthrosc Tech. 2019;8(5):e443-e449.",
+   "year": 2019,
+   "doi": "10.1016/j.eats.2018.12.003",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6551420/",
+   "verified": true,
+   "note": "Full text read on PubMed Central (open access). Technical note, expert description; not a trial."
+  }
+ ],
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic"
+}
