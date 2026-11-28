@@ -24,6 +24,14 @@
       "year": 2017,
       "verified": true,
       "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
+    },
+    {
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     }
   ],
   "sections": [
@@ -128,6 +136,27 @@
           "type": "warning",
           "title": "Minimally invasive TKA",
           "text": "Approaches that avoid everting the patella reduce damage to the extensor mechanism and scarring but limit view of the distal femur, making implant positioning harder. Extra imaging or computer assistance may help [ref:hoppenfeld|p.1176]."
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-knee-mp-incision.webp",
+          "alt": "Fig 7.35. Medial parapatellar retinacular approach (Campbell).",
+          "caption": "Fig 7.35. Medial parapatellar retinacular approach (Campbell). [ref:campbell-knee|p.436]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-knee-mp-capsule.webp",
+          "alt": "Fig 7.36. Medial capsule and the deep part of the medial collateral ligament elevated subperiosteally.",
+          "caption": "Fig 7.36. Medial capsule and the deep part of the medial collateral ligament elevated subperiosteally. [ref:campbell-knee|p.436]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-knee-mp-plicae.webp",
+          "alt": "Fig 7.37. Lateral patellofemoral plicae cut to mobilise the extensor mechanism.",
+          "caption": "Fig 7.37. Lateral patellofemoral plicae cut to mobilise the extensor mechanism. [ref:campbell-knee|p.437]",
+          "kind": "book"
         }
       ]
     },

@@ -64,6 +64,13 @@
           "title": "Radiographs"
         },
         {
+          "type": "image",
+          "src": "figures/book/campbell-knee-axes.webp",
+          "alt": "Fig 7.34. Anatomic and mechanical axes of femur and tibia on a long-leg film: the goal is to centre the postoperative mechanical axis in the middle of the prosthetic knee.",
+          "caption": "Fig 7.34. Anatomic and mechanical axes of femur and tibia on a long-leg film: the goal is to centre the postoperative mechanical axis in the middle of the prosthetic knee. [ref:campbell-knee|p.434]",
+          "kind": "book"
+        },
+        {
           "type": "bullets",
           "items": [
             "Five features to read on a severe-deformity film: mechanical deformity (HKA); joint divergence angle and lateral translation; extra-articular deformity (bowing); depth of medial bone defect; osteophyte burden [ref:cora-notes]."
