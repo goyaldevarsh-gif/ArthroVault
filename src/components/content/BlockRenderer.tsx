@@ -1,0 +1,285 @@
+import { AlertTriangle, ChevronRight, ExternalLink, ImageIcon, Lightbulb, Maximize2, Scale, ShieldCheck, Users } from 'lucide-react';
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { getTopic } from '../../data/registry';
+import type { Block, ComplicationItem, EvidenceKind, RehabPhase, SpecialTest } from '../../types/content';
+import { assetUrl } from '../../utils/format';
+import { PendingNotice } from '../common/StatusBadge';
+import { Flowchart } from './Flowchart';
+import { Lightbox } from './Lightbox';
+import { ReferenceList } from './ReferenceList';
+import { RichText } from './RichText';
+import { useRefs } from './RefContext';
+
+export function Blocks({ blocks }: { blocks: Block[] }) {
+  return (
+    <div className="reader space-y-4">
+      {blocks.map((b, i) => (
+        <BlockView key={i} block={b} />
+      ))}
+    </div>
+  );
+}
+
+const EVIDENCE: Record<EvidenceKind, { label: string; cls: string; Icon: typeof Scale }> = {
+  guideline: { label: 'Guideline recommendation', cls: 'border-success/40 bg-success/5', Icon: ShieldCheck },
+  evidence: { label: 'Research evidence', cls: 'border-teal/40 bg-teal-light/60 dark:bg-teal/10', Icon: Scale },
+  consensus: { label: 'Consensus statement', cls: 'border-navy/30 bg-slate-50 dark:bg-white/5', Icon: Users },
+  'expert-opinion': { label: 'Expert opinion', cls: 'border-slate-300 bg-white dark:bg-white/5', Icon: Users }
+};
+
+export function BlockView({ block: b }: { block: Block }) {
+  const { refs } = useRefs();
+  switch (b.type) {
+    case 'paragraph':
+      return <p><RichText text={b.text} /></p>;
+    case 'heading':
+      return <h3 className="pt-2 text-[17px] font-semibold text-navy dark:text-teal">{b.text}</h3>;
+    case 'bullets':
+      return (
+        <div>
+          {b.title && <h4 className="mb-1.5 text-[15px] font-semibold">{b.title}</h4>}
+          <ul className="space-y-1.5 pl-1">
+            {b.items.map((it, i) => (
+              <li key={i} className="flex gap-2.5">
+                <span className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-teal" aria-hidden />
+                <span><RichText text={it} /></span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
+    case 'numbered':
+      return (
+        <div>
+          {b.title && <h4 className="mb-1.5 text-[15px] font-semibold">{b.title}</h4>}
+          <ol className="list-decimal space-y-1.5 pl-6 marker:font-semibold marker:text-teal-dark">
+            {b.items.map((it, i) => (
+              <li key={i}><RichText text={it} /></li>
+            ))}
+          </ol>
+        </div>
+      );
+    case 'table':
+      return (
+        <figure className="my-2">
+          {b.caption && <figcaption className="mb-2 text-[14px] font-semibold">{b.caption}</figcaption>}
+          <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10">
+            <table className="w-full border-collapse text-left text-[14px]">
+              <thead className="bg-teal-light/70 text-navy dark:bg-teal/10 dark:text-teal">
+                <tr>{b.headers.map((h) => <th key={h} scope="col" className="px-3 py-2 font-semibold">{h}</th>)}</tr>
+              </thead>
+              <tbody className="bg-white dark:bg-[#12303D]">
+                {b.rows.map((r, i) => (
+                  <tr key={i} className="border-t border-slate-100 align-top dark:border-white/5">
+                    {r.map((c, j) => (
+                      <td key={j} className={`px-3 py-2 leading-snug ${j === 0 ? 'font-medium' : ''}`}><RichText text={c} /></td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {b.note && <p className="mt-1.5 text-[12px] muted"><RichText text={b.note} /></p>}
+        </figure>
+      );
+    case 'image':
+      return <ImageBlock src={b.src} alt={b.alt} caption={b.caption} kind={b.kind} />;
+    case 'pearl':
+      return (
+        <aside className="flex gap-3 rounded-xl border-l-4 border-teal bg-teal-light/70 p-4 dark:bg-teal/10" aria-label="Clinical pearl">
+          <Lightbulb size={19} className="mt-0.5 shrink-0 text-teal-dark dark:text-teal" aria-hidden />
+          <div className="text-[15px] leading-relaxed">
+            <p className="text-[12px] font-bold uppercase tracking-wider text-teal-dark dark:text-teal">{b.title ?? 'Clinical pearl'}</p>
+            <p><RichText text={b.text} /></p>
+          </div>
+        </aside>
+      );
+    case 'warning':
+      return (
+        <aside className="flex gap-3 rounded-xl border-l-4 border-danger bg-danger/5 p-4" role="note" aria-label="Warning">
+          <AlertTriangle size={19} className="mt-0.5 shrink-0 text-danger" aria-hidden />
+          <div className="text-[15px] leading-relaxed">
+            <p className="text-[12px] font-bold uppercase tracking-wider text-danger">{b.title ?? 'Important'}</p>
+            <p><RichText text={b.text} /></p>
+          </div>
+        </aside>
+      );
+    case 'flowchart':
+      return <Flowchart title={b.title} root={b.root} source={b.source} />;
+    case 'steps':
+      return (
+        <div>
+          {b.title && <h4 className="mb-2 text-[15px] font-semibold">{b.title}</h4>}
+          <ol className="space-y-3">
+            {b.steps.map((s, i) => (
+              <li key={i} className="flex gap-3">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-navy text-[13px] font-bold text-white dark:bg-teal dark:text-navy-2">{i + 1}</span>
+                <div className="pt-0.5">
+                  <p className="font-semibold leading-snug"><RichText text={s.title} /></p>
+                  {s.detail && <p className="mt-0.5 text-[15px] muted"><RichText text={s.detail} /></p>}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      );
+    case 'tests':
+      return <div className="space-y-3">{b.tests.map((t) => <TestCard key={t.name} t={t} />)}</div>;
+    case 'complications':
+      return <div className="space-y-3">{b.items.map((c) => <ComplicationCard key={c.name} c={c} />)}</div>;
+    case 'rehab':
+      return <RehabTimeline phases={b.phases} />;
+    case 'evidence': {
+      const e = EVIDENCE[b.kind];
+      return (
+        <aside className={`rounded-xl border p-4 ${e.cls}`}>
+          <p className="flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-wider text-ink-muted dark:text-slate-300">
+            <e.Icon size={14} aria-hidden /> {e.label}
+          </p>
+          <p className="mt-0.5 text-[13px] font-semibold">{b.source}</p>
+          <p className="mt-1.5"><RichText text={b.text} /></p>
+        </aside>
+      );
+    }
+    case 'citation':
+      return <ReferenceList refs={refs} filter={b.refIds} />;
+    case 'link':
+      return (
+        <a href={b.url} target="_blank" rel="noopener noreferrer" className="card flex items-center gap-3 p-4 hover:ring-1 hover:ring-teal">
+          <ExternalLink size={18} className="shrink-0 text-teal-dark dark:text-teal" aria-hidden />
+          <span className="min-w-0 flex-1">
+            <span className="block font-semibold">{b.label}</span>
+            {b.note && <span className="block text-[13px] muted">{b.note}</span>}
+          </span>
+        </a>
+      );
+    case 'related':
+      return (
+        <div className="card divider overflow-hidden">
+          {b.topicIds.map((id) => {
+            const t = getTopic(id);
+            if (!t) return null;
+            return (
+              <Link key={id} to={`/t/${id}`} className="card-row">
+                <span className="flex-1 text-[15px] font-medium">{t.title}</span>
+                <ChevronRight size={18} className="muted" aria-hidden />
+              </Link>
+            );
+          })}
+        </div>
+      );
+    case 'pending':
+      return <PendingNotice note={b.note} />;
+  }
+}
+
+function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' }) {
+  const [open, setOpen] = useState(false);
+  if (!src || kind === 'placeholder')
+    return (
+      <figure className="flex flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-slate-200 bg-white px-4 py-8 text-center dark:border-white/10 dark:bg-white/[0.03]">
+        <ImageIcon size={28} className="muted" aria-hidden />
+        <figcaption className="text-[14px] font-medium">{caption}</figcaption>
+        <p className="text-[12px] muted">Image placeholder — licensed or user-provided image to be added. No patient images are shown.</p>
+      </figure>
+    );
+  const url = assetUrl(src);
+  return (
+    <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-white/10">
+      <button onClick={() => setOpen(true)} className="group relative block w-full" aria-label={`Enlarge: ${alt}`}>
+        <img src={url} alt={alt} loading="lazy" className="mx-auto max-h-80 w-full object-contain p-3" />
+        <span className="absolute right-2 top-2 rounded-full bg-navy/80 p-1.5 text-white opacity-80 group-hover:opacity-100"><Maximize2 size={14} /></span>
+      </button>
+      <figcaption className="border-t border-slate-100 px-4 py-2.5 text-[13px] dark:border-white/5 dark:bg-[#12303D]">
+        {caption}
+        <span className="mt-0.5 block text-[11px] muted">Original illustrative diagram — not to scale, not a patient image.</span>
+      </figcaption>
+      {open && <Lightbox src={url} alt={alt} caption={caption} onClose={() => setOpen(false)} />}
+    </figure>
+  );
+}
+
+function Field({ label, children, tone }: { label: string; children: React.ReactNode; tone?: 'danger' }) {
+  return (
+    <div>
+      <dt className={`text-[12px] font-bold uppercase tracking-wider ${tone === 'danger' ? 'text-danger' : 'text-ink-muted dark:text-slate-400'}`}>{label}</dt>
+      <dd className="mt-0.5 text-[15px] leading-relaxed">{children}</dd>
+    </div>
+  );
+}
+
+function List({ items }: { items: string[] }) {
+  return (
+    <ul className="space-y-1">
+      {items.map((x, i) => (
+        <li key={i} className="flex gap-2"><span className="mt-[0.65em] h-1 w-1 shrink-0 rounded-full bg-slate-400" aria-hidden /><span><RichText text={x} /></span></li>
+      ))}
+    </ul>
+  );
+}
+
+function TestCard({ t }: { t: SpecialTest }) {
+  return (
+    <details className="card group overflow-hidden" open>
+      <summary className="flex cursor-pointer list-none items-center gap-2 px-4 py-3 font-semibold">
+        <span className="flex-1">{t.name}</span>
+        <ChevronRight size={18} className="muted transition-transform group-open:rotate-90" aria-hidden />
+      </summary>
+      <dl className="grid gap-3 border-t border-slate-100 px-4 py-3 dark:border-white/5 sm:grid-cols-2">
+        <Field label="Purpose"><RichText text={t.purpose} /></Field>
+        <Field label="How to perform"><RichText text={t.howTo} /></Field>
+        <Field label="Positive finding"><RichText text={t.positive} /></Field>
+        <Field label="Clinical significance"><RichText text={t.significance} /></Field>
+        {t.limitations && <Field label="Limitations"><RichText text={t.limitations} /></Field>}
+      </dl>
+    </details>
+  );
+}
+
+function ComplicationCard({ c }: { c: ComplicationItem }) {
+  return (
+    <details className="card group overflow-hidden">
+      <summary className="flex cursor-pointer list-none items-center gap-2 px-4 py-3">
+        <AlertTriangle size={17} className="shrink-0 text-danger" aria-hidden />
+        <span className="flex-1 font-semibold">{c.name}</span>
+        <ChevronRight size={18} className="muted transition-transform group-open:rotate-90" aria-hidden />
+      </summary>
+      <dl className="grid gap-3 border-t border-slate-100 px-4 py-3 dark:border-white/5 sm:grid-cols-2">
+        {c.definition && <Field label="Definition"><RichText text={c.definition} /></Field>}
+        {c.riskFactors && <Field label="Risk factors"><List items={c.riskFactors} /></Field>}
+        {c.presentation && <Field label="Clinical presentation"><List items={c.presentation} /></Field>}
+        {c.diagnosis && <Field label="Diagnosis"><List items={c.diagnosis} /></Field>}
+        {c.prevention && <Field label="Prevention"><List items={c.prevention} /></Field>}
+        {c.management && <Field label="Management" tone="danger"><List items={c.management} /></Field>}
+        {c.revision && <Field label="Revision considerations"><List items={c.revision} /></Field>}
+        {c.evidence && <Field label="Relevant evidence"><RichText text={c.evidence} /></Field>}
+      </dl>
+    </details>
+  );
+}
+
+function RehabTimeline({ phases }: { phases: RehabPhase[] }) {
+  return (
+    <div>
+      <ol className="relative space-y-4 border-l-2 border-teal/40 pl-5">
+        {phases.map((p) => (
+          <li key={p.phase} className="relative">
+            <span className="absolute -left-[27px] top-1 h-3.5 w-3.5 rounded-full border-2 border-teal bg-white dark:bg-[#0B1C26]" aria-hidden />
+            <p className="font-semibold">{p.phase}{p.timing && <span className="ml-2 text-[13px] font-medium text-teal-dark dark:text-teal">{p.timing}</span>}</p>
+            <dl className="mt-1.5 space-y-2">
+              {p.goals && <Field label="Goals"><List items={p.goals} /></Field>}
+              {p.weightBearing && <Field label="Weight-bearing"><RichText text={p.weightBearing} /></Field>}
+              {p.rom && <Field label="Range of motion"><RichText text={p.rom} /></Field>}
+              {p.exercises && <Field label="Exercises"><List items={p.exercises} /></Field>}
+              {p.criteria && <Field label="Criteria to progress"><List items={p.criteria} /></Field>}
+            </dl>
+          </li>
+        ))}
+      </ol>
+      <aside className="mt-4 rounded-xl bg-warn/10 p-3 text-[13px]">
+        <strong>Surgeon-specific instructions and individual patient factors take precedence.</strong> Timelines are typical ranges from cited sources, not a prescription.
+      </aside>
+    </div>
+  );
+}

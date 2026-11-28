@@ -1,0 +1,97 @@
+[
+  {
+    "id": "knee-anatomy",
+    "title": "Knee \u2014 anterior view",
+    "src": "illustrations/knee-anatomy.svg",
+    "caption": "Femur, patella, menisci, tibia and fibula; cruciate ligaments indicated in the notch.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "primary-tka",
+      "acl-reconstruction"
+    ]
+  },
+  {
+    "id": "tka",
+    "title": "Total knee arthroplasty",
+    "src": "illustrations/tka.svg",
+    "caption": "Femoral component, polyethylene insert and tibial tray with keel.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "primary-tka",
+      "revision-tka"
+    ]
+  },
+  {
+    "id": "tha",
+    "title": "Total hip arthroplasty",
+    "src": "illustrations/tha.svg",
+    "caption": "Acetabular cup, femoral head and stem.",
+    "joint": "hip",
+    "kind": "illustrative",
+    "topicIds": [
+      "primary-tha",
+      "revision-tha"
+    ]
+  },
+  {
+    "id": "rsa",
+    "title": "Reverse shoulder arthroplasty",
+    "src": "illustrations/rsa.svg",
+    "caption": "Glenosphere on a baseplate and a humeral cup on a stem.",
+    "joint": "shoulder",
+    "kind": "illustrative",
+    "topicIds": [
+      "reverse-tsa"
+    ]
+  },
+  {
+    "id": "acl",
+    "title": "ACL reconstruction",
+    "src": "illustrations/acl.svg",
+    "caption": "Graft from the tibial tunnel to the femoral tunnel through the notch.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "acl-reconstruction"
+    ]
+  },
+  {
+    "id": "arthroscopy-knee",
+    "title": "Arthroscopic view",
+    "src": "illustrations/arthroscopy-knee.svg",
+    "caption": "Circular arthroscopic field with meniscus and probe.",
+    "joint": "knee",
+    "kind": "illustrative",
+    "topicIds": [
+      "meniscus-repair",
+      "meniscal-root-repair"
+    ]
+  },
+  {
+    "id": "shoulder",
+    "title": "Shoulder \u2014 glenohumeral joint",
+    "src": "illustrations/shoulder-arthroscopy.svg",
+    "caption": "Humeral head, glenoid and rotator cuff with an arthroscope.",
+    "joint": "shoulder",
+    "kind": "illustrative",
+    "topicIds": [
+      "rotator-cuff-repair",
+      "bankart-repair",
+      "slap-repair"
+    ]
+  },
+  {
+    "id": "hip-arthroscopy",
+    "title": "Hip arthroscopy",
+    "src": "illustrations/hip-arthroscopy.svg",
+    "caption": "Femoral head, labrum and head\u2013neck junction (cam region marked).",
+    "joint": "hip",
+    "kind": "illustrative",
+    "topicIds": [
+      "hip-arthroscopy",
+      "fai"
+    ]
+  }
+]

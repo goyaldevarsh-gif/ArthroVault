@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-label="Illustrative ACL reconstruction: graft passing from tibial tunnel to femoral tunnel in the notch">
+  <defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#F2EEE6"/><stop offset="1" stop-color="#E4DDD0"/></linearGradient></defs>
+  <path d="M92 0h56l4 92c22 8 40 26 38 50-2 18-20 26-36 20-10-4-18-6-34-6s-24 2-34 6c-16 6-34-2-36-20-2-24 16-42 38-50z" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M104 150c4-12 12-18 16-18s12 6 16 18" fill="#FFFFFF" stroke="#0B3D4A" stroke-width="2"/>
+  <path d="M50 182c4 10 20 14 36 14h68c16 0 32-4 36-14l-8 22c-6 10-20 16-30 18l-6 78h-62l-6-78c-10-2-24-8-30-18z" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M134 120l18-34" stroke="#64748B" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+  <path d="M108 196l-26 70" stroke="#64748B" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+  <path d="M134 126C126 150 116 172 108 196" stroke="#14B8A6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M108 196l-20 54M134 126l14-30" stroke="#14B8A6" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 6"/>
+</svg>

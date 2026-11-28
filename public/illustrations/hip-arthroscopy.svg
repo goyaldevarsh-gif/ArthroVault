@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" role="img" aria-label="Illustrative hip joint with labrum, cam morphology region and arthroscope">
+  <defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#F2EEE6"/><stop offset="1" stop-color="#E4DDD0"/></linearGradient></defs>
+  <path d="M8 20c40-14 92-12 120 10 14 12 20 30 18 46-26-6-54 0-70 22-12 16-34 18-50 8C8 92 0 60 8 20z" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M82 60a46 46 0 0 1 88 28" fill="none" stroke="#14B8A6" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="126" cy="96" r="30" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M146 116c18 6 30 14 34 28l-6 116h-46l-4-112c-4-14 4-28 22-32z" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M150 112c6 2 10 6 12 12" stroke="#E5A34C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M236 200L150 108" stroke="#5B6B78" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,94 @@
+{
+  "arthroplasty": [
+    {
+      "group": "Hip",
+      "joint": "hip",
+      "topics": [
+        { "id": "primary-tha", "title": "Primary Total Hip Arthroplasty", "shortTitle": "Primary THA", "tags": ["THA", "THR", "hip replacement"] },
+        { "id": "revision-tha", "title": "Revision Total Hip Arthroplasty", "shortTitle": "Revision THA", "tags": ["revision THR", "failed THA", "Paprosky"] },
+        { "id": "hip-implant-designs", "title": "Hip Implant Designs", "shortTitle": "Hip implants", "tags": ["stem", "cup", "bearing"] },
+        { "id": "acetabular-components", "title": "Acetabular Components", "shortTitle": "Acetabular components", "tags": ["cup", "liner", "dual mobility"] },
+        { "id": "femoral-components", "title": "Femoral Components", "shortTitle": "Femoral components", "tags": ["stem", "cemented", "uncemented"] },
+        { "id": "periprosthetic-fractures-hip", "title": "Periprosthetic Fractures of the Hip", "shortTitle": "Periprosthetic fracture (hip)", "tags": ["Vancouver", "PPF"] },
+        { "id": "pji", "title": "Periprosthetic Joint Infection", "shortTitle": "PJI", "tags": ["infection", "ICM", "DAIR", "two-stage"] }
+      ]
+    },
+    {
+      "group": "Knee",
+      "joint": "knee",
+      "topics": [
+        { "id": "primary-tka", "title": "Primary Total Knee Arthroplasty", "shortTitle": "Primary TKA", "tags": ["TKA", "TKR", "knee replacement"] },
+        { "id": "uka", "title": "Unicompartmental Knee Arthroplasty", "shortTitle": "UKA", "tags": ["UKR", "partial knee", "PKR", "Oxford"] },
+        { "id": "revision-tka", "title": "Revision Total Knee Arthroplasty", "shortTitle": "Revision TKA", "tags": ["revision TKR", "failed TKA", "AORI"] },
+        { "id": "patellofemoral-arthroplasty", "title": "Patellofemoral Arthroplasty", "shortTitle": "PFA", "tags": ["PFJ replacement"] },
+        { "id": "knee-alignment", "title": "Knee Alignment in Arthroplasty", "shortTitle": "Knee alignment", "tags": ["mechanical alignment", "kinematic alignment", "HKA"] },
+        { "id": "gap-balancing", "title": "Gap Balancing", "shortTitle": "Gap balancing", "tags": ["measured resection", "flexion gap", "extension gap"] },
+        { "id": "knee-implant-designs", "title": "Knee Implant Designs", "shortTitle": "Knee implants", "tags": ["CR", "PS", "constrained", "hinge"] },
+        { "id": "periprosthetic-fractures-knee", "title": "Periprosthetic Fractures of the Knee", "shortTitle": "Periprosthetic fracture (knee)", "tags": ["supracondylar", "Rorabeck"] },
+        { "id": "stiff-tka", "title": "Stiff Total Knee Arthroplasty", "shortTitle": "Stiff TKA", "tags": ["stiff TKR", "arthrofibrosis", "MUA", "manipulation under anaesthesia", "stiffness"] },
+        { "id": "failed-tka", "title": "Failed Total Knee Arthroplasty", "shortTitle": "Failed TKA", "tags": ["painful TKR", "instability", "loosening"] }
+      ]
+    },
+    {
+      "group": "Shoulder",
+      "joint": "shoulder",
+      "topics": [
+        { "id": "anatomic-tsa", "title": "Anatomic Total Shoulder Arthroplasty", "shortTitle": "Anatomic TSA", "tags": ["TSA", "shoulder replacement"] },
+        { "id": "reverse-tsa", "title": "Reverse Total Shoulder Arthroplasty", "shortTitle": "Reverse TSA", "tags": ["RSA", "rTSA", "reverse shoulder", "cuff tear arthropathy"] },
+        { "id": "shoulder-implant-designs", "title": "Shoulder Implant Designs", "shortTitle": "Shoulder implants", "tags": ["glenoid", "humeral stem"] },
+        { "id": "revision-shoulder-arthroplasty", "title": "Revision Shoulder Arthroplasty", "shortTitle": "Revision shoulder", "tags": ["failed shoulder replacement"] }
+      ]
+    }
+  ],
+  "arthroscopy": [
+    {
+      "group": "Knee",
+      "joint": "knee",
+      "topics": [
+        { "id": "acl-reconstruction", "title": "ACL Reconstruction", "shortTitle": "ACLR", "tags": ["ACL", "anterior cruciate ligament", "BTB", "hamstring graft"] },
+        { "id": "pcl-reconstruction", "title": "PCL Reconstruction", "shortTitle": "PCLR", "tags": ["PCL", "posterior cruciate ligament"] },
+        { "id": "meniscus-repair", "title": "Meniscus Repair", "shortTitle": "Meniscus repair", "tags": ["meniscal tear", "all-inside", "inside-out"] },
+        { "id": "partial-meniscectomy", "title": "Partial Meniscectomy", "shortTitle": "APM", "tags": ["arthroscopic partial meniscectomy", "degenerative meniscus"] },
+        { "id": "meniscal-root-repair", "title": "Meniscal Root Repair", "shortTitle": "Root repair", "tags": ["root tear", "transtibial pull-out"] },
+        { "id": "meniscal-transplantation", "title": "Meniscal Allograft Transplantation", "shortTitle": "MAT", "tags": ["meniscus transplant"] },
+        { "id": "multiligament-knee", "title": "Multiligament Knee Injuries", "shortTitle": "MLKI", "tags": ["knee dislocation", "PLC", "Schenck"] },
+        { "id": "cartilage-restoration", "title": "Cartilage Restoration", "shortTitle": "Cartilage", "tags": ["microfracture", "OATS", "ACI", "MACI"] },
+        { "id": "patellar-instability", "title": "Patellar Instability", "shortTitle": "Patellar instability", "tags": ["patella dislocation", "trochlear dysplasia", "TT-TG"] },
+        { "id": "mpfl-reconstruction", "title": "MPFL Reconstruction", "shortTitle": "MPFLR", "tags": ["medial patellofemoral ligament"] },
+        { "id": "knee-arthroscopy-portals", "title": "Knee Arthroscopy Portals", "shortTitle": "Knee portals", "tags": ["anterolateral portal", "anteromedial portal", "diagnostic arthroscopy"] }
+      ]
+    },
+    {
+      "group": "Shoulder",
+      "joint": "shoulder",
+      "topics": [
+        { "id": "diagnostic-shoulder-arthroscopy", "title": "Diagnostic Shoulder Arthroscopy", "shortTitle": "Diagnostic shoulder", "tags": ["shoulder portals", "beach chair", "lateral decubitus"] },
+        { "id": "rotator-cuff-repair", "title": "Rotator Cuff Repair", "shortTitle": "RCR", "tags": ["cuff tear", "supraspinatus", "double row"] },
+        { "id": "bankart-repair", "title": "Bankart Repair", "shortTitle": "Bankart", "tags": ["anterior instability", "labral tear", "shoulder dislocation"] },
+        { "id": "slap-repair", "title": "SLAP Repair", "shortTitle": "SLAP", "tags": ["superior labrum", "biceps anchor"] },
+        { "id": "shoulder-instability", "title": "Shoulder Instability", "shortTitle": "Shoulder instability", "tags": ["Latarjet", "bone loss", "glenoid track"] },
+        { "id": "biceps-tenodesis", "title": "Biceps Tenodesis", "shortTitle": "Biceps tenodesis", "tags": ["LHB", "tenotomy"] },
+        { "id": "subacromial-decompression", "title": "Subacromial Decompression", "shortTitle": "SAD", "tags": ["impingement", "acromioplasty", "CSAW"] }
+      ]
+    },
+    {
+      "group": "Hip",
+      "joint": "hip",
+      "topics": [
+        { "id": "hip-arthroscopy", "title": "Hip Arthroscopy", "shortTitle": "Hip arthroscopy", "tags": ["FAI", "labrum", "cam", "pincer"] },
+        { "id": "fai", "title": "Femoroacetabular Impingement", "shortTitle": "FAI", "tags": ["cam", "pincer", "alpha angle"] },
+        { "id": "hip-labral-repair", "title": "Hip Labral Repair", "shortTitle": "Labral repair", "tags": ["labral tear"] },
+        { "id": "hip-arthroscopy-portals", "title": "Hip Arthroscopy Portals", "shortTitle": "Hip portals", "tags": ["anterolateral portal", "mid-anterior portal"] }
+      ]
+    },
+    {
+      "group": "Ankle, Elbow & Wrist",
+      "joint": "ankle",
+      "topics": [
+        { "id": "ankle-arthroscopy", "title": "Ankle Arthroscopy", "shortTitle": "Ankle arthroscopy", "tags": ["OLT", "anterior impingement"] },
+        { "id": "elbow-arthroscopy", "title": "Elbow Arthroscopy", "shortTitle": "Elbow arthroscopy", "tags": ["loose body", "OCD capitellum"] },
+        { "id": "wrist-arthroscopy", "title": "Wrist Arthroscopy", "shortTitle": "Wrist arthroscopy", "tags": ["TFCC", "scapholunate"] }
+      ]
+    }
+  ]
+}

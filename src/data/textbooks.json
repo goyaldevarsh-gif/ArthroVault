@@ -1,0 +1,72 @@
+[
+  {
+    "id": "campbell-14",
+    "title": "Campbell's Operative Orthopaedics",
+    "authors": "Elsevier. Used: Ch. 3 Arthroplasty of the Hip (Harkess JW, Crockarell JR Jr) and Ch. 7 Arthroplasty of the Knee (Mihalko WM)",
+    "edition": "14th edition (2021) \u2014 confirmed from your copy",
+    "verified": true
+  },
+  {
+    "id": "aana-knee",
+    "title": "The Knee: AANA Advanced Arthroscopic Surgical Techniques",
+    "authors": "Sgaglione NA, Lubowitz JH, Provencher MT (eds). SLACK Incorporated / AANA",
+    "edition": "\u00a9 2016 \u2014 confirmed from the copyright page of your copy",
+    "verified": true
+  },
+  {
+    "id": "aana-shoulder",
+    "title": "The Shoulder: AANA Advanced Arthroscopic Surgical Techniques",
+    "authors": "Ryu RKN, Angelo RL, Abrams JS (eds). SLACK Incorporated / AANA",
+    "edition": "\u00a9 2016 \u2014 confirmed from the copyright page of your copy",
+    "verified": true
+  },
+  {
+    "id": "insall-scott",
+    "title": "Insall & Scott Surgery of the Knee",
+    "authors": "Scott WN (ed). Elsevier",
+    "edition": "Edition not yet verified",
+    "verified": false
+  },
+  {
+    "id": "adult-hip",
+    "title": "The Adult Hip",
+    "authors": "Callaghan JJ, Rosenberg AG, Rubash HE, et al. (eds). Wolters Kluwer",
+    "edition": "Edition not yet verified",
+    "verified": false
+  },
+  {
+    "id": "delee-drez-miller",
+    "title": "DeLee, Drez & Miller's Orthopaedic Sports Medicine",
+    "authors": "Miller MD, Thompson SR (eds). Elsevier",
+    "edition": "Edition not yet verified",
+    "verified": false
+  },
+  {
+    "id": "miller-cole",
+    "title": "Textbook of Arthroscopy",
+    "authors": "Miller MD, Cole BJ (eds). Saunders",
+    "edition": "Edition not yet verified",
+    "verified": false
+  },
+  {
+    "id": "rockwood-matsen",
+    "title": "Rockwood and Matsen's The Shoulder",
+    "authors": "Rockwood CA, Matsen FA, et al. (eds). Elsevier",
+    "edition": "Edition not yet verified",
+    "verified": false
+  },
+  {
+    "id": "strobel",
+    "title": "Manual of Arthroscopic Surgery",
+    "authors": "Strobel MJ. Springer",
+    "edition": "Edition not yet verified",
+    "verified": false
+  },
+  {
+    "id": "gartsman",
+    "title": "Shoulder Arthroplasty",
+    "authors": "Gartsman GM, Edwards TB. Saunders/Elsevier",
+    "edition": "Edition not yet verified",
+    "verified": false
+  }
+]

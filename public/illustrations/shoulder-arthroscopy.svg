@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" role="img" aria-label="Illustrative shoulder: humeral head, glenoid and rotator cuff with an arthroscope">
+  <defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#F2EEE6"/><stop offset="1" stop-color="#E4DDD0"/></linearGradient></defs>
+  <path d="M10 40c40-16 90-18 130-4l-6 18c-40-10-80-8-120 6z" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M40 70c22 0 34 14 36 30v40c-4 22-18 34-36 40-14-34-16-80 0-110z" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <circle cx="122" cy="118" r="44" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M90 82c20-20 60-20 76 4" fill="none" stroke="#14B8A6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M104 158l-6 100h48l4-96" fill="url(#b)" stroke="#0B3D4A" stroke-width="2.5"/>
+  <path d="M232 30L150 96" stroke="#5B6B78" stroke-width="7" stroke-linecap="round"/>
+  <path d="M240 24l-14 10" stroke="#2F3B45" stroke-width="12" stroke-linecap="round"/>
+</svg>
