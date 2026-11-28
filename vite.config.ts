@@ -16,7 +16,7 @@ export default defineConfig({
     VitePWA({
       registerType: 'prompt',
       injectRegister: false,
-      includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'icons/*.png', 'icons/*.svg', 'illustrations/*.svg'],
+      includeAssets: ['apple-touch-icon.png', 'icons/*.png', 'brand/*.webp', 'illustrations/*.svg'],
       manifestFilename: 'manifest.webmanifest',
       manifest: {
         id: './',
@@ -40,7 +40,7 @@ export default defineConfig({
       workbox: {
         // Only same-origin app files are precached. External papers/guideline
         // sites are never cached by the service worker.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,webmanifest}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         runtimeCaching: [

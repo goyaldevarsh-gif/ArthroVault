@@ -6,15 +6,14 @@ import { assetUrl } from '../../utils/format';
 import { setOnboarded } from '../../utils/onboarding';
 
 const SLIDES = [
-  { title: 'Welcome to ArthroVault', text: 'Your complete arthroplasty and arthroscopy reference companion.', img: 'illustrations/knee-anatomy.svg', alt: 'Minimal anatomical knee illustration' },
-  { title: 'Arthroplasty Made Simple', text: 'From patient selection and preoperative planning to surgical techniques and complications.', img: 'illustrations/tka.svg', alt: 'Total knee replacement illustration' },
-  { title: 'Arthroscopy at Your Fingertips', text: 'Explore portals, techniques, indications, rehabilitation and evidence-based management.', img: 'illustrations/arthroscopy-knee.svg', alt: 'Arthroscopic view of the knee and meniscus' }
+  { title: 'Arthroplasty Made Simple', text: 'From patient selection to surgical technique and complications.', img: 'brand/onboarding-arthroplasty.webp', alt: 'Illustration of a total knee replacement implant' },
+  { title: 'Arthroscopy at Your Fingertips', text: 'Portal, technique, indications and evidence — all in one place.', img: 'brand/onboarding-arthroscopy.webp', alt: 'Illustration of an arthroscopic view of the knee' }
 ];
 
 const FEATURES = [
-  { Icon: BookOpen, title: 'Evidence-based content', text: 'Built from standard textbooks and guidelines, with sources shown.' },
-  { Icon: Zap, title: 'Quick & practical', text: 'Made for OPD, OT and daily practice. Works offline.' },
-  { Icon: Bookmark, title: 'Save & revisit', text: 'Bookmark topics and keep personal notes on this device.' }
+  { Icon: BookOpen, title: 'Evidence-Based Content', text: 'From standard textbooks and guidelines' },
+  { Icon: Zap, title: 'Quick & Practical', text: 'Useful in OPD, OT and daily practice' },
+  { Icon: Bookmark, title: 'Save & Revisit', text: 'Bookmark and make personal notes' }
 ];
 
 export default function Onboarding() {
@@ -28,27 +27,34 @@ export default function Onboarding() {
   return (
     <div className="flex min-h-[100dvh] flex-col bg-white dark:bg-[#0B1C26]">
       <div className="safe-top flex items-center justify-between px-5 pt-4">
-        <span className="inline-flex items-center gap-2"><LogoMark size={28} fg="#0B3D4A" soft="#9FD9D1" className="dark:hidden" /><LogoMark size={28} className="hidden dark:block" /><Wordmark size="sm" /></span>
+        <span className="inline-flex items-center gap-2"><LogoMark size={30} tone="auto" /><Wordmark size="sm" /></span>
         {!last && <button className="btn-ghost" onClick={finish}>Skip</button>}
       </div>
       <div className="mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center px-6 text-center" aria-live="polite">
         {!last ? (
           <div key={i} className="av-fade flex flex-col items-center">
-            <div className="flex h-64 w-64 items-center justify-center rounded-full bg-teal-light dark:bg-teal/10">
-              <img src={assetUrl(SLIDES[i].img)} alt={SLIDES[i].alt} className="h-52 w-52 object-contain" />
+            <div className="flex h-72 w-72 items-center justify-center overflow-hidden rounded-full bg-white dark:bg-[#EEF5F7]">
+              <img src={assetUrl(SLIDES[i].img)} alt={SLIDES[i].alt} className="h-[88%] w-[88%] object-contain" />
             </div>
             <h1 className="mt-8 text-[26px] font-bold leading-tight tracking-tight text-navy dark:text-white">{SLIDES[i].title}</h1>
             <p className="mt-3 text-[16px] leading-relaxed muted">{SLIDES[i].text}</p>
           </div>
         ) : (
-          <div className="av-fade w-full space-y-5 text-left">
+          <div className="av-fade w-full text-left">
+            <div className="mb-8 flex flex-col items-center text-center">
+              <LogoMark size={88} tone="auto" />
+              <h1 className="mt-4 text-[26px] font-bold leading-tight tracking-tight text-navy dark:text-white">Get Started</h1>
+              <p className="mt-1 text-[15px] muted">One Place. Every Joint. Every Procedure.</p>
+            </div>
+            <div className="space-y-5">
             {FEATURES.map(({ Icon, title, text }) => (
               <div key={title} className="flex items-start gap-4">
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-teal-light text-navy dark:bg-teal/15 dark:text-teal"><Icon size={22} /></span>
                 <div><p className="font-semibold">{title}</p><p className="text-[14px] muted">{text}</p></div>
               </div>
             ))}
-            <p className="pt-2 text-[12px] muted">ArthroVault is an educational reference. It does not replace clinical judgement, institutional protocols or patient-specific decision-making. No login, no patient data.</p>
+            </div>
+            <p className="pt-6 text-[12px] muted">ArthroVault is an educational reference. It does not replace clinical judgement, institutional protocols or patient-specific decision-making. No login, no patient data.</p>
           </div>
         )}
       </div>

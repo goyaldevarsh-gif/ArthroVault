@@ -35,7 +35,7 @@ npm run build          # type-check and build to dist/
 npm run preview        # serve the production build locally
 ```
 
-`npm run icons` regenerates the app icons from `scripts/logo-parts.mjs`.
+The logo, app icons, welcome-screen artwork and home tile icons in `public/brand/` and `public/icons/` come from the ArthroVault brand sheet.
 
 ## Deploying to GitHub Pages
 

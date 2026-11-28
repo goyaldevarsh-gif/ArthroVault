@@ -1,16 +1,15 @@
-import { Bookmark, BookOpen, ChevronRight, ClipboardList, Clock, NotebookPen, Search } from 'lucide-react';
+import { Bell, Bookmark, ChevronRight, Clock, NotebookPen, Search } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArthroplastyIcon, ArthroscopyIcon } from '../../components/common/CategoryIcons';
 import { LogoLockup } from '../../components/common/Logo';
 import { useLiveQuery } from '../../hooks/useLiveQuery';
 import { db } from '../../services/database/db';
-import { greeting } from '../../utils/format';
+import { assetUrl, greeting } from '../../utils/format';
 
 const TILES = [
-  { to: '/c/arthroplasty', title: 'Arthroplasty', sub: 'TKA · THA · Revision', Icon: ArthroplastyIcon },
-  { to: '/c/arthroscopy', title: 'Arthroscopy', sub: 'ACL · Meniscus · Shoulder', Icon: ArthroscopyIcon },
-  { to: '/classifications', title: 'Classifications', sub: 'Scores · Grading', Icon: ClipboardList },
-  { to: '/papers', title: 'Guidelines & Papers', sub: 'AAOS · ICM · ESSKA', Icon: BookOpen }
+  { to: '/c/arthroplasty', title: 'Arthroplasty', sub: 'TKA · THA · Revision', icon: 'arthroplasty' },
+  { to: '/c/arthroscopy', title: 'Arthroscopy', sub: 'ACL · Meniscus · Shoulder', icon: 'arthroscopy' },
+  { to: '/classifications', title: 'Classifications', sub: 'Scores · Grading', icon: 'classifications' },
+  { to: '/papers', title: 'Guidelines & Papers', sub: 'AAOS · ICM · ESSKA', icon: 'papers' }
 ];
 
 export default function Home() {
@@ -22,6 +21,7 @@ export default function Home() {
     <div className="mx-auto max-w-3xl px-4 pb-6 sm:px-6">
       <header className="safe-top flex items-center justify-between py-3 lg:hidden">
         <LogoLockup />
+        <Link to="/settings" className="icon-btn" aria-label="Settings and updates"><Bell size={22} className="text-navy dark:text-white" /></Link>
       </header>
       <section className="mt-1 rounded-3xl bg-gradient-to-br from-navy to-navy-2 p-5 text-white lg:mt-6">
         <h1 className="text-[22px] font-bold tracking-tight">{greeting()}</h1>
@@ -37,9 +37,10 @@ export default function Home() {
       </section>
 
       <nav aria-label="Categories" className="mt-5 grid grid-cols-2 gap-3">
-        {TILES.map(({ to, title, sub, Icon }) => (
-          <Link key={to} to={to} className="group flex flex-col items-center rounded-2xl bg-teal-light px-3 py-5 text-center transition hover:shadow-card dark:bg-[#12303D]">
-            <Icon size={38} strokeWidth={1.6} className="text-navy dark:text-teal" />
+        {TILES.map(({ to, title, sub, icon }) => (
+          <Link key={to} to={to} className="group flex flex-col items-center rounded-2xl bg-teal-light px-3 py-4 text-center transition hover:shadow-card dark:bg-[#12303D]">
+            <img src={assetUrl(`brand/tile-${icon}.webp`)} alt="" aria-hidden width={60} height={60} className="h-[60px] w-[60px] object-contain dark:hidden" />
+            <img src={assetUrl(`brand/tile-${icon}-dark.webp`)} alt="" aria-hidden width={60} height={60} className="hidden h-[60px] w-[60px] object-contain dark:block" />
             <span className="mt-2.5 text-[15px] font-semibold leading-tight text-navy dark:text-white">{title}</span>
             <span className="mt-1 text-[12px] muted">{sub}</span>
             <span className="mt-2.5 h-1 w-6 rounded-full bg-teal transition-all group-hover:w-10" aria-hidden />
