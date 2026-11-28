@@ -69,4 +69,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or update content.
 
 ## Privacy
 
-Bookmarks, notes, recent items and settings stay in the browser's IndexedDB on your device. Nothing is sent anywhere. **Settings → Clear all data** removes them.
+Bookmarks, notes, recent items and settings stay in the browser's IndexedDB on your device. Nothing is sent anywhere. **More → Settings → Clear all local app data** removes them.
