@@ -211,7 +211,27 @@ def meniscus_tears():
     body+=note(200,326,'Meniscus from above (schematic); red = tear',size=10)
     return svg(400,336,body,'Schematic of common meniscal tear patterns: vertical longitudinal, bucket handle, radial, flap, horizontal cleavage and complex')
 
-JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
+def glenoid_track():
+    f='font-family="Inter,system-ui,sans-serif"'
+    x0=70; gt=170
+    body=f'<text x="{x0}" y="26" {f} font-size="11" font-weight="600" fill="{LEAD}">Rotator cuff footprint</text><text x="{x0+gt+60}" y="26" {f} font-size="11" font-weight="600" fill="{LEAD}">medial →</text>'
+    body+=f'<path d="M{x0} 32 L{x0} 250" stroke="{LEAD}" stroke-width="1.4"/>'
+    def bar(y,segs,label,sub=None):
+        out=f'<text x="{x0}" y="{y-8}" {f} font-size="12" font-weight="700" fill="{LBL}" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">{label}</text>'
+        x=x0
+        for w,col,t in segs:
+            out+=f'<rect x="{x}" y="{y}" width="{w}" height="24" fill="{col}" stroke="{INK}" stroke-width="1.2"/>'
+            if t: out+=f'<text x="{x+w/2}" y="{y+16}" {f} font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">{t}</text>'
+            x+=w
+        return out
+    body+=bar(62,[(gt,'#14B8A6','GT = 0.83 × D − d')],'Glenoid track (GT)')
+    body+=bar(130,[(35,'#94A3B8','BB'),(80,'#D9534F','HS')],'Hill–Sachs interval (HSI) = HS + BB: ON-TRACK')
+    body+=bar(198,[(30,'#94A3B8','BB'),(165,'#D9534F','HS')],'HSI = HS + BB: OFF-TRACK (engaging)')
+    body+=f'<path d="M{x0+gt} 44 L{x0+gt} 240" stroke="#0B3D4A" stroke-width="1.4" stroke-dasharray="5 4"/>'
+    body+=f'<text x="{x0+gt+4}" y="236" {f} font-size="11" font-weight="600" fill="#0B3D4A">edge of glenoid track</text>'
+    return svg(420,262,body,'Schematic of the glenoid track concept: Hill-Sachs interval shorter than the glenoid track is on-track, longer is off-track')
+
+JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('glenoid-track',glenoid_track,'0 0 420 262'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
 for name,fn,vb in JOBS:
     PLAIN=False; open(os.path.join(OUT,name+'.svg'),'w').write(fn())
     PLAIN=True; CROP['vb']=vb; open(os.path.join(OUT,name+'-thumb.svg'),'w').write(fn())

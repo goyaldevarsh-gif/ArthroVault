@@ -1,0 +1,373 @@
+{
+ "id": "biceps-tenodesis",
+ "title": "Arthroscopic Suprapectoral Biceps Tenodesis",
+ "shortTitle": "Biceps tenodesis",
+ "category": "arthroscopy",
+ "joint": "shoulder",
+ "group": "Shoulder",
+ "description": "Long head of biceps tendon (LHBT) problems: examination, MRI and ultrasound findings, indications, and a stepwise arthroscopic suprapectoral tenodesis with interference screw.",
+ "tags": [
+  "biceps",
+  "LHBT",
+  "tenodesis",
+  "tenotomy",
+  "Speed test",
+  "O'Brien",
+  "bicipital groove",
+  "Popeye sign",
+  "SLAP"
+ ],
+ "illustration": "illustrations/shoulder-arthroscopy.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-shoulder",
+   "type": "textbook",
+   "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Arthroscopic suprapectoral biceps tenodesis (ASBT) fixes the long head of the biceps tendon in a bone socket just above the pectoralis major tendon with an interference screw, removing the tendon segment in the groove that often causes residual pain [ref:aana-shoulder|p.166/177]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Indications: fraying or degeneration of the LHBT, biceps pulley lesions, instability from coracohumeral ligament tears, subluxation from a subscapularis tear, SLAP III or IV with LHBT involvement (or SLAP II over 40 years), and tenosynovitis in the groove with matching examination and imaging [ref:aana-shoulder|p.166].",
+      "Contraindications: infection, severe osteoporosis, and a thin, fragile, almost ruptured tendon [ref:aana-shoulder|p.166].",
+      "Restore the normal length-tension relationship: bury only tendon that originates proximal to the socket [ref:aana-shoulder|p.173/177].",
+      "In the authors' series of 46 procedures, fixation failure (Popeye sign) occurred in 4 cases (8.6%) and residual groove pain in 3 (6.5%) [ref:aana-shoulder|p.175]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "rotator-cuff-repair",
+      "slap-repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Evaluation",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "One-finger pain at the bicipital groove",
+       "purpose": "Localise pain to the long head of the biceps.",
+       "howTo": "Arm in about 10° of internal rotation; press at the groove about 7 cm below the acromion.",
+       "positive": "Pinpoint tenderness reproducing the pain.",
+       "significance": "Listed by the chapter authors as one of the best LHBT tests, together with complete relief after a local anaesthetic injection in the groove [ref:aana-shoulder|p.167].",
+       "limitations": "Chapter-author recommendation; no accuracy figures given."
+      },
+      {
+       "name": "Speed's test",
+       "purpose": "Provoke biceps or superior labral pain.",
+       "howTo": "Forearm supinated, resist downward pressure against shoulder flexion.",
+       "positive": "Pain at the bicipital groove.",
+       "significance": "Positive LHBT/SLAP test [ref:aana-shoulder|p.167].",
+       "limitations": "No accuracy figures in this chapter."
+      },
+      {
+       "name": "O'Brien test",
+       "purpose": "Provoke biceps or SLAP-related pain.",
+       "howTo": "Resist arm flexion with the arm adducted 30° and the forearm fully pronated.",
+       "positive": "Pain at the bicipital groove.",
+       "significance": "Positive LHBT/SLAP test [ref:aana-shoulder|p.167].",
+       "limitations": "No accuracy figures in this chapter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray and MRI Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Study",
+      "What to look for"
+     ],
+     "rows": [
+      [
+       "X-rays: AP, axillary, acromion outlet",
+       "Baseline bone and joint assessment [ref:aana-shoulder|p.167]"
+      ],
+      [
+       "MRI without contrast",
+       "Fluid in the anterior bursa and the bicipital groove; thickening and increased signal in the LHBT; tendon subluxation out of the groove [ref:aana-shoulder|p.167]"
+      ],
+      [
+       "Ultrasound",
+       "Compare with the other side; LHBT swelling and abnormal tendon signal within the groove [ref:aana-shoulder|p.167]"
+      ],
+      [
+       "Post-operative X-ray and MRI",
+       "Used to confirm tendon healing before full return to high-demand activity [ref:aana-shoulder|p.175]"
+      ]
+     ],
+     "caption": "Imaging for LHBT disorders"
+    },
+    {
+     "type": "image",
+     "alt": "Example axial MRI showing a thickened LHBT with fluid in the groove — licensed image to be added",
+     "caption": "Example axial MRI showing a thickened LHBT with fluid in the groove — licensed image to be added",
+     "kind": "placeholder"
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Indications and Decision",
+   "kind": "management",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Indicated",
+      "Not suitable"
+     ],
+     "rows": [
+      [
+       "Fraying or degenerative LHBT; biceps pulley lesion; LHBT instability from coracohumeral ligament band tears; LHBT subluxation or dislocation with a subscapularis tear; SLAP III or IV with LHBT involvement, or SLAP II over 40 years; significant tenosynovitis with positive examination and imaging [ref:aana-shoulder|p.166]",
+       "Infection; severe osteoporosis; a thin, fragile, almost ruptured tendon [ref:aana-shoulder|p.166]"
+      ]
+     ],
+     "caption": "AANA Ch. 14 indications"
+    },
+    {
+     "type": "paragraph",
+     "text": "With moderate osteoporosis the technique can use suture anchors, but the authors consider an interference screw in a bone socket the best option for faster healing and shorter rehabilitation [ref:aana-shoulder|p.166]."
+    },
+    {
+     "type": "pending",
+     "note": "Tenotomy versus tenodesis evidence (systematic reviews, strength studies) is cited in the chapter but has not yet been checked against the source papers."
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique",
+   "kind": "technique",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Beach-chair position is preferred; the patient tolerates it under an interscalene block and the scope sits in the lateral portal for most of the procedure [ref:aana-shoulder|p.169].",
+      "Intraoperative systolic pressure about 110 mm Hg; the authors suggest monitoring regional brain oxygen saturation in the beach chair [ref:aana-shoulder|p.169].",
+      "Pump about 35 mm Hg at 80% flow, up to 50 mm Hg guided by blood pressure and visualisation; radiofrequency device for coagulation; an 8.25 mm cannula to stop the tendon spinning during screw insertion [ref:aana-shoulder|p.169]."
+     ],
+     "title": "Set-up"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Portal",
+      "Position"
+     ],
+     "rows": [
+      [
+       "Posterior",
+       "2 cm distal and 2 cm medial to the posterolateral acromial corner [ref:aana-shoulder|p.170]"
+      ],
+      [
+       "Lateral",
+       "Between the middle and anterior third of the humeral head, 3 cm lateral to the acromion edge [ref:aana-shoulder|p.170]"
+      ],
+      [
+       "Two anterior (outside-in)",
+       "At the proximal and distal ends of the bicipital groove [ref:aana-shoulder|p.170]"
+      ]
+     ],
+     "caption": "Four portals"
+    },
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "1. Portals and tendon evaluation",
+       "detail": "Arm in 30° flexion, about 10° internal rotation and 30° abduction, elbow flexed 90°. Scope posteriorly, probe through the anterosuperior portal, perform the Ramp test, and pull the tendon into the joint with a suture manipulator to inspect it. With an intact cuff open the rotator interval just anterior to the LHBT, then move the scope to the lateral portal and find the tendon from above [ref:aana-shoulder|p.170-171]"
+      },
+      {
+       "title": "2. Tendon release",
+       "detail": "Scope lateral, instruments anterosuperior. Excise the roof of the groove, transverse humeral ligament and sheath with radiofrequency, proximal to distal down to the falciform ligament at the top of pectoralis major. Distal to proximal is an alternative. Take care of the vascular bundle medial to the tendon [ref:aana-shoulder|p.171/177]"
+      },
+      {
+       "title": "3. Ream the socket",
+       "detail": "A switching stick through the subscapularis retracts the tendon medially. Bullet-tip reamer: socket 20 mm deep, about 10 mm above the pectoralis major tendon, 1 mm larger than the screw. Typically a 9 mm tunnel for women and 10 mm for men, screws 8 and 9 mm, about 20 mm long. Ream exactly perpendicular to the bone [ref:aana-shoulder|p.172]"
+      },
+      {
+       "title": "4. Set length and tension",
+       "detail": "Tag-stitch the tendon at the cartilage rim before tenotomy. Fix the distal tendon to pectoralis major with a spinal needle just below the socket so that only the proximal segment goes into the socket. The buried segment should be 40–45 mm [ref:aana-shoulder|p.173-174]"
+      },
+      {
+       "title": "5. Tenotomy and fixation",
+       "detail": "Cut with radiofrequency just before screw insertion. A forked tip steers the tendon into the socket (the tip stays with the implant in some systems, is withdrawn first in others); use a pin or wire to hold it, press the tendon with the 8.25 mm cannula, and leave the screw flush. Probe the fixation with elbow motion, trim the excess tendon and close the portals [ref:aana-shoulder|p.174-175]"
+      }
+     ],
+     "title": "Stepwise technique (AANA Ch. 14)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Measurement",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Tendon length, labral origin to cartilage rim",
+       "Average about 25 mm [ref:aana-shoulder|p.174]"
+      ],
+      [
+       "Cartilage rim to upper border of pectoralis major",
+       "About 50–55 mm [ref:aana-shoulder|p.174]"
+      ],
+      [
+       "Socket position",
+       "10 mm above pectoralis major; distance from tag stitch to socket 40–45 mm [ref:aana-shoulder|p.174]"
+      ],
+      [
+       "Target level for the forked tip (20 mm screw)",
+       "20–25 mm above the socket, roughly halfway between the pectoralis edge and the cartilage rim [ref:aana-shoulder|p.174]"
+      ]
+     ],
+     "caption": "Length–tension numbers (Denard measurements as used by the authors)"
+    },
+    {
+     "type": "warning",
+     "text": "Do not steer the tendon segment that lies distal to the socket into it: this over-tensions the tenodesis and is a typical cause of technical failure [ref:aana-shoulder|p.173].",
+     "title": "Pitfall"
+    },
+    {
+     "type": "pearl",
+     "text": "Use radiofrequency for every dissection, retract the tendon with a switching stick, drill perpendicular and oversize by 1 mm, define the target level halfway between the cartilage rim and the socket [ref:aana-shoulder|p.177].",
+     "title": "Pearls"
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "complications",
+     "items": [
+      {
+       "name": "Fixation failure (Popeye sign)",
+       "definition": "4 of 46 procedures (8.6%) at mean 14 months in the authors' series [ref:aana-shoulder|p.175]."
+      },
+      {
+       "name": "Residual groove pain",
+       "definition": "3 of 46 (6.5%) in the same series [ref:aana-shoulder|p.175]."
+      },
+      {
+       "name": "Bleeding and poor visualisation",
+       "definition": "May force conversion to open subpectoral tenodesis (none needed in the authors' 46 cases); steep-to-moderate learning curve [ref:aana-shoulder|p.175].",
+       "prevention": [
+        "Radiofrequency, pump pressure adjusted to blood pressure [ref:aana-shoulder|p.169/177]"
+       ]
+      },
+      {
+       "name": "Over-tensioning",
+       "definition": "From burying distal tendon into the socket [ref:aana-shoulder|p.173].",
+       "prevention": [
+        "Spinal-needle fixation of the distal tendon; correct target level [ref:aana-shoulder|p.173-174]"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Protection",
+       "timing": "0–4 weeks",
+       "goals": [
+        "Protect the tenodesis"
+       ],
+       "exercises": [
+        "Shoulder brace for 4 weeks [ref:aana-shoulder|p.175]",
+        "No resisted elbow flexion or forearm supination for 2 months [ref:aana-shoulder|p.175]"
+       ]
+      },
+      {
+       "phase": "Motion",
+       "timing": "From 3 weeks",
+       "goals": [
+        "Regain motion"
+       ],
+       "exercises": [
+        "Progressive range-of-motion exercises [ref:aana-shoulder|p.175]"
+       ]
+      },
+      {
+       "phase": "Strengthening and return",
+       "timing": "3–5 months",
+       "goals": [
+        "Gradual return to sport"
+       ],
+       "exercises": [
+        "Strengthening and sport expected between 3 and 5 months; confirm tendon healing on X-ray and MRI before full high-demand activity [ref:aana-shoulder|p.175]"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "Symptom recovery is faster than tissue healing, so compliance matters. This is the chapter authors' protocol; the operating surgeon's protocol takes precedence.",
+     "title": "Protocol source"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 8,
+   "blocks": [
+    {
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "AANA Shoulder, Ch. 14 (Arce)",
+     "text": "The technique, indications and outcome figures come from one author's series and technique description, not from a guideline or a comparative trial.",
+     "refIds": [
+      "aana-shoulder"
+     ]
+    }
+   ]
+  }
+ ]
+}

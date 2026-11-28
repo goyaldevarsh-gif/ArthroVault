@@ -1,0 +1,480 @@
+{
+ "id": "shoulder-instability",
+ "title": "Anterior Shoulder Instability with Bone Loss",
+ "shortTitle": "Shoulder instability",
+ "category": "arthroscopy",
+ "joint": "shoulder",
+ "group": "Shoulder",
+ "description": "Reading the history, radiographs, MRI and CT; the glenoid track (on-track or off-track) concept; and a bone-loss based choice between Bankart repair, remplissage and Latarjet.",
+ "tags": [
+  "instability",
+  "Hill-Sachs",
+  "glenoid bone loss",
+  "glenoid track",
+  "off-track",
+  "remplissage",
+  "Latarjet",
+  "bony Bankart",
+  "Bernageau",
+  "Stryker notch",
+  "inverted pear"
+ ],
+ "illustration": "illustrations/glenoid-track.svg",
+ "lastReviewed": "2026-11-28",
+ "contentStatus": "basic",
+ "references": [
+  {
+   "id": "aana-shoulder",
+   "type": "textbook",
+   "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+   "year": 2016,
+   "verified": true,
+   "note": "Checked against the copyright page of your copy."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "kind": "overview",
+   "order": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "In anterior shoulder instability the decision between soft-tissue repair and a bone procedure depends on how much glenoid bone is missing and whether the Hill-Sachs lesion (HSL) engages. Both are judged together, not on one number alone [ref:aana-shoulder|p.109/111/200]."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Repeated dislocations raise the likelihood of glenoid bone loss and HSL [ref:aana-shoulder|p.108].",
+      "Glenoid track: the HSL is on-track (non-engaging) if the Hill-Sachs interval is less than the glenoid track, off-track (engaging) if it is greater [ref:aana-shoulder|p.109].",
+      "Treatment algorithm quoted by the chapter (Di Giacomo): glenoid defect <25% with on-track HSL → Bankart; <25% off-track → Bankart plus remplissage; ≥25% → Latarjet (± humeral-side procedure if still engaging) [ref:aana-shoulder|p.111].",
+      "Latarjet authors stress that no absolute percentage should decide the operation alone: combine bone loss with HSL, tissue quality, patient demands and hyperlaxity [ref:aana-shoulder|p.200]."
+     ],
+     "title": "Key points"
+    },
+    {
+     "type": "image",
+     "src": "illustrations/glenoid-track.svg",
+     "alt": "Schematic of the glenoid track concept",
+     "caption": "Glenoid track (GT = 0.83 × D − d) against Hill–Sachs interval (HSI = HS + BB). D = normal inferior glenoid diameter, d = width of glenoid bone loss, HS = width of the Hill–Sachs lesion, BB = bony bridge between the lesion and the cuff footprint. Lengths are illustrative.",
+     "kind": "illustrative"
+    },
+    {
+     "type": "related",
+     "topicIds": [
+      "bankart-repair",
+      "slap-repair",
+      "rotator-cuff-repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "OPD: History and Examination",
+   "kind": "clinical",
+   "order": 2,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Separate subluxations from dislocations needing reduction, and voluntary from involuntary instability; ask the number of episodes, mechanism, age, work and sport [ref:aana-shoulder|p.108].",
+      "Examine the cervical spine and brachial plexus, look for generalised laxity, atrophy or asymmetry, and measure active and passive motion at the glenohumeral and scapulothoracic levels [ref:aana-shoulder|p.108].",
+      "Apprehension at lesser degrees of abduction and external rotation can indicate significant glenoid or humeral bone loss [ref:aana-shoulder|p.108].",
+      "Under anaesthesia a significant HSL can often be felt to engage the glenoid with a palpable clunk [ref:aana-shoulder|p.113]."
+     ]
+    },
+    {
+     "type": "tests",
+     "tests": [
+      {
+       "name": "Apprehension and relocation (apprehension suppression)",
+       "purpose": "Detect anterior instability.",
+       "howTo": "Abduct and externally rotate the arm; apply a posterior force (relocation) and see whether apprehension settles.",
+       "positive": "Apprehension in the position that is suppressed by relocation.",
+       "significance": "Large HSL patients typically have both signs; apprehension in mid-range abduction suggests bone loss [ref:aana-shoulder|p.108/113].",
+       "limitations": "No accuracy figures in this chapter."
+      },
+      {
+       "name": "Load and shift",
+       "purpose": "Measure glenohumeral translation, judge engagement of the HSL and the integrity of the anterior inferior glenohumeral ligament.",
+       "howTo": "Axial load with anterior and posterior translation, in neutral and in external rotation.",
+       "positive": "Increased translation compared with the other side.",
+       "significance": "Most reliable under anaesthesia, compared with the opposite shoulder [ref:aana-shoulder|p.108/190].",
+       "limitations": "Awake patients may guard."
+      },
+      {
+       "name": "Jerk test and sulcus sign",
+       "purpose": "Screen for posterior and inferior instability.",
+       "howTo": "Jerk test for posterior translation; sulcus sign by downward traction on the arm.",
+       "positive": "Posterior clunk (jerk), a visible sulcus (inferior).",
+       "significance": "Part of the full instability examination [ref:aana-shoulder|p.108]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investigations",
+   "title": "X-ray, CT and MRI Reading",
+   "kind": "investigations",
+   "order": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Study",
+      "What it is for",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "AP, scapular Y and axillary lateral (before and after reduction)",
+       "Alignment, fractures, bone fragments, obvious bone loss [ref:aana-shoulder|p.108/113]",
+       "Look for flattening of the posterosuperior humeral head; sometimes the only sign of an HSL is a subtle line of condensation [ref:aana-shoulder|p.108]"
+      ],
+      [
+       "Stryker notch and 45° internal rotation AP",
+       "Best plain views for the Hill-Sachs lesion [ref:aana-shoulder|p.108/113]",
+       "Particularly sensitive when bone loss is suspected [ref:aana-shoulder|p.108]"
+      ],
+      [
+       "Bernageau profile (modified: PA with the patient lying on the affected axilla, beam 30° caudal towards the scapular spine)",
+       "Glenoid bone loss [ref:aana-shoulder|p.108/190]",
+       "Correlates highly with CT; Latarjet authors compare both shoulders' AP glenoid measurements [ref:aana-shoulder|p.108/200]"
+      ],
+      [
+       "MRI or MR arthrogram",
+       "Soft tissue: Bankart or ALPSA, SLAP, HAGL and reverse HAGL, cartilage, cuff tears; rough glenoid bone loss from the sagittal oblique image [ref:aana-shoulder|p.109]",
+       "The chapter authors prefer MRI with intra-articular contrast as the first study [ref:aana-shoulder|p.109]"
+      ],
+      [
+       "CT with 3D reconstruction and humeral subtraction",
+       "Gold standard for quantifying bone defects; en face view of the glenoid [ref:aana-shoulder|p.108/109]",
+       "Little information on soft tissue; consider when precise measurement is needed [ref:aana-shoulder|p.109]"
+      ]
+     ],
+     "caption": "Imaging in instability"
+    },
+    {
+     "type": "image",
+     "alt": "Example Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion — licensed images to be added",
+     "caption": "Example Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion — licensed images to be added",
+     "kind": "placeholder"
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "title": "Hill-Sachs Lesion and the Glenoid Track",
+   "kind": "classification",
+   "order": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "System",
+      "Grades"
+     ],
+     "rows": [
+      [
+       "Rowe (intra-operative)",
+       "Mild 2 cm × 3 mm; moderate 4 cm × 0.3–1 cm; severe 4 cm × ≥1 cm [ref:aana-shoulder|p.109]"
+      ],
+      [
+       "Calandra",
+       "Grade 1: articular surface to subchondral bone; grade 2: includes subchondral bone; grade 3: deep to subchondral bone [ref:aana-shoulder|p.109]"
+      ],
+      [
+       "Flatow and Warner (% of humeral head)",
+       "<20% clinically insignificant; 20–40% variable; >40% clinically significant [ref:aana-shoulder|p.109]"
+      ]
+     ],
+     "caption": "Hill-Sachs grading systems",
+     "note": "The chapter notes none of these has been shown to guide or predict surgical success [ref:aana-shoulder|p.109]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Quantity",
+      "Definition"
+     ],
+     "rows": [
+      [
+       "Glenoid track (GT)",
+       "About 83% of the normal inferior glenoid diameter (D) minus the width of glenoid bone loss (d): GT = 0.83 D − d [ref:aana-shoulder|p.109]"
+      ],
+      [
+       "Hill-Sachs interval (HSI)",
+       "Width of the HSL (HS) plus the bony bridge between the lesion and the cuff footprint (BB): HSI = HS + BB [ref:aana-shoulder|p.109]"
+      ],
+      [
+       "Off-track (engaging)",
+       "HSI > GT [ref:aana-shoulder|p.109]"
+      ],
+      [
+       "On-track (non-engaging)",
+       "HSI < GT [ref:aana-shoulder|p.109]"
+      ]
+     ],
+     "caption": "Glenoid track (Itoi; Di Giacomo method)",
+     "note": "Measured on 3D CT with humeral subtraction, or with a calibrated probe at arthroscopy [ref:aana-shoulder|p.109]."
+    },
+    {
+     "type": "paragraph",
+     "text": "A true engaging HSL, in one definition, is one that engages after Bankart repair or extends over the glenoid track. Engagement judged dynamically before repair was found in 34–45% of shoulders, against 7.1–7.4% in series that assessed it after Bankart repair [ref:aana-shoulder|p.110-111]."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management and Algorithm",
+   "kind": "management",
+   "order": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Glenoid defect",
+      "Hill-Sachs lesion",
+      "Recommended treatment (Di Giacomo)"
+     ],
+     "rows": [
+      [
+       "<25%",
+       "On-track",
+       "Arthroscopic Bankart repair [ref:aana-shoulder|p.111]"
+      ],
+      [
+       "<25%",
+       "Off-track",
+       "Arthroscopic Bankart repair + remplissage [ref:aana-shoulder|p.111]"
+      ],
+      [
+       "≥25%",
+       "On-track",
+       "Latarjet [ref:aana-shoulder|p.111]"
+      ],
+      [
+       "≥25%",
+       "Off-track",
+       "Latarjet ± humeral-sided procedure (bone graft or remplissage), depending on engagement after remplissage [ref:aana-shoulder|p.111]"
+      ]
+     ],
+     "caption": "Algorithm for anterior instability with bone loss (AANA Table 10-2)"
+    },
+    {
+     "type": "flowchart",
+     "title": "Choosing the operation",
+     "root": {
+      "label": "First-time or recurrent anterior instability: measure glenoid bone loss (3D CT or Bernageau) and Hill-Sachs relation to the glenoid track",
+      "tone": "decision",
+      "branches": [
+       {
+        "label": "Glenoid fragment <20–25% of the diameter",
+        "node": {
+         "label": "Arthroscopic bony Bankart repair is indicated",
+         "tone": "action",
+         "note": "Controversial if >20–25%, a significant HSL, a contact athlete, or a poor-quality failed fragment [ref:aana-shoulder|p.148]"
+        }
+       },
+       {
+        "label": "Glenoid loss ≈20–25% or more, capsule healthy",
+        "node": {
+         "label": "Anterior glenoid bone block stabilisation (small or no fragment)",
+         "tone": "action",
+         "note": "With an unhealthy capsule the chapter indicates a coracoid transfer instead [ref:aana-shoulder|p.190]"
+        }
+       },
+       {
+        "label": "Excessive bone loss, especially in active patients",
+        "node": {
+         "label": "Latarjet",
+         "tone": "action",
+         "note": "Failure rates were high when Bankart was done with >25% loss; do not rely on a single number [ref:aana-shoulder|p.200]"
+        }
+       },
+       {
+        "label": "Less than 25% glenoid loss, off-track HSL",
+        "node": {
+         "label": "Bankart plus remplissage",
+         "tone": "action",
+         "note": "Sutures through the infraspinatus tendon laterally, not the medial capsule [ref:aana-shoulder|p.116]"
+        }
+       }
+      ]
+     },
+     "source": "AANA Shoulder, Ch. 10, 13, 16, 17"
+    },
+    {
+     "type": "paragraph",
+     "text": "Other options for humeral bone loss exist but are not first line: rotational osteotomy has fallen out of favour (non-union, over-rotation, fracture, arthritis); osteoarticular allograft needs an open approach and can collapse; partial or full resurfacing is described mainly in case reports, and resurfacing or arthroplasty is considered for older (>65), low-demand patients with lesions >40% [ref:aana-shoulder|p.111-112]."
+    },
+    {
+     "type": "evidence",
+     "kind": "evidence",
+     "source": "Systematic review quoted in AANA Ch. 10",
+     "text": "Seven studies of combined arthroscopic Bankart repair and remplissage (220 patients, mean follow-up 26 months): no clinically significant loss of motion, 98% satisfaction, 5.3% recurrent dislocation or subluxation and 72% return to the pre-symptom level. In one direct comparison recurrent instability was 0% with Bankart plus remplissage against 12% with Bankart alone, with no difference in motion [ref:aana-shoulder|p.112].",
+     "refIds": [
+      "aana-shoulder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technique",
+   "title": "Operative Technique: Remplissage with Bankart Repair",
+   "kind": "technique",
+   "order": 6,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Lateral decubitus with beanbag and axillary roll, arm in 10–12 lb balanced suspension, initially 70° abduction and 10–15° forward flexion [ref:aana-shoulder|p.113].",
+      "Portals: standard posterior; an anterior superior portal high in the rotator interval just behind the biceps (outside-in, spinal needle); then an anterior mid-glenoid portal. Scope in the anterior superior portal, posterior portal as the working portal [ref:aana-shoulder|p.113-114]."
+     ],
+     "title": "Set-up"
+    },
+    {
+     "type": "steps",
+     "steps": [
+      {
+       "title": "Examine under anaesthesia",
+       "detail": "Compare with the other shoulder; range of motion; load and shift at 90° abduction in neutral and external rotation; posterior and sulcus tests [ref:aana-shoulder|p.114]"
+      },
+      {
+       "title": "Diagnostic arthroscopy",
+       "detail": "The authors do a 15-point diagnostic exam. Abduct and externally rotate to see if the HSL engages the anterior inferior glenoid [ref:aana-shoulder|p.115]"
+      },
+      {
+       "title": "Mobilise the Bankart lesion",
+       "detail": "Shift the capsulolabral tissue superiorly and laterally with a grasper; re-check the HSL. If it rotates out of view the HSL probably will not engage; if it still approaches the glenoid, do a remplissage [ref:aana-shoulder|p.115]"
+      },
+      {
+       "title": "Prepare the HSL",
+       "detail": "Curette or shaver for a bleeding bed, minimal bone removal; lightly abrade the posterior capsule [ref:aana-shoulder|p.115]"
+      },
+      {
+       "title": "Anchors",
+       "detail": "Insert the most inferior triple-loaded 4.5 or 5.5 mm anchor first, close to the articular surface; 1 or 2 anchors according to lesion size [ref:aana-shoulder|p.116-117]"
+      },
+      {
+       "title": "Pass the sutures",
+       "detail": "Penetrating grasper through the infraspinatus tendon and posterior capsule laterally, mattress configuration, avoiding the more medial capsule [ref:aana-shoulder|p.116]"
+      },
+      {
+       "title": "Finish the Bankart first, then tie",
+       "detail": "Tying the remplissage before the Bankart limits inferior access. Tie inferior to superior with a sliding locking knot [ref:aana-shoulder|p.117-118]"
+      },
+      {
+       "title": "Check",
+       "detail": "The previously subluxated head should be centred on the glenoid bare spot [ref:aana-shoulder|p.118]"
+      }
+     ],
+     "title": "Bankart with remplissage (AANA Ch. 10)"
+    },
+    {
+     "type": "pearl",
+     "text": "Sutures must go laterally through the infraspinatus tendon, not the medial capsule, or range of motion and humeral rotation will be limited [ref:aana-shoulder|p.117/119].",
+     "title": "Pitfall"
+    },
+    {
+     "type": "pending",
+     "note": "Technique summaries for Latarjet, anterior glenoid bone block and bony Bankart repair (Ch. 13, 16, 17) have not been written yet; only their indications are included here."
+    }
+   ]
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "kind": "complications",
+   "order": 7,
+   "blocks": [
+    {
+     "type": "complications",
+     "items": [
+      {
+       "name": "Loss of motion",
+       "definition": "The main concern after remplissage; cadaveric studies showed reduced rotation in adduction and reduced horizontal extension; clinically about 8° external rotation deficit in one series without effect on return to sport [ref:aana-shoulder|p.112/118]."
+      },
+      {
+       "name": "Recurrent instability",
+       "definition": "0–10% for Bankart plus remplissage in a review [ref:aana-shoulder|p.119]."
+      },
+      {
+       "name": "Infraspinatus degeneration",
+       "definition": "Listed as a possible complication [ref:aana-shoulder|p.119]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rehabilitation",
+   "title": "Rehabilitation",
+   "kind": "rehabilitation",
+   "order": 8,
+   "blocks": [
+    {
+     "type": "rehab",
+     "phases": [
+      {
+       "phase": "Protection",
+       "timing": "0–4 weeks",
+       "goals": [
+        "Protect the repair"
+       ],
+       "exercises": [
+        "Neutral-rotation sling for 4 weeks",
+        "Elbow, wrist and hand exercises immediately; gentle pendulums after the 1-week visit [ref:aana-shoulder|p.118]"
+       ]
+      },
+      {
+       "phase": "Motion",
+       "timing": "From 4 weeks",
+       "goals": [
+        "Restore range of motion and scapular rhythm"
+       ],
+       "exercises": [
+        "Supervised physiotherapy once the sling is stopped [ref:aana-shoulder|p.118]"
+       ]
+      },
+      {
+       "phase": "Strength and return",
+       "timing": "From 3 months; sport at about 6 months",
+       "goals": [
+        "Full range and strength before return"
+       ],
+       "exercises": [
+        "Progressive strengthening from 3 months; return to sport and activity typically at 6 months [ref:aana-shoulder|p.118]"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "text": "This is the remplissage chapter's protocol. The operating surgeon's protocol takes precedence.",
+     "title": "Protocol source"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence & References",
+   "kind": "evidence",
+   "order": 9,
+   "blocks": [
+    {
+     "type": "evidence",
+     "kind": "expert-opinion",
+     "source": "AANA Shoulder, Ch. 10, 13, 16, 17",
+     "text": "Thresholds and algorithms are the chapter authors' recommendations, supported by the studies they cite. They are not a guideline.",
+     "refIds": [
+      "aana-shoulder"
+     ]
+    }
+   ]
+  }
+ ]
+}
