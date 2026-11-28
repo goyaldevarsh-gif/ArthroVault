@@ -129,7 +129,6 @@
         },
         {
           "type": "table",
-          "title": "Treatment options compared (systematic review, 40 studies)",
           "headers": [
             "Option",
             "Studies",
@@ -156,7 +155,7 @@
               "17%"
             ]
           ],
-          "source": "Haffar et al., Int Orthop 2022, abstract [ref:haffar-2022]. Mostly retrospective studies. Revision TKA patients had poorer clinical outcomes and more further treatment than MUA or lysis. Timing windows, technique and complications were not in the abstract: not yet verified."
+          "caption": "Treatment options compared (systematic review, 40 studies). Source: Haffar et al., Int Orthop 2022, abstract [ref:haffar-2022]. Mostly retrospective studies. Revision TKA patients had poorer clinical outcomes and more further treatment than MUA or lysis. Timing windows, technique and complications were not in the abstract: not yet verified."
         },
         {
           "type": "pending",

@@ -1123,7 +1123,6 @@
         },
         {
           "type": "table",
-          "title": "APTA 2020 physiotherapy guideline: what it says",
           "headers": [
             "Topic",
             "Recommendation",
@@ -1176,7 +1175,7 @@
               "Best practice"
             ]
           ],
-          "source": "Jette et al., Phys Ther 2020 [ref:apta-tka-2020]. Grades are the guideline's own."
+          "caption": "APTA 2020 physiotherapy guideline: what it says. Source: Jette et al., Phys Ther 2020 [ref:apta-tka-2020]. Grades are the guideline's own."
         },
         {
           "type": "warning",

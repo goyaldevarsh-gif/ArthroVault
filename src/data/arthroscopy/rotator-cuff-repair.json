@@ -428,7 +428,6 @@
         },
         {
           "type": "table",
-          "title": "Early vs delayed mobilisation: meta-analysis of 13 RCTs",
           "headers": [
             "Outcome",
             "Early vs delayed",
@@ -461,7 +460,7 @@
               "-"
             ]
           ],
-          "source": "Hu et al., BMC Musculoskelet Disord 2023 [ref:hu-2023-mobilization]. Differences of 1-2 degrees are statistically but not clinically meaningful; the point is that early motion did not increase retear. Large-tear subgroup retear also not significantly different."
+          "caption": "Early vs delayed mobilisation: meta-analysis of 13 RCTs. Source: Hu et al., BMC Musculoskelet Disord 2023 [ref:hu-2023-mobilization]. Differences of 1-2 degrees are statistically but not clinically meaningful; the point is that early motion did not increase retear. Large-tear subgroup retear also not significantly different."
         },
         {
           "type": "warning",
