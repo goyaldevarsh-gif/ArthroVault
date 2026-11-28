@@ -35,12 +35,12 @@ export function BlockView({ block: b }: { block: Block }) {
     case 'paragraph':
       return <p><RichText text={b.text} /></p>;
     case 'heading':
-      return <h3 className="pt-2 text-[17px] font-semibold text-navy dark:text-teal">{b.text}</h3>;
+      return <h3 className="flex items-center gap-2 pt-3 text-[18px] font-bold text-navy dark:text-teal"><span className="h-5 w-1 rounded-full bg-teal" aria-hidden />{b.text}</h3>;
     case 'bullets':
       return (
         <div>
-          {b.title && <h4 className="mb-1.5 text-[15px] font-semibold">{b.title}</h4>}
-          <ul className="space-y-1.5 pl-1">
+          {b.title && <h4 className="mb-2 text-[15px] font-bold text-navy dark:text-teal">{b.title}</h4>}
+          <ul className="space-y-2 rounded-2xl border border-slate-200/70 bg-white p-3.5 shadow-card dark:border-white/5 dark:bg-[#12303D] dark:shadow-none">
             {b.items.map((it, i) => (
               <li key={i} className="flex gap-2.5">
                 <span className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-teal" aria-hidden />
@@ -65,16 +65,16 @@ export function BlockView({ block: b }: { block: Block }) {
       return (
         <figure className="my-2">
           {b.caption && <figcaption className="mb-2 text-[14px] font-semibold"><RichText text={b.caption} /></figcaption>}
-          <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10">
+          <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-card dark:border-white/10 dark:shadow-none">
             <table className="w-full border-collapse text-left text-[14px]">
-              <thead className="bg-teal-light/70 text-navy dark:bg-teal/10 dark:text-teal">
+              <thead className="bg-navy text-white dark:bg-teal/20 dark:text-teal">
                 <tr>{b.headers.map((h) => <th key={h} scope="col" className="px-3 py-2 font-semibold">{h}</th>)}</tr>
               </thead>
               <tbody className="bg-white dark:bg-[#12303D]">
                 {b.rows.map((r, i) => (
-                  <tr key={i} className="border-t border-slate-100 align-top dark:border-white/5">
+                  <tr key={i} className="border-t border-slate-100 align-top odd:bg-white even:bg-slate-50/70 dark:border-white/5 dark:even:bg-white/[0.03]">
                     {r.map((c, j) => (
-                      <td key={j} className={`px-3 py-2 leading-snug ${j === 0 ? 'font-medium' : ''}`}><RichText text={c} /></td>
+                      <td key={j} className={`px-3 py-2 leading-snug ${j === 0 ? 'font-semibold text-navy dark:text-teal' : ''}`}><RichText text={c} /></td>
                     ))}
                   </tr>
                 ))}
@@ -88,7 +88,7 @@ export function BlockView({ block: b }: { block: Block }) {
       return <ImageBlock src={b.src} alt={b.alt} caption={b.caption} kind={b.kind} />;
     case 'pearl':
       return (
-        <aside className="flex gap-3 rounded-xl border-l-4 border-teal bg-teal-light/70 p-4 dark:bg-teal/10" aria-label="Clinical pearl">
+        <aside className="flex gap-3 rounded-2xl border border-teal/30 border-l-4 border-l-teal bg-gradient-to-r from-teal-light to-white p-4 shadow-card dark:from-teal/15 dark:to-transparent dark:shadow-none" aria-label="Clinical pearl">
           <Lightbulb size={19} className="mt-0.5 shrink-0 text-teal-dark dark:text-teal" aria-hidden />
           <div className="text-[15px] leading-relaxed">
             <p className="text-[12px] font-bold uppercase tracking-wider text-teal-dark dark:text-teal">{b.title ?? 'Clinical pearl'}</p>
@@ -98,7 +98,7 @@ export function BlockView({ block: b }: { block: Block }) {
       );
     case 'warning':
       return (
-        <aside className="flex gap-3 rounded-xl border-l-4 border-danger bg-danger/5 p-4" role="note" aria-label="Warning">
+        <aside className="flex gap-3 rounded-2xl border border-danger/25 border-l-4 border-l-danger bg-gradient-to-r from-danger/10 to-white p-4 shadow-card dark:to-transparent dark:shadow-none" role="note" aria-label="Warning">
           <AlertTriangle size={19} className="mt-0.5 shrink-0 text-danger" aria-hidden />
           <div className="text-[15px] leading-relaxed">
             <p className="text-[12px] font-bold uppercase tracking-wider text-danger">{b.title ?? 'Important'}</p>
