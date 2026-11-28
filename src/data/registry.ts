@@ -102,6 +102,7 @@ export interface PillarDef {
   group: string;
   joint: Joint;
   extraTopics: string[];
+  topicGroups?: { title: string; blurb: string; ids: string[] }[];
   icon: string;
   libraryIds: string[];
   literatureIds: string[];

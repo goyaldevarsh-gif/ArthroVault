@@ -51,7 +51,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       {!hideBottom && (
         <nav
           aria-label="Primary"
-          className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-slate-200/80 bg-white/95 backdrop-blur dark:border-white/5 dark:bg-[#0E2430]/95 lg:hidden"
+          className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-slate-200/80 bg-white dark:border-white/5 dark:bg-[#0E2430] lg:hidden"
         >
           <ul className="mx-auto flex max-w-lg justify-around">
             {NAV.map(({ to, label, Icon, end }) => (

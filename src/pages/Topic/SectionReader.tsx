@@ -44,9 +44,9 @@ export default function SectionReader() {
 
   return (
     <RefContext.Provider value={makeRefCtx(t.references)}>
-      <header className="safe-top sticky top-0 z-20 border-b border-slate-200/70 bg-bg/95 backdrop-blur dark:border-white/5 dark:bg-[#0B1C26]/95">
+      <header className="safe-top sticky top-0 z-20 border-b border-slate-200/70 bg-bg dark:border-white/5 dark:bg-[#0B1C26]">
         <div className="mx-auto flex max-w-5xl items-center gap-1 px-2 py-2 sm:px-4">
-          <button className="icon-btn" onClick={() => nav(`/t/${t.id}`)} aria-label={`Back to ${t.shortTitle} overview`}>
+          <button className="icon-btn" onClick={() => (window.history.state && window.history.state.idx > 0 ? nav(-1) : nav(`/t/${t.id}`))} aria-label={`Back to ${t.shortTitle} overview`}>
             <ArrowLeft size={22} />
           </button>
           <div className="min-w-0 flex-1">
@@ -120,7 +120,7 @@ export default function SectionReader() {
         </article>
       </div>
 
-      <nav className="safe-bottom fixed inset-x-0 bottom-0 z-20 border-t border-slate-200/80 bg-white/95 backdrop-blur dark:border-white/5 dark:bg-[#0E2430]/95 lg:left-64" aria-label="Previous and next section">
+      <nav className="safe-bottom fixed inset-x-0 bottom-0 z-20 border-t border-slate-200/80 bg-white dark:border-white/5 dark:bg-[#0E2430] lg:left-64" aria-label="Previous and next section">
         <div className="mx-auto flex max-w-3xl items-center gap-2 px-3 py-2">
           {prev ? (
             <Link to={`/t/${t.id}/${prev.id}`} replace className="btn-ghost min-w-0 flex-1 justify-start">

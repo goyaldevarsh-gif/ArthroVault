@@ -14,12 +14,12 @@ interface Props {
 export function PageHeader({ title, subtitle, back = true, actions, children }: Props) {
   const nav = useNavigate();
   const goBack = () => {
-    if (typeof back === 'string') nav(back);
-    else if (window.history.state && window.history.state.idx > 0) nav(-1);
-    else nav('/');
+    // Go to the screen the user actually came from; the string (or Home) is only the fallback for a fresh launch.
+    if (window.history.state && window.history.state.idx > 0) nav(-1);
+    else nav(typeof back === 'string' ? back : '/');
   };
   return (
-    <header className="safe-top sticky top-0 z-20 border-b border-slate-200/70 bg-bg/95 backdrop-blur dark:border-white/5 dark:bg-[#0B1C26]/95">
+    <header className="safe-top sticky top-0 z-20 border-b border-slate-200/70 bg-bg dark:border-white/5 dark:bg-[#0B1C26]">
       <div className="mx-auto flex max-w-5xl items-center gap-1 px-2 py-2 sm:px-4">
         {back && (
           <button className="icon-btn shrink-0" onClick={goBack} aria-label="Go back">

@@ -38,7 +38,7 @@ export default function SearchPage() {
 
   return (
     <div className="mx-auto max-w-3xl">
-      <div className="safe-top sticky top-0 z-20 bg-bg/95 px-4 pb-2 pt-3 backdrop-blur dark:bg-[#0B1C26]/95 sm:px-6">
+      <div className="safe-top sticky top-0 z-20 bg-bg px-4 pb-2 pt-3 dark:bg-[#0B1C26] sm:px-6">
         <form role="search" onSubmit={(e) => { e.preventDefault(); addSearch(q); inputRef.current?.blur(); }} className="relative">
           <label htmlFor="q" className="sr-only">Search ArthroVault</label>
           <Search size={20} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-navy dark:text-teal" aria-hidden />

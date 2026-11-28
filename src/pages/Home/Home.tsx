@@ -1,4 +1,4 @@
-import { Bell, Bookmark, ChevronRight, Clock, NotebookPen, Search } from 'lucide-react';
+import { Bell, ChevronRight, Clock, Search } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { LogoLockup } from '../../components/common/Logo';
 import { useLiveQuery } from '../../hooks/useLiveQuery';
@@ -15,7 +15,6 @@ const SECONDARY = [
 export default function Home() {
   const nav = useNavigate();
   const { data: recent } = useLiveQuery(() => db.recent.orderBy('viewedAt').reverse().limit(5).toArray(), [], []);
-  const { data: counts } = useLiveQuery(async () => ({ b: await db.bookmarks.count(), n: await db.notes.count() }), [], { b: 0, n: 0 });
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-6 sm:px-6">
@@ -81,16 +80,6 @@ export default function Home() {
         )}
       </section>
 
-      <section className="mt-7 grid grid-cols-2 gap-3" aria-label="Quick access">
-        <Link to="/saved" className="card flex items-center gap-3 p-4">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-light text-navy dark:bg-teal/15 dark:text-teal"><Bookmark size={20} /></span>
-          <span><span className="block font-semibold">Bookmarks</span><span className="text-[12px] muted">{counts.b} saved</span></span>
-        </Link>
-        <Link to="/notes" className="card flex items-center gap-3 p-4">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-light text-navy dark:bg-teal/15 dark:text-teal"><NotebookPen size={20} /></span>
-          <span><span className="block font-semibold">Notes</span><span className="text-[12px] muted">{counts.n} notes</span></span>
-        </Link>
-      </section>
     </div>
   );
 }

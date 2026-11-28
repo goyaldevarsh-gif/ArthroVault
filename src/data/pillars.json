@@ -118,6 +118,35 @@
     "portal-icm",
     "portal-aaos",
     "portal-orthoguidelines"
+   ],
+   "topicGroups": [
+    {
+     "title": "Start here",
+     "blurb": "Examine and plan the approach",
+     "ids": [
+      "hip-clinical-examination",
+      "hip-surgical-approaches"
+     ]
+    },
+    {
+     "title": "Primary hip replacement",
+     "blurb": "Technique, cup, stem and implants",
+     "ids": [
+      "primary-tha",
+      "acetabular-components",
+      "femoral-components",
+      "hip-implant-designs"
+     ]
+    },
+    {
+     "title": "Revision and complications",
+     "blurb": "Revision, fractures and infection",
+     "ids": [
+      "revision-tha",
+      "periprosthetic-fractures-hip",
+      "pji"
+     ]
+    }
    ]
   },
   {
@@ -129,7 +158,8 @@
    "group": "Knee",
    "joint": "knee",
    "extraTopics": [
-    "pji"
+    "pji",
+    "knee-clinical-examination"
    ],
    "icon": "tka",
    "libraryIds": [
@@ -147,6 +177,45 @@
     "portal-icm",
     "portal-aaos",
     "portal-orthoguidelines"
+   ],
+   "topicGroups": [
+    {
+     "title": "Start here",
+     "blurb": "Examine and plan the approach",
+     "ids": [
+      "knee-clinical-examination",
+      "knee-surgical-approaches"
+     ]
+    },
+    {
+     "title": "Primary knee replacement",
+     "blurb": "Technique, alignment, balancing and implants",
+     "ids": [
+      "primary-tka",
+      "knee-alignment",
+      "gap-balancing",
+      "knee-implant-designs"
+     ]
+    },
+    {
+     "title": "Partial and patellofemoral",
+     "blurb": "Unicompartmental and patellofemoral",
+     "ids": [
+      "uka",
+      "patellofemoral-arthroplasty"
+     ]
+    },
+    {
+     "title": "Revision and complications",
+     "blurb": "The failed or stiff knee, fractures, infection",
+     "ids": [
+      "revision-tka",
+      "failed-tka",
+      "stiff-tka",
+      "periprosthetic-fractures-knee",
+      "pji"
+     ]
+    }
    ]
   },
   {
@@ -177,6 +246,43 @@
     "portal-isakos",
     "portal-aaos",
     "portal-orthoguidelines"
+   ],
+   "topicGroups": [
+    {
+     "title": "Start here",
+     "blurb": "Examine, set up and look around",
+     "ids": [
+      "knee-clinical-examination",
+      "knee-arthroscopy-portals"
+     ]
+    },
+    {
+     "title": "Ligaments",
+     "blurb": "ACL, PCL and multiligament injuries",
+     "ids": [
+      "acl-reconstruction",
+      "pcl-reconstruction",
+      "multiligament-knee"
+     ]
+    },
+    {
+     "title": "Menisci",
+     "blurb": "Resect, repair or replace",
+     "ids": [
+      "partial-meniscectomy",
+      "meniscus-repair",
+      "meniscal-root-repair",
+      "meniscal-transplantation"
+     ]
+    },
+    {
+     "title": "Cartilage and patella",
+     "blurb": "Cartilage lesions and patellar instability",
+     "ids": [
+      "cartilage-restoration",
+      "patellar-instability"
+     ]
+    }
    ]
   },
   {
@@ -198,6 +304,40 @@
     "portal-isakos",
     "portal-aaos",
     "portal-orthoguidelines"
+   ],
+   "topicGroups": [
+    {
+     "title": "Start here",
+     "blurb": "Examine and do the diagnostic scope",
+     "ids": [
+      "shoulder-clinical-examination",
+      "diagnostic-shoulder-arthroscopy"
+     ]
+    },
+    {
+     "title": "Rotator cuff and subacromial",
+     "blurb": "Cuff repair and decompression",
+     "ids": [
+      "rotator-cuff-repair",
+      "subacromial-decompression"
+     ]
+    },
+    {
+     "title": "Instability",
+     "blurb": "Bankart repair and bone loss",
+     "ids": [
+      "shoulder-instability",
+      "bankart-repair"
+     ]
+    },
+    {
+     "title": "Biceps and labrum",
+     "blurb": "SLAP repair and biceps tenodesis",
+     "ids": [
+      "slap-repair",
+      "biceps-tenodesis"
+     ]
+    }
    ]
   }
  ]

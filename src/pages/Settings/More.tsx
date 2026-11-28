@@ -1,4 +1,4 @@
-import { Bookmark, BookOpen, ChevronRight, ClipboardList, Cog, Crosshair, FileText, Image, Info, LayoutList, NotebookPen, ScanSearch, Settings, Stethoscope, Bone } from 'lucide-react';
+import { BookOpen, ChevronRight, ClipboardList, Cog, Crosshair, FileText, Image, Info, LayoutList, ScanSearch, Settings, Stethoscope, Bone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PageHeader } from '../../components/layout/PageHeader';
 import { useOnline } from '../../hooks/useOnline';
@@ -17,10 +17,6 @@ const GROUPS = [
     { to: '/library/implants', label: 'Implant designs', Icon: Cog },
     { to: '/library/portals', label: 'Arthroscopic portals', Icon: Crosshair },
     { to: '/papers?tab=books', label: 'Textbook list', Icon: ScanSearch }
-  ] },
-  { title: 'Personal', items: [
-    { to: '/saved', label: 'Bookmarks', Icon: Bookmark },
-    { to: '/notes', label: 'Notes', Icon: NotebookPen }
   ] },
   { title: 'App', items: [
     { to: '/settings', label: 'Settings, offline & data', Icon: Settings },

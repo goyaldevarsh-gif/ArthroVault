@@ -1,4 +1,5 @@
 import { ChevronRight } from 'lucide-react';
+import { useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { TopicRow } from '../../components/cards/TopicRow';
 import { SECTION_ICON } from '../../components/content/sectionIcons';
@@ -10,10 +11,34 @@ import { chapterContent, PILLAR_ART } from '../../utils/pillar';
 export default function Pillar() {
   const { pillarId } = useParams();
   const p = getPillar(pillarId);
+  const [view, setViewState] = useState<'topics' | 'chapters'>(() => {
+    try {
+      return localStorage.getItem('av-pillar-view') === 'chapters' ? 'chapters' : 'topics';
+    } catch {
+      return 'topics';
+    }
+  });
+  const setView = (v: 'topics' | 'chapters') => {
+    setViewState(v);
+    try {
+      localStorage.setItem('av-pillar-view', v);
+    } catch {
+      /* ignore */
+    }
+  };
   if (!p) return <Navigate to="/" replace />;
   const topics = pillarTopics(p);
   const withContent = topics.filter((t) => t.contentStatus !== 'under-development');
   const rest = topics.filter((t) => t.contentStatus === 'under-development');
+  const grouped = new Set<string>();
+  const topicGroups = (p.topicGroups ?? []).map((g) => ({
+    title: g.title,
+    blurb: g.blurb,
+    topics: g.ids.map((id) => topics.find((t) => t.id === id)).filter((t): t is NonNullable<typeof t> => !!t)
+  }));
+  topicGroups.forEach((g) => g.topics.forEach((t) => grouped.add(t.id)));
+  const leftovers = topics.filter((t) => !grouped.has(t.id));
+  if (leftovers.length || topicGroups.length === 0) topicGroups.push({ title: topicGroups.length ? 'More topics' : 'Topics', blurb: '', topics: leftovers });
   const chap = chapters.map((c) => ({ c, n: chapterContent(p, c).count }));
 
   return (
@@ -33,7 +58,16 @@ export default function Pillar() {
           </div>
         </section>
 
-        <h2 className="h-sec mb-2 mt-6 px-1">A to Z: pick a chapter</h2>
+        <div role="tablist" aria-label="Browse by" className="mt-5 grid grid-cols-2 gap-1 rounded-2xl bg-slate-100 p-1 dark:bg-white/5">
+          {([['topics', 'By topic'], ['chapters', 'By chapter (A to Z)']] as const).map(([k, label]) => (
+            <button key={k} role="tab" aria-selected={view === k} onClick={() => setView(k)} className={`rounded-xl px-3 py-2 text-[14px] font-semibold transition ${view === k ? 'bg-white text-navy shadow-sm dark:bg-[#12303D] dark:text-white' : 'text-ink-muted dark:text-slate-400'}`}>
+              {label}
+            </button>
+          ))}
+        </div>
+        {view === 'chapters' ? (
+          <>
+        <p className="mb-2 mt-1 px-1 text-[13px] muted">Every topic grouped by what you need: examination, imaging, management, technique, rehab.</p>
         <nav aria-label={`${p.title} chapters`} className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {chap.map(({ c, n }, i) => {
             const Icon = SECTION_ICON[c.kinds[0] as keyof typeof SECTION_ICON] ?? SECTION_ICON.overview;
@@ -58,10 +92,20 @@ export default function Pillar() {
           })}
         </nav>
 
-        <h2 className="h-sec mb-2 mt-7 px-1">Topics</h2>
-        <div className="card divider overflow-hidden">
-          {[...withContent, ...rest].map((t) => <TopicRow key={t.id} t={t} />)}
-        </div>
+          </>
+        ) : (
+          <>
+        {topicGroups.map((g) => (
+          <section key={g.title} className="mt-5">
+            <h2 className="h-sec px-1">{g.title}</h2>
+            <p className="mb-2 px-1 text-[12px] muted">{g.blurb}</p>
+            <div className="card divider overflow-hidden">
+              {g.topics.map((t) => <TopicRow key={t.id} t={t} />)}
+            </div>
+          </section>
+        ))}
+          </>
+        )}
         <Link to="/search" className="mt-4 flex items-center justify-between rounded-2xl border border-slate-200 px-4 py-3 text-[14px] font-medium dark:border-white/10">
           Search inside {p.short}<ChevronRight size={18} className="muted" aria-hidden />
         </Link>
