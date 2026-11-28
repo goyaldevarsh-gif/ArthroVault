@@ -1,430 +1,437 @@
 {
- "id": "knee-arthroscopy-portals",
- "title": "Knee Arthroscopy: Set-up, Portals and Diagnostic Technique",
- "shortTitle": "Knee scope set-up & portals",
- "category": "arthroscopy",
- "joint": "knee",
- "group": "Knee",
- "description": "Positioning, tourniquet and leg-holder choices, portal placement with the structures at risk, and a systematic diagnostic examination.",
- "tags": [
-  "portals",
-  "anterolateral",
-  "anteromedial",
-  "posteromedial",
-  "posterolateral",
-  "diagnostic arthroscopy",
-  "leg holder",
-  "tourniquet",
-  "knee scope"
- ],
- "illustration": "illustrations/knee-portals.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "aana-knee",
-   "type": "textbook",
-   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
-   "year": 2016,
-   "verified": true,
-   "note": "Checked against the copyright page of your copy."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "knee-arthroscopy-portals",
+  "title": "Knee Arthroscopy: Set-up, Portals and Diagnostic Technique",
+  "shortTitle": "Knee scope set-up & portals",
+  "category": "arthroscopy",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Positioning, tourniquet and leg-holder choices, portal placement with the structures at risk, and a systematic diagnostic examination.",
+  "tags": [
+    "portals",
+    "anterolateral",
+    "anteromedial",
+    "posteromedial",
+    "posterolateral",
+    "diagnostic arthroscopy",
+    "leg holder",
+    "tourniquet",
+    "knee scope"
+  ],
+  "illustration": "illustrations/knee-portals.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Safe knee arthroscopy depends on three things done well before any pathology is treated: correct positioning, accurate portal placement and a systematic diagnostic routine [ref:aana-knee|p.11/14/18]."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Start with a high anterolateral viewing portal, then create working portals under direct vision with a spinal needle [ref:aana-knee|p.14-15].",
-      "The common peroneal nerve and the saphenous nerve with its infrapatellar branch are the nerves most at risk from portals [ref:aana-knee|p.5/6].",
-      "Examine the posterior compartments through the notch in every knee, so a flipped meniscal fragment or loose body is not missed (author's practice) [ref:aana-knee|p.19-20].",
-      "Check the surgeon's initials on the correct knee before and after draping, and plan in advance for conversion to ACL, meniscal repair or osteochondral procedures so repeat prepping is not needed [ref:aana-knee|p.14]."
-     ],
-     "title": "Key points"
-    },
-    {
-     "type": "image",
-     "src": "illustrations/knee-portals.svg",
-     "alt": "Schematic of the anterior right knee with the common arthroscopy portals numbered 1 to 8",
-     "caption": "Common anterior portals of a right knee (schematic, not to scale). Key in the Technique section.",
-     "kind": "illustrative"
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "acl-reconstruction",
-      "meniscus-repair",
-      "meniscal-root-repair"
-     ]
+      "id": "aana-knee",
+      "type": "textbook",
+      "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
     }
-   ]
-  },
-  {
-   "id": "anatomy",
-   "title": "Anatomy at Risk",
-   "kind": "anatomy",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "table",
-     "headers": [
-      "Structure",
-      "Where it is",
-      "Portal relevance"
-     ],
-     "rows": [
-      [
-       "Common peroneal nerve",
-       "Runs behind the biceps femoris tendon, then around the fibular neck. The biceps tendon insertion on the fibular head can be felt at 90° of flexion [ref:aana-knee|p.5]",
-       "Keep incisions, portals and retractors anterior to the biceps tendon. Posterolateral portal: 90° flexion is safe, 120° risks the nerve [ref:aana-knee|p.18]"
-      ],
-      [
-       "Tibial nerve, popliteal artery and vein",
-       "Pass between the two heads of gastrocnemius behind the capsule; from medial to lateral: nerve, artery, vein [ref:aana-knee|p.5]",
-       "Flexion increases the distance between the PCL tibial insertion and these structures [ref:aana-knee|p.5]. Posteromedial portal: 90–120° is safe, 30° is not recommended [ref:aana-knee|p.16]"
-      ],
-      [
-       "Saphenous nerve and infrapatellar branch",
-       "The nerve passes between gracilis and sartorius about 3 cm behind the medial femoral epicondyle. The infrapatellar branch runs under sartorius along the anteromedial knee and may end medial or lateral to the patellar tendon border [ref:aana-knee|p.6]",
-       "At risk with medial and posteromedial portals and all medial approaches. Use blunt dissection with a hemostat after the skin incision [ref:aana-knee|p.16]"
-      ],
-      [
-       "Intercondylar notch",
-       "Cruciates sit in the notch; blind insertion beyond skin and capsule risks injury to them [ref:aana-knee|p.5]",
-       "Point the blade towards the notch but do not insert blindly [ref:aana-knee|p.5]"
-      ]
-     ],
-     "caption": "Structures at risk during portal placement"
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Pre-operative Imaging",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Minimum: standing PA view with the knees flexed 45°, a lateral, and a Merchant (sunrise) view [ref:aana-knee|p.7].",
-      "These show degenerative change, osteochondral injury, tumours, loose bodies and patellar problems such as patella alta or baja, bipartite patella or dysplasia [ref:aana-knee|p.7].",
-      "Review the films before choosing the high anterolateral portal height: patella alta or baja changes where the inferior pole lies [ref:aana-knee|p.14].",
-      "MRI or CT depend on history, examination, plain films and response to treatment, and are covered under the specific diagnoses [ref:aana-knee|p.7]."
-     ]
-    },
-    {
-     "type": "image",
-     "alt": "Example standing PA flexion view and Merchant view — licensed image to be added",
-     "caption": "Example standing PA flexion view and Merchant view — licensed image to be added",
-     "kind": "placeholder"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Set-up Decisions",
-   "kind": "management",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Choice",
-      "Option",
-      "Points from the chapter"
-     ],
-     "rows": [
-      [
-       "Anaesthesia",
-       "General, spinal or local",
-       "Local was feasible in 92% of 400 patients; satisfaction 90% vs 97% with general. No single method can be recommended for all [ref:aana-knee|p.10]"
-      ],
-      [
-       "Leg holder vs lateral post",
-       "Holder for most cases; lateral post for cruciate surgery, patellofemoral realignment and osteochondral autograft needing deep flexion [ref:aana-knee|p.18]",
-       "Post: quick set-up, free leg movement, easy hyperflexion and figure-4; the leg can slide over the post under valgus, so an assistant presses down on the thigh. Fixed holder: risk of MCL rupture with excess valgus and limited flexion [ref:aana-knee|p.12]"
-      ],
-      [
-       "Contralateral leg",
-       "Pad or flex the hip",
-       "A holder on the non-operative leg increases peroneal nerve compression at the fibular neck and can stretch the femoral nerve if the hip is extended [ref:aana-knee|p.12]"
-      ],
-      [
-       "Tourniquet",
-       "Optional",
-       "Routine arthroscopy can be done without one. Use a wide or curved cuff, <2 h, <350 mm Hg; do not re-inflate after reperfusion [ref:aana-knee|p.13]. Author sets 300 mm Hg (250 small legs, 350 obese or hypertensive) [ref:aana-knee|p.18]"
-      ],
-      [
-       "Inflow",
-       "Gravity bags or pump",
-       "A pump gives better haemostasis and higher pressure but pumps differ: all were accurate only below 60 mm Hg. Manipulating the knee also changes intra-articular pressure [ref:aana-knee|p.8]"
-      ],
-      [
-       "Outflow",
-       "Intermittent suction",
-       "Continuous outflow uses more fluid; intermittent suction clears debris and keeps the joint distended [ref:aana-knee|p.8]"
-      ],
-      [
-       "Arthroscope",
-       "30° for most work",
-       "0° gives the smallest field; keep a 70° available for the posterior compartments. Keep the camera orientation vertical with the leg hanging [ref:aana-knee|p.8]"
-      ]
-     ],
-     "caption": "Set-up choices"
-    },
-    {
-     "type": "warning",
-     "text": "If the tourniquet or leg holder sits too low, the sterile field may be too small for a superior or posteromedial portal and the knee may need re-draping [ref:aana-knee|p.14]."
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Portals and Diagnostic Technique",
-   "kind": "technique",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "No.",
-      "Portal",
-      "Where and what it is for"
-     ],
-     "rows": [
-      [
-       "1",
-       "High anterolateral",
-       "Above the lateral joint line beside the lateral edge of the patellar tendon; inferior patellar pole at 60° flexion marks its lower limit. Standard first viewing portal for medial, lateral and patellofemoral compartments and the notch in ACL surgery [ref:aana-knee|p.14]"
-      ],
-      [
-       "2",
-       "Anteromedial",
-       "Main working portal, placed with a spinal needle. For the medial meniscus posterior horn, enter just above the anterior horn; for the lateral compartment, high enough to pass over the tibial spines [ref:aana-knee|p.15]"
-      ],
-      [
-       "3",
-       "Low anterolateral (accessory)",
-       "Just above the anterior horn of the lateral meniscus, for the lateral meniscus posterior horn when the anteromedial portal cannot reach it [ref:aana-knee|p.15]"
-      ],
-      [
-       "4",
-       "Low anteromedial (accessory)",
-       "Often used to place the femoral tunnel in ACL surgery [ref:aana-knee|p.15]"
-      ],
-      [
-       "5",
-       "Transpatellar tendon (central)",
-       "At the inferior patellar pole, split in line with the tendon fibres; useful when the anterolateral is too lateral and the anteromedial too medial [ref:aana-knee|p.15]"
-      ],
-      [
-       "6",
-       "Superomedial",
-       "3–4 cm above the superior patellar pole in line with its medial border; viewing patellofemoral tracking and lateral release. Goes through vastus medialis obliquus and may affect early quadriceps recovery [ref:aana-knee|p.15-16]"
-      ],
-      [
-       "7",
-       "Superolateral",
-       "3–4 cm above the superior pole in line with its lateral border; patellofemoral tracking and inflow [ref:aana-knee|p.16]"
-      ],
-      [
-       "8",
-       "Patellofemoral axillary",
-       "At the junction of the lateral patellar edge and anterior lateral femoral condyle; suggested for expected lateral compartment pathology (popliteal hiatus, lateral gutter) [ref:aana-knee|p.15]"
-      ]
-     ],
-     "caption": "Anterior portals of the right knee (see figure in Overview)"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "A 2-portal technique (inflow through the sheath) allowed faster return to activity and quadriceps strength than a 3-portal technique in one study [ref:aana-knee|p.14].",
-      "Vertical portal incisions allow extension if the first position is too high or low; horizontal is a surgeon preference [ref:aana-knee|p.14]."
-     ]
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Posteromedial portal",
-       "detail": "Camera in the high anterolateral portal, pass into the notch between the medial femoral condyle and PCL. Replace the camera with a blunt trocar and advance into the posteromedial compartment at 45–60° flexion, keeping the index finger on the shaft. Needle about 2 cm above and 1 cm behind the medial femoral epicondyle at 90° flexion, aimed at the posterior notch. Skin incision, blunt hemostat dissection, then cannula along the needle track [ref:aana-knee|p.16-17]"
-      },
-      {
-       "title": "Posterolateral portal",
-       "detail": "Camera in the anteromedial portal, pass between the ACL and lateral femoral condyle. Needle about 2 cm above the lateral femoral epicondyle and in front of the biceps femoris, aimed at the camera tip, then incision and cannula [ref:aana-knee|p.18]"
-      },
-      {
-       "title": "If the notch is too tight",
-       "detail": "A limited inferior medial notchplasty can help, taking care not to damage the PCL [ref:aana-knee|p.16]"
-      }
-     ],
-     "title": "Posterior portals"
-    },
-    {
-     "type": "flowchart",
-     "title": "Systematic diagnostic examination (author's routine)",
-     "root": {
-      "label": "Check initials; examine under anaesthesia: range of motion and ligament stability",
-      "tone": "action",
-      "branches": [
-       {
-        "label": "then",
-        "node": {
-         "label": "Tourniquet, drape, time-out, then horizontal high anterolateral portal",
-         "tone": "action",
-         "branches": [
-          {
-           "label": "then",
-           "node": {
-            "label": "Suprapatellar pouch → lateral gutter → patellofemoral joint (flex and extend) → medial gutter",
-            "tone": "default",
-            "branches": [
-             {
-              "label": "then",
-              "node": {
-               "label": "Medial compartment with gentle valgus: posterior horn, body and anterior horn of the medial meniscus, then medial femoral condyle cartilage",
-               "tone": "default",
-               "branches": [
-                {
-                 "label": "then",
-                 "node": {
-                  "label": "Notch: ACL and PCL. Figure-4 position: lateral compartment, posterior horn, body and anterior horn of the lateral meniscus",
-                  "tone": "default",
-                  "branches": [
-                   {
-                    "label": "then",
-                    "node": {
-                     "label": "Anteromedial working portal (needle first); probe each structure",
-                     "tone": "action",
-                     "branches": [
-                      {
-                       "label": "then",
-                       "node": {
-                        "label": "Posterior compartments through the notch: posteromedial, then posterolateral",
-                        "tone": "decision",
-                        "note": "Looks for flipped meniscal fragments and loose bodies"
-                       }
-                      }
-                     ]
-                    }
-                   }
-                  ]
-                 }
-                }
-               ]
-              }
-             }
-            ]
-           }
-          }
-         ]
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Safe knee arthroscopy depends on three things done well before any pathology is treated: correct positioning, accurate portal placement and a systematic diagnostic routine [ref:aana-knee|p.11/14/18]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Start with a high anterolateral viewing portal, then create working portals under direct vision with a spinal needle [ref:aana-knee|p.14-15].",
+            "The common peroneal nerve and the saphenous nerve with its infrapatellar branch are the nerves most at risk from portals [ref:aana-knee|p.5/6].",
+            "Examine the posterior compartments through the notch in every knee, so a flipped meniscal fragment or loose body is not missed (author's practice) [ref:aana-knee|p.19-20].",
+            "Check the surgeon's initials on the correct knee before and after draping, and plan in advance for conversion to ACL, meniscal repair or osteochondral procedures so repeat prepping is not needed [ref:aana-knee|p.14]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "image",
+          "src": "illustrations/knee-portals.svg",
+          "alt": "Schematic of the anterior right knee with the common arthroscopy portals numbered 1 to 8",
+          "caption": "Common anterior portals of a right knee (schematic, not to scale). Key in the Technique section.",
+          "kind": "illustrative"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "acl-reconstruction",
+            "meniscus-repair",
+            "meniscal-root-repair"
+          ]
         }
-       }
       ]
-     },
-     "source": "AANA Knee, Ch. 1, pp.18-20"
     },
     {
-     "type": "pearl",
-     "text": "A thick ligamentum mucosum can hide the ACL. Pass the camera gently over it for a close view of the medial surface of the lateral femoral condyle [ref:aana-knee|p.19].",
-     "title": "Tip"
+      "id": "anatomy",
+      "title": "Anatomy at Risk",
+      "kind": "anatomy",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Where it is",
+            "Portal relevance"
+          ],
+          "rows": [
+            [
+              "Common peroneal nerve",
+              "Runs behind the biceps femoris tendon, then around the fibular neck. The biceps tendon insertion on the fibular head can be felt at 90° of flexion [ref:aana-knee|p.5]",
+              "Keep incisions, portals and retractors anterior to the biceps tendon. Posterolateral portal: 90° flexion is safe, 120° risks the nerve [ref:aana-knee|p.18]"
+            ],
+            [
+              "Tibial nerve, popliteal artery and vein",
+              "Pass between the two heads of gastrocnemius behind the capsule; from medial to lateral: nerve, artery, vein [ref:aana-knee|p.5]",
+              "Flexion increases the distance between the PCL tibial insertion and these structures [ref:aana-knee|p.5]. Posteromedial portal: 90–120° is safe, 30° is not recommended [ref:aana-knee|p.16]"
+            ],
+            [
+              "Saphenous nerve and infrapatellar branch",
+              "The nerve passes between gracilis and sartorius about 3 cm behind the medial femoral epicondyle. The infrapatellar branch runs under sartorius along the anteromedial knee and may end medial or lateral to the patellar tendon border [ref:aana-knee|p.6]",
+              "At risk with medial and posteromedial portals and all medial approaches. Use blunt dissection with a hemostat after the skin incision [ref:aana-knee|p.16]"
+            ],
+            [
+              "Intercondylar notch",
+              "Cruciates sit in the notch; blind insertion beyond skin and capsule risks injury to them [ref:aana-knee|p.5]",
+              "Point the blade towards the notch but do not insert blindly [ref:aana-knee|p.5]"
+            ]
+          ],
+          "caption": "Structures at risk during portal placement"
+        }
+      ]
     },
     {
-     "type": "bullets",
-     "items": [
-      "Use the smallest, least aggressive shaver or burr that does the job, never shave blindly and always keep the working side of the shaver in view [ref:aana-knee|p.8].",
-      "Close portals with nylon, inject local anaesthetic (author: 30 mL of 0.5% bupivacaine), deflate the tourniquet and confirm a warm pink foot [ref:aana-knee|p.20]."
-     ],
-     "title": "Instrument and closure points"
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications and Pitfalls",
-   "kind": "complications",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "complications",
-     "items": [
-      {
-       "name": "Nerve injury from portals",
-       "definition": "Common peroneal, saphenous or its infrapatellar branch, or tibial nerve damage.",
-       "riskFactors": [
-        "Posterolateral portal at 120° flexion [ref:aana-knee|p.18]",
-        "Posteromedial portal at 30° flexion [ref:aana-knee|p.16]",
-        "Sharp obturator through the posterior capsule [ref:aana-knee|p.17]"
-       ],
-       "prevention": [
-        "Needle first, then blunt dissection [ref:aana-knee|p.16]",
-        "Portals anterior to the biceps tendon [ref:aana-knee|p.5]"
-       ]
-      },
-      {
-       "name": "Positioning injuries",
-       "definition": "Peroneal nerve compression or femoral nerve stretch from a holder on the non-operative leg; MCL rupture from excess valgus in a fixed holder; rare femur fracture with leg holders.",
-       "prevention": [
-        "Pad the opposite leg and keep the hip flexed [ref:aana-knee|p.12]",
-        "Control valgus stress; loosen or remove the holder under the drapes if it limits the procedure [ref:aana-knee|p.12-13]"
-       ]
-      },
-      {
-       "name": "Iatrogenic cartilage injury",
-       "definition": "Scuffing of femoral or patellar cartilage by sheath, trocar or burr.",
-       "prevention": [
-        "Blunt obturator, avoid blind insertion beyond the capsule [ref:aana-knee|p.5/19]",
-        "Keep the working end of the shaver or burr in view [ref:aana-knee|p.8]"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "pending",
-     "note": "Post-operative protocol depends on the procedure performed; see the specific topic. The surgeon's protocol takes precedence."
-    }
-   ]
-  },
-  {
-   "id": "evidence",
-   "title": "Evidence & References",
-   "kind": "evidence",
-   "order": 8,
-   "blocks": [
-    {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "AANA Knee, Ch. 1",
-     "text": "Set-up, portal and diagnostic recommendations in this topic are the chapter author's technique and cited studies, not a guideline.",
-     "refIds": [
-      "aana-knee"
-     ]
+      "id": "investigations",
+      "title": "Pre-operative Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Minimum: standing PA view with the knees flexed 45°, a lateral, and a Merchant (sunrise) view [ref:aana-knee|p.7].",
+            "These show degenerative change, osteochondral injury, tumours, loose bodies and patellar problems such as patella alta or baja, bipartite patella or dysplasia [ref:aana-knee|p.7].",
+            "Review the films before choosing the high anterolateral portal height: patella alta or baja changes where the inferior pole lies [ref:aana-knee|p.14].",
+            "MRI or CT depend on history, examination, plain films and response to treatment, and are covered under the specific diagnoses [ref:aana-knee|p.7]."
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Example standing PA flexion view and Merchant view — licensed image to be added",
+          "caption": "Example standing PA flexion view and Merchant view — licensed image to be added",
+          "kind": "placeholder"
+        }
+      ]
     },
     {
-     "type": "link",
-     "label": "ISAKOS (arthroscopy and sports medicine resources)",
-     "url": "https://www.isakos.com",
-     "note": "Portal link only; content not summarised here."
+      "id": "management",
+      "title": "Set-up Decisions",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Choice",
+            "Option",
+            "Points from the chapter"
+          ],
+          "rows": [
+            [
+              "Anaesthesia",
+              "General, spinal or local",
+              "Local was feasible in 92% of 400 patients; satisfaction 90% vs 97% with general. No single method can be recommended for all [ref:aana-knee|p.10]"
+            ],
+            [
+              "Leg holder vs lateral post",
+              "Holder for most cases; lateral post for cruciate surgery, patellofemoral realignment and osteochondral autograft needing deep flexion [ref:aana-knee|p.18]",
+              "Post: quick set-up, free leg movement, easy hyperflexion and figure-4; the leg can slide over the post under valgus, so an assistant presses down on the thigh. Fixed holder: risk of MCL rupture with excess valgus and limited flexion [ref:aana-knee|p.12]"
+            ],
+            [
+              "Contralateral leg",
+              "Pad or flex the hip",
+              "A holder on the non-operative leg increases peroneal nerve compression at the fibular neck and can stretch the femoral nerve if the hip is extended [ref:aana-knee|p.12]"
+            ],
+            [
+              "Tourniquet",
+              "Optional",
+              "Routine arthroscopy can be done without one. Use a wide or curved cuff, <2 h, <350 mm Hg; do not re-inflate after reperfusion [ref:aana-knee|p.13]. Author sets 300 mm Hg (250 small legs, 350 obese or hypertensive) [ref:aana-knee|p.18]"
+            ],
+            [
+              "Inflow",
+              "Gravity bags or pump",
+              "A pump gives better haemostasis and higher pressure but pumps differ: all were accurate only below 60 mm Hg. Manipulating the knee also changes intra-articular pressure [ref:aana-knee|p.8]"
+            ],
+            [
+              "Outflow",
+              "Intermittent suction",
+              "Continuous outflow uses more fluid; intermittent suction clears debris and keeps the joint distended [ref:aana-knee|p.8]"
+            ],
+            [
+              "Arthroscope",
+              "30° for most work",
+              "0° gives the smallest field; keep a 70° available for the posterior compartments. Keep the camera orientation vertical with the leg hanging [ref:aana-knee|p.8]"
+            ]
+          ],
+          "caption": "Set-up choices"
+        },
+        {
+          "type": "warning",
+          "text": "If the tourniquet or leg holder sits too low, the sterile field may be too small for a superior or posteromedial portal and the knee may need re-draping [ref:aana-knee|p.14]."
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Portals and Diagnostic Technique",
+      "kind": "technique",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "figures/book/knee-three-portals.webp",
+          "alt": "Three-portal placement of the knee",
+          "caption": "Fig 26-6. Three-portal placement: LP lateral, MP medial, AMP anteromedial portal. [ref:aana-knee|p.364]",
+          "kind": "book"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "No.",
+            "Portal",
+            "Where and what it is for"
+          ],
+          "rows": [
+            [
+              "1",
+              "High anterolateral",
+              "Above the lateral joint line beside the lateral edge of the patellar tendon; inferior patellar pole at 60° flexion marks its lower limit. Standard first viewing portal for medial, lateral and patellofemoral compartments and the notch in ACL surgery [ref:aana-knee|p.14]"
+            ],
+            [
+              "2",
+              "Anteromedial",
+              "Main working portal, placed with a spinal needle. For the medial meniscus posterior horn, enter just above the anterior horn; for the lateral compartment, high enough to pass over the tibial spines [ref:aana-knee|p.15]"
+            ],
+            [
+              "3",
+              "Low anterolateral (accessory)",
+              "Just above the anterior horn of the lateral meniscus, for the lateral meniscus posterior horn when the anteromedial portal cannot reach it [ref:aana-knee|p.15]"
+            ],
+            [
+              "4",
+              "Low anteromedial (accessory)",
+              "Often used to place the femoral tunnel in ACL surgery [ref:aana-knee|p.15]"
+            ],
+            [
+              "5",
+              "Transpatellar tendon (central)",
+              "At the inferior patellar pole, split in line with the tendon fibres; useful when the anterolateral is too lateral and the anteromedial too medial [ref:aana-knee|p.15]"
+            ],
+            [
+              "6",
+              "Superomedial",
+              "3–4 cm above the superior patellar pole in line with its medial border; viewing patellofemoral tracking and lateral release. Goes through vastus medialis obliquus and may affect early quadriceps recovery [ref:aana-knee|p.15-16]"
+            ],
+            [
+              "7",
+              "Superolateral",
+              "3–4 cm above the superior pole in line with its lateral border; patellofemoral tracking and inflow [ref:aana-knee|p.16]"
+            ],
+            [
+              "8",
+              "Patellofemoral axillary",
+              "At the junction of the lateral patellar edge and anterior lateral femoral condyle; suggested for expected lateral compartment pathology (popliteal hiatus, lateral gutter) [ref:aana-knee|p.15]"
+            ]
+          ],
+          "caption": "Anterior portals of the right knee (see figure in Overview)"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A 2-portal technique (inflow through the sheath) allowed faster return to activity and quadriceps strength than a 3-portal technique in one study [ref:aana-knee|p.14].",
+            "Vertical portal incisions allow extension if the first position is too high or low; horizontal is a surgeon preference [ref:aana-knee|p.14]."
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Posteromedial portal",
+              "detail": "Camera in the high anterolateral portal, pass into the notch between the medial femoral condyle and PCL. Replace the camera with a blunt trocar and advance into the posteromedial compartment at 45–60° flexion, keeping the index finger on the shaft. Needle about 2 cm above and 1 cm behind the medial femoral epicondyle at 90° flexion, aimed at the posterior notch. Skin incision, blunt hemostat dissection, then cannula along the needle track [ref:aana-knee|p.16-17]"
+            },
+            {
+              "title": "Posterolateral portal",
+              "detail": "Camera in the anteromedial portal, pass between the ACL and lateral femoral condyle. Needle about 2 cm above the lateral femoral epicondyle and in front of the biceps femoris, aimed at the camera tip, then incision and cannula [ref:aana-knee|p.18]"
+            },
+            {
+              "title": "If the notch is too tight",
+              "detail": "A limited inferior medial notchplasty can help, taking care not to damage the PCL [ref:aana-knee|p.16]"
+            }
+          ],
+          "title": "Posterior portals"
+        },
+        {
+          "type": "flowchart",
+          "title": "Systematic diagnostic examination (author's routine)",
+          "root": {
+            "label": "Check initials; examine under anaesthesia: range of motion and ligament stability",
+            "tone": "action",
+            "branches": [
+              {
+                "label": "then",
+                "node": {
+                  "label": "Tourniquet, drape, time-out, then horizontal high anterolateral portal",
+                  "tone": "action",
+                  "branches": [
+                    {
+                      "label": "then",
+                      "node": {
+                        "label": "Suprapatellar pouch → lateral gutter → patellofemoral joint (flex and extend) → medial gutter",
+                        "tone": "default",
+                        "branches": [
+                          {
+                            "label": "then",
+                            "node": {
+                              "label": "Medial compartment with gentle valgus: posterior horn, body and anterior horn of the medial meniscus, then medial femoral condyle cartilage",
+                              "tone": "default",
+                              "branches": [
+                                {
+                                  "label": "then",
+                                  "node": {
+                                    "label": "Notch: ACL and PCL. Figure-4 position: lateral compartment, posterior horn, body and anterior horn of the lateral meniscus",
+                                    "tone": "default",
+                                    "branches": [
+                                      {
+                                        "label": "then",
+                                        "node": {
+                                          "label": "Anteromedial working portal (needle first); probe each structure",
+                                          "tone": "action",
+                                          "branches": [
+                                            {
+                                              "label": "then",
+                                              "node": {
+                                                "label": "Posterior compartments through the notch: posteromedial, then posterolateral",
+                                                "tone": "decision",
+                                                "note": "Looks for flipped meniscal fragments and loose bodies"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "source": "AANA Knee, Ch. 1, pp.18-20"
+        },
+        {
+          "type": "pearl",
+          "text": "A thick ligamentum mucosum can hide the ACL. Pass the camera gently over it for a close view of the medial surface of the lateral femoral condyle [ref:aana-knee|p.19].",
+          "title": "Tip"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Use the smallest, least aggressive shaver or burr that does the job, never shave blindly and always keep the working side of the shaver in view [ref:aana-knee|p.8].",
+            "Close portals with nylon, inject local anaesthetic (author: 30 mL of 0.5% bupivacaine), deflate the tourniquet and confirm a warm pink foot [ref:aana-knee|p.20]."
+          ],
+          "title": "Instrument and closure points"
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications and Pitfalls",
+      "kind": "complications",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "complications",
+          "items": [
+            {
+              "name": "Nerve injury from portals",
+              "definition": "Common peroneal, saphenous or its infrapatellar branch, or tibial nerve damage.",
+              "riskFactors": [
+                "Posterolateral portal at 120° flexion [ref:aana-knee|p.18]",
+                "Posteromedial portal at 30° flexion [ref:aana-knee|p.16]",
+                "Sharp obturator through the posterior capsule [ref:aana-knee|p.17]"
+              ],
+              "prevention": [
+                "Needle first, then blunt dissection [ref:aana-knee|p.16]",
+                "Portals anterior to the biceps tendon [ref:aana-knee|p.5]"
+              ]
+            },
+            {
+              "name": "Positioning injuries",
+              "definition": "Peroneal nerve compression or femoral nerve stretch from a holder on the non-operative leg; MCL rupture from excess valgus in a fixed holder; rare femur fracture with leg holders.",
+              "prevention": [
+                "Pad the opposite leg and keep the hip flexed [ref:aana-knee|p.12]",
+                "Control valgus stress; loosen or remove the holder under the drapes if it limits the procedure [ref:aana-knee|p.12-13]"
+              ]
+            },
+            {
+              "name": "Iatrogenic cartilage injury",
+              "definition": "Scuffing of femoral or patellar cartilage by sheath, trocar or burr.",
+              "prevention": [
+                "Blunt obturator, avoid blind insertion beyond the capsule [ref:aana-knee|p.5/19]",
+                "Keep the working end of the shaver or burr in view [ref:aana-knee|p.8]"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "pending",
+          "note": "Post-operative protocol depends on the procedure performed; see the specific topic. The surgeon's protocol takes precedence."
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 8,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "AANA Knee, Ch. 1",
+          "text": "Set-up, portal and diagnostic recommendations in this topic are the chapter author's technique and cited studies, not a guideline.",
+          "refIds": [
+            "aana-knee"
+          ]
+        },
+        {
+          "type": "link",
+          "label": "ISAKOS (arthroscopy and sports medicine resources)",
+          "url": "https://www.isakos.com",
+          "note": "Portal link only; content not summarised here."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

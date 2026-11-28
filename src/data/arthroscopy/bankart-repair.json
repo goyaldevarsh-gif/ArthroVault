@@ -1,272 +1,286 @@
 {
- "id": "bankart-repair",
- "title": "Arthroscopic Bankart Repair",
- "shortTitle": "Bankart Repair",
- "category": "arthroscopy",
- "joint": "shoulder",
- "group": "Shoulder",
- "description": "Anterior shoulder instability: who to stabilise, examination, imaging for bone loss, portals, repair steps with remplissage, rehabilitation and recurrence risk.",
- "tags": [
-  "Bankart",
-  "shoulder dislocation",
-  "anterior instability",
-  "labral repair",
-  "Hill-Sachs",
-  "remplissage",
-  "apprehension",
-  "glenoid bone loss",
-  "ISIS"
- ],
- "illustration": "illustrations/shoulder-arthroscopy.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "aana-shoulder",
-   "type": "textbook",
-   "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
-   "year": 2016,
-   "verified": true,
-   "note": "Checked against the copyright page of your copy."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "bankart-repair",
+  "title": "Arthroscopic Bankart Repair",
+  "shortTitle": "Bankart Repair",
+  "category": "arthroscopy",
+  "joint": "shoulder",
+  "group": "Shoulder",
+  "description": "Anterior shoulder instability: who to stabilise, examination, imaging for bone loss, portals, repair steps with remplissage, rehabilitation and recurrence risk.",
+  "tags": [
+    "Bankart",
+    "shoulder dislocation",
+    "anterior instability",
+    "labral repair",
+    "Hill-Sachs",
+    "remplissage",
+    "apprehension",
+    "glenoid bone loss",
+    "ISIS"
+  ],
+  "illustration": "illustrations/shoulder-arthroscopy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Arthroscopic Bankart repair restores the anteroinferior labrum and retensions the inferior glenohumeral ligament. Results are less reliable when there is significant glenoid or humeral bone loss [ref:aana-shoulder|p.13-14]."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Indications: recurrent subluxation or dislocation despite conservative care; first-time dislocation in a high-risk patient; instability with a cuff tear [ref:aana-shoulder|p.13].",
-      "Controversial: significant bone loss, HAGL lesion, age <22, male contact athletes [ref:aana-shoulder|p.13-14].",
-      "One RCT quoted in the chapter (Mohtadi) found failure of 22% arthroscopic vs 11% open stabilisation [ref:aana-shoulder|p.14].",
-      "Recurrent instability is the commonest complication; the instability severity index score helps decide [ref:aana-shoulder|p.26]."
-     ],
-     "title": "Key points"
+      "id": "aana-shoulder",
+      "type": "textbook",
+      "citation": "Ryu RKN, Angelo RL, Abrams JS, eds. The Shoulder: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
     }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "tests",
-     "tests": [
-      {
-       "name": "Apprehension test",
-       "purpose": "Reproduce anterior instability.",
-       "howTo": "Arm at 90° abduction and 90° elbow flexion; progressively externally rotate with gentle anterior force.",
-       "positive": "Apprehension (not just pain) that the shoulder will dislocate.",
-       "significance": "Suggests anterior instability [ref:aana-shoulder|p.14].",
-       "limitations": "Pain alone is less specific."
-      },
-      {
-       "name": "Relocation test",
-       "purpose": "Confirm anterior instability.",
-       "howTo": "In the apprehension position, apply a posterior force to the humeral head.",
-       "positive": "Apprehension is relieved.",
-       "significance": "Supports anterior instability [ref:aana-shoulder|p.14].",
-       "limitations": "Best interpreted together with apprehension."
-      },
-      {
-       "name": "Load-and-shift and sulcus sign",
-       "purpose": "Grade translation and laxity.",
-       "howTo": "Translate the head anteriorly and posteriorly with the scapula steadied; pull the arm down for the sulcus sign.",
-       "positive": "Increased translation; a sulcus below the acromion.",
-       "significance": "Documents laxity; compare with the other side [ref:aana-shoulder|p.14-16].",
-       "limitations": "Easier and more reliable under anaesthesia."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "Investigations & Imaging",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Radiographs: AP, glenoid (Grashey), scapular Y and axillary views; Stryker notch view for Hill-Sachs; West Point view for the anteroinferior glenoid rim [ref:aana-shoulder|p.15].",
-      "MRI or MR arthrography for labrum, cuff and glenoid; CT when bone loss is suspected [ref:aana-shoulder|p.15-16]."
-     ]
-    },
-    {
-     "type": "image",
-     "alt": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
-     "caption": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
-     "kind": "placeholder"
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Surgical Technique",
-   "kind": "technique",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Lateral decubitus with the glenoid parallel to the floor gives access to the inferior quadrant and allows distraction; in the beach chair the weight of the arm makes retensioning the IGHL harder [ref:aana-shoulder|p.16]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Portal",
-      "Where",
-      "Use"
-     ],
-     "rows": [
-      [
-       "Posterior (viewing)",
-       "About 2 cm inferior to the posterolateral acromion, slightly lateral to the usual posterior portal",
-       "Views anteromedially without levering on the glenoid"
-      ],
-      [
-       "Anterosuperior",
-       "In the rotator interval just behind the biceps",
-       "Viewing anteroinferior work; suture shuttling"
-      ],
-      [
-       "Anteroinferior",
-       "Lateral to the coracoid, above subscapularis",
-       "Anchor placement in the anteroinferior glenoid"
-      ],
-      [
-       "Accessory posterior (6 o'clock)",
-       "Posterior and lateral to the standard posterior portal",
-       "Posteroinferior anchor; protect the axillary nerve"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Arthroscopic Bankart repair restores the anteroinferior labrum and retensions the inferior glenohumeral ligament. Results are less reliable when there is significant glenoid or humeral bone loss [ref:aana-shoulder|p.13-14]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Indications: recurrent subluxation or dislocation despite conservative care; first-time dislocation in a high-risk patient; instability with a cuff tear [ref:aana-shoulder|p.13].",
+            "Controversial: significant bone loss, HAGL lesion, age <22, male contact athletes [ref:aana-shoulder|p.13-14].",
+            "One RCT quoted in the chapter (Mohtadi) found failure of 22% arthroscopic vs 11% open stabilisation [ref:aana-shoulder|p.14].",
+            "Recurrent instability is the commonest complication; the instability severity index score helps decide [ref:aana-shoulder|p.26]."
+          ],
+          "title": "Key points"
+        }
       ]
-     ],
-     "caption": "Portals [ref:aana-shoulder|p.16-18]"
     },
     {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Examination under anaesthesia",
-       "detail": "Range of motion, load-and-shift, sulcus sign, compared with the other side [ref:aana-shoulder|p.16]"
-      },
-      {
-       "title": "Diagnostic arthroscopy",
-       "detail": "Full survey; assess Hill-Sachs and glenoid track; view anteroinferior pathology from the anterosuperior portal [ref:aana-shoulder|p.18]"
-      },
-      {
-       "title": "Mobilise",
-       "detail": "Free the capsulolabral tissue until the subscapularis belly is visible; follow the lesion past 6 o'clock; avoid burring the glenoid neck [ref:aana-shoulder|p.18]"
-      },
-      {
-       "title": "Posteroinferior anchor",
-       "detail": "Through the accessory portal to retension the posterior band of the IGHL [ref:aana-shoulder|p.20]"
-      },
-      {
-       "title": "Remplissage if needed",
-       "detail": "Anchor in the Hill-Sachs with sutures through infraspinatus and posterior capsule; tie after the anterior repair [ref:aana-shoulder|p.20-22]"
-      },
-      {
-       "title": "Anteroinferior anchors",
-       "detail": "Anchors on the articular margin; take capsule inferior to the anchor to create a superior shift; add middle and superior anchors [ref:aana-shoulder|p.22-25]"
-      }
-     ],
-     "title": "Repair steps (AANA Ch. 2)"
+      "id": "clinical",
+      "title": "Clinical Evaluation",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "tests",
+          "tests": [
+            {
+              "name": "Apprehension test",
+              "purpose": "Reproduce anterior instability.",
+              "howTo": "Arm at 90° abduction and 90° elbow flexion; progressively externally rotate with gentle anterior force.",
+              "positive": "Apprehension (not just pain) that the shoulder will dislocate.",
+              "significance": "Suggests anterior instability [ref:aana-shoulder|p.14].",
+              "limitations": "Pain alone is less specific."
+            },
+            {
+              "name": "Relocation test",
+              "purpose": "Confirm anterior instability.",
+              "howTo": "In the apprehension position, apply a posterior force to the humeral head.",
+              "positive": "Apprehension is relieved.",
+              "significance": "Supports anterior instability [ref:aana-shoulder|p.14].",
+              "limitations": "Best interpreted together with apprehension."
+            },
+            {
+              "name": "Load-and-shift and sulcus sign",
+              "purpose": "Grade translation and laxity.",
+              "howTo": "Translate the head anteriorly and posteriorly with the scapula steadied; pull the arm down for the sulcus sign.",
+              "positive": "Increased translation; a sulcus below the acromion.",
+              "significance": "Documents laxity; compare with the other side [ref:aana-shoulder|p.14-16].",
+              "limitations": "Easier and more reliable under anaesthesia."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "pearl",
-     "text": "Rotator interval closure adds tension but is not for overhead throwers because it costs terminal external rotation [ref:aana-shoulder|p.28].",
-     "title": "Interval closure"
+      "id": "investigations",
+      "title": "Investigations & Imaging",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Radiographs: AP, glenoid (Grashey), scapular Y and axillary views; Stryker notch view for Hill-Sachs; West Point view for the anteroinferior glenoid rim [ref:aana-shoulder|p.15].",
+            "MRI or MR arthrography for labrum, cuff and glenoid; CT when bone loss is suspected [ref:aana-shoulder|p.15-16]."
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
+          "caption": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
+          "kind": "placeholder"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Surgical Technique",
+      "kind": "technique",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "figures/book/bankart-portals.webp",
+          "alt": "Skin marking of Bankart portals",
+          "caption": "Fig 2-1. Portals commonly used for arthroscopic Bankart repair: P posterior, AS anterosuperior, AI anteroinferior, AP accessory posterior. [ref:aana-shoulder|p.17]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/revision-bankart-portals.webp",
+          "alt": "Portal diagram for revision stabilisation",
+          "caption": "Fig 4-3. Revision stabilisation: standard posterior viewing portal, rotator-interval anterosuperior portal, trans-cuff 5 o'clock portal, posteroinferior 7 o'clock portal. [ref:aana-shoulder|p.43]",
+          "kind": "book"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lateral decubitus with the glenoid parallel to the floor gives access to the inferior quadrant and allows distraction; in the beach chair the weight of the arm makes retensioning the IGHL harder [ref:aana-shoulder|p.16]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Portal",
+            "Where",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Posterior (viewing)",
+              "About 2 cm inferior to the posterolateral acromion, slightly lateral to the usual posterior portal",
+              "Views anteromedially without levering on the glenoid"
+            ],
+            [
+              "Anterosuperior",
+              "In the rotator interval just behind the biceps",
+              "Viewing anteroinferior work; suture shuttling"
+            ],
+            [
+              "Anteroinferior",
+              "Lateral to the coracoid, above subscapularis",
+              "Anchor placement in the anteroinferior glenoid"
+            ],
+            [
+              "Accessory posterior (6 o'clock)",
+              "Posterior and lateral to the standard posterior portal",
+              "Posteroinferior anchor; protect the axillary nerve"
+            ]
+          ],
+          "caption": "Portals [ref:aana-shoulder|p.16-18]"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Examination under anaesthesia",
+              "detail": "Range of motion, load-and-shift, sulcus sign, compared with the other side [ref:aana-shoulder|p.16]"
+            },
+            {
+              "title": "Diagnostic arthroscopy",
+              "detail": "Full survey; assess Hill-Sachs and glenoid track; view anteroinferior pathology from the anterosuperior portal [ref:aana-shoulder|p.18]"
+            },
+            {
+              "title": "Mobilise",
+              "detail": "Free the capsulolabral tissue until the subscapularis belly is visible; follow the lesion past 6 o'clock; avoid burring the glenoid neck [ref:aana-shoulder|p.18]"
+            },
+            {
+              "title": "Posteroinferior anchor",
+              "detail": "Through the accessory portal to retension the posterior band of the IGHL [ref:aana-shoulder|p.20]"
+            },
+            {
+              "title": "Remplissage if needed",
+              "detail": "Anchor in the Hill-Sachs with sutures through infraspinatus and posterior capsule; tie after the anterior repair [ref:aana-shoulder|p.20-22]"
+            },
+            {
+              "title": "Anteroinferior anchors",
+              "detail": "Anchors on the articular margin; take capsule inferior to the anchor to create a superior shift; add middle and superior anchors [ref:aana-shoulder|p.22-25]"
+            }
+          ],
+          "title": "Repair steps (AANA Ch. 2)"
+        },
+        {
+          "type": "pearl",
+          "text": "Rotator interval closure adds tension but is not for overhead throwers because it costs terminal external rotation [ref:aana-shoulder|p.28].",
+          "title": "Interval closure"
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Recurrent instability: risk rises with young age, bone loss, contact sport, ligamentous laxity and male sex [ref:aana-shoulder|p.26].",
+            "Later trauma can fracture the glenoid through old anchor holes; glenoid cysts complicate revision [ref:aana-shoulder|p.26-27]."
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "rotator-cuff-repair",
+            "slap-repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Week 0–1",
+              "exercises": [
+                "Sling",
+                "Elbow, wrist and grip",
+                "Scapular posture"
+              ]
+            },
+            {
+              "phase": "Weeks 2–5",
+              "exercises": [
+                "Pendulums",
+                "Scapular retraction",
+                "Assisted external rotation to 20° with the elbow at the side"
+              ]
+            },
+            {
+              "phase": "Weeks 5–8",
+              "rom": "Forward flexion to 150°, external rotation at the side to 40°",
+              "exercises": [
+                "Scapular stabilising",
+                "Core strength",
+                "Wean from sling"
+              ]
+            },
+            {
+              "phase": "Weeks 8–12",
+              "rom": "Approach terminal elevation; external rotation to 50°",
+              "exercises": [
+                "Rotator cuff strengthening"
+              ]
+            },
+            {
+              "phase": "Weeks 12–16 onwards",
+              "exercises": [
+                "Sport-specific motion and closed-chain work",
+                "Graded loading; contact and overhead throwing as healing matures"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Chapter authors' protocol [ref:aana-shoulder|p.26-27]. Follow the operating surgeon's instructions.",
+          "title": "Protocol source"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "Recurrent instability: risk rises with young age, bone loss, contact sport, ligamentous laxity and male sex [ref:aana-shoulder|p.26].",
-      "Later trauma can fracture the glenoid through old anchor holes; glenoid cysts complicate revision [ref:aana-shoulder|p.26-27]."
-     ]
-    },
-    {
-     "type": "related",
-     "topicIds": [
-      "rotator-cuff-repair",
-      "slap-repair"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Week 0–1",
-       "exercises": [
-        "Sling",
-        "Elbow, wrist and grip",
-        "Scapular posture"
-       ]
-      },
-      {
-       "phase": "Weeks 2–5",
-       "exercises": [
-        "Pendulums",
-        "Scapular retraction",
-        "Assisted external rotation to 20° with the elbow at the side"
-       ]
-      },
-      {
-       "phase": "Weeks 5–8",
-       "rom": "Forward flexion to 150°, external rotation at the side to 40°",
-       "exercises": [
-        "Scapular stabilising",
-        "Core strength",
-        "Wean from sling"
-       ]
-      },
-      {
-       "phase": "Weeks 8–12",
-       "rom": "Approach terminal elevation; external rotation to 50°",
-       "exercises": [
-        "Rotator cuff strengthening"
-       ]
-      },
-      {
-       "phase": "Weeks 12–16 onwards",
-       "exercises": [
-        "Sport-specific motion and closed-chain work",
-        "Graded loading; contact and overhead throwing as healing matures"
-       ]
-      }
-     ]
-    },
-    {
-     "type": "warning",
-     "text": "Chapter authors' protocol [ref:aana-shoulder|p.26-27]. Follow the operating surgeon's instructions.",
-     "title": "Protocol source"
-    }
-   ]
-  }
- ]
+  ]
 }

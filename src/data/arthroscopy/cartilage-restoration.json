@@ -1,307 +1,314 @@
 {
- "id": "cartilage-restoration",
- "title": "Cartilage Defects: Marrow Stimulation (Microfracture)",
- "shortTitle": "Cartilage restoration",
- "category": "arthroscopy",
- "joint": "knee",
- "group": "Knee",
- "description": "Focal knee cartilage defects: history, imaging, who is a candidate for microfracture or nanofracture, step-by-step technique, scaffold augmentation, complications and rehabilitation timelines for femoral and patellofemoral lesions.",
- "tags": [
-  "cartilage",
-  "microfracture",
-  "nanofracture",
-  "marrow stimulation",
-  "MASS",
-  "chondral defect",
-  "calcified cartilage",
-  "rehabilitation"
- ],
- "illustration": "illustrations/knee-anatomy.svg",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "aana-knee",
-   "type": "textbook",
-   "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
-   "year": 2016,
-   "verified": true,
-   "note": "Checked against the copyright page of your copy."
-  }
- ],
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "cartilage-restoration",
+  "title": "Cartilage Defects: Marrow Stimulation (Microfracture)",
+  "shortTitle": "Cartilage restoration",
+  "category": "arthroscopy",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "Focal knee cartilage defects: history, imaging, who is a candidate for microfracture or nanofracture, step-by-step technique, scaffold augmentation, complications and rehabilitation timelines for femoral and patellofemoral lesions.",
+  "tags": [
+    "cartilage",
+    "microfracture",
+    "nanofracture",
+    "marrow stimulation",
+    "MASS",
+    "chondral defect",
+    "calcified cartilage",
+    "rehabilitation"
+  ],
+  "illustration": "illustrations/knee-anatomy.svg",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Cartilage does not repair itself well. Marrow stimulation breaks through the subchondral plate so marrow cells and growth factors form a clot in the defect that turns into fibrohyaline repair tissue [ref:aana-knee|p.217]. Microfracture is commonly the first-line option and the standard other cartilage procedures are compared against, although no validated treatment algorithm exists [ref:aana-knee|p.218]."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Microfracture holes are about 4 mm deep and 3–4 mm apart [ref:aana-knee|p.217].",
-      "Nanofracture uses a 1 mm needle to 9 mm depth and microdrilling aims to avoid heat and bone compaction, but prospective studies have not shown clinical superiority over awl microfracture [ref:aana-knee|p.218].",
-      "Marrow stimulation works best as first-line treatment, so note any previous knee surgery [ref:aana-knee|p.219]."
-     ],
-     "title": "Key points"
-    },
-    {
-     "type": "pending",
-     "note": "Other cartilage options (osteochondral autograft Ch. 17, allograft Ch. 18, patellofemoral lesions Ch. 19, cell-based transplantation Ch. 20) are in the same book but not yet summarised here."
+      "id": "aana-knee",
+      "type": "textbook",
+      "citation": "Sgaglione NA, Lubowitz JH, Provencher MT, eds. The Knee: AANA Advanced Arthroscopic Surgical Techniques. Thorofare, NJ: SLACK Incorporated; 2016.",
+      "year": 2016,
+      "verified": true,
+      "note": "Checked against the copyright page of your copy."
     }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation (OPD)",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
+  ],
+  "sections": [
     {
-     "type": "bullets",
-     "items": [
-      "Symptoms are nonspecific and can mimic a meniscal tear. Weight-bearing pain with impact, catching or locking from flaps, and effusion after demanding activity [ref:aana-knee|p.219].",
-      "Femoral condyle defects: focal tenderness over the condyle, not the joint line. Patellar or trochlear lesions: pain on stairs, driving, rising from a chair and squatting; instability symptoms may be reported [ref:aana-knee|p.219].",
-      "Examine gait, hip, knee and ankle motion, ligament stability, patellar tracking and limb alignment. Record BMI because it correlates with outcome [ref:aana-knee|p.219].",
-      "The best test is precise focal tenderness over the lesion, with painful catching or crepitus [ref:aana-knee|p.219]."
-     ],
-     "title": "What to ask and examine"
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "X-ray and MRI Reading",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Study",
-      "Use"
-     ],
-     "rows": [
-      [
-       "Weight-bearing AP, lateral, Rosenberg, long-leg and Merchant views",
-       "Osteochondral lesions, joint space narrowing, patellar maltracking, limb alignment [ref:aana-knee|p.220]"
-      ],
-      [
-       "Cartilage-sensitive MRI",
-       "Sensitive, specific, accurate for cartilage injury; shows meniscus, ligaments, subchondral bone, lesion size and depth [ref:aana-knee|p.220]"
-      ],
-      [
-       "Size caveat",
-       "The final defect is usually larger than measured on MRI because surrounding cartilage is abnormal [ref:aana-knee|p.220]"
-      ]
-     ],
-     "caption": "Imaging"
-    },
-    {
-     "type": "image",
-     "alt": "Example sagittal MRI of a femoral condyle chondral defect — licensed image to be added",
-     "caption": "Example sagittal MRI of a femoral condyle chondral defect — licensed image to be added",
-     "kind": "placeholder"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Who Is a Candidate",
-   "kind": "management",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Contraindications",
-      "Controversial (outcome worse or uncertain)"
-     ],
-     "rows": [
-      [
-       "Generalised degenerative change; poor compliance; uncontained lesions; femoral condyle lesion with malalignment over 5° (needs realignment); patellar maltracking or instability for patellofemoral lesions; ligament instability with translation over 10 mm (needs stabilisation); tumour; infection; inflammatory arthropathy; systemic cartilage disorder [ref:aana-knee|p.219]",
-       "Symptoms over 12 months; BMI over 30; meniscal deficiency; moderate to advanced chondropenia; defect over 4 cm²; age over 60 [ref:aana-knee|p.219]"
-      ]
-     ],
-     "caption": "Selection"
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Better outcome factors",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Age under 40, symptoms under 12 months, lesion under 4 cm², Tegner score over 4, BMI under 30, competitive athlete",
-       "[ref:aana-knee|p.227]"
-      ]
-     ],
-     "caption": "After microfracture"
-    },
-    {
-     "type": "flowchart",
-     "title": "Planning at the time of arthroscopy",
-     "root": {
-      "label": "Diagnostic arthroscopy, probe and measure the defect",
-      "tone": "decision",
-      "branches": [
-       {
-        "label": "Stable, contained margin after debridement",
-        "node": {
-         "label": "Marrow stimulation",
-         "tone": "action",
-         "note": "Microfracture, nanofracture or microdrilling, with or without a scaffold [ref:aana-knee|p.220/221]"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cartilage does not repair itself well. Marrow stimulation breaks through the subchondral plate so marrow cells and growth factors form a clot in the defect that turns into fibrohyaline repair tissue [ref:aana-knee|p.217]. Microfracture is commonly the first-line option and the standard other cartilage procedures are compared against, although no validated treatment algorithm exists [ref:aana-knee|p.218]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Microfracture holes are about 4 mm deep and 3–4 mm apart [ref:aana-knee|p.217].",
+            "Nanofracture uses a 1 mm needle to 9 mm depth and microdrilling aims to avoid heat and bone compaction, but prospective studies have not shown clinical superiority over awl microfracture [ref:aana-knee|p.218].",
+            "Marrow stimulation works best as first-line treatment, so note any previous knee surgery [ref:aana-knee|p.219]."
+          ],
+          "title": "Key points"
+        },
+        {
+          "type": "pending",
+          "note": "Other cartilage options (osteochondral autograft Ch. 17, allograft Ch. 18, patellofemoral lesions Ch. 19, cell-based transplantation Ch. 20) are in the same book but not yet summarised here."
         }
-       },
-       {
-        "label": "Not contained by intact cartilage",
-        "node": {
-         "label": "Microfracture and scaffold cannot hold the clot",
-         "tone": "stop",
-         "note": "Choose another technique [ref:aana-knee|p.220/221]"
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical Evaluation (OPD)",
+      "kind": "clinical",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Symptoms are nonspecific and can mimic a meniscal tear. Weight-bearing pain with impact, catching or locking from flaps, and effusion after demanding activity [ref:aana-knee|p.219].",
+            "Femoral condyle defects: focal tenderness over the condyle, not the joint line. Patellar or trochlear lesions: pain on stairs, driving, rising from a chair and squatting; instability symptoms may be reported [ref:aana-knee|p.219].",
+            "Examine gait, hip, knee and ankle motion, ligament stability, patellar tracking and limb alignment. Record BMI because it correlates with outcome [ref:aana-knee|p.219].",
+            "The best test is precise focal tenderness over the lesion, with painful catching or crepitus [ref:aana-knee|p.219]."
+          ],
+          "title": "What to ask and examine"
         }
-       }
       ]
-     },
-     "source": "AANA Knee, Ch. 16 (pp. 220-221)"
     },
     {
-     "type": "paragraph",
-     "text": "Treat meniscal pathology before microfracture and do ligament reconstruction after it, for better view. Combined treatment avoids repeated surgery [ref:aana-knee|p.220]."
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Operative Technique",
-   "kind": "technique",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Free limb motion, thigh tourniquet placed but not routinely inflated. Standard anterolateral and anteromedial portals for central femoral condyles; lower portals for posterior condyles; superolateral for patella and trochlea [ref:aana-knee|p.220]."
-    },
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "1. Debride and measure",
-       "detail": "Remove flaps back to a stable healthy margin; measure with a calibrated probe; note the range of motion in which the lesion contacts the opposing surface (it guides rehab) [ref:aana-knee|p.220/221]"
-      },
-      {
-       "title": "2. Remove calcified cartilage",
-       "detail": "Use a curette for tactile feedback, not the shaver. Do not thin the subchondral bone: bone overgrowth follows microfracture in 25–49% [ref:aana-knee|p.221]"
-      },
-      {
-       "title": "3. Make the holes",
-       "detail": "Awl perpendicular to the plate (30° or 45° awls for condyle or trochlea, 90° for patella) to avoid skiving. Start at the periphery, spiral inward, keep 3–4 mm bone bridges, stop when fat droplets appear [ref:aana-knee|p.222]"
-      },
-      {
-       "title": "4. Check and close",
-       "detail": "Confirm bleeding and fat droplets with the pump off; no drain, so the clot is not sucked out; compression dressing and cryotherapy [ref:aana-knee|p.222/224]"
-      }
-     ],
-     "title": "Microfracture (AANA Ch. 16)"
-    },
-    {
-     "type": "paragraph",
-     "text": "Scaffold augmentation (MASS) uses the same indications and preparation. A collagen membrane or a paste of matrix mixed with the patient's plasma is added after the holes are made, and sealed with fibrin glue [ref:aana-knee|p.224]."
-    }
-   ]
-  },
-  {
-   "id": "complications",
-   "title": "Complications",
-   "kind": "complications",
-   "order": 6,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Problem",
-      "Cause"
-     ],
-     "rows": [
-      [
-       "Poor repair attachment",
-       "Incomplete debridement to a stable margin or calcified layer left [ref:aana-knee|p.226]"
-      ],
-      [
-       "Damaged subchondral plate",
-       "Holes too close, instrument skiving, too much calcified cartilage removal [ref:aana-knee|p.226]"
-      ],
-      [
-       "Poor repair volume",
-       "Holes too shallow or too sparse [ref:aana-knee|p.226]"
-      ],
-      [
-       "Clot displaced or poorly attached",
-       "Weight bearing too early [ref:aana-knee|p.226]"
-      ],
-      [
-       "Bone overgrowth",
-       "Aggressive removal of calcified cartilage [ref:aana-knee|p.226]"
+      "id": "investigations",
+      "title": "X-ray and MRI Reading",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Study",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Weight-bearing AP, lateral, Rosenberg, long-leg and Merchant views",
+              "Osteochondral lesions, joint space narrowing, patellar maltracking, limb alignment [ref:aana-knee|p.220]"
+            ],
+            [
+              "Cartilage-sensitive MRI",
+              "Sensitive, specific, accurate for cartilage injury; shows meniscus, ligaments, subchondral bone, lesion size and depth [ref:aana-knee|p.220]"
+            ],
+            [
+              "Size caveat",
+              "The final defect is usually larger than measured on MRI because surrounding cartilage is abnormal [ref:aana-knee|p.220]"
+            ]
+          ],
+          "caption": "Imaging"
+        },
+        {
+          "type": "image",
+          "alt": "Example sagittal MRI of a femoral condyle chondral defect — licensed image to be added",
+          "caption": "Example sagittal MRI of a femoral condyle chondral defect — licensed image to be added",
+          "kind": "placeholder"
+        }
       ]
-     ],
-     "caption": "What goes wrong"
     },
     {
-     "type": "evidence",
-     "kind": "evidence",
-     "source": "AANA Knee, Ch. 16 (summary of cited studies)",
-     "text": "Function improves in the first 24 months, then conflicting reports of decline and higher failure after 2 years; long-term results can fall gradually but stay above preoperative levels beyond 10 years. Scaffold techniques have only short or medium-term data; one comparison with microfracture alone showed no clinical benefit [ref:aana-knee|p.227]. Primary studies not yet checked.",
-     "refIds": [
-      "aana-knee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 7,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Protect the clot while encouraging motion. Progress by lesion and symptoms, not the calendar. Concomitant ligament, meniscal or osteotomy surgery changes the plan [ref:aana-knee|p.225/226]."
+      "id": "management",
+      "title": "Who Is a Candidate",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Contraindications",
+            "Controversial (outcome worse or uncertain)"
+          ],
+          "rows": [
+            [
+              "Generalised degenerative change; poor compliance; uncontained lesions; femoral condyle lesion with malalignment over 5° (needs realignment); patellar maltracking or instability for patellofemoral lesions; ligament instability with translation over 10 mm (needs stabilisation); tumour; infection; inflammatory arthropathy; systemic cartilage disorder [ref:aana-knee|p.219]",
+              "Symptoms over 12 months; BMI over 30; meniscal deficiency; moderate to advanced chondropenia; defect over 4 cm²; age over 60 [ref:aana-knee|p.219]"
+            ]
+          ],
+          "caption": "Selection"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Better outcome factors",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Age under 40, symptoms under 12 months, lesion under 4 cm², Tegner score over 4, BMI under 30, competitive athlete",
+              "[ref:aana-knee|p.227]"
+            ]
+          ],
+          "caption": "After microfracture"
+        },
+        {
+          "type": "flowchart",
+          "title": "Planning at the time of arthroscopy",
+          "root": {
+            "label": "Diagnostic arthroscopy, probe and measure the defect",
+            "tone": "decision",
+            "branches": [
+              {
+                "label": "Stable, contained margin after debridement",
+                "node": {
+                  "label": "Marrow stimulation",
+                  "tone": "action",
+                  "note": "Microfracture, nanofracture or microdrilling, with or without a scaffold [ref:aana-knee|p.220/221]"
+                }
+              },
+              {
+                "label": "Not contained by intact cartilage",
+                "node": {
+                  "label": "Microfracture and scaffold cannot hold the clot",
+                  "tone": "stop",
+                  "note": "Choose another technique [ref:aana-knee|p.220/221]"
+                }
+              }
+            ]
+          },
+          "source": "AANA Knee, Ch. 16 (pp. 220-221)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Treat meniscal pathology before microfracture and do ligament reconstruction after it, for better view. Combined treatment avoids repeated surgery [ref:aana-knee|p.220]."
+        }
+      ]
     },
     {
-     "type": "rehab",
-     "phases": [
-      {
-       "phase": "Femoral defects",
-       "timing": "0 to 8 months",
-       "weightBearing": "Touchdown for 2 weeks, then add 25% per week [ref:aana-knee|p.226]",
-       "rom": "CPM 6–8 hours a day for 6 weeks [ref:aana-knee|p.226]",
-       "exercises": [
-        "Closed-chain (biking) without resistance at 2 weeks",
-        "Limited-arc open-chain at 6–8 weeks",
-        "Jogging at 4 months if no pain or effusion",
-        "Plyometrics at 5 months",
-        "Cutting and jumping at 5–6 months; high-impact sport at 6–8 months [ref:aana-knee|p.226]"
-       ]
-      },
-      {
-       "phase": "Patellar and trochlear defects",
-       "timing": "0 to 12 months",
-       "weightBearing": "As tolerated for 8 weeks with brace locked at 0–20° [ref:aana-knee|p.226]",
-       "rom": "CPM 6 hours a day for 6–8 weeks, 0–45° [ref:aana-knee|p.226]",
-       "exercises": [
-        "Closed-chain without resistance at 2–4 weeks",
-        "Limited-arc motion to 12 weeks",
-        "Open-chain after 12–16 weeks",
-        "Impact at 6–7 months; high-impact sport at 8–12 months [ref:aana-knee|p.226]"
-       ]
-      }
-     ]
+      "id": "technique",
+      "title": "Operative Technique",
+      "kind": "technique",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "figures/book/knee-cartilage-portals.webp",
+          "alt": "Operative knee with portals marked",
+          "caption": "Fig 17-1. The operative knee with portals marked. [ref:aana-knee|p.234]",
+          "kind": "book"
+        },
+        {
+          "type": "paragraph",
+          "text": "Free limb motion, thigh tourniquet placed but not routinely inflated. Standard anterolateral and anteromedial portals for central femoral condyles; lower portals for posterior condyles; superolateral for patella and trochlea [ref:aana-knee|p.220]."
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "1. Debride and measure",
+              "detail": "Remove flaps back to a stable healthy margin; measure with a calibrated probe; note the range of motion in which the lesion contacts the opposing surface (it guides rehab) [ref:aana-knee|p.220/221]"
+            },
+            {
+              "title": "2. Remove calcified cartilage",
+              "detail": "Use a curette for tactile feedback, not the shaver. Do not thin the subchondral bone: bone overgrowth follows microfracture in 25–49% [ref:aana-knee|p.221]"
+            },
+            {
+              "title": "3. Make the holes",
+              "detail": "Awl perpendicular to the plate (30° or 45° awls for condyle or trochlea, 90° for patella) to avoid skiving. Start at the periphery, spiral inward, keep 3–4 mm bone bridges, stop when fat droplets appear [ref:aana-knee|p.222]"
+            },
+            {
+              "title": "4. Check and close",
+              "detail": "Confirm bleeding and fat droplets with the pump off; no drain, so the clot is not sucked out; compression dressing and cryotherapy [ref:aana-knee|p.222/224]"
+            }
+          ],
+          "title": "Microfracture (AANA Ch. 16)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scaffold augmentation (MASS) uses the same indications and preparation. A collagen membrane or a paste of matrix mixed with the patient's plasma is added after the holes are made, and sealed with fibrin glue [ref:aana-knee|p.224]."
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Complications",
+      "kind": "complications",
+      "order": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "Cause"
+          ],
+          "rows": [
+            [
+              "Poor repair attachment",
+              "Incomplete debridement to a stable margin or calcified layer left [ref:aana-knee|p.226]"
+            ],
+            [
+              "Damaged subchondral plate",
+              "Holes too close, instrument skiving, too much calcified cartilage removal [ref:aana-knee|p.226]"
+            ],
+            [
+              "Poor repair volume",
+              "Holes too shallow or too sparse [ref:aana-knee|p.226]"
+            ],
+            [
+              "Clot displaced or poorly attached",
+              "Weight bearing too early [ref:aana-knee|p.226]"
+            ],
+            [
+              "Bone overgrowth",
+              "Aggressive removal of calcified cartilage [ref:aana-knee|p.226]"
+            ]
+          ],
+          "caption": "What goes wrong"
+        },
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "AANA Knee, Ch. 16 (summary of cited studies)",
+          "text": "Function improves in the first 24 months, then conflicting reports of decline and higher failure after 2 years; long-term results can fall gradually but stay above preoperative levels beyond 10 years. Scaffold techniques have only short or medium-term data; one comparison with microfracture alone showed no clinical benefit [ref:aana-knee|p.227]. Primary studies not yet checked.",
+          "refIds": [
+            "aana-knee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "title": "Rehabilitation",
+      "kind": "rehabilitation",
+      "order": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Protect the clot while encouraging motion. Progress by lesion and symptoms, not the calendar. Concomitant ligament, meniscal or osteotomy surgery changes the plan [ref:aana-knee|p.225/226]."
+        },
+        {
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Femoral defects",
+              "timing": "0 to 8 months",
+              "weightBearing": "Touchdown for 2 weeks, then add 25% per week [ref:aana-knee|p.226]",
+              "rom": "CPM 6–8 hours a day for 6 weeks [ref:aana-knee|p.226]",
+              "exercises": [
+                "Closed-chain (biking) without resistance at 2 weeks",
+                "Limited-arc open-chain at 6–8 weeks",
+                "Jogging at 4 months if no pain or effusion",
+                "Plyometrics at 5 months",
+                "Cutting and jumping at 5–6 months; high-impact sport at 6–8 months [ref:aana-knee|p.226]"
+              ]
+            },
+            {
+              "phase": "Patellar and trochlear defects",
+              "timing": "0 to 12 months",
+              "weightBearing": "As tolerated for 8 weeks with brace locked at 0–20° [ref:aana-knee|p.226]",
+              "rom": "CPM 6 hours a day for 6–8 weeks, 0–45° [ref:aana-knee|p.226]",
+              "exercises": [
+                "Closed-chain without resistance at 2–4 weeks",
+                "Limited-arc motion to 12 weeks",
+                "Open-chain after 12–16 weeks",
+                "Impact at 6–7 months; high-impact sport at 8–12 months [ref:aana-knee|p.226]"
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

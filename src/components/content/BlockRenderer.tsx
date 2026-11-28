@@ -185,7 +185,7 @@ export function BlockView({ block: b }: { block: Block }) {
   }
 }
 
-function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' }) {
+function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' | 'book' }) {
   const [open, setOpen] = useState(false);
   if (!src || kind === 'placeholder')
     return (
@@ -204,7 +204,7 @@ function ImageBlock({ src, alt, caption, kind }: { src?: string; alt: string; ca
       </button>
       <figcaption className="border-t border-slate-100 px-4 py-2.5 text-[13px] dark:border-white/5 dark:bg-[#12303D]">
         {caption}
-        <span className="mt-0.5 block text-[11px] muted">Illustration — not to scale, not a patient image.</span>
+        <span className="mt-0.5 block text-[11px] muted">{kind === 'book' ? 'Figure reproduced from the cited book for personal reference.' : 'Illustration — not to scale, not a patient image.'}</span>
       </figcaption>
       {open && <Lightbox src={url} alt={alt} caption={caption} onClose={() => setOpen(false)} />}
     </figure>
