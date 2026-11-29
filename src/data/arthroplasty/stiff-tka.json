@@ -45,6 +45,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/35301559/",
       "verified": true,
       "note": "Only the abstract was read; full text not available to us."
+    },
+    {
+      "id": "mamarelis-2015",
+      "type": "paper",
+      "citation": "Mamarelis G, Sunil-Kumar KH, Khanduja V. Timing of manipulation under anaesthesia for stiffness after total knee arthroplasty. Ann Transl Med. 2015;3(20):316.",
+      "year": 2015,
+      "doi": "10.3978/j.issn.2305-5839.2015.10.09",
+      "url": "https://atm.amegroups.org/article/view/8270/html",
+      "verified": true,
+      "note": "Editorial discussing one cohort study (Issa et al., JBJS Am 2014); full text read. Opinion-level evidence."
+    },
+    {
+      "id": "yapici-2026",
+      "type": "paper",
+      "citation": "Yapici F. Chronic pain and stiffness after total knee arthroplasty: a comprehensive, phenotype-based review of mechanisms, diagnosis and management. J Clin Med. 2026;15(14):5557.",
+      "year": 2026,
+      "doi": "10.3390/jcm15145557",
+      "url": "https://www.mdpi.com/2077-0383/15/14/5557",
+      "verified": true,
+      "note": "Narrative review. Only the abstract and sections 1 to 3.3 were read in full; later sections not used."
     }
   ],
   "sections": [
@@ -84,13 +104,55 @@
           "title": "Causes to consider"
         },
         {
-          "type": "pending",
-          "note": "Other causes (component sizing, rotation, patellofemoral overstuffing) and pre-operative predictors have not yet been written from a verified source."
-        },
-        {
           "type": "warning",
           "text": "Avoid manipulation if the anterior femoral cortex was notched: notching was associated with about 30% of supracondylar fractures in one review [ref:campbell-knee|p.468].",
           "title": "Before manipulation"
+        },
+        {
+          "type": "table",
+          "caption": "Defining and finding the cause of a stiff TKA [ref:mamarelis-2015] [ref:yapici-2026]",
+          "headers": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "How common",
+              "Roughly 1-7% of TKAs (about 5-7% in the editorial) [ref:yapici-2026] [ref:mamarelis-2015]"
+            ],
+            [
+              "Definition used in the review",
+              "Typically flexion under 90-100 degrees and/or fixed flexion contracture over 10-15 degrees; older series used flexion under 70-80 or an arc under 90 [ref:yapici-2026]"
+            ],
+            [
+              "What motion is needed",
+              "About 65 degrees for level walking, 90 for many basic daily tasks, 100-110 for stairs and rising from a chair, over 120 for kneeling or squatting [ref:yapici-2026]"
+            ],
+            [
+              "Pain-limited stiffness",
+              "Clinic ROM is much less than the passive arc under relaxation or anaesthesia [ref:yapici-2026]"
+            ],
+            [
+              "Causes before surgery",
+              "Stiff native knee, hip stiffness, many previous operations [ref:mamarelis-2015]"
+            ],
+            [
+              "Technical causes",
+              "PCL tightness in cruciate-retaining TKA, flexion-extension gap imbalance, wrong bone resection, malpositioned or mismatched components, anteriorly sloped tibial cut, patellofemoral overstuffing, malalignment [ref:mamarelis-2015]"
+            ],
+            [
+              "After surgery",
+              "Poor motivation or physiotherapy, infection, CRPS, heterotopic ossification, instability, arthrofibrosis [ref:mamarelis-2015]"
+            ],
+            [
+              "Patient factors",
+              "Reports conflict on diabetes; obesity and smoking were linked in one study; two or more previous knee operations gave worse flexion [ref:mamarelis-2015]"
+            ],
+            [
+              "Work-up before manipulation",
+              "Radiographs, blood tests and bone scan to exclude infection, algodystrophy or a surgical error [ref:mamarelis-2015]"
+            ]
+          ]
         }
       ]
     },
@@ -158,8 +220,54 @@
           "caption": "Treatment options compared (systematic review, 40 studies). Source: Haffar et al., Int Orthop 2022, abstract [ref:haffar-2022]. Mostly retrospective studies. Revision TKA patients had poorer clinical outcomes and more further treatment than MUA or lysis. Timing windows, technique and complications were not in the abstract: not yet verified."
         },
         {
-          "type": "pending",
-          "note": "MUA timing window, technique and complications, and revision indications: awaiting full-text verification."
+          "type": "table",
+          "caption": "Manipulation under anaesthesia (MUA): timing and safety (editorial on one cohort) [ref:mamarelis-2015]",
+          "headers": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Debated window",
+              "From 2 weeks to about 4 months after the index operation"
+            ],
+            [
+              "Cohort groups",
+              "I under 6 weeks; II 6-12 weeks; III 13-26 weeks; IV over 26 weeks"
+            ],
+            [
+              "Result by timing",
+              "Early (under 12 weeks): flexion gain 36.5 degrees, final ROM 119, Knee Society score 89. Late (after 12 weeks): gain 17 degrees, ROM 95, score 84. Two other studies found no timing difference"
+            ],
+            [
+              "When it was triggered",
+              "Studies used limits such as under 90 degrees at 4 weeks to 2 months; the cohort used about 105-110 degrees at 6 weeks (the editorial quotes both figures)"
+            ],
+            [
+              "Technique",
+              "Full anaesthesia and muscle relaxation as described by Fox and Poss; no further detail given"
+            ],
+            [
+              "Do not manipulate",
+              "Absolute: elevated joint line, component malalignment, infection, unfit for anaesthesia. Relative: failed earlier MUA, osteoporosis, anterior femoral notching, low-demand patient"
+            ],
+            [
+              "Complications",
+              "Wound dehiscence, patellar tendon avulsion, haemarthrosis, heterotopic bone, supracondylar femoral fracture, pulmonary embolism"
+            ],
+            [
+              "After MUA (cohort protocol)",
+              "2 weeks continuous passive motion and 4 weeks quadriceps strengthening; full weight-bearing"
+            ],
+            [
+              "Later options",
+              "Arthroscopic arthrolysis, open arthrolysis (may be needed after about 26 weeks), revision TKA; the editorial gives no revision indications"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A recent review quotes mean MUA flexion gains of about 30-47 degrees with about 6% failure. [ref:yapici-2026]"
         }
       ]
     },

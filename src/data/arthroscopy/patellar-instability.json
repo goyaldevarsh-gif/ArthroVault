@@ -28,6 +28,16 @@
       "year": 2016,
       "verified": true,
       "note": "Checked against the copyright page of your copy."
+    },
+    {
+      "id": "tedeschi-2024",
+      "type": "paper",
+      "citation": "Tedeschi R, Platano D, Giorgi F, Donati D. To operate or not? Evaluating the best approach for first-time patellar dislocations: a review. J Clin Med. 2024;13(18):5434.",
+      "year": 2024,
+      "doi": "10.3390/jcm13185434",
+      "url": "https://www.mdpi.com/2077-0383/13/18/5434",
+      "verified": true,
+      "note": "Review of RCTs. The page text is inconsistent on the number of studies (seven RCTs with 411 participants in the abstract, eight in later sections). Only verbatim results used."
     }
   ],
   "sections": [
@@ -367,8 +377,58 @@
           ]
         },
         {
+          "type": "heading",
+          "text": "First-time dislocation: operate or not? (review of randomised trials)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conservative treatment remains a viable option, particularly for patients with lower activity levels or higher surgical risk; surgery brings its own complication risk. In six of seven trials redislocation was lower after surgery. [ref:tedeschi-2024]"
+        },
+        {
+          "type": "table",
+          "caption": "Redislocation in the trials [ref:tedeschi-2024]",
+          "headers": [
+            "Trial",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "Askenberger 2018",
+              "16 redislocations conservative versus 8 surgical; OR 2.76 (p = 0.047)"
+            ],
+            [
+              "Ji 2016",
+              "Not significant: surgical 3.3% redislocation and 6.7% subluxation; conservative 11.5% and 15.4%"
+            ],
+            [
+              "Regalado 2016",
+              "Higher in the conservative group at 3 and 6 years"
+            ],
+            [
+              "Bitar 2012",
+              "35% redislocation or subluxation conservative, none surgical"
+            ],
+            [
+              "Camanho 2009",
+              "None surgical versus eight conservative"
+            ],
+            [
+              "Sillanpaa 2009",
+              "Zero surgical versus six conservative (p = 0.02)"
+            ],
+            [
+              "Nikku 1997 and 2005",
+              "Higher with conservative care, not significant; sciatic nerve palsy and deep infection reported after surgery in 1997"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Knee scores (Kujala) favoured surgery in three trials and showed no significant difference in two. The choice is made case by case. [ref:tedeschi-2024]"
+        },
+        {
           "type": "pending",
-          "note": "Acute dislocation and non-operative care still need a cited source."
+          "note": "Non-operative regimen details and the ESSKA 2024 consensus statements were not accessible and are still to be added."
         }
       ]
     },
