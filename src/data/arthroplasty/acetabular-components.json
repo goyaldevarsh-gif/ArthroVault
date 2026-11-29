@@ -72,7 +72,14 @@
           "text": "Not covered in this section of Campbell. Content under development — source verification pending."
         },
         {
-          "type": "pending"
+          "type": "paragraph",
+          "text": "The pre-operative hip assessment (history, gait, range of motion, leg length, hip tests) is covered once in the hip examination topic. Open it below; this topic deals with the implant side."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "hip-clinical-examination"
+          ]
         }
       ]
     },
