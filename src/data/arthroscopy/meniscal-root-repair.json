@@ -105,8 +105,9 @@
         {
           "type": "image",
           "alt": "Example coronal MRI with meniscal extrusion — licensed image to be added",
-          "caption": "Example coronal MRI with meniscal extrusion — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: coronal MRI with meniscal extrusion",
+          "kind": "placeholder",
+          "search": "meniscal root tear MRI extrusion"
         }
       ]
     },

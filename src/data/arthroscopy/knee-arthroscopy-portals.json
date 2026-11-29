@@ -141,8 +141,9 @@
         {
           "type": "image",
           "alt": "Example standing PA flexion view and Merchant view — licensed image to be added",
-          "caption": "Example standing PA flexion view and Merchant view — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: standing PA flexion view and Merchant view",
+          "kind": "placeholder",
+          "search": "Rosenberg view knee radiograph"
         }
       ]
     },

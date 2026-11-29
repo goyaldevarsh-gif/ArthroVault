@@ -160,8 +160,9 @@
         {
           "type": "image",
           "alt": "Example Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion — licensed images to be added",
-          "caption": "Example Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion — licensed images to be added",
-          "kind": "placeholder"
+          "caption": "Look for: Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion",
+          "kind": "placeholder",
+          "search": "Bankart lesion MRI"
         }
       ]
     },

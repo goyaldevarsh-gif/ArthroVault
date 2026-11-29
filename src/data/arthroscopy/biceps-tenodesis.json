@@ -132,8 +132,9 @@
         {
           "type": "image",
           "alt": "Example axial MRI showing a thickened LHBT with fluid in the groove — licensed image to be added",
-          "caption": "Example axial MRI showing a thickened LHBT with fluid in the groove — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: axial MRI showing a thickened LHBT with fluid in the groove",
+          "kind": "placeholder",
+          "search": "long head of biceps tendinopathy MRI"
         }
       ]
     },

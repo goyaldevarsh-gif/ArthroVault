@@ -199,8 +199,9 @@
         {
           "type": "image",
           "alt": "Example axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1) — licensed image to be added",
-          "caption": "Example axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1) — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1)",
+          "kind": "placeholder",
+          "search": "lateral patellar dislocation MRI MPFL"
         }
       ]
     },

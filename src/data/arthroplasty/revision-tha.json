@@ -124,8 +124,9 @@
         {
           "type": "image",
           "alt": "Example loose cemented stem radiograph — licensed image to be added",
-          "caption": "Example loose cemented stem radiograph — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: loose cemented stem radiograph",
+          "kind": "placeholder",
+          "search": "loose cemented femoral stem hip arthroplasty"
         },
         {
           "type": "bullets",

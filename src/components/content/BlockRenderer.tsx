@@ -107,7 +107,7 @@ export function BlockView({ block: b }: { block: Block }) {
         </figure>
       );
     case 'image':
-      return <ImageBlock src={b.src} alt={b.alt} caption={b.caption} kind={b.kind} />;
+      return <ImageBlock src={b.src} alt={b.alt} caption={b.caption} kind={b.kind} search={(b as { search?: string }).search} />;
     case 'pearl':
       return (
         <aside className="flex gap-3 rounded-2xl border border-teal/30 border-l-4 border-l-teal bg-gradient-to-r from-teal-light to-white p-4 shadow-card dark:from-teal/15 dark:to-transparent dark:shadow-none" aria-label="Clinical pearl">
@@ -207,14 +207,23 @@ export function BlockView({ block: b }: { block: Block }) {
   }
 }
 
-function ImageBlock({ src, alt, caption, kind, badge }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' | 'book'; badge?: string }) {
+function ImageBlock({ src, alt, caption, kind, badge, search }: { src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' | 'book'; badge?: string; search?: string }) {
   const [open, setOpen] = useState(false);
   if (!src || kind === 'placeholder')
     return (
       <figure className="flex flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-slate-200 bg-white px-4 py-8 text-center dark:border-white/10 dark:bg-white/[0.03]">
         <ImageIcon size={28} className="muted" aria-hidden />
         <figcaption className="text-[14px] font-medium">{caption}</figcaption>
-        <p className="text-[12px] muted">Image placeholder — licensed or user-provided image to be added. No patient images are shown.</p>
+        {search ? (
+          <>
+            <a href={`https://radiopaedia.org/search?lang=us&q=${encodeURIComponent(search)}`} target="_blank" rel="noopener noreferrer" className="btn-primary !py-2 text-[13px]">
+              See real cases on Radiopaedia <ExternalLink size={14} aria-hidden />
+            </a>
+            <p className="text-[11.5px] muted">Opens in your browser (needs internet). Radiopaedia cases are shared under CC BY-NC-SA 3.0; credit the contributor named on each case. Not copied into this app.</p>
+          </>
+        ) : (
+          <p className="text-[12px] muted">Image placeholder. No patient images are shown here.</p>
+        )}
       </figure>
     );
   const url = assetUrl(figureSrc(src));

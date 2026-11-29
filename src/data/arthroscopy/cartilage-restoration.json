@@ -104,8 +104,9 @@
         {
           "type": "image",
           "alt": "Example sagittal MRI of a femoral condyle chondral defect — licensed image to be added",
-          "caption": "Example sagittal MRI of a femoral condyle chondral defect — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: sagittal MRI of a femoral condyle chondral defect",
+          "kind": "placeholder",
+          "search": "femoral condyle chondral defect MRI"
         }
       ]
     },

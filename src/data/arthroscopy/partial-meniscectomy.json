@@ -219,8 +219,9 @@
         {
           "type": "image",
           "alt": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
-          "caption": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: MRI of a meniscal tear (coronal and sagittal)",
+          "kind": "placeholder",
+          "search": "meniscal tear MRI"
         },
         {
           "type": "image",

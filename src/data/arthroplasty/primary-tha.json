@@ -314,8 +314,9 @@
         {
           "type": "image",
           "alt": "Example templated AP pelvis — licensed image to be added",
-          "caption": "Example templated AP pelvis — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: templated AP pelvis",
+          "kind": "placeholder",
+          "search": "hip arthroplasty templating AP pelvis"
         },
         {
           "type": "steps",

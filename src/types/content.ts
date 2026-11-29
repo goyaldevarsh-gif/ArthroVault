@@ -71,7 +71,7 @@ export type Block =
   | { type: 'bullets'; title?: string; items: string[] }
   | { type: 'numbered'; title?: string; items: string[] }
   | { type: 'table'; caption?: string; headers: string[]; rows: string[][]; note?: string }
-  | { type: 'image'; src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' }
+  | { type: 'image'; src?: string; alt: string; caption: string; kind: 'illustrative' | 'placeholder' | 'book'; search?: string }
   | { type: 'pearl'; title?: string; text: string }
   | { type: 'warning'; title?: string; text: string }
   | { type: 'flowchart'; title: string; root: FlowNode; source?: string }

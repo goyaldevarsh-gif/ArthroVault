@@ -154,8 +154,9 @@
         {
           "type": "image",
           "alt": "Example MRI of an ACL tear — licensed image to be added",
-          "caption": "Example MRI of an ACL tear — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: MRI of an ACL tear",
+          "kind": "placeholder",
+          "search": "anterior cruciate ligament tear MRI"
         }
       ]
     },

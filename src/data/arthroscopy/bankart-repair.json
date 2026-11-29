@@ -106,8 +106,9 @@
         {
           "type": "image",
           "alt": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
-          "caption": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: axillary view or CT of glenoid bone loss",
+          "kind": "placeholder",
+          "search": "glenoid bone loss CT Bankart"
         }
       ]
     },

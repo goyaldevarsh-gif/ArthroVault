@@ -302,8 +302,9 @@
         {
           "type": "image",
           "alt": "Example standing AP, lateral and skyline views — licensed image to be added",
-          "caption": "Example standing AP, lateral and skyline views — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: standing AP, lateral and skyline views",
+          "kind": "placeholder",
+          "search": "total knee arthroplasty radiograph"
         },
         {
           "type": "bullets",

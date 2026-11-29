@@ -81,8 +81,9 @@
         {
           "type": "image",
           "alt": "Example MRI of a SLAP tear — licensed image to be added",
-          "caption": "Example MRI of a SLAP tear — licensed image to be added",
-          "kind": "placeholder"
+          "caption": "Look for: MRI of a SLAP tear",
+          "kind": "placeholder",
+          "search": "SLAP tear MRI"
         },
         {
           "type": "image",
