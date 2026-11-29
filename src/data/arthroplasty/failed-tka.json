@@ -36,6 +36,26 @@
       "year": 2026,
       "verified": true,
       "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+    },
+    {
+      "id": "anzola-2023",
+      "type": "paper",
+      "citation": "Anzola LK, et al. The role of SPECT/CT in painful, noninfected knees after knee arthroplasty: a systematic review and meta-analysis. J Orthop Surg Res. 2023;18:223.",
+      "year": 2023,
+      "doi": "10.1186/s13018-023-03687-8",
+      "url": "https://link.springer.com/article/10.1186/s13018-023-03687-8",
+      "verified": true,
+      "note": "Open access; introduction and abstract read. Quoted only for causes of pain, work-up order and SPECT/CT accuracy."
+    },
+    {
+      "id": "zahar-2021",
+      "type": "paper",
+      "citation": "Zahar A, Sarungi M. Diagnosis and management of the infected total knee replacement: a practical surgical guide. J Exp Orthop. 2021;8:14.",
+      "year": 2021,
+      "doi": "10.1186/s40634-021-00333-2",
+      "url": "https://link.springer.com/article/10.1186/s40634-021-00333-2",
+      "verified": true,
+      "note": "Open access, expert opinion (level of evidence stated by the authors); first part of full text read."
     }
   ],
   "sections": [
@@ -101,8 +121,56 @@
           "text": "Campbell's section lists causes but not the painful-TKA work-up (history, infection screen, examination). Content under development — source verification pending."
         },
         {
-          "type": "pending",
-          "note": "Painful TKA work-up to be added from a cited source. Infection must be excluded first; see the PJI topic."
+          "type": "heading",
+          "text": "Painful TKA: causes and work-up order"
+        },
+        {
+          "type": "table",
+          "caption": "Painful TKA (open-access reviews, not Campbell) [ref:anzola-2023] [ref:zahar-2021]",
+          "headers": [
+            "Step",
+            "What the sources say"
+          ],
+          "rows": [
+            [
+              "Causes to think of",
+              "Aseptic loosening, malposition, infection, instability, extensor mechanism problems, neurological or vascular causes, hip or spine disease, stress fracture; also anxiety, depression and excessive expectations [ref:anzola-2023]"
+            ],
+            [
+              "History and exam",
+              "Even a detailed history and exam often fail to find the cause, so combine clinical, imaging, biomechanical and psychological assessment [ref:anzola-2023]"
+            ],
+            [
+              "Always think infection",
+              "Infection should be considered whenever a TKA becomes painful; pain is the leading symptom in over 90% of PJI; a draining sinus means infected until proved otherwise [ref:zahar-2021]"
+            ],
+            [
+              "Blood tests",
+              "Leukocyte count, differential, CRP and ESR; pooled sensitivity in the cited meta-analysis ESR 75%, CRP 88% [ref:zahar-2021]"
+            ],
+            [
+              "Aspiration",
+              "Antiseptic technique, ideally 14+ days off antibiotics, at least 2 ml fluid; cell count above 3000 with PMN over 80% gives sensitivity and specificity over 90%; the authors' own TKA cut-offs 1630 cells/uL and PMN 60.5%; keep cultures 14 days [ref:zahar-2021]"
+            ],
+            [
+              "Imaging order",
+              "Plain radiographs first (radiolucent lines, osteolysis, ossification); then CT, MRI, bone scan or SPECT/CT as needed [ref:anzola-2023] [ref:zahar-2021]"
+            ],
+            [
+              "SPECT/CT accuracy",
+              "Pooled sensitivity 0.86 and specificity 0.90 in painful non-infected knees; useful for loosening, patellofemoral problems and malalignment (evidence level III) [ref:anzola-2023]"
+            ],
+            [
+              "Before revising",
+              "Revise only when the cause is identified; revision for unexplained pain has shown poor outcomes [ref:anzola-2023]"
+            ]
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "pji"
+          ]
         }
       ]
     },
