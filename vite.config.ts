@@ -2,6 +2,10 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import pkg from './package.json';
+import { writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+const BUILD_ID = String(Date.now());
 
 // Relative base + HashRouter means the build works under any GitHub Pages
 // sub-path (e.g. /arthrovault/) and never 404s on refresh.
@@ -9,10 +13,19 @@ export default defineConfig({
   base: './',
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
+    __BUILD_ID__: JSON.stringify(BUILD_ID),
     __BUILD_DATE__: JSON.stringify(new Date().toISOString().slice(0, 10))
   },
   plugins: [
     react(),
+    {
+      // version.json is never precached: the app fetches it fresh to learn that a new build is live.
+      name: 'av-version-file',
+      apply: 'build',
+      closeBundle() {
+        writeFileSync(resolve('dist/version.json'), JSON.stringify({ id: BUILD_ID, version: pkg.version }));
+      }
+    },
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: false,
