@@ -295,8 +295,80 @@
           "source": "AANA Knee, Ch. 11 (pp. 145-146) and Ch. 12 (pp. 164, 171)"
         },
         {
+          "type": "heading",
+          "text": "Which operation: arthroscopic reefing or MPFL graft (AANA Knee Ch.11)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The MPFL heals elongated after subluxation or dislocation. In mild to moderate instability the lax native MPFL can simply be reefed (tightened), arthroscopically or mini-open, which is less invasive and cheaper; success rates above 90% are quoted for arthroscopic patellar realignment. MPFL graft reconstruction is reserved for an incompetent MPFL or severe dysplasia and carries complications in up to 26% (patellar fracture, overtightening, non-isometric graft with pain, stiffness, medial tracking). [ref:aana-knee|p.145-146]"
+        },
+        {
+          "type": "table",
+          "caption": "Arthroscopic realignment (APR) versus MPFL graft [ref:aana-knee|p.145-147]",
+          "headers": [
+            "",
+            "Arthroscopic reefing (APR)",
+            "MPFL graft reconstruction"
+          ],
+          "rows": [
+            [
+              "Suits",
+              "Mild to moderate instability; lateral subluxation; open growth plates; native tissue of good quality",
+              "Severe instability; 3-4 quadrant lateral translation; severe J sign; severe trochlear dysplasia (often with tubercle osteotomy)"
+            ],
+            [
+              "Avoid",
+              "Poor native tissue (old scarring, radiation, collagen disorders such as Ehlers-Danlos); revision after failed reefing; severe trochlear dysplasia; acute MPFL avulsion (repair it)",
+              "Drill holes carry increased risk in children with open growth plates"
+            ],
+            [
+              "Relative limits",
+              "Lack of arthroscopic skill; fluid extravasation; need for open surgery for another reason such as cartilage resurfacing",
+              "-"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Findings that change the plan [ref:aana-knee|p.147-150]",
+          "headers": [
+            "Finding",
+            "What the chapter suggests"
+          ],
+          "rows": [
+            [
+              "Lateral translation 4+ quadrants, or patella jumps laterally on terminal extension",
+              "Native MPFL likely too damaged for arthroscopic reefing"
+            ],
+            [
+              "Tight lateral retinaculum, patella cannot be tilted above neutral",
+              "Add lateral release or lengthening (lengthening preferred by some); avoid extending into vastus lateralis; skip release if retinaculum is not tight"
+            ],
+            [
+              "Crossing sign, supratrochlear spur, double contour on true lateral",
+              "Dysplastic trochlea: formal MPFL graft; rarely trochleoplasty in extreme or revision cases"
+            ],
+            [
+              "Caton-Deschamps ratio over 1.2",
+              "Patella alta: consider distalising osteotomy"
+            ],
+            [
+              "TT-TG over 20 mm (CT or MRI)",
+              "Consider tibial tubercle osteotomy"
+            ],
+            [
+              "Medial facet arthrosis",
+              "Medial tightening may be contraindicated (compresses the medial facet)"
+            ],
+            [
+              "Grade 4 chondral defect",
+              "Small: microfracture at the same sitting; over 2 cm: staged open cartilage implantation instead"
+            ]
+          ]
+        },
+        {
           "type": "pending",
-          "note": "Acute dislocation, non-operative care, and the evidence comparing reefing with reconstruction (the chapter cites studies; none checked yet) need cited sources."
+          "note": "Acute dislocation and non-operative care still need a cited source."
         }
       ]
     },
