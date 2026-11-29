@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { FlowNode } from '../../types/content';
 import { RichText } from './RichText';
 
@@ -39,13 +40,72 @@ function Node({ node }: { node: FlowNode }) {
   );
 }
 
+const hasChoice = (n: FlowNode): boolean => (n.branches ?? []).length > 1 || (n.branches ?? []).some((b) => hasChoice(b.node));
+
+function Walk({ root }: { root: FlowNode }) {
+  const [path, setPath] = useState<{ node: FlowNode; answer?: string }[]>([{ node: root }]);
+  const cur = path[path.length - 1].node;
+  const branches = cur.branches ?? [];
+  const go = (i: number) => setPath((p) => [...p.slice(0, -1), { node: cur, answer: branches[i].label }, { node: branches[i].node }]);
+  return (
+    <div className="space-y-3">
+      {path.length > 1 && (
+        <ol className="space-y-1.5">
+          {path.slice(0, -1).map((s, i) => (
+            <li key={i} className="flex items-start gap-2 text-[13px]">
+              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-200 text-[11px] font-bold dark:bg-white/10">{i + 1}</span>
+              <span className="min-w-0">
+                <span className="muted"><RichText text={s.node.label} /></span>
+                {s.answer && <span className="ml-1 font-semibold text-teal-dark dark:text-teal">→ {s.answer}</span>}
+              </span>
+            </li>
+          ))}
+        </ol>
+      )}
+      <div className={`rounded-2xl border-2 p-4 ${TONE[cur.tone ?? 'default']}`}>
+        <p className="text-[11px] font-bold uppercase tracking-wider muted">{branches.length > 1 ? 'Decide' : branches.length === 1 ? 'Do this' : 'End point'}</p>
+        <p className="mt-1 text-[16px] font-semibold leading-snug"><RichText text={cur.label} /></p>
+        {cur.note && <p className="mt-1 text-[13.5px] leading-snug muted"><RichText text={cur.note} /></p>}
+      </div>
+      {branches.length > 0 && (
+        <div className={branches.length > 1 ? 'grid gap-2' : ''}>
+          {branches.map((b, i) => (
+            <button key={i} type="button" onClick={() => go(i)} className="w-full rounded-xl border border-teal/50 bg-white px-4 py-3 text-left text-[14.5px] font-semibold text-navy shadow-sm active:scale-[0.99] dark:bg-[#12303D] dark:text-white">
+              {branches.length === 1 && /^(then|next|and)$/i.test(b.label.trim()) ? 'Next step →' : b.label}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="flex gap-2">
+        {path.length > 1 && (
+          <button type="button" onClick={() => setPath((p) => { const q = p.slice(0, -1); q[q.length - 1] = { node: q[q.length - 1].node }; return q; })} className="btn-ghost flex-1 border border-slate-200 !py-2 text-[13px] dark:border-white/10">← Back</button>
+        )}
+        {path.length > 1 && (
+          <button type="button" onClick={() => setPath([{ node: root }])} className="btn-ghost flex-1 border border-slate-200 !py-2 text-[13px] dark:border-white/10">Start again</button>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export function Flowchart({ title, root, source }: { title: string; root: FlowNode; source?: string }) {
+  const interactive = hasChoice(root);
+  const [mode, setMode] = useState<'walk' | 'map'>(interactive ? 'walk' : 'map');
   return (
     <figure className="my-5 rounded-2xl border border-slate-200 bg-bg p-4 dark:border-white/10 dark:bg-white/[0.03]">
-      <figcaption className="mb-3 text-[14px] font-semibold">{title}</figcaption>
-      <div className="overflow-x-auto">
-        <Node node={root} />
-      </div>
+      <figcaption className="mb-3 flex items-center gap-2">
+        <span className="flex-1 text-[14px] font-semibold">{title}</span>
+        {interactive && (
+          <span className="flex shrink-0 rounded-full bg-slate-100 p-0.5 text-[12px] font-semibold dark:bg-white/5" role="tablist">
+            {(['walk', 'map'] as const).map((m) => (
+              <button key={m} type="button" role="tab" aria-selected={mode === m} onClick={() => setMode(m)} className={`rounded-full px-2.5 py-1 ${mode === m ? 'bg-white text-navy shadow-sm dark:bg-teal dark:text-navy-2' : 'muted'}`}>
+                {m === 'walk' ? 'Step by step' : 'Full chart'}
+              </button>
+            ))}
+          </span>
+        )}
+      </figcaption>
+      {mode === 'walk' ? <Walk root={root} /> : <div className="overflow-x-auto"><Node node={root} /></div>}
       {source && <span className="mt-3 block text-[12px] muted"><RichText text={source} /></span>}
     </figure>
   );

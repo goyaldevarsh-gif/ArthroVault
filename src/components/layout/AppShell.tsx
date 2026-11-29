@@ -45,6 +45,8 @@ export function AppShell({ children }: { children: ReactNode }) {
           Educational reference. Not a substitute for clinical judgement or institutional protocols.
         </p>
       </aside>
+      {/* Solid strip under the iOS status bar so content never shows (blurred) behind it. */}
+      <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[env(safe-area-inset-top)] bg-bg dark:bg-[#0B1C26]" />
       <main id="main" className={`min-w-0 flex-1 ${hideBottom ? '' : 'pb-[calc(72px+env(safe-area-inset-bottom))] lg:pb-0'}`}>
         {children}
       </main>

@@ -83,7 +83,9 @@ export type Block =
   | { type: 'citation'; refIds: string[] }
   | { type: 'link'; label: string; url: string; note?: string }
   | { type: 'related'; topicIds: string[] }
-  | { type: 'pending'; note?: string };
+  | { type: 'pending'; note?: string }
+  | { type: 'explain'; title?: string; text: string; points?: string[] }
+  | { type: 'gapExplorer'; title?: string; note?: string; cells: Record<string, { fix: string; why?: string }> };
 
 export interface Section {
   id: string;

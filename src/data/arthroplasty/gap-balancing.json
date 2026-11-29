@@ -21,6 +21,60 @@
       "order": 1,
       "blocks": [
         {
+          "type": "explain",
+          "title": "In plain words",
+          "text": "After the bone cuts, the knee has two spaces to fill with the implant: one when the leg is straight (extension gap) and one at 90 degrees (flexion gap). Think of them as two tables: each must be level (medial equal to lateral) and both must be the same height, because one insert has to fit both. [ref:cora-notes]",
+          "points": [
+            "The **tibial cut** is shared: it changes both gaps equally. [ref:cora-notes]",
+            "The **distal femur** sits in the extension gap only; the **back of the femur** (posterior condyles, femoral size) sits in the flexion gap only. [ref:cora-notes]",
+            "So: problem in both gaps, fix the tibia or insert; problem in one gap, fix the femur on that side. [ref:cora-notes]",
+            "Tight extension limits extension, tight flexion limits flexion, and a loose gap means instability. [ref:campbell-knee|p.441]"
+          ]
+        },
+        {
+          "type": "gapExplorer",
+          "title": "Gap balancing explorer",
+          "note": "Rules from Campbell 14th ed. p.439-442 and the CORA course notes. The two mixed combinations are reasoned from the 'what controls which gap' table and are labelled as such.",
+          "cells": {
+            "tight|ok": {
+              "fix": "Take more distal femur, or release the posterior capsule. Clear posterior condylar osteophytes first.",
+              "why": "Only the extension gap is small, so change something that acts only in extension: the distal femoral cut or the posterior structures. Avoid raising the joint line more than 4 mm. [ref:campbell-knee|p.441] [ref:campbell-knee|p.439]"
+            },
+            "ok|tight": {
+              "fix": "Go down one femoral size (anterior referencing so you do not notch), add posterior slope, or recess the PCL in a CR knee.",
+              "why": "Only the flexion gap is small, so change something that acts only in flexion: the posterior condyle cut, slope or PCL. [ref:campbell-knee|p.441] [ref:cora-notes]"
+            },
+            "tight|tight": {
+              "fix": "Cut more proximal tibia (or use a thinner insert).",
+              "why": "The tibial cut opens both gaps equally, which is exactly what you need. [ref:campbell-knee|p.441] [ref:campbell-knee|p.442]"
+            },
+            "loose|loose": {
+              "fix": "Thicker polyethylene insert.",
+              "why": "The insert fills both gaps equally. [ref:campbell-knee|p.441]"
+            },
+            "ok|loose": {
+              "fix": "Upsize the femur or add a posterior femoral augment.",
+              "why": "A bigger femur fills the flexion gap without touching extension. [ref:cora-notes]"
+            },
+            "loose|ok": {
+              "fix": "Distal femoral augment.",
+              "why": "Fills the extension gap only. [ref:cora-notes]"
+            },
+            "ok|ok": {
+              "fix": "Balanced. Check medial equals lateral in both positions, then go to trials.",
+              "why": "Both gaps rectangular and equal is the goal. [ref:cora-notes]"
+            },
+            "tight|loose": {
+              "fix": "Take more distal femur (opens extension) and upsize the femur or add a posterior augment (closes flexion).",
+              "why": "Not stated as a single rule in the sources. Reasoning from the 'what controls which gap' table: the tibial cut and insert change both gaps, so fix this with the femur-only moves (distal cut for extension, femoral size for flexion). [ref:cora-notes]"
+            },
+            "loose|tight": {
+              "fix": "Distal femoral augment (closes extension) and go down a femoral size (opens flexion).",
+              "why": "Not stated as a single rule in the sources. Reasoning from the 'what controls which gap' table: the tibial cut and insert change both gaps, so fix this with the femur-only moves (distal cut for extension, femoral size for flexion). [ref:cora-notes]"
+            }
+          }
+        },
+        {
           "type": "paragraph",
           "text": "The flexion and extension gaps must be roughly equal. A tight extension gap limits extension, a tight flexion gap limits flexion, and laxity in either gives instability [ref:campbell-knee|p.441]."
         },

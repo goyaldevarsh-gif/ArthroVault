@@ -7,6 +7,7 @@ import { assetUrl } from '../../utils/format';
 import { figureSrc } from '../../utils/figures';
 import { PendingNotice } from '../common/StatusBadge';
 import { Flowchart } from './Flowchart';
+import { GapExplorer } from './GapExplorer';
 import { Lightbox } from './Lightbox';
 import { ReferenceList } from './ReferenceList';
 import { RichText } from './RichText';
@@ -212,6 +213,25 @@ export function BlockView({ block: b }: { block: Block }) {
       );
     case 'flowchart':
       return <Flowchart title={b.title} root={b.root} source={b.source} />;
+    case 'gapExplorer':
+      return <GapExplorer title={b.title} note={b.note} cells={b.cells} />;
+    case 'explain':
+      return (
+        <aside className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-white p-4 shadow-card dark:border-indigo-400/20 dark:from-indigo-400/10 dark:to-transparent dark:shadow-none" aria-label="In plain words">
+          <p className="flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300"><Lightbulb size={14} aria-hidden /> {b.title ?? 'In plain words'}</p>
+          <p className="mt-1.5 text-[15.5px] leading-relaxed"><RichText text={b.text} /></p>
+          {b.points && b.points.length > 0 && (
+            <ul className="mt-2.5 space-y-1.5">
+              {b.points.map((pt, i) => (
+                <li key={i} className="flex gap-2 text-[14.5px] leading-relaxed">
+                  <span className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500" aria-hidden />
+                  <span><RichText text={pt} /></span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </aside>
+      );
     case 'steps':
       return <StepsBlock title={b.title} steps={b.steps} />;
     case 'tests':
