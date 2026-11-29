@@ -89,7 +89,7 @@
             {
               "label": "Shoulder hyperlaxity",
               "points": 1,
-              "hint": "Anterior: external rotation over 85° with the arm at the side [ref:aana-shoulder|p.39]."
+              "hint": "Anterior: external rotation over 85° with the arm at the side."
             },
             {
               "label": "Hill-Sachs visible on AP X-ray in external rotation",
@@ -120,7 +120,7 @@
               "text": "Score over 6: recurrence 70%; the authors recommended an open bone block procedure [ref:aana-shoulder|p.40]."
             }
           ],
-          "note": "Factors and cut-offs: AANA Shoulder ch.4 [ref:aana-shoulder|p.40]. Point values per factor are from a 2017 review table adapted from Balg and Boileau [ref:isis-review-2017]; the original 2007 paper was paywalled and not read here."
+          "note": "Factors and cut-offs: AANA Shoulder ch.4 [ref:aana-shoulder|p.40]; hyperlaxity definition [ref:aana-shoulder|p.39]. Point values per factor are from a 2017 review table adapted from Balg and Boileau [ref:isis-review-2017]; the original 2007 paper was paywalled and not read here."
         },
         {
           "type": "bullets",

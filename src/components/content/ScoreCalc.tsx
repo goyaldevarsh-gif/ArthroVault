@@ -31,7 +31,7 @@ export function ScoreCalc({ title, intro, items, bands, note }: Props) {
               <span className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-md border text-[12px] font-bold ${on[i] ? 'border-teal bg-teal text-white' : 'border-slate-300 dark:border-white/20'}`}>{on[i] ? '✓' : ''}</span>
               <span className="flex-1">
                 <span className="block text-[14.5px] font-semibold leading-snug">{it.label}</span>
-                {it.hint && <span className="mt-0.5 block text-[12.5px] leading-snug muted"><RichText text={it.hint} /></span>}
+                {it.hint && <span className="mt-0.5 block text-[12.5px] leading-snug muted">{it.hint}</span>}
               </span>
               <span className="shrink-0 text-[13px] font-bold muted">+{it.points}</span>
             </button>
