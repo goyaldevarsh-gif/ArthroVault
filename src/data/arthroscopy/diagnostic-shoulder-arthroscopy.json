@@ -418,8 +418,42 @@
       "order": 5,
       "blocks": [
         {
-          "type": "pending",
-          "note": "Complications specific to diagnostic shoulder arthroscopy (positioning, traction, fluid, nerve) need a cited source. Procedure-specific complications are in each AANA chapter summary."
+          "type": "paragraph",
+          "text": "Only one complication is covered here from a checked source; other complications are in each procedure's topic. Fluid extravasation is the one a diagnostic scope can cause on its own."
+        },
+        {
+          "type": "table",
+          "caption": "Fluid extravasation in shoulder arthroscopy, systematic review [ref:extravasation-2018]",
+          "headers": [
+            "Item",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "Evidence base",
+              "26 studies (20 case reports, 4 case series, 2 prospective comparative), 205 patients, mean age 50.8"
+            ],
+            [
+              "Signs",
+              "Chest wall swelling and neck swelling"
+            ],
+            [
+              "Management",
+              "Observation alone in 32 patients; airway intubation in 16; diuretics 7; steroids 1; percutaneous drainage 1"
+            ],
+            [
+              "Course",
+              "Oedema resolved after 2 to 48 hours; discharge 1 to 20 days after surgery"
+            ],
+            [
+              "Serious outcomes",
+              "ICU transfer 14; anterior interosseous nerve palsy 4; rhabdomyolysis 1; death 1"
+            ],
+            [
+              "Authors' conclusion",
+              "Potentially life-threatening but usually managed without surgery; shorter surgery and less irrigation fluid may limit it"
+            ]
+          ]
         }
       ]
     },
@@ -471,6 +505,16 @@
       "year": 2017,
       "verified": true,
       "note": "Checked against the copyright page of your copy. Page numbers follow the numbers printed in the supplied e-book copy."
+    },
+    {
+      "id": "extravasation-2018",
+      "type": "paper",
+      "citation": "Fluid extravasation in shoulder arthroscopic surgery: a systematic review. Orthop J Sports Med. 2018;6(5):2325967118771616.",
+      "year": 2018,
+      "doi": "10.1177/2325967118771616",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29785406/",
+      "verified": true,
+      "note": "Abstract only read. Authors not shown on the fetched page. Level 4 evidence (case reports and series)."
     }
   ],
   "lastReviewed": "2026-11-28",

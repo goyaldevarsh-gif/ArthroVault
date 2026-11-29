@@ -55,6 +55,16 @@
       "url": "https://www.mdpi.com/2077-0383/14/15/5321/html",
       "verified": true,
       "note": "Methods and results read. A single-centre series of femoral revisions; its aftercare protocol is quoted, but the study is about fracture risk, not rehabilitation."
+    },
+    {
+      "id": "morgan-2023",
+      "type": "paper",
+      "citation": "Morgan S, Bourget-Murray J, Garceau S, Grammatopoulos G. Revision total hip arthroplasty for periprosthetic fracture: epidemiology, outcomes, and factors associated with success. Ann Joint. 2023;8:30.",
+      "year": 2023,
+      "doi": "10.21037/aoj-23-16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10929400/",
+      "verified": true,
+      "note": "Open-access narrative review. Only the passages read verbatim are used."
     }
   ],
   "sections": [
@@ -469,8 +479,46 @@
           ]
         },
         {
-          "type": "pending",
-          "note": "Nonunion, infection, re-fracture and mortality rates to be added from cited series."
+          "type": "table",
+          "caption": "Revision THA for periprosthetic fracture: published rates [ref:morgan-2023]",
+          "headers": [
+            "Item",
+            "Figure"
+          ],
+          "rows": [
+            [
+              "Complications (B2/B3 meta-analysis, 960 revisions, 3.5 years)",
+              "17.8%: re-fracture 2.1%, loosening 3.8%, infection 4%"
+            ],
+            [
+              "Complications (B2 series)",
+              "18%: dislocation 4.8%, infection 3.4%, aseptic loosening plus subsidence 3%, re-fracture 2.3%"
+            ],
+            [
+              "30-day complications (NSQIP, 150 revisions)",
+              "20.7% overall; wound complication or infection 12.7%; dislocation 6.0%; re-fracture 10.0%; DVT 1.3%; PE 0.7%; sciatic palsy 1.3%"
+            ],
+            [
+              "Re-operation",
+              "About 11-14% (13.5% in one meta-analysis; B2 12.4%, B3 14.4% in a registry series)"
+            ],
+            [
+              "Mortality, all treatments (35 studies, 4,841 patients)",
+              "30-day 3.3%, 90-day 4.8%, 1-year 13.4%"
+            ],
+            [
+              "Mortality after revision for fracture (74,223 revisions)",
+              "9% at 90 days and 21% at 1 year (the review also quotes a much lower figure for the lowest-risk group)"
+            ],
+            [
+              "Fixation lessons",
+              "Fluted tapered stems allow immediate full weight-bearing; immediate weight-bearing has been suggested to lower mortality"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The review does not give separate nonunion rates, and it contains no rehabilitation protocol. [ref:morgan-2023]"
         }
       ]
     },

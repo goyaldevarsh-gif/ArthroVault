@@ -45,6 +45,16 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8796545/",
       "verified": true,
       "note": "Open-access review, full text read. 13 studies, 347 patients. It did not compare distal femoral replacement outcomes."
+    },
+    {
+      "id": "benkovich-2020",
+      "type": "paper",
+      "citation": "Benkovich V, Klassov Y, Mazilis B, et al. Periprosthetic fractures of the knee: a comprehensive review. Eur J Orthop Surg Traumatol. 2020;30:387-399.",
+      "year": 2020,
+      "doi": "10.1007/s00590-019-02582-5",
+      "url": "https://link.springer.com/article/10.1007/s00590-019-02582-5",
+      "verified": true,
+      "note": "Open access (CC BY 4.0). Body text read; title/author/journal line taken from a page summary, so confirm it on the journal page."
     }
   ],
   "sections": [
@@ -95,8 +105,34 @@
           "text": "Campbell's chapter does not describe the OPD or emergency assessment of these fractures. Content under development — source verification pending."
         },
         {
-          "type": "pending",
-          "note": "Examination, bone-quality and medical-fitness assessment to be added from a cited source."
+          "type": "table",
+          "caption": "Assessment of a periprosthetic knee fracture [ref:benkovich-2020]",
+          "headers": [
+            "Step",
+            "Points from the review"
+          ],
+          "rows": [
+            [
+              "Risk factors",
+              "Older age with osteoporosis and falls; long-term steroids; inflammatory arthropathy; neurological disease (epilepsy, Parkinson's, polio, myasthenia); diabetes; obesity; revision TKA. In revision cases previous nonunion carried about five times the risk compared with loosening, wear or osteolysis. Femoral notching is called controversial and 'very small or nonexistent' as a cause in practice"
+            ],
+            [
+              "History",
+              "Comorbidities, chronic drugs, mechanism, and pre-fracture knee pain (may point to loosening). Ask about pain, swelling, erythema, drainage or sinus for infection"
+            ],
+            [
+              "Infection screen",
+              "If suspected: WBC, ESR, CRP; if raised aspirate for cell count, differential and culture"
+            ],
+            [
+              "Imaging",
+              "AP and lateral films for classification; loosening shows as a complete radiolucent line of 2 mm or more at the bone-cement interface; CT if the pattern is unclear; compare with earlier films"
+            ],
+            [
+              "Fitness",
+              "Treatment is a team decision (surgeon, anaesthetist, physician, patient); non-operative care for those unfit for surgery"
+            ]
+          ]
         }
       ]
     },
@@ -393,8 +429,38 @@
           ]
         },
         {
-          "type": "pending",
-          "note": "Nonunion, malunion, infection and stiffness rates to be added from cited series."
+          "type": "table",
+          "caption": "Reported frequency and outcomes [ref:benkovich-2020]",
+          "headers": [
+            "Item",
+            "Figure"
+          ],
+          "rows": [
+            [
+              "Incidence",
+              "Femoral supracondylar 0.3-2.5% after primary TKR, up to 38% in revision; tibial 0.4-1.7% primary; patellar 0.2-21% depending on resurfacing (authors suspect underestimation)"
+            ],
+            [
+              "Mortality",
+              "Periprosthetic distal femur fractures: 8% at 30 days, 24% at 6 months, 27% at 1 year"
+            ],
+            [
+              "Locking plates",
+              "96% union in 26 patients; full weight-bearing in 94% at 3 months (one series)"
+            ],
+            [
+              "Nail versus plate",
+              "Retrograde nailing versus non-locked plating: relative risk reduction of 87% for nonunion and 70% for revision surgery; one series 2 nonunions with nails versus 12 nonunions or malunions with locking plates; full weight-bearing at 9.1 versus 11.7 weeks"
+            ],
+            [
+              "Non-operative",
+              "65.4% (17 of 26) healed without surgery in one series"
+            ],
+            [
+              "Gaps",
+              "The review gives no infection or stiffness rate"
+            ]
+          ]
         }
       ]
     },

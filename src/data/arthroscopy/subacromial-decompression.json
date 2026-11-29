@@ -250,7 +250,72 @@
           "text": "Not covered by these sources. Content under development — source verification pending."
         },
         {
-          "type": "pending"
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Phase 1: recovery",
+              "timing": "Weeks 0-2",
+              "goals": [
+                "Protect the site",
+                "Pain-free ROM",
+                "Low-level shoulder girdle strengthening"
+              ],
+              "exercises": [
+                "PROM and AAROM: pendulums, table slides, pulleys, cane flexion and external rotation",
+                "Scapular retraction and protraction, rotator cuff and deltoid isometrics, grip",
+                "Neck, elbow, wrist and hand AROM",
+                "Ice as needed"
+              ],
+              "weightBearing": "Sling 1-2 weeks or per surgeon; off for bathing, dressing and exercises",
+              "criteria": "Follows precautions; off the sling"
+            },
+            {
+              "phase": "Phase 2: restore motion",
+              "timing": "Weeks 3-6",
+              "goals": [
+                "Full PROM, AAROM and AROM"
+              ],
+              "exercises": [
+                "Add behind-the-back stretch",
+                "Prone row, prone T, serratus punches, banded rows, extension to neutral",
+                "Cuff and deltoid isometrics progressing to isotonic",
+                "Joint and scar mobilisation as needed"
+              ],
+              "criteria": "Full AROM without excessive scapular elevation; normal scapulohumeral rhythm; pain-free daily activities"
+            },
+            {
+              "phase": "Phase 3: strength",
+              "timing": "Weeks 7-12",
+              "goals": [
+                "Scapular stability",
+                "Full ROM",
+                "Upper-limb strength"
+              ],
+              "exercises": [
+                "Isotonic cuff work (side-lying ER, band ER/IR)",
+                "Rhythmic stabilisation",
+                "90/90 strengthening from week 8",
+                "Closed chain (wall, incline, floor) and plyometrics (chest pass, overhead, chops) from weeks 8-12"
+              ],
+              "criteria": "Pain-free daily activities, full pain-free ROM, 5/5 strength or comparable limb symmetry"
+            },
+            {
+              "phase": "Phase 4: prior level of function",
+              "timing": "Week 13 onward",
+              "goals": [
+                "Return to activity and sport"
+              ],
+              "exercises": [
+                "Bilateral to unilateral closed chain and plyometrics",
+                "Sport-specific work including an interval throwing programme"
+              ],
+              "criteria": "Pain-free daily and sport activities; independent home programme"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "If a distal clavicle resection was also done, avoid horizontal adduction and the 90/90 position for 8 weeks. If a cuff or SLAP repair was added, follow that procedure's protocol. Progression is criteria-based and the surgeon's orders take precedence. [ref:hss-sad-2024]"
         }
       ]
     }
@@ -304,6 +369,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6551420/",
       "verified": true,
       "note": "Full text read on PubMed Central (open access). Technical note, expert description; not a trial."
+    },
+    {
+      "id": "hss-sad-2024",
+      "type": "guideline",
+      "citation": "Hospital for Special Surgery Rehabilitation. Shoulder subacromial decompression post-operative guideline. Created 12/2021, revised 05/2024.",
+      "year": 2024,
+      "url": "https://www.hss.edu/files/HSSRehabilitationClinicalGuidelines-Shoulder-SubacromialDecompression-Post-Operative.pdf",
+      "verified": true,
+      "note": "Institutional rehabilitation guideline (not a trial). Criteria-based; the surgeon's orders take precedence."
     }
   ],
   "lastReviewed": "2026-11-28",
