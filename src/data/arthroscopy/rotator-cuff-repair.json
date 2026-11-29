@@ -577,8 +577,161 @@
           "title": "What the book says"
         },
         {
-          "type": "pending",
-          "note": "Partial-thickness transtendon repair (Ch. 20) and the extra-articular subscapularis repair (Ch. 19) are not yet summarised."
+          "type": "heading",
+          "text": "Partial-thickness articular-sided tear: transtendon repair (AANA Ch.20)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a transtendon repair the intact bursal layer is kept, so only the torn deep layer has to heal and the natural footprint and muscle resting length are preserved. Debridement alone often gives good early relief but results tend to deteriorate with time. [ref:aana-shoulder|p.245-246]"
+        },
+        {
+          "type": "table",
+          "caption": "Transtendon repair: who is suitable [ref:aana-shoulder|p.246-249]",
+          "headers": [
+            "Suitable",
+            "Think twice (controversial)",
+            "Complete the tear and repair as full-thickness instead"
+          ],
+          "rows": [
+            [
+              "Articular-sided tear with 30-70% thickness defect and acceptable bursal layer; age under 50 (better healing and bursal quality)",
+              "Poor-quality bursal layer; deep layer not reducible to the medial footprint with the arm adducted; restricted passive motion",
+              "Bursal layer degenerate or partly torn; deep layer cannot be reduced to the footprint (otherwise stiffness, tension mismatch with the superficial layer, poor healing, more pain)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Footprint is about 12-14 mm wide; the exposed width can be estimated with the shaver barrel diameter and the defect expressed as a percentage. [ref:aana-shoulder|p.248-249]",
+            "Signs of a healthy bursal layer: organised parallel fibres, firm on palpation, no 'billowing' when inflow pressure is changed, healthy on MRI. [ref:aana-shoulder|p.249]",
+            "Internal-impingement tears are unlikely to be repairable and repair may impair throwing. [ref:aana-shoulder|p.245]",
+            "MRI/MRA are only fair to good for these tears and interobserver grading is poor; abduction-external rotation MRA may help. [ref:aana-shoulder|p.246]"
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Transtendon technique (summary)",
+          "steps": [
+            {
+              "title": "Survey",
+              "text": "Posterior portal 1.5 cm below and 1 cm medial to the posterolateral acromial corner; anterior portal midway between anterolateral acromion and coracoid tip. Survey from both portals with a hook probe. [ref:aana-shoulder|p.247-248]"
+            },
+            {
+              "title": "Debride and judge",
+              "text": "Full-radius resector back to healthy margin, clear residual fibres off the tuberosity, then confirm the deep layer reduces to the footprint with the arm adducted. [ref:aana-shoulder|p.248-249]"
+            },
+            {
+              "title": "Clear the bursa",
+              "text": "Re-enter the subacromial space, make a lateral portal (spinal needle about 1 cm posterior and 2 cm lateral to the anterolateral acromial corner) and clear bursa so sutures and knots can be seen; confirm no bursal-sided defect. [ref:aana-shoulder|p.249]"
+            },
+            {
+              "title": "Anchor",
+              "text": "Arm adducted, spinal needle through the intact cuff to find a medial footprint approach, 3-4 mm stab through the bursal layer parallel to fibres, insert the (double-loaded) anchor; use two anchors if needed. [ref:aana-shoulder|p.250]"
+            },
+            {
+              "title": "Pass sutures",
+              "text": "Retrieve anchor limbs anteriorly. Reduce the cuff with a loop grasper, abduct about 45 degrees, pass a spinal needle about 2 cm lateral to the acromion through the bursal layer into the deep layer about 3 mm from the margin, shuttle each limb with 0 or #1 monofilament, horizontal mattress, evenly spaced. [ref:aana-shoulder|p.250-251]"
+            },
+            {
+              "title": "Tie",
+              "text": "From the subacromial space tie matched pairs with sliding knot and 3-4 half-hitches, then check from the joint with the probe. Sling in mild abduction. [ref:aana-shoulder|p.251-252]"
+            }
+          ]
+        },
+        {
+          "type": "pearl",
+          "text": "Pass the spinal needle roughly parallel to the tuberosity. If it enters too far medial, the deep and bursal layers are tied under different tension and the bursal layer buckles. Retrieve the monofilament and the chosen anchor limb together to avoid tangling. [ref:aana-shoulder|p.254]"
+        },
+        {
+          "type": "table",
+          "caption": "Transtendon repair: after-care and problems [ref:aana-shoulder|p.252-254]",
+          "headers": [
+            "Time",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Sling",
+              "4 weeks; pendulums from day 2, four times a day"
+            ],
+            [
+              "2 weeks",
+              "Gentle passive motion with physio; target 90% passive ROM at 12 weeks, full by 4 months"
+            ],
+            [
+              "6 weeks",
+              "Light cuff isometrics and scapular strengthening"
+            ],
+            [
+              "12 weeks",
+              "Light progressive resistance"
+            ],
+            [
+              "6 months",
+              "Graded return to full activity"
+            ],
+            [
+              "Stiffness",
+              "If plateau for 1 month, at least 5-6 months after repair and functionally impaired: consider arthroscopic adhesiolysis with gentle manipulation"
+            ],
+            [
+              "Failed healing",
+              "Revision full-thickness repair; for a type II failure at the medial margin, medialise the footprint 5-7 mm"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Subscapularis tear: extra-articular repair (AANA Ch.19)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Full-thickness subscapularis tears should be repaired; in massive irreparable tears a partial repair that includes subscapularis may be done. Significant Goutallier change is a controversial indication. Examination uses belly-press, lift-off and bear-hug tests, and MRI is the imaging of choice. A coracohumeral distance under 7 mm suggests subcoracoid impingement. [ref:aana-shoulder|p.233-236]"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Position: lateral decubitus, arm 20-30 degrees abduction with about 10 lb traction. [ref:aana-shoulder|p.236-237]",
+            "Portals used: posterior, anterolateral, bursal/lateral, accessory anterior (AIP, ASP, AMP). [ref:aana-shoulder|p.237]",
+            "Sequence: assess, find the comma sign, biceps tenodesis or tenotomy, subcoracoid decompression, traction stitch and release (protect the axillary nerve at the inferomedial border), footprint preparation, anchors. [ref:aana-shoulder|p.237-241]",
+            "Anchors: about one triple-loaded anchor per cm of tear (usually 2); medialise the footprint 5-6 mm for massive tears; retrograde suture passage with a crescent hook; vertical mattress medial row, then two knotless lateral anchors at the bicipital groove. [ref:aana-shoulder|p.240-242]",
+            "Order of repair when several tendons are torn: biceps, then subscapularis, then supraspinatus/infraspinatus, acromioplasty and distal clavicle last. [ref:aana-shoulder|p.242]"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Subscapularis repair: after-care and complications [ref:aana-shoulder|p.242-243]",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "First 6 weeks",
+              "No external rotation beyond neutral"
+            ],
+            [
+              "1-3 weeks",
+              "Passive forward flexion from 1-2 weeks; passive ER from 2-3 weeks"
+            ],
+            [
+              "After 6 weeks",
+              "Active motion increases 10-15 degrees per week; internal rotation delayed to 6-8 weeks"
+            ],
+            [
+              "3 months",
+              "Strengthening"
+            ],
+            [
+              "6 months or more",
+              "Return to activity"
+            ],
+            [
+              "Complications",
+              "Axillary nerve injury, anchor pull-out, suture breakage, knot unravelling"
+            ]
+          ]
         }
       ]
     }
