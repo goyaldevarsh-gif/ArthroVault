@@ -58,6 +58,14 @@ export default function Pillar() {
           </div>
         </section>
 
+        <Link to={`/quick/${p.id}`} className="card mt-4 flex items-center gap-3 p-4 transition hover:shadow-card">
+          <span className="flex-1">
+            <span className="block text-[16px] font-bold text-navy dark:text-white">Quick revision</span>
+            <span className="block text-[13px] muted">Key points, pearls and warnings from every topic on one page. For the night before the OT list.</span>
+          </span>
+          <ChevronRight size={20} className="muted" aria-hidden />
+        </Link>
+
         <div role="tablist" aria-label="Browse by" className="mt-5 grid grid-cols-2 gap-1 rounded-2xl bg-slate-100 p-1 dark:bg-white/5">
           {([['topics', 'By topic'], ['chapters', 'By chapter (A to Z)']] as const).map(([k, label]) => (
             <button key={k} role="tab" aria-selected={view === k} onClick={() => setView(k)} className={`rounded-xl px-3 py-2 text-[14px] font-semibold transition ${view === k ? 'bg-white text-navy shadow-sm dark:bg-[#12303D] dark:text-white' : 'text-ink-muted dark:text-slate-400'}`}>

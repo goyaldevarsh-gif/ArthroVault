@@ -14,6 +14,33 @@ import { useRefs } from './RefContext';
 
 const isFig = (b: Block) => b.type === 'image' && !!b.src && b.kind !== 'placeholder';
 
+function FigureGroup({ run }: { run: Block[] }) {
+  const [open, setOpen] = useState(run.length < 3);
+  const figs = run as any[];
+  return (
+    <section className="space-y-3 rounded-2xl border border-teal/30 bg-teal-light/40 p-3 dark:bg-teal/5">
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="flex w-full items-center gap-3 text-left">
+        <span className="min-w-0 flex-1">
+          <span className="block text-[15px] font-semibold">Figures ({run.length})</span>
+          <span className="block text-[12.5px] muted">
+            {open ? 'In the order the book presents them. Tap a figure to enlarge.' : 'Tap to show the pictures. The steps and tables are below.'}
+          </span>
+        </span>
+        {!open && (
+          <span className="flex shrink-0 -space-x-3" aria-hidden>
+            {figs.slice(0, 3).map((f, k) => (
+              <img key={k} src={assetUrl(figureSrc(f.src))} alt="" loading="lazy" className="h-12 w-12 rounded-lg border-2 border-white bg-white object-cover dark:border-[#12303D]" />
+            ))}
+          </span>
+        )}
+        <span className="shrink-0 rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-teal-dark shadow-sm dark:bg-white/10 dark:text-teal">{open ? 'Hide' : 'Show'}</span>
+      </button>
+      {open &&
+        figs.map((b, k) => <ImageBlock key={k} src={b.src} alt={b.alt} caption={b.caption} kind={b.kind} badge={`Figure ${k + 1} of ${run.length}`} />)}
+    </section>
+  );
+}
+
 export function Blocks({ blocks }: { blocks: Block[] }) {
   const out: ReactNode[] = [];
   let i = 0;
@@ -23,17 +50,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
       while (j < blocks.length && isFig(blocks[j])) j++;
       const run = blocks.slice(i, j);
       if (run.length >= 2) {
-        out.push(
-          <section key={i} className="space-y-3 rounded-2xl border border-teal/30 bg-teal-light/40 p-3 dark:bg-teal/5">
-            <div>
-              <h4 className="text-[15px] font-semibold">Figures ({run.length})</h4>
-              <p className="text-[12.5px] muted">Shown in the order the book presents them. Each caption says what the picture shows. Tap a figure to enlarge.</p>
-            </div>
-            {run.map((b, k) => (
-              <ImageBlock key={k} src={(b as any).src} alt={(b as any).alt} caption={(b as any).caption} kind={(b as any).kind} badge={`Figure ${k + 1} of ${run.length}`} />
-            ))}
-          </section>
-        );
+        out.push(<FigureGroup key={i} run={run} />);
         i = j;
         continue;
       }

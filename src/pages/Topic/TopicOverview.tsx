@@ -32,6 +32,8 @@ export default function TopicOverview() {
     );
 
   const sections = sortedSections(t);
+  const ov = sections.find((x) => x.kind === 'overview');
+  const keyBlock = ov?.blocks.find((b) => b.type === 'bullets');
   const related = allTopics.filter((x) => x.id !== t.id && x.joint === t.joint && x.contentStatus !== 'under-development').slice(0, 4);
 
   return (
@@ -71,12 +73,16 @@ export default function TopicOverview() {
           </div>
         ) : (
           <>
-            {t.contentStatus === 'basic' && (
-              <p className="mt-4 rounded-xl bg-white p-3 text-[13px] leading-relaxed shadow-card dark:bg-[#12303D]">
-                <strong>Basic content:</strong> an original educational summary of established material, referenced at topic level. Sections marked <em>under development</em> are awaiting source verification.
-              </p>
+            {keyBlock && keyBlock.type === 'bullets' && (
+              <section className="mt-5" aria-label="Key points">
+                <h3 className="mb-2 px-1 text-[13px] font-bold uppercase tracking-wider text-teal-dark dark:text-teal">Key points</h3>
+                <Blocks blocks={[{ ...keyBlock, title: undefined }]} />
+                <Link to={`/quick/${t.id}`} className="mt-2 inline-flex items-center gap-1 px-1 text-[13px] font-semibold text-teal-dark dark:text-teal">
+                  Pearls and warnings from this topic <ChevronRight size={15} aria-hidden />
+                </Link>
+              </section>
             )}
-            <nav aria-label="Topic sections" className="card divider mt-5 overflow-hidden">
+            <nav aria-label="Topic sections" className="card divider mt-5 overflow-hidden" >
               {sections.map((s) => {
                 const Icon = SECTION_ICON[s.kind];
                 return (
@@ -89,6 +95,11 @@ export default function TopicOverview() {
                 );
               })}
             </nav>
+            {t.contentStatus === 'basic' && (
+              <p className="mt-4 rounded-xl bg-white p-3 text-[13px] leading-relaxed shadow-card dark:bg-[#12303D]">
+                <strong>Basic content:</strong> an original educational summary of established material, referenced at topic level. Sections marked <em>under development</em> are awaiting source verification.
+              </p>
+            )}
           </>
         )}
 
