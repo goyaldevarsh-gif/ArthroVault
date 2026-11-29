@@ -407,8 +407,174 @@
           "title": "Pitfall"
         },
         {
-          "type": "pending",
-          "note": "Technique summaries for Latarjet, anterior glenoid bone block and bony Bankart repair (Ch. 13, 16, 17) have not been written yet; only their indications are included here."
+          "type": "heading",
+          "text": "Arthroscopic Latarjet (AANA Ch. 17, Gupta and Lafosse)"
+        },
+        {
+          "type": "bullets",
+          "title": "Set-up",
+          "items": [
+            "Beach chair under general anaesthesia with an ultrasound-guided interscalene block, second-generation cephalosporin, and cerebral perfusion monitoring with hypotensive anaesthesia [ref:aana-shoulder|p.204].",
+            "Torso positioned so the medial edge of the scapula lies on the table (this lets you protract the scapula, a see-saw effect). Arm free-draped, no traction [ref:aana-shoulder|p.204].",
+            "Standard 30-degree arthroscope, spinal needles, switching sticks, electrocautery, shaver with a pump, and the Latarjet instrument set [ref:aana-shoulder|p.204]."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Portals used (AANA Ch. 17) [ref:aana-shoulder|p.205]",
+          "headers": [
+            "Portal",
+            "Where",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "A",
+              "Standard posterior portal, soft spot",
+              "Intra-articular exam and instruments"
+            ],
+            [
+              "B",
+              "2 cm lateral and inferior to the posterolateral acromion",
+              "Only if a posterior labral repair or posterior bone block is needed"
+            ],
+            [
+              "C",
+              "Standard lateral portal",
+              "Ergonomic use of tools"
+            ],
+            [
+              "D",
+              "2 cm inferolateral to the anterolateral acromial edge",
+              "Workhorse; viewing portal throughout the Latarjet; instruments enter over the biceps pulley"
+            ],
+            [
+              "E",
+              "Standard anterior portal",
+              "All anterior capsular work"
+            ],
+            [
+              "I",
+              "3 cm below the coracoid, just in front of the anterior axillary fold",
+              "End-on view of the coracoid; critical for harvest and preparation"
+            ],
+            [
+              "J",
+              "Lateral to the I portal",
+              "Instrumentation"
+            ],
+            [
+              "H",
+              "Superomedial to the coracoid and in front of the clavicle",
+              "Made under vision from the I portal; coracoid preparation and osteotomy"
+            ],
+            [
+              "M (medial)",
+              "2 cm long, 5 cm below the clavicle, in line with the A-P axis of the glenoid; deep dissection lateral to pectoralis minor",
+              "Coracoid preparation, harvest, graft placement and fixation"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The ten stages [ref:aana-shoulder|p.206]",
+          "steps": [
+            {
+              "title": "1. Joint evaluation",
+              "detail": "Standard arthroscopy through A. Size the glenoid defect, assess the Hill-Sachs lesion, abduct and externally rotate to see the glenoid track and whether the Hill-Sachs engages. Probe the capsule through E; look for SLAP, posterior Bankart and chondral injury. The authors call engagement a critical decision step. Then make the D portal [ref:aana-shoulder|p.206]"
+            },
+            {
+              "title": "2. Intra-articular preparation",
+              "detail": "Detach the anteroinferior labrum (2 to 6 o'clock), open the rotator interval, expose the upper border of subscapularis, make a transverse capsulotomy in line with its fibres and excise only a small part of the capsule [ref:aana-shoulder|p.207]"
+            },
+            {
+              "title": "3. Coracoid preparation",
+              "detail": "Four dissections: lateral (coracohumeral and AC ligaments, subcoracoid bursa), medial (pectoralis minor tendon; find and protect the musculocutaneous nerve, then the posterior cord and axillary artery), under the coracoid (fat and bleeders on the neck), and superior (remnant of AC ligament and bursa). Point the cautery away from the plexus [ref:aana-shoulder|p.207]-208"
+            },
+            {
+              "title": "4. Harvest the coracoid",
+              "detail": "Drill guide through H about 5 mm behind the tip, directed superomedial to inferolateral. Drill two holes 9 mm apart through both cortices (remove the guide wire before advancing the drill; use oscillation through the skin to spare the cephalic vein), tap, insert top-hat washers two-fingers tight. Burr a stress riser on the undersurface of the neck, then osteotomise lateral cortex first, then medial [ref:aana-shoulder|p.208]-209"
+            },
+            {
+              "title": "5. Subscapularis split",
+              "detail": "Arm adducted, neutral rotation, no traction. Dissect the medial surface of subscapularis to see the axillary nerve (mandatory). Split at the junction of the upper two-thirds and lower one-third, with the cautery pointing away from the nerve, lateral limit the edge of the bicipital groove. Switching stick through A keeps the tip lateral to the plexus. Complete the split bluntly with the osteotome and maximum external rotation [ref:aana-shoulder|p.209]-211"
+            },
+            {
+              "title": "6. Glenoid exposure and drilling",
+              "detail": "Arm in internal rotation, no traction. Two switching sticks retract subscapularis. Contour the glenoid neck with the burr. Guide position 3 to 5 o'clock, never lateral. Drill two parallel guide wires (check with a switching stick from A), drill both cortices, note screw length, thread the cannulated trocar over the inferior wire and remove the wires [ref:aana-shoulder|p.211]"
+            },
+            {
+              "title": "7. Coracoid retrieval",
+              "detail": "Double cannula through M picks up the coracoid by its two top hats. Orient the undersurface to face subscapularis, decorticate it fully with a 5 mm burr through J so it unites, and hold it still to avoid neurovascular injury [ref:aana-shoulder|p.211]"
+            },
+            {
+              "title": "8 and 9. Placement and fixation",
+              "detail": "Internal rotation; pass the graft through the split, inferior hole over the trocar, reinsert the wires, check contact with the glenoid (burr sharp edges through E). Insert two screws and tighten gently: over-tightening breaks screws or fractures the graft [ref:aana-shoulder|p.212]"
+            },
+            {
+              "title": "10. Final check",
+              "detail": "View from I, M and A: no graft prominence above the anterior glenoid edge (burr it flush if proud). Take the shoulder through abduction and external rotation to test stability and fixation. Close portals with subcuticular stitches and apply an abduction sling [ref:aana-shoulder|p.212]-213"
+            }
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Pearls (authors' top five)",
+          "text": "Hypotensive anaesthesia and a good fluid pump are mandatory. Portal placement is critical. Dissect and excise the clavipectoral fascia and subscapularis bursa around the coracoid. Retract the scapula with a switching stick through D for correct graft placement. Place the graft parallel to the glenoid, 3 to 5 mm medial to the anterior cartilage rim, so it is not proud [ref:aana-shoulder|p.215]"
+        },
+        {
+          "type": "table",
+          "caption": "Latarjet complications reported by the authors (500 cases) [ref:aana-shoulder|p.213-214]",
+          "headers": [
+            "Problem",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Haematoma",
+              "Swelling of the hemithorax, settles after about day 4; reassurance, rest, analgesia, cold packs"
+            ],
+            [
+              "Infection",
+              "Superficial and deep; Propionibacterium acnes in most"
+            ],
+            [
+              "Nerve injury",
+              "Transient suprascapular palsy from a long superior screw towards the spinoglenoid notch (fixed with a shorter screw); one transient axillary nerve palsy in 500, recovered in 3 months"
+            ],
+            [
+              "Graft too high",
+              "Superior screw may reach the spinoglenoid notch and the suprascapular nerve"
+            ],
+            [
+              "Graft too low",
+              "Inferior screw may miss the glenoid"
+            ],
+            [
+              "Graft too medial",
+              "Loses the bone-block advantage"
+            ],
+            [
+              "Graft too lateral",
+              "Worst: chondral damage to the humeral head, pain in abduction and external rotation, audible click"
+            ],
+            [
+              "Osteolysis",
+              "Most grafts show some, starting superiorly and moving down; can begin by 6 months"
+            ],
+            [
+              "Non-union",
+              "Uncommon, usually after major trauma with broken screws; may need an iliac crest autograft"
+            ],
+            [
+              "Stiffness",
+              "Higher when surgery was within 10 days of an acute dislocation, and with significant humeral chondral loss"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Aftercare in this chapter: discharge next morning after X-rays; abduction sling for comfort; wound check at 2 weeks and review at 6 and 12 weeks. No formal physiotherapy at first; patients are encouraged to move and actively elevate the arm with no limit on internal or external rotation. Graft consolidation is seen by 6 weeks and most athletes return to contact sport at 3 months once the 3-month X-ray shows union. 5-year results: no redislocations in 64 shoulders followed up, one subluxation, mean WOSI 90.6% [ref:aana-shoulder|p.213-215] These are one surgeon group's results, not a consensus."
         }
       ]
     },
