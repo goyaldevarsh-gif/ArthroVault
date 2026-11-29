@@ -139,8 +139,155 @@
           "text": "All-inside reconstruction uses retrograde-drilled sockets with no posterior incision, removing less bone; there is no proof of better clinical outcome [ref:aana-knee|p.417-418]."
         },
         {
-          "type": "pending",
-          "note": "Graft preparation and the all-inside and tibial inlay steps have not yet been summarised."
+          "type": "heading",
+          "text": "Transtibial technique (AANA Knee Ch.29, Fanelli)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Isolated PCL tears are rare; the PCL must be seen in the context of the multiple-ligament injured knee, and posteromedial and posterolateral laxity must be corrected or the PCL graft fails. Reasons for failure: unaddressed associated instability, varus malalignment, wrong tunnel placement. Double-bundle is indicated for severe hyperextension injury and revision. [ref:aana-knee|p.405-407]"
+        },
+        {
+          "type": "steps",
+          "title": "Key steps",
+          "steps": [
+            {
+              "title": "Set-up",
+              "text": "Supine, thigh tourniquet (not routinely inflated), lateral post, no leg holder; gravity inflow via superolateral portal, scope and instruments through inferomedial and inferolateral portals; no fluid pump. Allograft prepared beforehand; autograft harvested before arthroscopy. [ref:aana-knee|p.407]"
+            },
+            {
+              "title": "Posteromedial safety incision",
+              "text": "1.5-2 cm incision from the posteromedial tibial border about 1 inch below the joint line, develop the interval between medial gastrocnemius head (with the neurovascular bundle) and the capsule; the finger protects the vessels and confirms the guide wire and tunnel. [ref:aana-knee|p.407-408]"
+            },
+            {
+              "title": "Tibial tunnel",
+              "text": "Curved over-the-top instruments free adhesions and lift the capsule off the posterior tibial ridge; guide tip at the inferolateral part of the PCL footprint below the ridge, bullet on the anteromedial tibia midway between posteromedial border and crest at or below the tubercle, so the graft makes two smooth 45-degree turns; spade-tipped wire then reamer, finger-checked. [ref:aana-knee|p.408-409]"
+            },
+            {
+              "title": "Femoral tunnel(s)",
+              "text": "Inside-out through the low anterolateral portal with knee at 90-110 degrees; this gives more distance from the medial condyle cartilage and exact footprint placement. For double-bundle keep about 5 mm bone bridge between tunnels. [ref:aana-knee|p.409-410]"
+            },
+            {
+              "title": "Graft, tension, fixation",
+              "text": "Pass with a suture retriever; femoral aperture screw with button backup. Tension with the knee in full extension, reducing the tibia on the femur to restore the step-off, cycle through full ROM until torque stops changing, fix the tibia at 70-90 degrees flexion (screw with bicortical screw and washer or button backup). [ref:aana-knee|p.410-412]"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Grafts preferred by the author: Achilles allograft for single-bundle; Achilles (anterolateral bundle) plus tibialis anterior (posteromedial bundle) for double-bundle. [ref:aana-knee|p.407]",
+            "After-care: full extension, non-weight-bearing 3-5 weeks; progressive ROM and weight-bearing from weeks 3-5; closed-chain strengthening and proprioception from week 12; return to sport and heavy work after 9-12 months. [ref:aana-knee|p.411]"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tibial inlay technique (AANA Knee Ch.31)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The inlay method fixes a bone block directly into a trough at the anatomic tibial insertion and avoids the 'killer turn', the sharp graft bend around the posterior tibia in the transtibial tunnel that is linked to graft failure. The authors prefer it for most cases. [ref:aana-knee|p.435-436]"
+        },
+        {
+          "type": "table",
+          "caption": "Tibial inlay: indications and key facts [ref:aana-knee|p.436-439]",
+          "headers": [
+            "Topic",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Indications",
+              "Acute grade III; chronic grade III with symptomatic instability after failed non-operative care; PCL with bony avulsion or posterolateral corner injury; multiligament injury (MCL grade II or more, or ACL rupture). Relative: grade II in a young active patient with symptomatic instability"
+            ],
+            [
+              "Timing",
+              "With posterolateral corner injury, reconstruct within 2 weeks while anatomy and the peroneal nerve are still identifiable"
+            ],
+            [
+              "Contraindication",
+              "Previous vascular surgery of the limb (distorted anatomy)"
+            ],
+            [
+              "Non-operative",
+              "Mainstay for isolated grade I and II tears: brace, early ROM, quadriceps strengthening"
+            ],
+            [
+              "Posterior drawer (90 degrees flexion)",
+              "90% sensitive, 99% specific. Grade I under 5 mm, II 6-10 mm, III over 10 mm. Grade III is rarely isolated, so look for other ligament injuries"
+            ],
+            [
+              "Dial test (prone)",
+              "Positive at 30 degrees only: posterolateral corner alone; positive at 30 and 90 degrees: PCL plus posterolateral corner"
+            ],
+            [
+              "Stress X-ray",
+              "Telos with 15 daN posterior force on both knees, compare side-to-side translation; varus stress views for lateral opening"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Key steps",
+          "steps": [
+            {
+              "title": "Position and EUA",
+              "text": "Examine for ACL, posteromedial and posterolateral injury; lateral decubitus, injured side up, padded, bean bag; bracketed leg holder for the arthroscopy. [ref:aana-knee|p.441-442]"
+            },
+            {
+              "title": "Arthroscopy and femoral tunnel",
+              "text": "Debride the PCL but keep intact fibres including meniscofemoral ligaments. Outside-in femoral tunnel through a subvastus incision, pin high in notch (about 1:30 on a right knee), 6-8 mm from cartilage, reduces the 'critical corner' bend; rasp the posterior tunnel edge; pass a looped Luque wire. [ref:aana-knee|p.442]"
+            },
+            {
+              "title": "Posterior approach",
+              "text": "Popliteal crease incision, hockey-stick incision of the gastrocnemius fascia (not skin), retract the medial gastrocnemius head laterally past midline so the popliteal artery is out of the field, arthrotomy at the upper border of popliteus. [ref:aana-knee|p.442]"
+            },
+            {
+              "title": "Trough and graft",
+              "text": "Burr a trough at the PCL fossa matching the BPTB block, pull the patellar end into the femoral tunnel, inlay the tibial block and fix with 4.5 mm cannulated screws with washers. [ref:aana-knee|p.442-443]"
+            },
+            {
+              "title": "Femoral fixation",
+              "text": "Back in the leg holder, apply an anterior drawer with a Shantz pin to remove pseudolaxity, then outside-in interference screw. [ref:aana-knee|p.443-444]"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Tibial inlay: rehab and complications [ref:aana-knee|p.445]",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "4-6 weeks",
+              "Full weight-bearing; quadriceps work with straight leg raises"
+            ],
+            [
+              "8 weeks",
+              "Closed-chain terminal extension"
+            ],
+            [
+              "3 months",
+              "Hamstring strengthening allowed only now"
+            ],
+            [
+              "10-12 weeks",
+              "Treadmill jogging; no running for 4-6 months"
+            ],
+            [
+              "16 weeks",
+              "Plyometrics and sport-specific work"
+            ],
+            [
+              "6-9 months",
+              "Return to sport depending on strength and dynamic control"
+            ],
+            [
+              "Complications",
+              "Highest complication rate among arthroscopic procedures in an ABOS database review (20.1%), infection most common; neurovascular injury (most feared); compartment pressure from fluid extravasation; arthrofibrosis; late laxity if posterolateral corner missed"
+            ]
+          ]
         },
         {
           "type": "image",
