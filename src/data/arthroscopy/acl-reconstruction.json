@@ -467,23 +467,23 @@
           "steps": [
             {
               "title": "Set-up",
-              "text": "Supine, thigh tourniquet, lateral post; cefazolin 2 g (clindamycin 600 mg if penicillin-allergic) within 30 minutes of incision; time-out and EUA. [ref:aana-knee|p.325]"
+              "detail": "Supine, thigh tourniquet, lateral post; cefazolin 2 g (clindamycin 600 mg if penicillin-allergic) within 30 minutes of incision; time-out and EUA. [ref:aana-knee|p.325]"
             },
             {
               "title": "Incision",
-              "text": "About 3 cm longitudinal, starting one thumb breadth (about 2 cm) medial to the tibial tubercle at the pes anserinus; dissect to sartorial fascia. [ref:aana-knee|p.325-326]"
+              "detail": "About 3 cm longitudinal, starting one thumb breadth (about 2 cm) medial to the tibial tubercle at the pes anserinus; dissect to sartorial fascia. [ref:aana-knee|p.325-326]"
             },
             {
               "title": "Free the tendons",
-              "text": "Lift gracilis and semitendinosus with the fascia off the superficial MCL, detach from tibia, split the fascia, and suture each tendon. Pull each tendon: dimpling of the calf means there are still proximal adhesions to release before harvest. [ref:aana-knee|p.326-327]"
+              "detail": "Lift gracilis and semitendinosus with the fascia off the superficial MCL, detach from tibia, split the fascia, and suture each tendon. Pull each tendon: dimpling of the calf means there are still proximal adhesions to release before harvest. [ref:aana-knee|p.326-327]"
             },
             {
               "title": "Harvest",
-              "text": "Knee flexed 90 degrees (protects the saphenous nerve); closed-loop harvester with push-pull technique. [ref:aana-knee|p.327-328]"
+              "detail": "Knee flexed 90 degrees (protects the saphenous nerve); closed-loop harvester with push-pull technique. [ref:aana-knee|p.327-328]"
             },
             {
               "title": "Prepare",
-              "text": "Clean muscle off, fold each tendon over #5 Ethibond, size through the tunnel sizer, whip-stitch 30 mm at each end (Krackow or Bunnell), keep under tension on a moist sponge. [ref:aana-knee|p.329]"
+              "detail": "Clean muscle off, fold each tendon over #5 Ethibond, size through the tunnel sizer, whip-stitch 30 mm at each end (Krackow or Bunnell), keep under tension on a moist sponge. [ref:aana-knee|p.329]"
             }
           ]
         },
@@ -493,19 +493,19 @@
           "steps": [
             {
               "title": "Incision",
-              "text": "Longitudinal, inferior pole of patella to tibial tubercle; develop a mobile window; preserve the paratenon for repair. [ref:aana-knee|p.330]"
+              "detail": "Longitudinal, inferior pole of patella to tibial tubercle; develop a mobile window; preserve the paratenon for repair. [ref:aana-knee|p.330]"
             },
             {
               "title": "Tendon and tibial plug",
-              "text": "Knee flexed to tension the tendon, incise the central third; cut the tibial plug first (sides then transverse cut, curved osteotome) or use a hollow cannulated saw of 9-12 mm. [ref:aana-knee|p.330]"
+              "detail": "Knee flexed to tension the tendon, incise the central third; cut the tibial plug first (sides then transverse cut, curved osteotome) or use a hollow cannulated saw of 9-12 mm. [ref:aana-knee|p.330]"
             },
             {
               "title": "Patellar plug",
-              "text": "Pull the patella into the window with a towel clamp on the tibial plug, outline with cautery, cut with the saw and release with a small curved osteotome. Avoid a mallet to protect patellar cartilage. [ref:aana-knee|p.331]"
+              "detail": "Pull the patella into the window with a towel clamp on the tibial plug, outline with cautery, cut with the saw and release with a small curved osteotome. Avoid a mallet to protect patellar cartilage. [ref:aana-knee|p.331]"
             },
             {
               "title": "Prepare",
-              "text": "Femoral plug about 20 mm with a bulleted tip; trim bone, not tendon, to fit the sizer; mark the bone-tendon junction; one drill hole in the femoral plug and three in the tibial plug with #2 Ethibond; save all bone to graft the defects. [ref:aana-knee|p.331-332]"
+              "detail": "Femoral plug about 20 mm with a bulleted tip; trim bone, not tendon, to fit the sizer; mark the bone-tendon junction; one drill hole in the femoral plug and three in the tibial plug with #2 Ethibond; save all bone to graft the defects. [ref:aana-knee|p.331-332]"
             }
           ]
         },
@@ -515,15 +515,15 @@
           "steps": [
             {
               "title": "Incision",
-              "text": "4-5 cm vertical incision starting about 1 cm above the upper pole of the patella; mobile window. [ref:aana-knee|p.332]"
+              "detail": "4-5 cm vertical incision starting about 1 cm above the upper pole of the patella; mobile window. [ref:aana-knee|p.332]"
             },
             {
               "title": "Graft",
-              "text": "9-10 mm wide central third, at least 80 mm long; incise the medial side first, avoiding the suprapatellar pouch (suture it if breached); optional patellar plug about 10 mm by 20 mm, 10 mm deep with saw and quarter-inch osteotome. [ref:aana-knee|p.333]"
+              "detail": "9-10 mm wide central third, at least 80 mm long; incise the medial side first, avoiding the suprapatellar pouch (suture it if breached); optional patellar plug about 10 mm by 20 mm, 10 mm deep with saw and quarter-inch osteotome. [ref:aana-knee|p.333]"
             },
             {
               "title": "Prepare",
-              "text": "Split the soft-tissue end into two limbs at the fatty stripe between vastus intermedius and rectus femoris, whip-stitch; close the tendon defect and bone-graft the patellar defect. [ref:aana-knee|p.333-334]"
+              "detail": "Split the soft-tissue end into two limbs at the fatty stripe between vastus intermedius and rectus femoris, whip-stitch; close the tendon defect and bone-graft the patellar defect. [ref:aana-knee|p.333-334]"
             }
           ]
         },
@@ -607,23 +607,23 @@
           "steps": [
             {
               "title": "Plan and prepare",
-              "text": "Operate only after full extension, near-full flexion and settled swelling. Prepare the graft on a tensioning board while the joint is prepared; the authors harvest before arthroscopy if MRI and pivot shift confirm a complete tear. [ref:aana-knee|p.343-344]"
+              "detail": "Operate only after full extension, near-full flexion and settled swelling. Prepare the graft on a tensioning board while the joint is prepared; the authors harvest before arthroscopy if MRI and pivot shift confirm a complete tear. [ref:aana-knee|p.343-344]"
             },
             {
               "title": "Diagnostic scope and notch",
-              "text": "Start at the popliteus through the lateral gutter, check loose bodies and collaterals; notchplasty only for a narrow notch; keep ACL remnants as landmarks. Resect fat pad until the intrameniscal ligament is seen. [ref:aana-knee|p.344-345]"
+              "detail": "Start at the popliteus through the lateral gutter, check loose bodies and collaterals; notchplasty only for a narrow notch; keep ACL remnants as landmarks. Resect fat pad until the intrameniscal ligament is seen. [ref:aana-knee|p.344-345]"
             },
             {
               "title": "Tibial tunnel first",
-              "text": "Guide tip at the ACL centre, in line with the posterior edge of the anterior horn of the lateral meniscus attachment; replace the pin if more than a few mm off (within 2 mm can be shifted with a small overdrill); hold the pin with a hemostat while overdrilling; drill tunnel at graft diameter; the tunnel then clears debris from the femoral socket. [ref:aana-knee|p.345-346]"
+              "detail": "Guide tip at the ACL centre, in line with the posterior edge of the anterior horn of the lateral meniscus attachment; replace the pin if more than a few mm off (within 2 mm can be shifted with a small overdrill); hold the pin with a hemostat while overdrilling; drill tunnel at graft diameter; the tunnel then clears debris from the femoral socket. [ref:aana-knee|p.345-346]"
             },
             {
               "title": "Femoral socket",
-              "text": "Low oblique anteromedial portal located with a spinal needle (reaches the femoral footprint at 90 degrees yet clears the medial condyle cartilage); mark the footprint, place the aimer at 90 degrees, then hyperflex, pass pin and drill. [ref:aana-knee|p.346-347]"
+              "detail": "Low oblique anteromedial portal located with a spinal needle (reaches the femoral footprint at 90 degrees yet clears the medial condyle cartilage); mark the footprint, place the aimer at 90 degrees, then hyperflex, pass pin and drill. [ref:aana-knee|p.346-347]"
             },
             {
               "title": "Graft passage and fixation",
-              "text": "Retrieve the graft through the tibial tunnel, cycle it under tension after femoral fixation to remove creep, tension maximally in full extension, fix the tibia, then check laxity, motion and impingement. [ref:aana-knee|p.347-349]"
+              "detail": "Retrieve the graft through the tibial tunnel, cycle it under tension after femoral fixation to remove creep, tension maximally in full extension, fix the tibia, then check laxity, motion and impingement. [ref:aana-knee|p.347-349]"
             }
           ]
         },

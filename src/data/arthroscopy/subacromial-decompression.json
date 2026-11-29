@@ -267,7 +267,9 @@
                 "Ice as needed"
               ],
               "weightBearing": "Sling 1-2 weeks or per surgeon; off for bathing, dressing and exercises",
-              "criteria": "Follows precautions; off the sling"
+              "criteria": [
+                "Follows precautions; off the sling"
+              ]
             },
             {
               "phase": "Phase 2: restore motion",
@@ -281,7 +283,9 @@
                 "Cuff and deltoid isometrics progressing to isotonic",
                 "Joint and scar mobilisation as needed"
               ],
-              "criteria": "Full AROM without excessive scapular elevation; normal scapulohumeral rhythm; pain-free daily activities"
+              "criteria": [
+                "Full AROM without excessive scapular elevation; normal scapulohumeral rhythm; pain-free daily activities"
+              ]
             },
             {
               "phase": "Phase 3: strength",
@@ -297,7 +301,9 @@
                 "90/90 strengthening from week 8",
                 "Closed chain (wall, incline, floor) and plyometrics (chest pass, overhead, chops) from weeks 8-12"
               ],
-              "criteria": "Pain-free daily activities, full pain-free ROM, 5/5 strength or comparable limb symmetry"
+              "criteria": [
+                "Pain-free daily activities, full pain-free ROM, 5/5 strength or comparable limb symmetry"
+              ]
             },
             {
               "phase": "Phase 4: prior level of function",
@@ -309,7 +315,9 @@
                 "Bilateral to unilateral closed chain and plyometrics",
                 "Sport-specific work including an interval throwing programme"
               ],
-              "criteria": "Pain-free daily and sport activities; independent home programme"
+              "criteria": [
+                "Pain-free daily and sport activities; independent home programme"
+              ]
             }
           ]
         },

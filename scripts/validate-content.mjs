@@ -27,8 +27,16 @@ const STATUSES = ['complete', 'basic', 'under-development'];
 const refIdsIn = (obj) =>
   [...JSON.stringify(obj).matchAll(/\[ref:([^\]]+)\]/g)].flatMap((m) => m[1].split(',').map((x) => x.split('|')[0].trim()));
 
+function checkShape(where, b) {
+  if (b.type === 'steps') b.steps.forEach((st, i) => { if (!st.title || ('text' in st && !('detail' in st))) errors.push(`${where}: steps[${i}] needs title and "detail" (not "text")`); });
+  if (b.type === 'rehab') b.phases.forEach((ph, i) => ['goals', 'exercises', 'criteria'].forEach((k) => { if (k in ph && !Array.isArray(ph[k])) errors.push(`${where}: rehab phase ${i} "${k}" must be an array`); }));
+  if (b.type === 'table') b.rows.forEach((r, i) => { if (r.length !== b.headers.length) errors.push(`${where}: table row ${i} has ${r.length} cells for ${b.headers.length} headers`); });
+  if (['pearl', 'warning', 'paragraph', 'heading'].includes(b.type) && typeof (b.text ?? '') !== 'string') errors.push(`${where}: ${b.type} text must be a string`);
+}
+
 function checkLinks(where, blocks) {
   for (const b of blocks ?? []) {
+    checkShape(where, b);
     if (b.type === 'related') b.topicIds.forEach((id) => topicIds.has(id) || errors.push(`${where}: related topic "${id}" does not exist`));
     if (b.type === 'link' && b.url.startsWith('#/')) {
       const [, kind, id, sub] = b.url.split('/');

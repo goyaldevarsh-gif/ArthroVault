@@ -68,6 +68,71 @@ const EVIDENCE: Record<EvidenceKind, { label: string; cls: string; Icon: typeof 
   'expert-opinion': { label: 'Expert opinion', cls: 'border-slate-300 bg-white dark:bg-white/5', Icon: Users }
 };
 
+function StepsBlock({ title, steps }: { title?: string; steps: { title: string; detail?: string }[] }) {
+  const key = `av-steps:${steps[0]?.title ?? ''}:${steps.length}`;
+  const [check, setCheck] = useState(false);
+  const [done, setDone] = useState<boolean[]>(() => {
+    try {
+      const v = JSON.parse(sessionStorage.getItem(key) ?? '[]');
+      return steps.map((_, i) => !!v[i]);
+    } catch {
+      return steps.map(() => false);
+    }
+  });
+  const toggle = (i: number) =>
+    setDone((d) => {
+      const n = d.map((x, k) => (k === i ? !x : x));
+      try {
+        sessionStorage.setItem(key, JSON.stringify(n));
+      } catch {
+        /* ignore */
+      }
+      return n;
+    });
+  const reset = () => {
+    const n = steps.map(() => false);
+    setDone(n);
+    try {
+      sessionStorage.removeItem(key);
+    } catch {
+      /* ignore */
+    }
+  };
+  const count = done.filter(Boolean).length;
+  return (
+    <div>
+      <div className="mb-2 flex items-center gap-2">
+        <h4 className="flex-1 text-[15px] font-semibold">{title ?? 'Steps'}</h4>
+        {steps.length >= 3 && (
+          <button type="button" onClick={() => setCheck((c) => !c)} aria-pressed={check} className={`rounded-full border px-3 py-1 text-[12.5px] font-semibold ${check ? 'border-teal bg-teal text-navy-2' : 'border-slate-300 text-ink-muted dark:border-white/20 dark:text-slate-300'}`}>
+            {check ? `Checklist ${count}/${steps.length}` : 'Use as checklist'}
+          </button>
+        )}
+        {check && count > 0 && (
+          <button type="button" onClick={reset} className="text-[12.5px] font-semibold text-danger">Clear</button>
+        )}
+      </div>
+      <ol className="relative space-y-2.5">
+        {steps.map((s, i) => (
+          <li key={i} className={`relative flex gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-sm dark:border-white/10 dark:bg-[#12303D] ${check && done[i] ? 'opacity-60' : ''}`}>
+            {check ? (
+              <button type="button" onClick={() => toggle(i)} role="checkbox" aria-checked={done[i]} aria-label={`Step ${i + 1} done`} className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 text-[13px] font-bold ${done[i] ? 'border-teal bg-teal text-navy-2' : 'border-slate-300 text-ink-muted dark:border-white/30'}`}>
+                {done[i] ? '✓' : i + 1}
+              </button>
+            ) : (
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-navy to-teal-dark text-[13px] font-bold text-white dark:from-teal dark:to-teal-dark dark:text-navy-2">{i + 1}</span>
+            )}
+            <div className="min-w-0 pt-0.5">
+              <p className={`font-semibold leading-snug ${check && done[i] ? 'line-through' : ''}`}><RichText text={s.title.replace(/^(step\s*)?\d+[.:)]\s*/i, '')} /></p>
+              {s.detail && <p className="mt-1 text-[14.5px] leading-relaxed muted"><RichText text={s.detail} /></p>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 export function BlockView({ block: b }: { block: Block }) {
   const { refs } = useRefs();
   switch (b.type) {
@@ -148,22 +213,7 @@ export function BlockView({ block: b }: { block: Block }) {
     case 'flowchart':
       return <Flowchart title={b.title} root={b.root} source={b.source} />;
     case 'steps':
-      return (
-        <div>
-          {b.title && <h4 className="mb-2 text-[15px] font-semibold">{b.title}</h4>}
-          <ol className="relative space-y-2.5">
-            {b.steps.map((s, i) => (
-              <li key={i} className="relative flex gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-sm dark:border-white/10 dark:bg-[#12303D]">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-navy to-teal-dark text-[13px] font-bold text-white dark:from-teal dark:to-teal-dark dark:text-navy-2">{i + 1}</span>
-                <div className="min-w-0 pt-0.5">
-                  <p className="font-semibold leading-snug"><RichText text={s.title.replace(/^(step\s*)?\d+[.:)]\s*/i, '')} /></p>
-                  {s.detail && <p className="mt-1 text-[14.5px] leading-relaxed muted"><RichText text={s.detail} /></p>}
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      );
+      return <StepsBlock title={b.title} steps={b.steps} />;
     case 'tests':
       return <div className="space-y-3">{b.tests.map((t) => <TestCard key={t.name} t={t} />)}</div>;
     case 'complications':
