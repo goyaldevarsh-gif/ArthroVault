@@ -624,8 +624,8 @@
       "order": 7,
       "blocks": [
         {
-          "type": "pending",
-          "note": "Post-operative protocol depends on the procedure performed; see the specific topic. The surgeon's protocol takes precedence."
+          "type": "paragraph",
+          "text": "After-care depends on the procedure performed (meniscus, cartilage, ligament). Follow the rehabilitation section of that procedure's topic; the operating surgeon's protocol takes precedence."
         }
       ]
     },

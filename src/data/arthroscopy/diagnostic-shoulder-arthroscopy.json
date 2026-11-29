@@ -78,7 +78,14 @@
           "text": "This source is a surgical technique note and does not cover the OPD examination. See the specific topic (cuff, instability, biceps). Content under development — source verification pending."
         },
         {
-          "type": "pending"
+          "type": "paragraph",
+          "text": "Pre-operative examination is covered once, in the shoulder examination topic, so it is not repeated here. Open it below."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "shoulder-clinical-examination"
+          ]
         }
       ]
     },
@@ -93,7 +100,14 @@
           "text": "Not covered in this source. Review the MRI before going in so you know what to look for. Content under development — source verification pending."
         },
         {
-          "type": "pending"
+          "type": "paragraph",
+          "text": "Imaging is organised by clinical problem in its own topic. Open it below."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "shoulder-imaging"
+          ]
         }
       ]
     },
@@ -404,11 +418,8 @@
       "order": 5,
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "Not detailed in this source beyond positioning risks (traction neuropathy, cerebral hypoperfusion) and the pitfalls above. Content under development — source verification pending."
-        },
-        {
-          "type": "pending"
+          "type": "pending",
+          "note": "Complications specific to diagnostic shoulder arthroscopy (positioning, traction, fluid, nerve) need a cited source. Procedure-specific complications are in each AANA chapter summary."
         }
       ]
     },

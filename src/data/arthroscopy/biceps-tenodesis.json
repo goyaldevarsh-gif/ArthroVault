@@ -163,6 +163,32 @@
           "text": "With moderate osteoporosis the technique can use suture anchors, but the authors consider an interference screw in a bone socket the best option for faster healing and shorter rehabilitation [ref:aana-shoulder|p.166]."
         },
         {
+          "type": "table",
+          "caption": "Why the suprapectoral level? The chapter author's reasoning [ref:aana-shoulder|p.165-166]",
+          "headers": [
+            "Option",
+            "Problem described"
+          ],
+          "rows": [
+            [
+              "Tenotomy",
+              "In young, high-demand patients: often unsatisfactory, with weakness, cramps and cosmetic (Popeye) deformity"
+            ],
+            [
+              "Arthroscopic proximal tenodesis (top of groove)",
+              "Fixation sits near the articular cartilage and leaves degenerate tendon in the narrowest part of the groove, so tenderness persists"
+            ],
+            [
+              "Open subpectoral tenodesis",
+              "Works, but neurological complications reported; wide socket in a narrow humeral shaft raises fracture risk; awkward in a muscular shoulder"
+            ],
+            [
+              "Arthroscopic suprapectoral (this technique)",
+              "Whole proximal segment, transverse ligament and sheath are removed (these hold free nerve endings thought to cause residual pain); socket 10 mm above the pectoralis major tendon, 20 mm deep"
+            ]
+          ]
+        },
+        {
           "type": "pending",
           "note": "Tenotomy versus tenodesis evidence (systematic reviews, strength studies) is cited in the chapter but has not yet been checked against the source papers."
         }

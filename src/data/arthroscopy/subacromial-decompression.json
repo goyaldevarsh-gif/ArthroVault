@@ -89,7 +89,14 @@
           "text": "Not covered by these sources. Content under development — source verification pending."
         },
         {
-          "type": "pending"
+          "type": "paragraph",
+          "text": "Examination of the painful shoulder (impingement signs, cuff and biceps tests) is covered once in the shoulder examination topic. Open it below."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "shoulder-clinical-examination"
+          ]
         }
       ]
     },
@@ -104,7 +111,14 @@
           "text": "Not covered by these sources. Content under development — source verification pending."
         },
         {
-          "type": "pending"
+          "type": "paragraph",
+          "text": "Imaging is organised by clinical problem in its own topic. Open it below."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "shoulder-imaging"
+          ]
         }
       ]
     },
