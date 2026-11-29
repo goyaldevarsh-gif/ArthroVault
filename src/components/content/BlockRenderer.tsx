@@ -9,6 +9,7 @@ import { PendingNotice } from '../common/StatusBadge';
 import { Flowchart } from './Flowchart';
 import { GapExplorer } from './GapExplorer';
 import { GlenoidTrack } from './GlenoidTrack';
+import { ScoreCalc } from './ScoreCalc';
 import { Lightbox } from './Lightbox';
 import { ReferenceList } from './ReferenceList';
 import { RichText } from './RichText';
@@ -218,6 +219,8 @@ export function BlockView({ block: b }: { block: Block }) {
       return <GapExplorer title={b.title} note={b.note} cells={b.cells} />;
     case 'glenoidTrack':
       return <GlenoidTrack title={b.title} note={b.note} groups={b.groups} />;
+    case 'scoreCalc':
+      return <ScoreCalc title={b.title} intro={b.intro} items={b.items} bands={b.bands} note={b.note} />;
     case 'explain':
       return (
         <aside className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-white p-4 shadow-card dark:border-indigo-400/20 dark:from-indigo-400/10 dark:to-transparent dark:shadow-none" aria-label="In plain words">

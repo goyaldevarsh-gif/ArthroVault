@@ -79,6 +79,14 @@
           "text": "Periprosthetic fractures around a hip replacement occur either during surgery (usually while broaching, inserting an uncemented stem, or dislocating the hip) or later after a low-energy fall. Treatment depends on fracture location, whether the stem is still fixed, and the quality of the remaining bone [ref:campbell-hip|p.264]."
         },
         {
+          "type": "explain",
+          "text": "For a fracture around a hip stem, ask three questions in order: **where is the fracture, is the stem still fixed, and how good is the bone left?** Those three answers are the Vancouver classification, and they decide fixation versus revision [ref:campbell-hip|p.264].",
+          "points": [
+            "Stem fixed: fix the fracture. Stem loose: revise the stem. Loose with poor bone: revise with a bigger reconstruction [ref:campbell-hip|p.264].",
+            "Use the **Step by step** chart in Management to walk through it."
+          ]
+        },
+        {
           "type": "table",
           "headers": [
             "Setting",

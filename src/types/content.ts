@@ -86,7 +86,8 @@ export type Block =
   | { type: 'pending'; note?: string }
   | { type: 'explain'; title?: string; text: string; points?: string[] }
   | { type: 'gapExplorer'; title?: string; note?: string; cells: Record<string, { fix: string; why?: string }> }
-  | { type: 'glenoidTrack'; title?: string; note?: string; groups: string[] };
+  | { type: 'glenoidTrack'; title?: string; note?: string; groups: string[] }
+  | { type: 'scoreCalc'; title: string; intro?: string; items: { label: string; points: number; hint?: string }[]; bands: { max: number; label: string; text: string; tone?: 'good' | 'mid' | 'bad' }[]; note?: string };
 
 export interface Section {
   id: string;

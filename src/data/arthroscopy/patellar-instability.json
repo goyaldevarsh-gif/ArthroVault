@@ -52,6 +52,15 @@
           "text": "Most patients with mild to moderate lateral patellar instability do well with arthroscopic reefing of the lax medial patellofemoral ligament (MPFL), reported with success rates above 90% and few complications. A graft reconstruction is kept for severe cases, poor native tissue or marked trochlear dysplasia [ref:aana-knee|p.145/146]."
         },
         {
+          "type": "explain",
+          "text": "The medial patellofemoral ligament (MPFL) is the main medial restraint that stops the patella sliding out laterally. When it is stretched or torn, you either **tighten it (arthroscopic reefing)** or **replace it with a graft (reconstruction)** [ref:aana-knee|p.145-146].",
+          "points": [
+            "Mild to moderate instability with decent tissue: reefing works in over 90% [ref:aana-knee|p.145].",
+            "Severe instability, a big J sign, severe trochlear dysplasia or poor tissue: graft reconstruction [ref:aana-knee|p.146].",
+            "Graft reconstruction is advised after at least 2 documented dislocations with excess lateral laxity on examination [ref:aana-knee|p.171]."
+          ]
+        },
+        {
           "type": "table",
           "headers": [
             "",

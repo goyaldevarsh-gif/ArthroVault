@@ -37,6 +37,16 @@
       "url": "https://ueaeprints.uea.ac.uk/84459/1/Coyle_2022.pdf",
       "verified": true,
       "note": "Full text read. Journal name, DOI and exact year were not stated in the manuscript text. 12 studies, 14 programmes."
+    },
+    {
+      "id": "isis-review-2017",
+      "type": "review",
+      "citation": "Review article, Curr Rev Musculoskelet Med. 2017;10(4):442-451, Table 1 (ISIS points, adapted from Balg F, Boileau P. J Bone Joint Surg Br. 2007;89(11):1470-7).",
+      "year": 2017,
+      "doi": "10.1007/s12178-017-9435-2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5685957/table/Tab1",
+      "verified": true,
+      "note": "Only the table page was read. Points sum to 10, matching the 10-point score in the Balg and Boileau abstract."
     }
   ],
   "sections": [
@@ -49,6 +59,68 @@
         {
           "type": "paragraph",
           "text": "Arthroscopic Bankart repair restores the anteroinferior labrum and retensions the inferior glenohumeral ligament. Results are less reliable when there is significant glenoid or humeral bone loss [ref:aana-shoulder|p.13-14]."
+        },
+        {
+          "type": "explain",
+          "text": "In an anterior dislocation the front-lower labrum and the inferior glenohumeral ligament are torn off the glenoid rim. A Bankart repair puts them back on the rim with anchors and re-tightens the ligament [ref:aana-shoulder|p.13-14]. It fixes **soft tissue only**, so results are less reliable when glenoid or humeral bone is missing; measure bone loss first (see Shoulder instability) [ref:aana-shoulder|p.13-14].",
+          "points": [
+            "Risk factors for failure: younger age, significant bone loss, contact sports, ligamentous laxity and male gender [ref:aana-shoulder|p.26].",
+            "Anchors placed too medially on the glenoid neck malreduce the capsulolabral complex and weaken the repair [ref:aana-shoulder|p.40].",
+            "Recurrent instability is the commonest complication [ref:aana-shoulder|p.26]."
+          ]
+        },
+        {
+          "type": "scoreCalc",
+          "title": "ISIS: instability severity index score",
+          "intro": "Tick what applies before a primary stabilisation. Higher score, higher risk of recurrence after arthroscopic Bankart [ref:aana-shoulder|p.40].",
+          "items": [
+            {
+              "label": "Age 20 or under at surgery",
+              "points": 2
+            },
+            {
+              "label": "Competitive sport",
+              "points": 2
+            },
+            {
+              "label": "Contact or forced-overhead sport",
+              "points": 1
+            },
+            {
+              "label": "Shoulder hyperlaxity",
+              "points": 1,
+              "hint": "Anterior: external rotation over 85° with the arm at the side [ref:aana-shoulder|p.39]."
+            },
+            {
+              "label": "Hill-Sachs visible on AP X-ray in external rotation",
+              "points": 2
+            },
+            {
+              "label": "Loss of glenoid contour on AP X-ray",
+              "points": 2
+            }
+          ],
+          "bands": [
+            {
+              "max": 3,
+              "label": "Low risk",
+              "tone": "good",
+              "text": "Score 3 or less: recurrence 5% in Balg and Boileau's series [ref:aana-shoulder|p.40]."
+            },
+            {
+              "max": 6,
+              "label": "Grey zone",
+              "tone": "mid",
+              "text": "Score 4 to 6: arthroscopic vs open stabilisation remains controversial [ref:aana-shoulder|p.40]."
+            },
+            {
+              "max": 10,
+              "label": "High risk",
+              "tone": "bad",
+              "text": "Score over 6: recurrence 70%; the authors recommended an open bone block procedure [ref:aana-shoulder|p.40]."
+            }
+          ],
+          "note": "Factors and cut-offs: AANA Shoulder ch.4 [ref:aana-shoulder|p.40]. Point values per factor are from a 2017 review table adapted from Balg and Boileau [ref:isis-review-2017]; the original 2007 paper was paywalled and not read here."
         },
         {
           "type": "bullets",

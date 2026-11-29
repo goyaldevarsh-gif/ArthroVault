@@ -26,6 +26,14 @@
           "text": "Long-term TKA success correlates with near-normal limb alignment. Poor alignment is linked to tibiofemoral and patellofemoral instability, patellar fracture, stiffness, faster polyethylene wear and loosening [ref:campbell-knee|p.416]."
         },
         {
+          "type": "explain",
+          "text": "Two lines matter on a long-leg film. The **mechanical axis** runs from the centre of the femoral head to the centre of the ankle and normally passes near the centre of the knee. The **anatomic axes** run down the middle of the femoral and tibial shafts. The femoral shaft is angled about 6° valgus to the mechanical axis, which is why the distal femoral cut is usually made in 5–7° of valgus to the shaft: that is the amount that restores a neutral mechanical axis [ref:campbell-knee|p.416-417].",
+          "points": [
+            "Campbell recommends restoring the normal mechanical axis, through the centre of the knee, with the joint line parallel to the ground; the tibial cut is perpendicular to the tibial mechanical axis [ref:campbell-knee|p.416-417].",
+            "Malalignment leads to instability, patellar problems, stiffness, faster poly wear and loosening [ref:campbell-knee|p.416]."
+          ]
+        },
+        {
           "type": "table",
           "headers": [
             "Axis or angle",

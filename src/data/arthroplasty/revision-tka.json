@@ -63,6 +63,16 @@
           "text": "Revision TKA gives worse results than a primary: good or excellent results at 5 years in only 46–74% of patients [ref:campbell-knee|p.476]. Know exactly why the knee failed before you operate."
         },
         {
+          "type": "explain",
+          "text": "A revision is only as good as your answer to one question: **why did this knee fail?** Putting in new parts without fixing the cause repeats the failure, and results are already worse than a primary [ref:campbell-knee|p.476].",
+          "points": [
+            "Under 2 years: think infection first and rule it out [ref:campbell-knee|p.432].",
+            "Commonest causes overall (Sharkey): loosening, then infection, instability, fracture and stiffness [ref:campbell-knee|p.432].",
+            "Restore the joint line and fill both gaps; do not just use a thicker insert [ref:campbell-knee|p.475].",
+            "Use the least constraint that makes the knee stable [ref:campbell-knee|p.471]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Reasons for revision (Sharkey): loosening 39.9%, infection 27.4%, instability 7.5%, fracture 4.7%, arthrofibrosis 4.5% [ref:campbell-knee|p.432].",

@@ -69,6 +69,14 @@
           "text": "Supracondylar femoral fracture above a TKA is uncommon (0.3% to 2%). The anterior flange of condylar-type femoral components creates a stress riser at its upper junction with weaker supracondylar bone [ref:campbell-knee|p.468]. Tibial fractures below a TKA are less common still [ref:campbell-knee|p.469]."
         },
         {
+          "type": "explain",
+          "text": "Above a TKA, the front flange of the femoral component ends on weaker supracondylar bone; that junction is a stress riser where most of these fractures start [ref:campbell-knee|p.468].",
+          "points": [
+            "Osteoporosis, rheumatoid arthritis, steroids, female sex, revision surgery and neurological disease raise the risk; whether anterior notching matters is debated [ref:campbell-knee|p.468].",
+            "After fixation, function depends on alignment, the patellofemoral joint, implant fixation and getting the knee moving early [ref:campbell-knee|p.470]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Reported risk factors: anterior femoral notching, osteoporosis, rheumatoid arthritis, steroid use, female gender, revision arthroplasty and neurological disorders [ref:campbell-knee|p.468].",

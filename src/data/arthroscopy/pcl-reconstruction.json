@@ -41,6 +41,15 @@
           "text": "Isolated PCL tears are uncommon; most reconstructions are part of a multiligament injury. Missed posterolateral or posteromedial instability, varus malalignment and wrong tunnels are the usual reasons for failure [ref:aana-knee|p.405/408]."
         },
         {
+          "type": "explain",
+          "text": "The PCL stops the tibia sliding backwards. It has two bundles that take turns: the **anterolateral** bundle is tight in flexion and the **posteromedial** bundle is tight in extension [ref:aana-knee|p.415-416]. Most PCL tears come with other ligament injuries, and missing those is the main reason a reconstruction fails [ref:aana-knee|p.405/408].",
+          "points": [
+            "Before surgery, look for posterolateral and posteromedial corner injury and varus alignment; treat all of them [ref:aana-knee|p.405/408/413].",
+            "Wrong tunnel position is one of the usual causes of failure [ref:aana-knee|p.405/408].",
+            "Acute isolated tears are controversial; chronic isolated tears with functional instability are an indication [ref:aana-knee|p.406]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Indications: PCL-based multiligament injury; PCL tear with articular or meniscal injury; isolated chronic PCL tear with functional instability. Acute isolated tears are controversial [ref:aana-knee|p.406].",
