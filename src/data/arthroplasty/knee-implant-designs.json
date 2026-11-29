@@ -1,163 +1,436 @@
 {
- "id": "knee-implant-designs",
- "title": "Knee Implant Designs and Constraint",
- "shortTitle": "Knee implant designs",
- "description": "Cruciate-retaining, posterior-stabilised, constrained condylar and hinged designs: what each is for and its main limits.",
- "tags": [
-  "PS",
-  "CR",
-  "CCK",
-  "constrained condylar",
-  "rotating hinge",
-  "mobile bearing",
-  "constraint"
- ],
- "illustration": "figures/tka-hero.webp",
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "knee-implant-designs",
+  "title": "Knee Implant Designs and Constraint",
+  "shortTitle": "Knee implant designs",
+  "description": "Cruciate-retaining, posterior-stabilised, constrained condylar and hinged designs: what each is for and its main limits.",
+  "tags": [
+    "PS",
+    "CR",
+    "CCK",
+    "constrained condylar",
+    "rotating hinge",
+    "mobile bearing",
+    "constraint"
+  ],
+  "illustration": "figures/tka-hero.webp",
+  "sections": [
     {
-     "type": "paragraph",
-     "text": "Use the lowest constraint that gives a stable knee, and have the next level available [ref:campbell-knee|p.471]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Design",
-      "Use",
-      "Limits",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Cruciate-retaining (CR)",
-       "Intact, functioning PCL",
-       "Depends on posterior tibial slope and posterior condylar offset",
-       "[ref:campbell-knee|p.410]"
-      ],
-      [
-       "Posterior-stabilised (PS)",
-       "Post and cam replace the PCL",
-       "Needs an intercondylar box cut for the post and cam",
-       "[ref:campbell-knee|p.441]"
-      ],
-      [
-       "Constrained condylar (CCK)",
-       "Instability that would otherwise need a hinge: MCL insufficiency, extreme valgus, revision with instability",
-       "Does not control hyperextension (not for recurvatum); concern about loosening in younger patients",
-       "[ref:campbell-knee|p.410]"
-      ],
-      [
-       "Rotating hinge",
-       "Severe ligament insufficiency, large flexion or extension gap mismatch, recurvatum, neuromuscular disease, limb salvage",
-       "Reserve for these cases; worse outcomes and more complications than other designs",
-       "[ref:campbell-knee|p.412]"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use the lowest constraint that gives a stable knee, and have the next level available [ref:campbell-knee|p.471]."
+        },
+        {
+          "type": "table",
+          "caption": "How the designs evolved (each step added stability or fixed a problem of the one before)",
+          "headers": [
+            "Design",
+            "Key point",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Total condylar (1973)",
+              "Both cruciates sacrificed, no rollback, flexion 90-100 degrees",
+              "[ref:campbell-knee|p.406-407]"
+            ],
+            [
+              "Duopatellar / kinematic condylar",
+              "PCL retained",
+              "[ref:campbell-knee|p.407]"
+            ],
+            [
+              "Posterior-stabilised (1978)",
+              "Cam-post gives femoral rollback. Cruciate-retaining deep-dish designs use dishing for A/P stability",
+              "[ref:campbell-knee|p.407-409]"
+            ],
+            [
+              "CCK",
+              "Taller post, deeper femoral box",
+              "[ref:campbell-knee|p.410]"
+            ],
+            [
+              "Rotating hinge",
+              "Salvage only",
+              "[ref:campbell-knee|p.412]"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "title": "Easy way to remember",
+          "text": "The PCL is a rope that rolls the femur back on the tibia in flexion. CR keeps that rope. PS cuts it and uses a post-cam, like a door stopper, to force the roll-back. More constraint puts more stress on the implant-bone interface, so choose the least constraint that keeps the knee stable. [ref:cora-notes]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Design",
+            "Use",
+            "Limits",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Cruciate-retaining (CR)",
+              "Intact, functioning PCL",
+              "Depends on posterior tibial slope and posterior condylar offset",
+              "[ref:campbell-knee|p.410]"
+            ],
+            [
+              "Posterior-stabilised (PS)",
+              "Post and cam replace the PCL",
+              "Needs an intercondylar box cut for the post and cam",
+              "[ref:campbell-knee|p.441]"
+            ],
+            [
+              "Constrained condylar (CCK)",
+              "Instability that would otherwise need a hinge: MCL insufficiency, extreme valgus, revision with instability",
+              "Does not control hyperextension (not for recurvatum); concern about loosening in younger patients",
+              "[ref:campbell-knee|p.410]"
+            ],
+            [
+              "Rotating hinge",
+              "Severe ligament insufficiency, large flexion or extension gap mismatch, recurvatum, neuromuscular disease, limb salvage",
+              "Reserve for these cases; worse outcomes and more complications than other designs",
+              "[ref:campbell-knee|p.412]"
+            ]
+          ],
+          "caption": "Constraint ladder"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka",
+            "failed-tka",
+            "revision-tka"
+          ]
+        }
       ]
-     ],
-     "caption": "Constraint ladder"
     },
     {
-     "type": "related",
-     "topicIds": [
-      "primary-tka",
-      "failed-tka",
-      "revision-tka"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
+      "id": "management",
+      "title": "Choosing a design",
+      "kind": "management",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "flowchart",
+          "title": "Constraint ladder: go up only when you must",
+          "root": {
+            "label": "Start with CR or PS",
+            "tone": "decision",
+            "note": "Default: the PCL works, or the cam-post does",
+            "branches": [
+              {
+                "label": "MCL weak, big gap mismatch, severe valgus, revision",
+                "node": {
+                  "label": "CCK",
+                  "tone": "action",
+                  "branches": [
+                    {
+                      "label": "Global instability, bone or ligament loss, recurvatum",
+                      "node": {
+                        "label": "Rotating hinge (salvage, most stress on bone)",
+                        "tone": "stop"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "source": "CORA course slide, with Campbell p.410, 412 [ref:cora-notes][ref:campbell-knee|p.410/412]. Keep the next level of implant ready in theatre."
+        },
+        {
+          "type": "table",
+          "caption": "Constraint groups",
+          "headers": [
+            "Group",
+            "Designs"
+          ],
+          "rows": [
+            [
+              "Non-constrained",
+              "Cruciate-retaining (CR), anterior-stabilised CR. Bicruciate-retaining was struck off by the speaker"
+            ],
+            [
+              "Intermediate",
+              "Medial pivot, anterior-stabilised, bicruciate-stabilised, CS (PS)"
+            ],
+            [
+              "Constrained",
+              "Non-hinge CCK"
+            ],
+            [
+              "Highly constrained",
+              "Hinge"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "What each design needs and risks",
+          "headers": [
+            "Design",
+            "Key point",
+            "Source"
+          ],
+          "rows": [
+            [
+              "CR",
+              "Needs a working PCL and a balanced flexion gap. Risks: a tight PCL (poor flexion, wear) or laxity; medial roll-forward",
+              "[ref:cora-notes][ref:campbell-knee|p.409/414]"
+            ],
+            [
+              "PS / CS",
+              "Cam-post rollback. Easier balancing in deformity, inflammatory arthritis and after patellectomy. Risks: patellar clunk, post wear, extra bone loss for the box, spine jump",
+              "[ref:cora-notes][ref:campbell-knee|p.407-410/415]"
+            ],
+            [
+              "CCK",
+              "MCL insufficiency, big gap mismatch, severe valgus, revision",
+              "[ref:campbell-knee|p.410]"
+            ],
+            [
+              "Hinge",
+              "Global instability, bone loss, ligament loss, recurvatum. Salvage",
+              "[ref:campbell-knee|p.412]"
+            ],
+            [
+              "Medial pivot",
+              "Ball-in-socket medially, mimics the native knee. Evidence early and limited",
+              "[ref:cora-notes]"
+            ],
+            [
+              "Mobile bearing",
+              "Not proven better than fixed. Higher revision in some recent studies",
+              "[ref:campbell-knee|p.411]"
+            ],
+            [
+              "UKA",
+              "One compartment only. Better results in high-volume centres",
+              "[ref:campbell-knee|p.411]"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "PCL: retain or substitute (Campbell numbers)",
+          "headers": [
+            "Point",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Effect of PCL release",
+              "Flexion gap increases by 4-6 mm, extension gap by less than 2 mm",
+              "[ref:campbell-knee|p.415]"
+            ],
+            [
+              "Tight PCL",
+              "Poor flexion, excess rollback, posterior polyethylene wear",
+              "[ref:campbell-knee|p.415]"
+            ],
+            [
+              "Problems of PS",
+              "More stress at the interface, patellar clunk",
+              "[ref:campbell-knee|p.415]"
+            ],
+            [
+              "Low volume",
+              "Under 20 TKAs a year: some authors prefer PS",
+              "[ref:campbell-knee|p.415]"
+            ],
+            [
+              "In deformity",
+              "The PCL acts as a tether, so collateral release alone is not enough",
+              "[ref:campbell-knee|p.416]"
+            ],
+            [
+              "Proprioception",
+              "PCL mechanoreceptors survive in CR TKA",
+              "[ref:campbell-knee|p.416]"
+            ]
+          ]
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka",
+            "gap-balancing",
+            "revision-tka"
+          ]
+        }
+      ]
     },
     {
-     "type": "pending"
-    }
-   ]
-  },
-  {
-   "id": "implants",
-   "title": "Evidence in Campbell",
-   "kind": "implants",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "bullets",
-     "items": [
-      "CCK: 28 knees at 8 years, no loosening in older patients with severe valgus (mean age 73); progressive radiolucent lines in 16% at a mean 44 months with the original total condylar III; reported failures 0 to 2.5% at 4 years [ref:campbell-knee|p.410].",
-      "CCK in primary TKA (Maynard et al., 127 knees): revision 0.8% at mean 110 months; 10-year survivorship 97.6% [ref:campbell-knee|p.410].",
-      "A mobile-bearing tibial option can be added to a CCK to reduce forces on the tibial implant [ref:campbell-knee|p.410]."
-     ],
-     "title": "Constrained condylar"
+      "id": "implants",
+      "title": "Implants and biomechanics",
+      "kind": "implants",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "CCK: 28 knees at 8 years, no loosening in older patients with severe valgus (mean age 73); progressive radiolucent lines in 16% at a mean 44 months with the original total condylar III; reported failures 0 to 2.5% at 4 years [ref:campbell-knee|p.410].",
+            "CCK in primary TKA (Maynard et al., 127 knees): revision 0.8% at mean 110 months; 10-year survivorship 97.6% [ref:campbell-knee|p.410].",
+            "A mobile-bearing tibial option can be added to a CCK to reduce forces on the tibial implant [ref:campbell-knee|p.410]."
+          ],
+          "title": "Constrained condylar"
+        },
+        {
+          "type": "table",
+          "caption": "CR femur versus PS femur: what you see on the implant (speaker slide)",
+          "headers": [
+            "Point",
+            "CR",
+            "PS"
+          ],
+          "rows": [
+            [
+              "Femoral component",
+              "Open notch, pegs only",
+              "Closed box and cam bar; the tibial insert has a post"
+            ],
+            [
+              "PCL",
+              "Must work and be at the right tension",
+              "Excised"
+            ],
+            [
+              "Flexion gap",
+              "Balanced by you (slope, femoral size)",
+              "Usually larger, easier to balance"
+            ],
+            [
+              "Bone",
+              "Preserved",
+              "Intercondylar resection for the box, so the femur is slightly weaker (supracondylar fracture risk)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Source: CORA course slide and notes [ref:cora-notes]."
+        },
+        {
+          "type": "table",
+          "caption": "Knee kinematics (Campbell)",
+          "headers": [
+            "Point",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Motion",
+              "Triaxial; the flexion axis is not fixed (J-shaped path)",
+              "[ref:campbell-knee|p.413]"
+            ],
+            [
+              "Medial pivot (Dennis)",
+              "Medial condyle moves about 2 mm and lateral about 21 mm backwards; after ACL section 5 mm versus 17 mm",
+              "[ref:campbell-knee|p.413]"
+            ],
+            [
+              "Flexion needed",
+              "Swing phase 67 degrees, stairs up 83, stairs down 90, rising from a chair 93",
+              "[ref:campbell-knee|p.414]"
+            ],
+            [
+              "Forgiveness",
+              "The implant tolerates slight malposition without overloading the interface",
+              "[ref:campbell-knee|p.414]"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Patellofemoral biomechanics (Campbell)",
+          "headers": [
+            "Point",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Patella",
+              "A pulley that increases the extensor lever arm, most between 20 and 30 degrees of flexion",
+              "[ref:campbell-knee|p.419]"
+            ],
+            [
+              "Quadriceps force",
+              "Rises sharply in the last 20 degrees of extension",
+              "[ref:campbell-knee|p.419]"
+            ],
+            [
+              "Joint reaction force",
+              "2 to 5 times body weight in daily activity; 7 to 8 times in a deep squat",
+              "[ref:campbell-knee|p.420]"
+            ],
+            [
+              "Modern femur",
+              "Prominent lateral flange; trochlear groove angle up to 7 degrees",
+              "[ref:campbell-knee|p.420]"
+            ],
+            [
+              "Contact moves with flexion",
+              "About 20 degrees: inferior patella on the trochlea. About 60: middle. About 90: superior (and medial facet). Over 120: medial and lateral edges only",
+              "[ref:campbell-knee|p.420]"
+            ]
+          ]
+        }
+      ]
     },
     {
-     "type": "pending",
-     "note": "Mobile-bearing and unicompartmental designs, and cruciate-retaining versus posterior-stabilised comparisons, have not been summarised yet. See the TKA constraint library card for the instability flowchart."
+      "id": "complications",
+      "title": "Design-related problems",
+      "kind": "complications",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "pearl",
+          "title": "Patellar clunk",
+          "text": "A synovial nodule behind the quadriceps tendon catches in the femoral box in flexion and pops out in extension, at about 30 to 45 degrees. A longer trochlear groove starts the edge of the box further away. Treatment: arthroscopic debridement [ref:campbell-knee|p.415/467]."
+        },
+        {
+          "type": "bullets",
+          "title": "Other design-linked risks",
+          "items": [
+            "Tight PCL in a CR knee: poor flexion, excess rollback, posterior polyethylene wear [ref:campbell-knee|p.415].",
+            "PS box: bone loss and a slightly weaker distal femur [ref:cora-notes].",
+            "CCK and hinge: more stress at the implant-bone interface, so higher loosening risk, especially in younger patients [ref:campbell-knee|p.410]."
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Technique",
-   "kind": "technique",
-   "order": 3,
-   "blocks": [
+  ],
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Not applicable to this design topic. See primary TKA."
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "pending"
+      "id": "cora-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
     }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Not covered in this section. Content under development — source verification pending."
-    },
-    {
-     "type": "pending"
-    }
-   ]
-  }
- ],
- "category": "arthroplasty",
- "joint": "knee",
- "group": "Knee",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-knee",
-   "type": "textbook",
-   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "cora-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
-  }
- ]
+  ]
 }

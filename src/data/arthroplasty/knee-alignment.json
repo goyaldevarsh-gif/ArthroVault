@@ -1,284 +1,254 @@
 {
- "id": "knee-alignment",
- "title": "Limb Alignment and Component Rotation in TKA",
- "shortTitle": "Knee alignment",
- "description": "Mechanical and anatomic axes, how to read a long-leg film, target component angles, femoral and tibial rotation, and the kinematic alignment debate.",
- "tags": [
-  "alignment",
-  "mechanical axis",
-  "valgus cut",
-  "rotation",
-  "epicondylar axis",
-  "Whiteside line",
-  "kinematic alignment",
-  "long-leg film"
- ],
- "illustration": "figures/tka-hero.webp",
- "sections": [
-  {
-   "id": "overview",
-   "title": "Overview",
-   "kind": "overview",
-   "order": 1,
-   "blocks": [
+  "id": "knee-alignment",
+  "title": "Limb Alignment and Component Rotation in TKA",
+  "shortTitle": "Knee alignment",
+  "description": "Mechanical and anatomic axes, how to read a long-leg film, target component angles, femoral and tibial rotation, and the kinematic alignment debate.",
+  "tags": [
+    "alignment",
+    "mechanical axis",
+    "valgus cut",
+    "rotation",
+    "epicondylar axis",
+    "Whiteside line",
+    "kinematic alignment",
+    "long-leg film"
+  ],
+  "illustration": "figures/tka-hero.webp",
+  "sections": [
     {
-     "type": "paragraph",
-     "text": "Long-term TKA success correlates with near-normal limb alignment. Poor alignment is linked to tibiofemoral and patellofemoral instability, patellar fracture, stiffness, faster polyethylene wear and loosening [ref:campbell-knee|p.416]."
-    },
-    {
-     "type": "table",
-     "headers": [
-      "Axis or angle",
-      "Normal value",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Mechanical axis of the limb",
-       "Centre of femoral head to centre of talar dome; passes near the centre of the knee; 3° valgus from vertical",
-       "[ref:campbell-knee|p.417]"
-      ],
-      [
-       "Anatomic femoral-tibial axis",
-       "About 6° ± 2° valgus",
-       "[ref:campbell-knee|p.416]"
-      ],
-      [
-       "Femoral anatomic axis",
-       "6° valgus from the mechanical axis; 9° from vertical",
-       "[ref:campbell-knee|p.417]"
-      ],
-      [
-       "Tibial articular surface",
-       "About 3° varus to the mechanical axis; femoral surface about 9° valgus",
-       "[ref:campbell-knee|p.417]"
-      ],
-      [
-       "Tibial anatomic axis",
-       "2–3° varus from vertical",
-       "[ref:campbell-knee|p.417]"
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Long-term TKA success correlates with near-normal limb alignment. Poor alignment is linked to tibiofemoral and patellofemoral instability, patellar fracture, stiffness, faster polyethylene wear and loosening [ref:campbell-knee|p.416]."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Axis or angle",
+            "Normal value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Mechanical axis of the limb",
+              "Centre of femoral head to centre of talar dome; passes near the centre of the knee; 3° valgus from vertical",
+              "[ref:campbell-knee|p.417]"
+            ],
+            [
+              "Anatomic femoral-tibial axis",
+              "About 6° ± 2° valgus",
+              "[ref:campbell-knee|p.416]"
+            ],
+            [
+              "Femoral anatomic axis",
+              "6° valgus from the mechanical axis; 9° from vertical",
+              "[ref:campbell-knee|p.417]"
+            ],
+            [
+              "Tibial articular surface",
+              "About 3° varus to the mechanical axis; femoral surface about 9° valgus",
+              "[ref:campbell-knee|p.417]"
+            ],
+            [
+              "Tibial anatomic axis",
+              "2–3° varus from vertical",
+              "[ref:campbell-knee|p.417]"
+            ]
+          ],
+          "caption": "Reference values"
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka",
+            "gap-balancing",
+            "revision-tka"
+          ]
+        }
       ]
-     ],
-     "caption": "Reference values"
     },
     {
-     "type": "related",
-     "topicIds": [
-      "primary-tka",
-      "gap-balancing",
-      "revision-tka"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clinical",
-   "title": "Clinical Evaluation",
-   "kind": "clinical",
-   "order": 2,
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Not covered in this section of Campbell. Content under development — source verification pending."
-    },
-    {
-     "type": "pending"
-    }
-   ]
-  },
-  {
-   "id": "investigations",
-   "title": "X-ray Reading: Long-leg Film",
-   "kind": "investigations",
-   "order": 3,
-   "blocks": [
-    {
-     "type": "steps",
-     "steps": [
-      {
-       "title": "Use a standing long-leg AP film",
-       "detail": "Mechanical axis: line from femoral head centre to talar dome centre [ref:campbell-knee|p.416]"
-      },
-      {
-       "title": "Femoral mechanical axis",
-       "detail": "Femoral head centre to the centre of the intercondylar notch, extended distally [ref:campbell-knee|p.416]"
-      },
-      {
-       "title": "Tibial mechanical axis",
-       "detail": "Centre of tibial plateau to centre of the plafond, ignoring tibial bowing [ref:campbell-knee|p.416]"
-      },
-      {
-       "title": "Read the deformity",
-       "detail": "Axis lateral to the knee centre = mechanical valgus; medial = varus. The angle between the two segmental axes gives the deviation [ref:campbell-knee|p.416]"
-      },
-      {
-       "title": "Work out the valgus cut angle",
-       "detail": "Angle between the femoral mechanical axis and the line from the nail entry point along the diaphysis; usually 5–7° [ref:campbell-knee|p.417]"
-      }
-     ],
-     "title": "Reading the film (Campbell, Fig. 7.18-7.19)"
-    },
-    {
-     "type": "warning",
-     "text": "Limb rotation changes the apparent femoral mechanical axis on an AP film, which reduces the value of these measurements [ref:campbell-knee|p.417].",
-     "title": "Rotation pitfall"
-    }
-   ]
-  },
-  {
-   "id": "management",
-   "title": "Where to Aim",
-   "kind": "management",
-   "order": 4,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Component",
-      "Target",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Tibia, coronal",
-       "Perpendicular to the tibial mechanical axis. Components in more than 5° varus tend to subside into more varus",
-       "[ref:campbell-knee|p.417]"
-      ],
-      [
-       "Tibia, sagittal",
-       "Posterior tilt depends on the implant design",
-       "[ref:campbell-knee|p.417]"
-      ],
-      [
-       "Femur, coronal",
-       "5–7° valgus to restore a neutral femoral mechanical axis; check with an intramedullary goniometer after the distal cut",
-       "[ref:campbell-knee|p.417]"
+      "id": "investigations",
+      "title": "X-ray Reading: Long-leg Film",
+      "kind": "investigations",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "title": "Use a standing long-leg AP film",
+              "detail": "Mechanical axis: line from femoral head centre to talar dome centre [ref:campbell-knee|p.416]"
+            },
+            {
+              "title": "Femoral mechanical axis",
+              "detail": "Femoral head centre to the centre of the intercondylar notch, extended distally [ref:campbell-knee|p.416]"
+            },
+            {
+              "title": "Tibial mechanical axis",
+              "detail": "Centre of tibial plateau to centre of the plafond, ignoring tibial bowing [ref:campbell-knee|p.416]"
+            },
+            {
+              "title": "Read the deformity",
+              "detail": "Axis lateral to the knee centre = mechanical valgus; medial = varus. The angle between the two segmental axes gives the deviation [ref:campbell-knee|p.416]"
+            },
+            {
+              "title": "Work out the valgus cut angle",
+              "detail": "Angle between the femoral mechanical axis and the line from the nail entry point along the diaphysis; usually 5–7° [ref:campbell-knee|p.417]"
+            }
+          ],
+          "title": "Reading the film (Campbell, Fig. 7.18-7.19)"
+        },
+        {
+          "type": "warning",
+          "text": "Limb rotation changes the apparent femoral mechanical axis on an AP film, which reduces the value of these measurements [ref:campbell-knee|p.417].",
+          "title": "Rotation pitfall"
+        }
       ]
-     ],
-     "caption": "Targets in Campbell's preferred (mechanical) approach"
     },
     {
-     "type": "table",
-     "headers": [
-      "Kinematic alignment",
-      "Against it"
-     ],
-     "rows": [
-      [
-       "Aims for a 3° varus tibial joint line and a larger distal femoral valgus cut; proponents cite easier balancing of the varus knee and better function [ref:campbell-knee|p.417]",
-       "Tibial outliers of 4° or more varus have higher short- and mid-term failure. Campbell's authors still recommend neutral mechanical axes with the joint line parallel to the ground [ref:campbell-knee|p.417]"
+      "id": "management",
+      "title": "Where to Aim",
+      "kind": "management",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "Target",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Tibia, coronal",
+              "Perpendicular to the tibial mechanical axis. Components in more than 5° varus tend to subside into more varus",
+              "[ref:campbell-knee|p.417]"
+            ],
+            [
+              "Tibia, sagittal",
+              "Posterior tilt depends on the implant design",
+              "[ref:campbell-knee|p.417]"
+            ],
+            [
+              "Femur, coronal",
+              "5–7° valgus to restore a neutral femoral mechanical axis; check with an intramedullary goniometer after the distal cut",
+              "[ref:campbell-knee|p.417]"
+            ]
+          ],
+          "caption": "Targets in Campbell's preferred (mechanical) approach"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kinematic alignment",
+            "Against it"
+          ],
+          "rows": [
+            [
+              "Aims for a 3° varus tibial joint line and a larger distal femoral valgus cut; proponents cite easier balancing of the varus knee and better function [ref:campbell-knee|p.417]",
+              "Tibial outliers of 4° or more varus have higher short- and mid-term failure. Campbell's authors still recommend neutral mechanical axes with the joint line parallel to the ground [ref:campbell-knee|p.417]"
+            ]
+          ],
+          "caption": "The debate"
+        },
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "Campbell's Operative Orthopaedics, 14th ed., Ch. 7",
+          "text": "Position statement of the textbook authors. Not a graded guideline; comparative trial data on kinematic alignment are not summarised here.",
+          "refIds": [
+            "campbell-knee"
+          ]
+        }
       ]
-     ],
-     "caption": "The debate"
     },
     {
-     "type": "evidence",
-     "kind": "expert-opinion",
-     "source": "Campbell's Operative Orthopaedics, 14th ed., Ch. 7",
-     "text": "Position statement of the textbook authors. Not a graded guideline; comparative trial data on kinematic alignment are not summarised here.",
-     "refIds": [
-      "campbell-knee"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "technique",
-   "title": "Rotation of the Components",
-   "kind": "technique",
-   "order": 5,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Femoral rotation reference",
-      "How",
-      "Pitfall",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Posterior condylar axis",
-       "3° external rotation",
-       "Misleads with a worn posterior condyle or hypoplastic lateral condyle (valgus knee)",
-       "[ref:campbell-knee|p.417/418]"
-      ],
-      [
-       "Transepicondylar axis",
-       "Posterior cut parallel to the line between the epicondyles",
-       "Hard to find reliably between observers or against CT. In revision it is usually the only native landmark left",
-       "[ref:campbell-knee|p.418/440]"
-      ],
-      [
-       "AP (Whiteside) axis",
-       "Posterior cut perpendicular to a line from the sulcus bottom to the top of the notch",
-       "—",
-       "[ref:campbell-knee|p.440]"
-      ],
-      [
-       "Gap technique",
-       "Posterior cut parallel to the cut tibia after balancing in extension",
-       "Common with mobile bearings; relies on ligament tension that may be abnormal",
-       "[ref:campbell-knee|p.440]"
+      "id": "technique",
+      "title": "Rotation of the Components",
+      "kind": "technique",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Femoral rotation reference",
+            "How",
+            "Pitfall",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Posterior condylar axis",
+              "3° external rotation",
+              "Misleads with a worn posterior condyle or hypoplastic lateral condyle (valgus knee)",
+              "[ref:campbell-knee|p.417/418]"
+            ],
+            [
+              "Transepicondylar axis",
+              "Posterior cut parallel to the line between the epicondyles",
+              "Hard to find reliably between observers or against CT. In revision it is usually the only native landmark left",
+              "[ref:campbell-knee|p.418/440]"
+            ],
+            [
+              "AP (Whiteside) axis",
+              "Posterior cut perpendicular to a line from the sulcus bottom to the top of the notch",
+              "—",
+              "[ref:campbell-knee|p.440]"
+            ],
+            [
+              "Gap technique",
+              "Posterior cut parallel to the cut tibia after balancing in extension",
+              "Common with mobile bearings; relies on ligament tension that may be abnormal",
+              "[ref:campbell-knee|p.440]"
+            ]
+          ],
+          "caption": "Femoral component rotation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why 3° external rotation: the tibial cut is perpendicular to the mechanical axis rather than 3° varus, so the femur must rotate to give a rectangular flexion space [ref:campbell-knee|p.417/418]. Too much external rotation widens the medial flexion gap and can give flexion instability; internal rotation causes lateral patellar tilt or instability [ref:campbell-knee|p.440]."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Align the tibial tray with the junction of the medial third and lateral two-thirds of the tibial tubercle.",
+            "Or take the knee through motion with trials in and let the tibia settle to the femoral flexion axis, which reduces rotational mismatch and polyethylene wear. Combined internal rotation of both components risks patellofemoral pain."
+          ],
+          "title": "Tibial rotation [ref:campbell-knee|p.418]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use several references, because relying on one can give poor rotation [ref:campbell-knee|p.440]."
+        }
       ]
-     ],
-     "caption": "Femoral component rotation"
-    },
-    {
-     "type": "paragraph",
-     "text": "Why 3° external rotation: the tibial cut is perpendicular to the mechanical axis rather than 3° varus, so the femur must rotate to give a rectangular flexion space [ref:campbell-knee|p.417/418]. Too much external rotation widens the medial flexion gap and can give flexion instability; internal rotation causes lateral patellar tilt or instability [ref:campbell-knee|p.440]."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Align the tibial tray with the junction of the medial third and lateral two-thirds of the tibial tubercle.",
-      "Or take the knee through motion with trials in and let the tibia settle to the femoral flexion axis, which reduces rotational mismatch and polyethylene wear. Combined internal rotation of both components risks patellofemoral pain."
-     ],
-     "title": "Tibial rotation [ref:campbell-knee|p.418]"
-    },
-    {
-     "type": "paragraph",
-     "text": "Use several references, because relying on one can give poor rotation [ref:campbell-knee|p.440]."
     }
-   ]
-  },
-  {
-   "id": "rehabilitation",
-   "title": "Rehabilitation",
-   "kind": "rehabilitation",
-   "order": 7,
-   "blocks": [
+  ],
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "lastReviewed": "2026-11-28",
+  "contentStatus": "basic",
+  "references": [
     {
-     "type": "paragraph",
-     "text": "Not covered in this section. Content under development — source verification pending."
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
     },
     {
-     "type": "pending"
+      "id": "cora-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
     }
-   ]
-  }
- ],
- "category": "arthroplasty",
- "joint": "knee",
- "group": "Knee",
- "lastReviewed": "2026-11-28",
- "contentStatus": "basic",
- "references": [
-  {
-   "id": "campbell-knee",
-   "type": "textbook",
-   "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
-   "year": 2021,
-   "verified": true,
-   "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
-  },
-  {
-   "id": "cora-notes",
-   "type": "personal-notes",
-   "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
-   "year": 2026,
-   "verified": true,
-   "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
-  }
- ]
+  ]
 }

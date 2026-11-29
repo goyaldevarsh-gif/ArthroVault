@@ -273,11 +273,50 @@
       "order": 5,
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "Not covered in this section. Content under development — source verification pending."
+          "type": "table",
+          "caption": "Weight bearing and activity after THA (Campbell post-operative programme)",
+          "headers": [
+            "Situation",
+            "What the programme says",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Cemented components",
+              "Weight bearing as tolerated",
+              "[ref:campbell-hip|p.321-323]"
+            ],
+            [
+              "Cementless, relying on ingrowth",
+              "Limited weight bearing for about 6 to 8 weeks (some surgeons allow early loading)",
+              "[ref:campbell-hip|p.321-323]"
+            ],
+            [
+              "Structural graft or major revision",
+              "About 3 months on crutches",
+              "[ref:campbell-hip|p.321-323]"
+            ],
+            [
+              "Distraction technique with a highly porous cup",
+              "Touch-down weight bearing for 6 to 12 weeks",
+              "[ref:campbell-hip]"
+            ],
+            [
+              "Straight leg raise",
+              "Not helpful after THA (groin pain, rotational stress on the stem)",
+              "[ref:campbell-hip|p.321]"
+            ]
+          ]
         },
         {
-          "type": "pending"
+          "type": "paragraph",
+          "text": "The general programme (day 0 exercises, precautions by approach, stairs, cane, driving, return to activity) is in primary THA. Follow the operating surgeon's protocol, which depends on fixation, bone quality and any graft."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tha"
+          ]
         }
       ]
     }
