@@ -1,4 +1,5 @@
 import raw from '../data/glossary.json';
+import abbr from '../data/abbreviations.json';
 import { classifications } from '../data/registry';
 
 export interface GlossEntry {
@@ -48,6 +49,11 @@ for (const [key, words] of Object.entries(CLASS_ALIASES)) {
 for (const g of raw as { id: string; term: string; match: string[]; meaning: string; source: string }[]) {
   entries.push({ key: g.id, title: g.term, meaning: g.meaning, source: g.source });
   for (const m of g.match) patterns.push({ re: m, key: g.id });
+}
+
+for (const [a, full] of Object.entries(abbr as Record<string, string>)) {
+  entries.push({ key: `abbr:${a}`, title: a, meaning: full });
+  patterns.push({ re: esc(a), key: `abbr:${a}` });
 }
 
 export const glossary = new Map(entries.map((e) => [e.key, e]));
