@@ -1,3 +1,4 @@
+import AiAssistant from './pages/Ai/AiAssistant';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { AppShell } from './components/layout/AppShell';
@@ -91,6 +92,7 @@ export default function App() {
                   <Route path="/saved" element={<Bookmarks />} />
                   <Route path="/notes" element={<Notes />} />
                   <Route path="/notes/:id" element={<NoteEditor />} />
+                  <Route path="/ask" element={<AiAssistant />} />
                   <Route path="/more" element={<More />} />
                   <Route path="/settings" element={<Settings />} />
                   <Route path="/about" element={<About />} />

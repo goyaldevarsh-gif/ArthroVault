@@ -1,4 +1,4 @@
-import { Bell, ChevronRight, Clock, Search } from 'lucide-react';
+import { Bell, ChevronRight, Clock, Search, Sparkles } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { LogoLockup } from '../../components/common/Logo';
 import { useLiveQuery } from '../../hooks/useLiveQuery';
@@ -55,6 +55,14 @@ export default function Home() {
           </Link>
         ))}
       </nav>
+      <Link to="/ask" className="mt-3 flex items-center gap-3 rounded-2xl border border-teal/30 bg-gradient-to-r from-teal-light/70 to-white p-3.5 shadow-card dark:from-teal/10 dark:to-transparent">
+        <span className="grid size-10 place-items-center rounded-xl bg-navy text-white"><Sparkles size={20} aria-hidden /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[15px] font-semibold leading-tight">Ask ArthroVault</span>
+          <span className="block text-[12px] muted">AI that answers only from your topics, with the book page</span>
+        </span>
+        <ChevronRight size={18} className="muted" aria-hidden />
+      </Link>
       <nav aria-label="Reference" className="mt-3 grid grid-cols-2 gap-3">
         {SECONDARY.map(({ to, title, sub, icon }) => (
           <Link key={to} to={to} className="card flex items-center gap-3 p-3">

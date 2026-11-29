@@ -1,0 +1,11 @@
+rules_version = '2';
+// ArthroVault: paste into Firebase console, Firestore, Rules, then Publish.
+// If this Firebase project is shared with another app, merge this block into the existing rules instead.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Backed-up notes and bookmarks: owner only.
+    match /vaults_arthro/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import { AccountCard } from '../../components/common/AccountCard';
 import { CheckCircle2, Monitor, Moon, Sun, Trash2, WifiOff } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { ConfirmDialog } from '../../components/common/ConfirmDialog';
@@ -99,6 +100,8 @@ export default function Settings() {
             {storage && <p className="muted">{storage}</p>}
           </div>
         </section>
+
+        <AccountCard />
 
         <section className="mb-6">
           <h2 className="h-sec mb-2 px-1">Data</h2>
