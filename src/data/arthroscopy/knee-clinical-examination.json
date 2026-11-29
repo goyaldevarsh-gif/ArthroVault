@@ -337,8 +337,14 @@
       "order": 3,
       "blocks": [
         {
-          "type": "pending",
-          "note": "Content under development — source verification pending."
+          "type": "paragraph",
+          "text": "Imaging has its own topic, organised by the clinical problem: which view or scan to order and what to look for. Open it from the link below."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "knee-imaging"
+          ]
         }
       ]
     },
