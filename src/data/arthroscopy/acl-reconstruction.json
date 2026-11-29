@@ -415,8 +415,255 @@
           "title": "BPTB pearl"
         },
         {
-          "type": "pending",
-          "note": "Graft harvest steps for each graft and fixation-device detail have not yet been summarised."
+          "type": "heading",
+          "text": "Graft harvest (AANA Knee Ch.24)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Autografts are the most used option worldwide, and hamstring is the commonest autograft. Outcomes of patellar tendon and hamstring grafts are similar when technique and fixation are the same; the Danish registry found a 3.8-fold higher revision risk with hamstring at 1 year, so return to sport should not be rushed with hamstring grafts, since patients feel well early but flexion strength is reduced. [ref:aana-knee|p.323-325]"
+        },
+        {
+          "type": "table",
+          "caption": "Graft choices: pros and cons (AANA Knee Table 24-1) [ref:aana-knee|p.335]",
+          "headers": [
+            "Graft",
+            "Pros",
+            "Cons"
+          ],
+          "rows": [
+            [
+              "Bone-patellar tendon-bone (BPTB)",
+              "Bone-to-bone healing in tunnels; improved stability",
+              "Anterior knee pain; kneeling pain; patellar fracture risk; fixed length; possible loss of extension; quadriceps weakness; higher osteoarthritis risk"
+            ],
+            [
+              "Hamstring",
+              "Minimal donor-site morbidity; cosmesis",
+              "Variable diameter; soft tissue healing in bone; hamstring weakness"
+            ],
+            [
+              "Quadriceps tendon",
+              "Large graft; with or without bone plug; minimal donor-site morbidity",
+              "Patellar fracture risk (with plug); quadriceps weakness"
+            ],
+            [
+              "Allograft",
+              "No donor-site morbidity; various sources",
+              "Sterilisation weakens graft; slower tunnel healing; donor variability; theoretical disease transmission"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Authors' practice: if the hamstring graft is under 8 mm, or under 60% of the tibial footprint diameter, they consider augmenting with non-irradiated gracilis or semitendinosus allograft, and delay return to sport at least 9 months after anatomic reconstruction. [ref:aana-knee|p.325-329]",
+            "Non-irradiated allograft gives results comparable to autograft in the meta-analyses cited; irradiated or chemically processed grafts do worse. [ref:aana-knee|p.324]",
+            "With an anatomic (low medial portal) femoral tunnel the tunnel-to-tunnel length shortens, so BPTB may show graft-tunnel mismatch and the bone plug may need fixing outside the tibial tunnel. [ref:aana-knee|p.325]"
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Hamstring harvest",
+          "steps": [
+            {
+              "title": "Set-up",
+              "text": "Supine, thigh tourniquet, lateral post; cefazolin 2 g (clindamycin 600 mg if penicillin-allergic) within 30 minutes of incision; time-out and EUA. [ref:aana-knee|p.325]"
+            },
+            {
+              "title": "Incision",
+              "text": "About 3 cm longitudinal, starting one thumb breadth (about 2 cm) medial to the tibial tubercle at the pes anserinus; dissect to sartorial fascia. [ref:aana-knee|p.325-326]"
+            },
+            {
+              "title": "Free the tendons",
+              "text": "Lift gracilis and semitendinosus with the fascia off the superficial MCL, detach from tibia, split the fascia, and suture each tendon. Pull each tendon: dimpling of the calf means there are still proximal adhesions to release before harvest. [ref:aana-knee|p.326-327]"
+            },
+            {
+              "title": "Harvest",
+              "text": "Knee flexed 90 degrees (protects the saphenous nerve); closed-loop harvester with push-pull technique. [ref:aana-knee|p.327-328]"
+            },
+            {
+              "title": "Prepare",
+              "text": "Clean muscle off, fold each tendon over #5 Ethibond, size through the tunnel sizer, whip-stitch 30 mm at each end (Krackow or Bunnell), keep under tension on a moist sponge. [ref:aana-knee|p.329]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "BPTB harvest",
+          "steps": [
+            {
+              "title": "Incision",
+              "text": "Longitudinal, inferior pole of patella to tibial tubercle; develop a mobile window; preserve the paratenon for repair. [ref:aana-knee|p.330]"
+            },
+            {
+              "title": "Tendon and tibial plug",
+              "text": "Knee flexed to tension the tendon, incise the central third; cut the tibial plug first (sides then transverse cut, curved osteotome) or use a hollow cannulated saw of 9-12 mm. [ref:aana-knee|p.330]"
+            },
+            {
+              "title": "Patellar plug",
+              "text": "Pull the patella into the window with a towel clamp on the tibial plug, outline with cautery, cut with the saw and release with a small curved osteotome. Avoid a mallet to protect patellar cartilage. [ref:aana-knee|p.331]"
+            },
+            {
+              "title": "Prepare",
+              "text": "Femoral plug about 20 mm with a bulleted tip; trim bone, not tendon, to fit the sizer; mark the bone-tendon junction; one drill hole in the femoral plug and three in the tibial plug with #2 Ethibond; save all bone to graft the defects. [ref:aana-knee|p.331-332]"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Quadriceps tendon harvest",
+          "steps": [
+            {
+              "title": "Incision",
+              "text": "4-5 cm vertical incision starting about 1 cm above the upper pole of the patella; mobile window. [ref:aana-knee|p.332]"
+            },
+            {
+              "title": "Graft",
+              "text": "9-10 mm wide central third, at least 80 mm long; incise the medial side first, avoiding the suprapatellar pouch (suture it if breached); optional patellar plug about 10 mm by 20 mm, 10 mm deep with saw and quarter-inch osteotome. [ref:aana-knee|p.333]"
+            },
+            {
+              "title": "Prepare",
+              "text": "Split the soft-tissue end into two limbs at the fatty stripe between vastus intermedius and rectus femoris, whip-stitch; close the tendon defect and bone-graft the patellar defect. [ref:aana-knee|p.333-334]"
+            }
+          ]
+        },
+        {
+          "type": "pearl",
+          "text": "Hamstrings: pull each tendon before cutting it. If the calf dimples, release the remaining adhesions first, otherwise the tendon can be amputated short. Harvest with the knee at 90 degrees. [ref:aana-knee|p.327-329]"
+        },
+        {
+          "type": "heading",
+          "text": "Single-bundle reconstruction: tunnels and fixation (AANA Knee Ch.25)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The authors' graft-selection algorithm and the logic of the tunnel techniques are below. Hamstring grafts of 8 mm or less have a higher failure rate, and graft diameter can be loosely predicted from height. [ref:aana-knee|p.340-341]"
+        },
+        {
+          "type": "table",
+          "caption": "Graft selection algorithm of the chapter authors (AANA Knee Table 25-1) [ref:aana-knee|p.341]",
+          "headers": [
+            "Graft",
+            "Indications"
+          ],
+          "rows": [
+            [
+              "BPTB autograft",
+              "High-demand young athletes; revision of failed soft-tissue grafts"
+            ],
+            [
+              "Quadrupled hamstring autograft",
+              "Recreational athletes under 40; high-demand young athletes with patellar tendon problems"
+            ],
+            [
+              "Quadriceps tendon autograft",
+              "High-demand young athletes with inadequate patellar and hamstring tendons"
+            ],
+            [
+              "Allograft",
+              "Recreational athletes over 40; multiligament-injured knees; augmenting small hamstring grafts"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Femoral tunnel: medial portal versus transtibial [ref:aana-knee|p.339-349]",
+          "headers": [
+            "",
+            "Medial portal (independent)",
+            "Transtibial"
+          ],
+          "rows": [
+            [
+              "Why",
+              "Femoral socket not constrained by the tibial tunnel; better footprint placement",
+              "Start point on tibia decides femoral position; coronal angle should be under 70 degrees (over 75 degrees: vertical graft, more laxity or failure)"
+            ],
+            [
+              "Tibial start point",
+              "Superior border of sartorius fascia, closer to the tubercle; MCL edge not needed",
+              "Intersection of anterior MCL edge and superior border of sartorius fascia or gracilis"
+            ],
+            [
+              "Knee position",
+              "Flex to 110-120 degrees for pin passage and drilling",
+              "Standard"
+            ],
+            [
+              "Instruments",
+              "Flexible nitinol pin or reamers; over-the-back aimer with 7.5-8.0 mm offset (less gives a too posterior, too short tunnel)",
+              "Beath pin through standard over-the-top guide"
+            ],
+            [
+              "Authors use it for",
+              "Soft-tissue grafts",
+              "BPTB grafts: longer socket (about 40 mm) lets the bone block be recessed 8-10 mm and avoids graft-tunnel mismatch"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Key steps (medial portal soft-tissue technique)",
+          "steps": [
+            {
+              "title": "Plan and prepare",
+              "text": "Operate only after full extension, near-full flexion and settled swelling. Prepare the graft on a tensioning board while the joint is prepared; the authors harvest before arthroscopy if MRI and pivot shift confirm a complete tear. [ref:aana-knee|p.343-344]"
+            },
+            {
+              "title": "Diagnostic scope and notch",
+              "text": "Start at the popliteus through the lateral gutter, check loose bodies and collaterals; notchplasty only for a narrow notch; keep ACL remnants as landmarks. Resect fat pad until the intrameniscal ligament is seen. [ref:aana-knee|p.344-345]"
+            },
+            {
+              "title": "Tibial tunnel first",
+              "text": "Guide tip at the ACL centre, in line with the posterior edge of the anterior horn of the lateral meniscus attachment; replace the pin if more than a few mm off (within 2 mm can be shifted with a small overdrill); hold the pin with a hemostat while overdrilling; drill tunnel at graft diameter; the tunnel then clears debris from the femoral socket. [ref:aana-knee|p.345-346]"
+            },
+            {
+              "title": "Femoral socket",
+              "text": "Low oblique anteromedial portal located with a spinal needle (reaches the femoral footprint at 90 degrees yet clears the medial condyle cartilage); mark the footprint, place the aimer at 90 degrees, then hyperflex, pass pin and drill. [ref:aana-knee|p.346-347]"
+            },
+            {
+              "title": "Graft passage and fixation",
+              "text": "Retrieve the graft through the tibial tunnel, cycle it under tension after femoral fixation to remove creep, tension maximally in full extension, fix the tibia, then check laxity, motion and impingement. [ref:aana-knee|p.347-349]"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "BPTB tunnel details: snug femoral socket about 40 mm deep; tendinous part oriented to the distal socket with the 7 mm by 20-25 mm interference screw at the proximal end; tibial screw 8-9 mm, tibial bone block rotated 90 degrees externally, fixed in full extension. Titanium screw fixation does not creep, so cycling is not needed. [ref:aana-knee|p.349-351]",
+            "If MRI shows patellar tendon length over 40 mm (under 50), harvest an extra 8-10 mm of tibial bone proximal to the tendon; over 50 mm risks poor tibial fixation. [ref:aana-knee|p.349]",
+            "Fixation types: suspensory (on the cortex) or aperture (inside the tunnel); no consensus on which is better. The authors prefer permanent-material intratunnel devices for soft-tissue allografts. [ref:aana-knee|p.344]"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Single-bundle ACL: authors' after-care and complications [ref:aana-knee|p.351-352]",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Early brace",
+              "Adjustable brace locked in extension 18 hours a day; 6 hours out in 2-hour blocks for passive motion; rolled towel under heel for extension"
+            ],
+            [
+              "CPM",
+              "0 to 40 degrees, 2 hours three times a day, raised by 5-10 degrees daily until first visit at about 10 days; target 0 to 10 degrees hyperextension"
+            ],
+            [
+              "VTE precautions",
+              "Compression socks, ankle pumps; aspirin or COX NSAID as mild chemoprophylaxis"
+            ],
+            [
+              "Complications",
+              "Pain/stiffness, motion loss, infection, nerve/vascular injury, fracture, graft rupture, tunnel malposition, graft-tunnel mismatch"
+            ]
+          ]
+        },
+        {
+          "type": "pearl",
+          "text": "Fix the graft in full extension under high tension, and check that the knee can be flexed 120 degrees before using the medial-portal technique. An extra 8 mm of tibial bone plug helps prevent graft-tunnel mismatch with BPTB. [ref:aana-knee|p.352]"
         }
       ]
     },
