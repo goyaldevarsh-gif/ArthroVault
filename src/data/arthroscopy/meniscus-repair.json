@@ -56,6 +56,16 @@
       "url": "https://link.springer.com/article/10.1007/s00167-016-4407-4",
       "verified": false,
       "note": "DOI taken from the publisher link; content not yet checked."
+    },
+    {
+      "id": "albishi-2026",
+      "type": "systematic-review",
+      "citation": "Albishi W, Al Yami I, Alyami A, Aldosari OA, AlJasser S. Rehabilitation strategies following isolated meniscal repair: a systematic review of protocols and outcomes. J Clin Med. 2026;15(4):1616.",
+      "year": 2026,
+      "doi": "10.3390/jcm15041616",
+      "url": "https://www.mdpi.com/2077-0383/15/4/1616",
+      "verified": true,
+      "note": "Introduction, methods, results and abstract read; part of the discussion and the tables were not read. 13 studies."
     }
   ],
   "sections": [
@@ -327,6 +337,45 @@
               ]
             }
           ]
+        },
+        {
+          "type": "table",
+          "caption": "Reported ranges in a 2026 systematic review of 13 studies [ref:albishi-2026]",
+          "headers": [
+            "Item",
+            "Reported"
+          ],
+          "rows": [
+            [
+              "Tear with intact hoop",
+              "Partial weight bearing straight away, full weight bearing at about 4 weeks"
+            ],
+            [
+              "Tear without hoop integrity",
+              "Partial weight bearing at 4 weeks, full at 6 weeks"
+            ],
+            [
+              "54 protocols (Koch et al.)",
+              "Full weight bearing began around week 2; mean 3.9 weeks. Early motion restrictions were common, lasting 6 weeks"
+            ],
+            [
+              "Root repair (Antao, 52 patients)",
+              "Non-weight-bearing for 6 weeks; flexion limited to 0 to 90 degrees for 2 weeks, then as tolerated; crutches weaned after week 6"
+            ],
+            [
+              "Root repair (Tahami, 43 patients)",
+              "Motion from week 2, aiming for 90 degrees by week 6; partial weight bearing in the first 2 weeks, full after 6 weeks"
+            ],
+            [
+              "Accelerated vs restricted",
+              "One meta-analysis of 11 studies (612 patients) found better Lysholm scores with immediate motion and weight bearing"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Do not treat these ranges as a protocol",
+          "text": "The review found large variation between protocols and concluded that rehabilitation should be individualised: early weight bearing and motion helped in some studies of stable tears, but a more conservative course gave better results for complex tears. One French study linked immediate weight bearing and braces to higher failure. An earlier systematic review (17 studies, abstract only) also found no consensus, and no higher failure with accelerated protocols [ref:albishi-2026]."
         },
         {
           "type": "warning",

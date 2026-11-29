@@ -28,6 +28,15 @@
       "year": 2016,
       "verified": true,
       "note": "Checked against the copyright page of your copy."
+    },
+    {
+      "id": "coyle-scoping",
+      "type": "scoping-review",
+      "citation": "Post-operative rehabilitation following traumatic anterior shoulder dislocation: a systematic scoping review (Coyle et al.). Manuscript, University of East Anglia repository.",
+      "year": 2022,
+      "url": "https://ueaeprints.uea.ac.uk/84459/1/Coyle_2022.pdf",
+      "verified": true,
+      "note": "Full text read. Journal name, DOI and exact year were not stated in the manuscript text. 12 studies, 14 programmes."
     }
   ],
   "sections": [
@@ -394,6 +403,47 @@
               ]
             }
           ]
+        },
+        {
+          "type": "table",
+          "caption": "Open-access review of 14 rehabilitation programmes after anterior stabilisation [ref:coyle-scoping]",
+          "headers": [
+            "Phase",
+            "What the programmes did",
+            "Range reported"
+          ],
+          "rows": [
+            [
+              "Immobilisation",
+              "Sling in 11 of 14 programmes, another immobiliser in 3",
+              "1 day to 6 weeks. Accelerated programmes started exercise on day 1 to 2 and wore the sling only to sleep"
+            ],
+            [
+              "Early motion",
+              "Active-assisted and passive movement within the first week in 7 programmes",
+              "The other 6 started between week 2 and week 5. Active movement started between week 1 and 7"
+            ],
+            [
+              "Strengthening",
+              "Isometrics first, then resisted movement through range",
+              "Started between week 1 and week 12"
+            ],
+            [
+              "Sport-specific training",
+              "Neuromuscular, plyometric and sport drills",
+              "Weeks 7 to 13 in 5 of 6 programmes; weeks 1 to 6 in a professional footballer programme"
+            ],
+            [
+              "Return to sport",
+              "No week-based timing given by the review",
+              "Definitions varied (back to sport, or a full season without redislocation)"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "How strong is this",
+          "text": "The authors found minimal evidence to guide rehabilitation. Only 2 trials compared programmes, one of them not randomised. The risks and benefits of early versus standard immobilisation remain inconclusive, and there is no agreed definition of accelerated rehabilitation. The AANA protocol above is one surgeon-authored plan, not a consensus [ref:coyle-scoping]."
         },
         {
           "type": "warning",

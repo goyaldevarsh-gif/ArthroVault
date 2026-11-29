@@ -35,6 +35,26 @@
       "year": 2026,
       "verified": true,
       "note": "Personal notes. Not peer-reviewed; confirm before citing."
+    },
+    {
+      "id": "vesseur-2024",
+      "type": "scoping-review",
+      "citation": "Vesseur M, Heijkens B, Jelsma J, Bemelmans YF, Heymans MJLF, Van Vugt R, Boonen B, Schotanus MG. Permissive weight bearing in patients with surgically treated periprosthetic femoral fractures around total hip arthroplasty: a scoping review. Cureus. 2024;16(3):e56374.",
+      "year": 2024,
+      "doi": "10.7759/cureus.56374",
+      "url": "https://assets.cureus.com/uploads/review_article/pdf/236973/20240318-13142-1alytzq.pdf",
+      "verified": true,
+      "note": "Full text read. 7 studies, 22 patients. Table text came from a PDF with scrambled layout."
+    },
+    {
+      "id": "bischel-2025",
+      "type": "cohort",
+      "citation": "Bischel OE, Jung MK, Pilgrim M, Höppchen AJ, Böhm PM, Seeger JB. Cumulative risk for periprosthetic fracture and operative treatment options after revision total hip arthroplasty with a modular and tapered revision device: a consecutive series of 117 cases in a mid-term duration. J Clin Med. 2025;14(15):5321.",
+      "year": 2025,
+      "doi": "10.3390/jcm14155321",
+      "url": "https://www.mdpi.com/2077-0383/14/15/5321/html",
+      "verified": true,
+      "note": "Methods and results read. A single-centre series of femoral revisions; its aftercare protocol is quoted, but the study is about fracture risk, not rehabilitation."
     }
   ],
   "sections": [
@@ -461,11 +481,61 @@
       "order": 8,
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "Campbell states only that most Type A fractures are managed with a period of protected weight bearing [ref:campbell-hip|p.264]. A phase-wise protocol needs a cited source. Content under development — source verification pending."
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Early mobilisation",
+              "timing": "Day 1 to 2",
+              "goals": [
+                "Get out of bed early to lower the risks of immobility"
+              ],
+              "exercises": [
+                "Physiotherapy and mobilisation started on day 2 in one revision series; one case report mobilised on day 1 [ref:bischel-2025][ref:vesseur-2024].",
+                "Early mobilisation is described as necessary to modify risk factors [ref:vesseur-2024]."
+              ]
+            },
+            {
+              "phase": "Protected weight bearing",
+              "timing": "First 6 to 12 weeks",
+              "goals": [
+                "Protect the fracture fixation or revision until healing shows on X-ray"
+              ],
+              "weightBearing": "Reported regimes range from non-weight-bearing for 12 weeks (1 patient), toe-touch for 6 weeks, partial weight bearing 10 to 15 kg in week 1 then as tolerated, to toe-touch for 45 days then 20% to day 90. Campbell says most Type A fractures are managed with protected weight bearing [ref:vesseur-2024][ref:campbell-hip|p.264].",
+              "criteria": [
+                "X-ray at about 6 weeks decides progression in one revision protocol [ref:bischel-2025]."
+              ]
+            },
+            {
+              "phase": "Stepwise loading",
+              "timing": "From about 6 weeks, if the X-ray is unremarkable",
+              "goals": [
+                "Return to full weight bearing"
+              ],
+              "weightBearing": "One revision-stem protocol allowed 20 kg partial weight bearing from day 2 and hip motion limited to 60 degrees, with an X-ray at 6 weeks and then 10 to 20 kg more per week. Patients who could not do partial weight bearing safely were aftercared in a wheelchair for at least 6 weeks [ref:bischel-2025]."
+            },
+            {
+              "phase": "Follow-up",
+              "timing": "After union",
+              "goals": [
+                "Check union and implant fixation"
+              ],
+              "criteria": [
+                "Time to union in the included studies ranged from about 16 to 50 weeks [ref:vesseur-2024]."
+              ]
+            }
+          ]
         },
         {
-          "type": "pending"
+          "type": "warning",
+          "title": "There is no agreed protocol",
+          "text": "The scoping review found 7 small retrospective studies (22 patients) and no study using permissive weight bearing. The authors conclude that permissive weight bearing cannot be called safe in these patients. The non-weight-bearing patient had no complications; the restricted group had one death and one implant failure [ref:vesseur-2024]. Weight bearing depends on the fracture type (Vancouver), the fixation and bone quality: follow the operating surgeon's protocol."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "revision-tha",
+            "periprosthetic-fractures-knee"
+          ]
         }
       ]
     }

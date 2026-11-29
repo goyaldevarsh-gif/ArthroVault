@@ -39,6 +39,16 @@
       "year": 2026,
       "verified": true,
       "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+    },
+    {
+      "id": "omar-2023",
+      "type": "systematic-review",
+      "citation": "Omar I, Kunutsor SK, Bertram W, Moore AJ, Blom AW, Lenguerrand E, Whitehouse MR, Wylde V. Rehabilitation for revision total knee replacement: survey of current service provision and systematic review. BMC Musculoskelet Disord. 2023;24:91.",
+      "year": 2023,
+      "doi": "10.1186/s12891-023-06196-1",
+      "url": "https://link.springer.com/10.1186/s12891-023-06196-1",
+      "verified": true,
+      "note": "Open-access full text read (CC BY 4.0). Survey of 22 English hospitals plus a systematic review that found only 3 retrospective studies."
     }
   ],
   "sections": [
@@ -291,8 +301,74 @@
       "order": 6,
       "blocks": [
         {
-          "type": "pending",
-          "note": "A revision TKA rehabilitation protocol has not yet been written. Weight bearing and range-of-motion limits depend on the reconstruction and the exposure used; follow the operating surgeon's instructions."
+          "type": "rehab",
+          "phases": [
+            {
+              "phase": "Before surgery",
+              "timing": "Pre-operative",
+              "goals": [
+                "Education about the operation, hospital stay and exercises"
+              ],
+              "exercises": [
+                "Pre-operative education was offered in 16 of 22 responding hospitals, mostly as a single session [ref:omar-2023]."
+              ]
+            },
+            {
+              "phase": "Inpatient: start",
+              "timing": "Day of surgery or day 1",
+              "goals": [
+                "Get up and walking",
+                "Start knee exercises"
+              ],
+              "exercises": [
+                "Physiotherapy began on day 1 in 14 hospitals and on the day of surgery in 8 [ref:omar-2023].",
+                "Frequency: twice a day in 12 hospitals, once a day in 8 [ref:omar-2023]."
+              ],
+              "weightBearing": "Depends on the reconstruction and exposure. Follow the operating surgeon's instructions."
+            },
+            {
+              "phase": "Discharge",
+              "timing": "When safe, not at a set day",
+              "criteria": [
+                "Safe with walking aids: all 22 hospitals [ref:omar-2023].",
+                "Safe on stairs: all 22 hospitals [ref:omar-2023].",
+                "Adequate social support: 21 of 22 hospitals [ref:omar-2023].",
+                "Appropriate range of motion was a discharge criterion in only 2 hospitals [ref:omar-2023]."
+              ]
+            },
+            {
+              "phase": "Early outpatient",
+              "timing": "Within 2 weeks (8 hospitals) or 2 to 4 weeks (9 hospitals)",
+              "goals": [
+                "Functional exercise and joint exercise"
+              ],
+              "exercises": [
+                "Individual sessions in 21 of 22 hospitals; functional exercises in 19, specific joint exercises in 18 [ref:omar-2023].",
+                "Most hospitals offered 2 to 6 sessions [ref:omar-2023]."
+              ]
+            },
+            {
+              "phase": "Later recovery",
+              "timing": "After discharge from physiotherapy",
+              "goals": [
+                "Build strength and function"
+              ],
+              "exercises": [
+                "In 20 of 22 hospitals the post-discharge rehabilitation was the same as after a primary TKA [ref:omar-2023]. For what the primary TKA physiotherapy guideline recommends, see the rehabilitation section of primary TKA."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "What the evidence is",
+          "text": "This is what English physiotherapy services currently do, not a proven protocol. In 20 of 22 hospitals the post-discharge rehabilitation was the same as after a primary TKA. The systematic review found only 3 small retrospective studies (2 on revision TKA) and no randomised trial, so no conclusion can be drawn on which rehabilitation works best after revision TKA. Intensive inpatient rehabilitation (2 to 3 hours of supervised therapy daily; 3 weeks in one Danish study of 51 patients) improved function from admission to discharge, but without a comparison group [ref:omar-2023]."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka"
+          ]
         }
       ]
     }
