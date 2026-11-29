@@ -44,6 +44,25 @@
           "text": "In anterior shoulder instability the decision between soft-tissue repair and a bone procedure depends on how much glenoid bone is missing and whether the Hill-Sachs lesion (HSL) engages. Both are judged together, not on one number alone [ref:aana-shoulder|p.109/111/200]."
         },
         {
+          "type": "explain",
+          "text": "A dislocation can damage two bones: the **front of the glenoid** (bone loss) and the **back of the humeral head** (the Hill-Sachs dent). As the arm goes up and out into external rotation, the glenoid slides across the back of the head along a strip called the **glenoid track**. If the dent stays inside the strip, the head always has glenoid under it (on-track). If the dent is wider than the strip, the head drops off the edge and dislocates again (off-track) [ref:aana-shoulder|p.109].",
+          "points": [
+            "Glenoid bone loss makes the track narrower, so even a small Hill-Sachs can become off-track when the glenoid is worn [ref:aana-shoulder|p.109].",
+            "Small glenoid loss and on-track: a soft-tissue Bankart is enough. Off-track: also fill the dent (remplissage). Large glenoid loss: add bone (Latarjet) [ref:aana-shoulder|p.111].",
+            "No single number decides alone; tissue quality, demands and laxity count too [ref:aana-shoulder|p.200]."
+          ]
+        },
+        {
+          "type": "glenoidTrack",
+          "note": "Formula GT = 0.83D − d, HSI = HS + BB, and groups from AANA Shoulder ch.10 (Itoi, Omori, Di Giacomo) [ref:aana-shoulder|p.109-111]. A teaching aid: combine with tissue quality, demands and laxity [ref:aana-shoulder|p.200].",
+          "groups": [
+            "Glenoid loss under 25%, on-track: arthroscopic Bankart repair [ref:aana-shoulder|p.111].",
+            "Glenoid loss under 25%, off-track: arthroscopic Bankart repair plus remplissage [ref:aana-shoulder|p.111].",
+            "Glenoid loss 25% or more, on-track: Latarjet [ref:aana-shoulder|p.111].",
+            "Glenoid loss 25% or more, off-track: Latarjet, with or without a humeral-side procedure (bone graft or remplissage) depending on whether the Hill-Sachs still engages [ref:aana-shoulder|p.111]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Repeated dislocations raise the likelihood of glenoid bone loss and HSL [ref:aana-shoulder|p.108].",

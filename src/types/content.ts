@@ -85,7 +85,8 @@ export type Block =
   | { type: 'related'; topicIds: string[] }
   | { type: 'pending'; note?: string }
   | { type: 'explain'; title?: string; text: string; points?: string[] }
-  | { type: 'gapExplorer'; title?: string; note?: string; cells: Record<string, { fix: string; why?: string }> };
+  | { type: 'gapExplorer'; title?: string; note?: string; cells: Record<string, { fix: string; why?: string }> }
+  | { type: 'glenoidTrack'; title?: string; note?: string; groups: string[] };
 
 export interface Section {
   id: string;

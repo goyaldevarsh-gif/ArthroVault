@@ -77,6 +77,16 @@
           "text": "TKA aims for a **pain-free, functional knee — not a normal one**. Counsel accordingly: roughly 15–20% of patients remain dissatisfied and 10–20% have persistent pain [ref:cora-notes]."
         },
         {
+          "type": "explain",
+          "text": "A knee replacement resurfaces the worn ends of femur and tibia and then has to be **stable through the whole arc**, from straight to bent. The surgeon controls this with two things: the bone cuts, which make the space, and the soft tissues, which hold the knee in that space [ref:cora-notes][ref:campbell-knee|p.444].",
+          "points": [
+            "Aim for two equal rectangles: the space when straight (extension gap) and at 90° (flexion gap). Try the **Gap balancing** topic to see how each cut changes them [ref:cora-notes].",
+            "Remove all peripheral osteophytes before releasing any soft tissue; removing them alone may be enough to correct a coronal deformity [ref:campbell-knee|p.444].",
+            "Pick the least constrained implant that will be stable, and keep the next level ready in theatre [ref:cora-notes][ref:campbell-knee|p.409-412].",
+            "Tell the patient the goal is a pain-free, useful knee, not a normal one: about 15–20% remain dissatisfied [ref:cora-notes]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Disabling pain with radiographic arthritis after failed non-operative care is the indication [ref:campbell-knee|p.434]. A limp, stiffness or a short leg alone is not.",

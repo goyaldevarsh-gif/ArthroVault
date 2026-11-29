@@ -80,6 +80,16 @@
           "text": "Save meniscus whenever the tear and the patient allow. The repair decision weighs tear location, pattern, vascularity, tissue quality, associated injuries, age and activity, and the patient's ability to follow a strict rehabilitation programme [ref:aana-knee|p.89]."
         },
         {
+          "type": "explain",
+          "text": "Removing meniscus, even partly, raises the risk of osteoarthritis [ref:aana-knee|p.77], so **repair whenever the tear can heal**. Healing depends mainly on blood supply, which is best at the outer rim [ref:aana-knee|p.89-90].",
+          "points": [
+            "Cooper split the meniscus into 3 zones by blood supply from the peripheral capillary plexus: red-red (outer), red-white (middle), white-white (inner). Healing was thought to follow the blood supply, so repair was once limited to outer red-red tears [ref:aana-knee|p.89-90].",
+            "Today young athletes also get repairs for red-white vertical, radial and horizontal cleavage tears [ref:aana-knee|p.90].",
+            "Less certain: age over 40, old displaced tears with damaged tissue, central tears [ref:aana-knee|p.90].",
+            "The repair only works if the patient can follow the strict rehab, so check that before you start [ref:aana-knee|p.89]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Cooper's zones (red-red, red-white, white-white) once limited repair to peripheral red-red tears; vertical red-white, radial and horizontal cleavage tears in young athletes are now repaired too [ref:aana-knee|p.89-90].",

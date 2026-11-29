@@ -60,6 +60,16 @@
           "text": "THA relieves pain from end-stage hip disease. The operation succeeds or fails on four things you control: **cup position, stem fixation, offset and leg length**, plus the soft-tissue repair [ref:hip-notes]."
         },
         {
+          "type": "explain",
+          "text": "A hip replacement has to rebuild the **centre of rotation**, the **lever arm of the abductors (offset)** and the **leg length**, with a cup and stem that sit in positions the hip will not dislocate from [ref:hip-notes].",
+          "points": [
+            "Femoral offset is the perpendicular distance from the femoral shaft axis to the head centre; it sets the abductor lever arm. Restore offset first, then length: a high-offset stem gains offset without adding length [ref:hip-notes].",
+            "Never lengthen the leg to buy stability [ref:hip-notes].",
+            "Cup target is about 40–45° inclination and 15–20° anteversion, adjusted for how the pelvis tilts when the patient sits and stands [ref:campbell-hip|p.210-212/260].",
+            "In patients over 75 or with thin, wide (Dorr C) femurs, a cemented stem has fewer periprosthetic fractures in registries [ref:campbell-hip|p.186]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Indication: pain and loss of function from hip disease seen on imaging, after failed conservative care. A limp, stiffness or short leg with little pain is not an indication [ref:campbell-hip|p.200].",

@@ -71,6 +71,16 @@
           "text": "ACL reconstruction aims for a stable, functional knee and a return to the pre-injury level [ref:aana-knee|p.323]. Not every ACL tear needs early surgery: see the evidence on timing."
         },
         {
+          "type": "explain",
+          "text": "A torn ACL does not heal, so the operation replaces it with a tendon graft passed through a tunnel in the tibia and a socket in the femur. **Where you put the tunnels decides how the graft behaves**: on the native footprint it controls the knee like the old ligament did [ref:aana-knee|p.339/342].",
+          "points": [
+            "Drill the femoral socket on its own (medial portal or outside-in) so it is not forced into a high, vertical position by the tibial tunnel [ref:aana-knee|p.339].",
+            "A thin graft fails more: hamstring grafts of 8 mm or less have higher failure, so augment a small one [ref:aana-knee|p.324/341].",
+            "Fix the graft with the knee fully straight, so you do not lose extension [ref:aana-knee|p.349/351].",
+            "Surgery is for an unstable knee or a young, active patient wanting to return to sport; not every tear needs an early operation [ref:aana-knee|p.342]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Indications: functional instability in an ACL-deficient knee, an acute tear in a young active athlete, or an ACL tear in a multiligament injury [ref:aana-knee|p.342].",

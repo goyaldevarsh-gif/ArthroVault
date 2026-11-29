@@ -68,6 +68,16 @@
           "text": "PJI is the commonest reason for early revision. Treat every painful arthroplasty as possibly infected until the work-up says otherwise [ref:campbell-knee|p.432][ref:campbell-hip|p.272]."
         },
         {
+          "type": "explain",
+          "text": "Bacteria on a joint replacement are fought mainly by surgery, not by tablets. Three questions pick the operation: **how long** the infection has been there, **is the implant still fixed**, and **what is the organism and the soft tissue like** [ref:campbell-hip|p.274-277].",
+          "points": [
+            "New (under about 4 weeks after surgery) or a sudden blood-borne infection, implant well fixed: wash out, change the plastic, keep the metal (DAIR) [ref:campbell-knee|p.462].",
+            "Long-standing infection or a loose implant: keeping the implant fails, so take everything out [ref:campbell-hip|p.275][ref:campbell-knee|p.462].",
+            "Known organism, good antibiotics, no sinus, no sepsis: one-stage exchange is possible. Sick host, unknown or resistant organism, sinus or poor soft tissue: two-stage [ref:campbell-hip|p.276].",
+            "Before you aspirate, stop antibiotics for at least 2 weeks, or the culture lies [ref:campbell-hip|p.273][ref:campbell-knee|p.460]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Current infection rate after THA is about 1–2% [ref:campbell-hip|p.270].",

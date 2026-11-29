@@ -53,6 +53,15 @@
           "text": "Repair a symptomatic cuff tear that reduces to the footprint without high tension. The commonest problem afterwards is re-tear, so selection and a tension-free repair matter most [ref:aana-shoulder|p.49-50/57]."
         },
         {
+          "type": "explain",
+          "text": "A cuff repair sews the torn tendon back onto its bony footprint on the greater tuberosity and then waits for tendon to heal to bone. The tendon only heals if it **reaches the footprint without high tension**; a repair pulled tight is the one that re-tears [ref:aana-shoulder|p.53/57].",
+          "points": [
+            "Mobilise the tendon first (capsular release, interval slides), then rehearse the reduction to the footprint before choosing anchor sites. Place anchors as medial as needed to keep tension low [ref:aana-shoulder|p.53].",
+            "Old tears with fatty muscle (Goutallier above grade II), age over 65, smoking and diabetes all make healing less likely; weigh this before repairing [ref:aana-shoulder|p.50].",
+            "Early gentle motion after repair did not raise the re-tear rate in a meta-analysis of 13 RCTs [ref:hu-2023-mobilization]."
+          ]
+        },
+        {
           "type": "bullets",
           "items": [
             "Indications: symptomatic acute tear after injury; a tear with minimal tendon loss that reduces to the footprint and stays symptomatic after conservative care; symptomatic partial tears; retracted tears that need mobilisation [ref:aana-shoulder|p.49-50].",
