@@ -48,10 +48,6 @@
             "Marrow stimulation works best as first-line treatment, so note any previous knee surgery [ref:aana-knee|p.219]."
           ],
           "title": "Key points"
-        },
-        {
-          "type": "pending",
-          "note": "Other cartilage options (osteochondral autograft Ch. 17, allograft Ch. 18, patellofemoral lesions Ch. 19, cell-based transplantation Ch. 20) are in the same book but not yet summarised here."
         }
       ]
     },
@@ -174,6 +170,262 @@
         {
           "type": "paragraph",
           "text": "Treat meniscal pathology before microfracture and do ligament reconstruction after it, for better view. Combined treatment avoids repeated surgery [ref:aana-knee|p.220]."
+        },
+        {
+          "type": "heading",
+          "text": "Osteochondral autograft (AOT / mosaicplasty), AANA Ch.17"
+        },
+        {
+          "type": "paragraph",
+          "text": "The plug of cartilage with bone is taken from a low-load area and press-fit into the defect, giving hyaline cartilage and bone-to-bone healing. In one randomised trial of 60 young athletes AOT gave higher return to sport and scores than microfracture at 3-10 years; a large multicentre series reported 91% good-excellent for femoral and 74% for patellofemoral grafts. Mosaicplasty means smaller 3-5 mm plugs, with less donor morbidity per plug. [ref:aana-knee|p.231-232]"
+        },
+        {
+          "type": "table",
+          "caption": "AOT: indications, harvest and steps [ref:aana-knee|p.232-240]",
+          "headers": [
+            "Topic",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Suitable",
+              "Active patient under 50; focal lesion on condyle, patella or central trochlea; defect 10-25 mm diameter (15-250 mm2); stable ligaments; no significant arthrosis, malalignment or inflammatory/crystal disease; compliant for rehab"
+            ],
+            [
+              "Controversial",
+              "Lesion under 10 mm or over 400 mm2; history of patellofemoral pain syndrome"
+            ],
+            [
+              "Disadvantages",
+              "Donor-site morbidity; limited donor tissue; technically demanding; fibrocartilage between plugs"
+            ],
+            [
+              "Best clinical test",
+              "Focal tenderness with a clunk or catching over the lesion; Wilson's test for medial condyle OCD (pain on internal rotation with extension to about 30 degrees, relieved by external rotation)"
+            ],
+            [
+              "Donor sites",
+              "Superolateral trochlear flare (preferred), superomedial trochlea, intercondylar notch margin; low contact-pressure areas; donor heals with fibrocartilage"
+            ],
+            [
+              "Harvest",
+              "Extended knee, portals close to patellar tendon, harvester perpendicular to the cartilage, plug 4-10 mm, impact to 13-15 mm depth, rotate to free; avoid levering or toggling. Convergence of multiple harvests on a curved condyle can fracture the bridge"
+            ],
+            [
+              "Recipient",
+              "Curette to stable perpendicular walls; recipient trephine is 1 mm smaller than the donor trephine for press-fit; socket several mm shallower than the plug (13 mm socket for a 15 mm plug)"
+            ],
+            [
+              "Insertion",
+              "Knee flexed, graft flush with surrounding cartilage, insert by hand rather than mallet; proud grafts shear and toggle, countersunk grafts cause fibrous overgrowth"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "AOT: after-care, complications, pearls [ref:aana-knee|p.239-240]",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Rehab",
+              "Motion immediately; non-weight-bearing 1-3 weeks; progressive loading from 2-6 weeks, full at 6 weeks; no sport for 3-6 months"
+            ],
+            [
+              "Complications",
+              "Chondrocyte death at plug edges; plug fracture at harvest; haemarthrosis, infection, VTE; harvest-site fracture, arthrofibrosis, patellofemoral pain, clefting, cavitation, subchondral cyst"
+            ],
+            [
+              "Pearls",
+              "Plug depth 13-15 mm; large plugs centrally first; keep recipient walls intact; reverse the recipient bone plugs to graft the donor site"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Fresh osteochondral allograft (OCA), AANA Ch.18"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fresh donor cartilage and bone transplanted into a larger or deeper defect. It is used primarily and as salvage after failed microfracture, AOT or chondrocyte implantation. [ref:aana-knee|p.243]"
+        },
+        {
+          "type": "table",
+          "caption": "OCA: who, how and after [ref:aana-knee|p.243-254]",
+          "headers": [
+            "Topic",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Indications",
+              "Large chondral or osteochondral defects from osteochondritis dissecans (commonest), focal avascular necrosis, fracture malunion; failed cartilage repair; selected degenerative knees where arthroplasty is relatively contraindicated"
+            ],
+            [
+              "Size",
+              "Primary treatment of defects up to 2 cm2; larger or deeper femoral condylar lesions (over 2 to 10 cm2, 6-10 mm deep); tibial defects; bipolar lesions are less successful"
+            ],
+            [
+              "Relative contraindications",
+              "Age over 40 (poorer results, no absolute limit); uncorrected malalignment or ligament instability; meniscal insufficiency; inflammatory arthropathy; diffuse arthrosis; BMI over 30"
+            ],
+            [
+              "Work-up",
+              "Weight-bearing AP in extension (with magnification marker so the tissue bank can size-match), PA at 45 degrees, lateral, patellar view, long-leg alignment; MRI; CT for bone involvement; MRI usually underestimates lesion size"
+            ],
+            [
+              "Concomitant surgery",
+              "Opening-wedge HTO for varus, lateral opening-wedge distal femoral osteotomy for valgus; tubercle anteriorization/anteromedialization for patellofemoral lesions; ligament reconstruction and meniscal allograft as needed"
+            ],
+            [
+              "Press-fit (dowel)",
+              "Guide wire perpendicular to the lesion, reamer removes cartilage and 3-4 mm bone, depth usually not over 6-8 mm (osteochondral up to 10 mm); mark 12 o'clock, record depth at four points; match on the donor; seat by passive ROM then gentle tamping; flush within 1 mm; absorbable pins or compression screws if unstable; two overlapping plugs ('snowman') for large defects"
+            ],
+            [
+              "Shell technique",
+              "For uncontained or hard-to-reach lesions: freehand sculpted graft; patella managed like a TKA resection leaving at least 12 mm bone; tibial plateau like a UKA with an L-cut, graft 8-12 mm thick"
+            ],
+            [
+              "Rehab",
+              "Phase II 4-12 weeks: full ROM, gait; single plug full weight-bearing at 6-8 weeks, large or complex grafts partial for 8-12 weeks. Phase III 12-18 weeks. Recreational sport not before 4-6 months and radiographic healing; high-loading activity avoided until 6-12 months"
+            ],
+            [
+              "Pearls",
+              "Check right patient, knee and site before incision; keep socket shallow (5-8 mm); pulse lavage the graft; fix with a bioabsorbable compression screw below the subchondral plate if not secure"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Patellofemoral chondral lesions, AANA Ch.19"
+        },
+        {
+          "type": "paragraph",
+          "text": "The patellofemoral joint is the commonest site of knee cartilage defects, and most are incidental. A cartilage defect is a diagnosis of exclusion: assign it as a cause of pain only after other causes are addressed. Operate only after at least 6 weeks (up to 6 months) of proper non-operative care: core, quadriceps, abductor and gluteal strengthening, flexibility, patellar mobilisation, taping, and a brace if instability. [ref:aana-knee|p.257-259]"
+        },
+        {
+          "type": "table",
+          "caption": "Patellofemoral lesions: choosing a method [ref:aana-knee|p.257-262]",
+          "headers": [
+            "Topic",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Indications",
+              "Failed non-operative care; pain clearly due to the documented chondrosis; modified Outerbridge grade III-IV (ICRS IIIA-IVB); patellofemoral force, tracking and stability already optimised"
+            ],
+            [
+              "Size rule",
+              "Under 3 cm2: marrow stimulation or osteochondral autograft; larger lesions need a second-stage osteochondral allograft or cell-based treatment (ACI, particulated juvenile cartilage)"
+            ],
+            [
+              "Debridement",
+              "Small-radius high-speed shaver; avoid radiofrequency or cautery near healthy cartilage because heat damages it; portals may need to be lower to reach the patellar undersurface"
+            ],
+            [
+              "Microfracture",
+              "Parapatellar arthrotomy often needed; stable vertical walls, remove calcified layer, perforations 2-3 mm apart; drill with irrigation on the patella because thick bone makes 90-degree awls skive"
+            ],
+            [
+              "Autograft",
+              "Plug 6-11 mm wide, 8-12 mm long from notch, trochlea or above the sulcus terminalis; measure recipient depth at 3, 6, 9, 12 o'clock; slightly recessed is better than proud"
+            ],
+            [
+              "ACI",
+              "Staged: arthroscopic biopsy of 200-300 (book prints "g", probably mg) full-thickness cartilage from the notch, cells grow 6-12 weeks; then parapatellar arthrotomy, defect with vertical walls, periosteal or collagen patch sewn with 6-0 sutures 3-4 mm apart, fibrin glue, cells injected beneath"
+            ],
+            [
+              "Controversial",
+              "Bipolar lesions, BMI over 35, open physes, microfracture before ACI (higher ACI failure), cell therapy alone with a marked bone marrow lesion"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Patellofemoral cartilage surgery: after-care and complications [ref:aana-knee|p.266-267]",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Debridement only",
+              "Full weight-bearing and ROM at once"
+            ],
+            [
+              "Microfracture, transplant or ACI",
+              "Weight-bearing in extension only for 4-6 weeks; CPM 6-8 hours daily from 0-30 degrees, adding 5-10 degrees a day; brace locked in extension for week 1 then opened 20 degrees a week"
+            ],
+            [
+              "With tibial tubercle osteotomy",
+              "Protected weight-bearing 6 weeks"
+            ],
+            [
+              "Return",
+              "Microfracture: about 6 months to strenuous activity; transplant or ACI: up to 12 months for impact, up to 18 months for maximum improvement"
+            ],
+            [
+              "Complications",
+              "Infection, CRPS, DVT; bone overgrowth after microfracture; patch overgrowth with cell therapy; allograft resorption, delamination, disease transmission; autograft donor-site pain and cyst"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Autologous chondrocyte implantation, AANA Ch.20"
+        },
+        {
+          "type": "paragraph",
+          "text": "ACI was first described by Brittberg in 1994. The FDA-approved use at the time of the book is second-line treatment after failed debridement, microfracture or osteochondral autograft for a focal defect of the femoral condyle or trochlea. It has since been used for large defects (up to 7 cm2), deep osteochondral defects, osteochondritis dissecans and multiple lesions. [ref:aana-knee|p.269]"
+        },
+        {
+          "type": "table",
+          "caption": "ACI: key points [ref:aana-knee|p.269-280]",
+          "headers": [
+            "Topic",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Indications",
+              "Post-traumatic focal chondral defects of medial, lateral or trochlear femoral condyle; age 15-55; OCD; stable knee with adequate alignment and meniscal function"
+            ],
+            [
+              "Relative contraindications",
+              "Kissing lesions, uncorrected malalignment, meniscal deficiency, ligament instability, infection, inflammatory synovial disease"
+            ],
+            [
+              "Treat the whole knee",
+              "Repair or replace the meniscus (more than one-third lost, or hoop stress lost, needs a transplant), correct alignment with osteotomy, stabilise ligaments: otherwise cells are placed into the same hostile environment"
+            ],
+            [
+              "Biopsy",
+              "Full-thickness cartilage from the notch down to the bone interface; company cultures 4-12 million cells within 3-4 weeks"
+            ],
+            [
+              "Classic technique",
+              "Medial parapatellar arthrotomy with eversion; debride to stable shoulders; flatten sclerotic central osteophytes; periosteal patch from proximal tibia (2 mm oversize because it shrinks), cambium side facing the defect, sewn with 6-0 or 5-0 Vicryl; water-tight check with 0.3 ml saline; fibrin glue; inject cells beneath"
+            ],
+            [
+              "Improvements",
+              "Collagen-covered ACI (type I/III porcine membrane) avoids periosteal harvest and lowers patch hypertrophy and reoperation; membrane-seeded second-generation products were not yet available in the USA"
+            ],
+            [
+              "Deep defects",
+              "Cells plus membrane fill bone defects only to 7-8 mm; at 1 cm or more use a bone graft stage or Peterson's sandwich technique"
+            ],
+            [
+              "After-care",
+              "Brace locked first 6 hours, CPM from 6 hours, foot-flat 15-20 lb with two crutches for 6-8 weeks; trochlear and posterior lesions may load sooner; avoid active open-chain extension for the first month after patellofemoral ACI"
+            ],
+            [
+              "Pearls",
+              "Plan with long-leg films, patellofemoral views and MRI; treat all concomitant pathology; debride undermined edges; avoid subchondral penetration and marrow efflux"
+            ]
+          ]
         }
       ]
     },
