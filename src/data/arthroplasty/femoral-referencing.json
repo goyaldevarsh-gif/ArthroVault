@@ -1,0 +1,455 @@
+{
+  "id": "femoral-referencing",
+  "title": "Femoral Sizing: Anterior vs Posterior Referencing",
+  "shortTitle": "Femoral referencing",
+  "category": "arthroplasty",
+  "joint": "knee",
+  "group": "Knee",
+  "description": "How the femoral sizer fixes the AP position of the component in TKA: what anterior and posterior referencing hold constant, what each does when the bone falls between sizes, and how to choose.",
+  "tags": [
+    "anterior referencing",
+    "posterior referencing",
+    "femoral sizing",
+    "AP sizing",
+    "between sizes",
+    "notching",
+    "overstuffing",
+    "posterior condylar offset",
+    "PCO",
+    "flexion gap",
+    "femoral component",
+    "sizer"
+  ],
+  "illustration": "illustrations/femoral-referencing.svg",
+  "lastReviewed": "2026-12-03",
+  "contentStatus": "basic",
+  "references": [
+    {
+      "id": "campbell-knee",
+      "type": "textbook",
+      "citation": "Mihalko WM. Arthroplasty of the knee. In: Campbell's Operative Orthopaedics, 14th ed. Elsevier; 2021. Chapter 7.",
+      "year": 2021,
+      "verified": true,
+      "note": "Edition and chapter checked against your copy. Page numbers refer to this edition."
+    },
+    {
+      "id": "cora-notes",
+      "type": "personal-notes",
+      "citation": "Goyal D. Knee Arthroplasty Master Book — personal notes from the CORE to CORA course (Conceptual Orthopaedics, Noida, 20–22 Nov 2026), merged with Campbell 14th ed.",
+      "year": 2026,
+      "verified": true,
+      "note": "Personal course notes (speaker slides and the author's additions). Not peer-reviewed; confirm before citing."
+    },
+    {
+      "id": "chang-2020",
+      "type": "paper",
+      "citation": "Chang MJ, Kang SB, Chang CB, et al. Posterior condylar offset changes and its effect on clinical outcomes after posterior-substituting, fixed-bearing total knee arthroplasty: anterior versus posterior referencing. Knee Surg Relat Res. 2020;32:10.",
+      "year": 2020,
+      "url": "https://rd.springer.com/content/pdf/10.1186/s43019-019-0022-2.pdf",
+      "doi": "10.1186/s43019-019-0022-2",
+      "verified": true,
+      "note": "Citation and findings checked against the open-access PDF."
+    },
+    {
+      "id": "shekhar-2020",
+      "type": "paper",
+      "citation": "Shekhar A, Krishna CC, Patil S, Tapasvi S. Does increased femoral component size options reduce anterior femoral notching in total knee replacement? PMID 32189945.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7068002",
+      "verified": false,
+      "note": "Title, authors and abstract conclusion seen in a search result. Journal, year and full text not opened (page blocked). Check before citing."
+    },
+    {
+      "id": "kssta-2018",
+      "type": "paper",
+      "citation": "Flexing and downsizing the femoral component is not detrimental to patellofemoral biomechanics in posterior-referencing cruciate-retaining total knee arthroplasty. Knee Surg Sports Traumatol Arthrosc. 2018;26(11):3377-3385.",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6208942",
+      "doi": "10.1007/s00167-018-4900-z",
+      "verified": false,
+      "note": "Title, journal details and abstract seen in search results. Authors and full text not opened (page blocked). Check before citing."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "kind": "overview",
+      "order": 1,
+      "blocks": [
+        {
+          "type": "explain",
+          "title": "In plain words",
+          "text": "The femoral sizer reads the front-to-back (AP) size of the distal femur, but implants come in fixed size steps, so the bone often falls between two sizes. The guide therefore has to be anchored on one surface and let the other surface take the error. That choice is the referencing system. [ref:cora-notes]",
+          "points": [
+            "**Posterior referencing (PR):** anchored on the posterior condyles. The posterior cut is fixed and the anterior cut varies with size. [ref:chang-2020]",
+            "**Anterior referencing (AR):** anchored on the anterior femoral cortex. The anterior cut is fixed and the posterior cut varies with size. [ref:chang-2020]",
+            "With PR, a sizing error shows in front: a notch if the component is too small, overstuffing if it is too large. With AR, a sizing error shows in the flexion gap. [ref:cora-notes]",
+            "The distal cut sits in the extension gap only, and the back of the femur sits in the flexion gap only [ref:cora-notes]. AP referencing therefore acts on the flexion gap and the front of the knee, not on extension."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "illustrations/femoral-cuts.svg",
+          "alt": "Lateral schematic of the distal femur with a femoral component showing the anterior, distal and posterior cuts and the AP dimension read by the sizer",
+          "caption": "Lateral view, anterior on the left: the three cuts the component sits on and the AP dimension (D) the sizer reads. Dashed lines mark the original anterior and posterior surfaces.",
+          "kind": "illustrative"
+        },
+        {
+          "type": "table",
+          "caption": "Posterior vs anterior referencing at a glance",
+          "headers": [
+            "",
+            "Posterior referencing (PR)",
+            "Anterior referencing (AR)"
+          ],
+          "rows": [
+            [
+              "Anchored on",
+              "Posterior condyles",
+              "Anterior femoral cortex"
+            ],
+            [
+              "Fixed cut",
+              "Posterior condylar cut",
+              "Anterior cut"
+            ],
+            [
+              "Variable cut",
+              "Anterior cut",
+              "Posterior condylar cut"
+            ],
+            [
+              "Flexion gap",
+              "Not changed by component size",
+              "Changes with component size"
+            ],
+            [
+              "Posterior condylar offset",
+              "Preserved",
+              "Shifts by the size error"
+            ],
+            [
+              "A size error shows as",
+              "Notch (too small) or overstuffing (too large)",
+              "Tight (too large) or loose (too small) flexion gap"
+            ],
+            [
+              "Main risk",
+              "Anterior notching and patellofemoral overstuffing",
+              "Flexion gap and posterior offset change"
+            ]
+          ],
+          "note": "Fixed and variable cuts: [ref:chang-2020]. Where the error shows: [ref:cora-notes]. Flexion gap and posterior offset rows are reasoned from the geometry; see Evidence."
+        },
+        {
+          "type": "related",
+          "topicIds": [
+            "primary-tka",
+            "gap-balancing",
+            "knee-alignment",
+            "periprosthetic-fractures-knee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "How Each System Works",
+      "kind": "technique",
+      "order": 2,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Posterior referencing"
+        },
+        {
+          "type": "steps",
+          "title": "PR sequence",
+          "steps": [
+            {
+              "title": "Anchor on the posterior condyles",
+              "detail": "The guide references the posterior condyles, so the posterior condylar cut is fixed. [ref:chang-2020]"
+            },
+            {
+              "title": "Size from the front",
+              "detail": "The size is read against the anterior femur, and the anterior cut then falls wherever that size puts it. It is less predictable than the posterior cut. [ref:chang-2020]"
+            },
+            {
+              "title": "Check the front before cutting",
+              "detail": "In one series a preliminary anterior resection was made with the upsized cutting guide to check for notching. The downsized component was then chosen if possible, to avoid patellofemoral overstuffing. [ref:chang-2020]"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Anterior referencing"
+        },
+        {
+          "type": "steps",
+          "title": "AR sequence",
+          "steps": [
+            {
+              "title": "Anchor on the anterior cortex",
+              "detail": "The anterior cut is set first and matched to the anterior cortex. In one series the stylus was placed at the highest point of the lateral anterior femur. [ref:chang-2020]"
+            },
+            {
+              "title": "Let the size place the posterior cut",
+              "detail": "The posterior condylar cut is not fixed. It falls where the chosen component size puts it. [ref:chang-2020]"
+            },
+            {
+              "title": "Between sizes, decide by the flexion gap",
+              "detail": "Removing the PCL widens the flexion gap. With AR the larger size can be chosen to close it, as long as the implant geometry avoids mediolateral overhang. [ref:chang-2020]"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "When the bone falls between two sizes"
+        },
+        {
+          "type": "image",
+          "src": "illustrations/femoral-referencing.svg",
+          "alt": "Four lateral schematics: posterior referencing with a larger and a smaller component, and anterior referencing with a larger and a smaller component",
+          "caption": "A 3 mm size error under each system. Teal bar = surface the guide is anchored on. Amber = extra material, red = lost bone or lost offset.",
+          "kind": "illustrative"
+        },
+        {
+          "type": "table",
+          "caption": "Effect of a size error",
+          "headers": [
+            "Technique",
+            "Larger size chosen",
+            "Smaller size chosen"
+          ],
+          "rows": [
+            [
+              "Posterior referencing",
+              "Anterior flange sits proud: patellofemoral overstuffing. Flexion gap and posterior offset unchanged.",
+              "Anterior cut dips below the cortex: anterior notch. Flexion gap and posterior offset unchanged."
+            ],
+            [
+              "Anterior referencing",
+              "Posterior condyle sits further back: flexion gap tighter, posterior condylar offset increased.",
+              "Posterior condyle sits further forward: flexion gap looser, posterior condylar offset reduced."
+            ]
+          ],
+          "note": "PR pattern: [ref:cora-notes]. AR flexion-gap pattern: [ref:campbell-knee|p.441][ref:chang-2020]. The direction of the posterior offset change is reasoned from the geometry; see Evidence."
+        },
+        {
+          "type": "pearl",
+          "title": "Tuning the flexion gap with size",
+          "text": "With AR the size also moves the posterior cut, so it can be used to tune the flexion gap: go down a size if flexion is tight, up a size (or add a posterior augment) if it is loose [ref:campbell-knee|p.441][ref:cora-notes]. With PR, component size does not change the flexion gap, so flexion-gap changes come from slope, PCL management or augments instead [ref:cora-notes]."
+        },
+        {
+          "type": "bullets",
+          "title": "Reducing the cost of a size error",
+          "items": [
+            "**PR, smaller component:** notching can be reduced by flexing the femoral component. A simulation study of posterior-referencing cruciate-retaining TKA tested 0, 3, 6 and 9° of component flexion with three sizes and concluded that flexing and downsizing was not detrimental to patellofemoral biomechanics [ref:kssta-2018].",
+            "**PR, any size:** systems with more size options and smaller AP increments lower the rate of anterior notching [ref:shekhar-2020].",
+            "**AR, loose flexion gap:** upsize the femur or add a posterior augment [ref:cora-notes].",
+            "**AR, tight flexion gap:** go down a size, add posterior slope, or recess the PCL in a CR knee [ref:campbell-knee|p.441][ref:cora-notes]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "Choosing a Technique",
+      "kind": "management",
+      "order": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Neither system has been shown to give better outcomes. In a retrospective single-surgeon comparison of 93 AR and 91 PR knees (PCL-substituting, fixed-bearing), the authors concluded that clinical outcomes were similar. Flexion at 2 years was 129° with AR and 122° with PR. Posterior condylar offset was preserved within ±2 mm in a higher proportion of PR knees, but offset change was not associated with range of motion; preoperative ROM was the only significant factor in both groups. Allocation followed surgeon preference [ref:chang-2020]."
+        },
+        {
+          "type": "table",
+          "caption": "Which referencing a situation leans towards",
+          "headers": [
+            "Situation",
+            "Leans towards",
+            "Why",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Osteoporotic bone or thin anterior cortex",
+              "AR",
+              "The anterior cut is fixed to the cortex, so notching is less likely. Whether notching causes fracture is disputed.",
+              "[ref:chang-2020][ref:campbell-knee|p.468]"
+            ],
+            [
+              "Small patient or tight patellofemoral joint",
+              "AR",
+              "AR is described as lowering the risk of patellofemoral overstuffing.",
+              "[ref:chang-2020]"
+            ],
+            [
+              "Posterior condylar offset to be preserved",
+              "PR",
+              "The posterior cut is fixed, and offset stayed within ±2 mm more often with PR in one series.",
+              "[ref:chang-2020]"
+            ],
+            [
+              "Flexion gap needs tuning with component size",
+              "AR",
+              "Size moves the posterior cut, so it changes the flexion gap.",
+              "[ref:campbell-knee|p.441][ref:chang-2020]"
+            ],
+            [
+              "Implant range with fine AP steps or half-sizes",
+              "PR is less of a problem",
+              "Smaller size steps reduce the notching seen with PR.",
+              "[ref:shekhar-2020]"
+            ],
+            [
+              "Gap balancing, where the posterior cut level follows flexion-gap tension",
+              "Behaves like AR",
+              "The posterior cut is set by the gap rather than by the posterior condyles.",
+              "Reasoned, not page-cited"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Referencing does not set rotation",
+          "text": "Referencing handles size and AP position. Rotation is set separately, using more than one reference: transepicondylar axis, Whiteside (AP) axis, and posterior condyles with about 3° external rotation [ref:campbell-knee|p.440]. A hypoplastic lateral condyle (valgus knee) makes the posterior condylar axis internally rotated, so use the TEA or Whiteside line [ref:campbell-knee|p.440]."
+        },
+        {
+          "type": "link",
+          "label": "Rotation of the components",
+          "url": "#/t/knee-alignment",
+          "note": "Knee alignment topic: femoral and tibial rotation references."
+        },
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "Explanatory summary (not page-cited)",
+          "text": "A practical way to choose is to ask which end of this femur cannot be compromised in this knee: the anterior cortex and patellofemoral joint (anchor anteriorly) or the posterior condyles and flexion gap (anchor posteriorly). Instrument logic and size steps differ between systems, so follow the technique guide of the system in use."
+        }
+      ]
+    },
+    {
+      "id": "complications",
+      "title": "Related Problems",
+      "kind": "complications",
+      "order": 4,
+      "blocks": [
+        {
+          "type": "complications",
+          "items": [
+            {
+              "name": "Anterior femoral notching",
+              "definition": "The anterior cut breaches the anterior femoral cortex.",
+              "riskFactors": [
+                "Posterior referencing with a component smaller than the bone measures [ref:chang-2020]",
+                "Implant system with few size options or large AP size steps [ref:shekhar-2020]"
+              ],
+              "presentation": [
+                "Judged on the lateral film. Its link to periprosthetic fracture is disputed [ref:campbell-knee|p.468]"
+              ],
+              "prevention": [
+                "In PR, check the anterior cut with the upsized guide before cutting [ref:chang-2020]",
+                "Use AR, which lowers the risk of notching [ref:chang-2020]",
+                "Choose a system with finer size steps [ref:shekhar-2020]",
+                "When downsizing in PR, flexing the component can reduce notching (simulation data) [ref:kssta-2018]"
+              ],
+              "management": [
+                "If the femur is notched inadvertently, see the intraoperative notch note in Periprosthetic Fractures of the Knee."
+              ]
+            },
+            {
+              "name": "Patellofemoral overstuffing",
+              "definition": "The anterior flange sits proud of the native anterior surface.",
+              "riskFactors": [
+                "Posterior referencing with a component larger than the bone measures [ref:cora-notes]"
+              ],
+              "presentation": [
+                "Raises patellofemoral force and limits flexion [ref:cora-notes][ref:campbell-knee|p.468]"
+              ],
+              "prevention": [
+                "In PR, choose the smaller size if notching can be avoided [ref:chang-2020]",
+                "AR is described as lowering the risk of overstuffing [ref:chang-2020]"
+              ]
+            },
+            {
+              "name": "Flexion gap too tight or too loose",
+              "definition": "With AR the component size moves the posterior cut, so a size error changes the flexion gap.",
+              "riskFactors": [
+                "Size larger than the bone measures: tighter flexion gap",
+                "Size smaller than the bone measures: looser flexion gap (reasoned from the geometry; see Evidence)"
+              ],
+              "presentation": [
+                "A tight flexion gap limits flexion; laxity gives instability [ref:campbell-knee|p.441]"
+              ],
+              "prevention": [
+                "Check both gaps with trials, then adjust size, posterior slope, PCL or insert thickness [ref:campbell-knee|p.441][ref:cora-notes]"
+              ]
+            },
+            {
+              "name": "Change in posterior condylar offset",
+              "definition": "The distance of the posterior condyles behind the femoral shaft differs from the native knee after surgery.",
+              "riskFactors": [
+                "With AR the offset shifts by the size error (reasoned from the geometry)"
+              ],
+              "presentation": [
+                "In one PS fixed-bearing series, offset change was not associated with range of motion; preoperative ROM was the only significant factor [ref:chang-2020]"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Periprosthetic Fractures of the Knee",
+          "url": "#/t/periprosthetic-fractures-knee",
+          "note": "Notching and intraoperative notch management."
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence & References",
+      "kind": "evidence",
+      "order": 5,
+      "blocks": [
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "Chang et al., Knee Surg Relat Res 2020 (retrospective comparative series)",
+          "refIds": [
+            "chang-2020"
+          ],
+          "text": "130 patients (184 knees): 93 AR and 91 PR, PCL-substituting fixed-bearing system, single surgeon, median follow-up 37 months, clinical outcomes at 2 years. Femoral size was upsized in 42% of AR knees and downsized in 19% of PR knees; no notching was seen in the downsized PR knees. Offset was preserved within ±2 mm more often with PR. Flexion at 2 years was 129° (AR) and 122° (PR). Offset change was not associated with ROM. The authors concluded that outcomes were similar. Limits: retrospective design, allocation by surgeon preference, one implant system, 2-year follow-up."
+        },
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "Shekhar et al. (abstract only; not fully verified)",
+          "refIds": [
+            "shekhar-2020"
+          ],
+          "text": "Correct femoral sizing governs restoration of posterior condylar offset and the avoidance of notching, mediolateral overhang and patellofemoral stuffing. The authors recommend implant systems with as many femoral sizes and as small increments as possible to minimise anterior notching with posterior referencing."
+        },
+        {
+          "type": "evidence",
+          "kind": "evidence",
+          "source": "Simulation study, KSSTA 2018 (abstract only; not fully verified)",
+          "refIds": [
+            "kssta-2018"
+          ],
+          "text": "In posterior-referencing CR TKA, the femoral component was flexed in four steps (0, 3, 6 and 9°) with three implant sizes. The title reports that flexing and downsizing was not detrimental to patellofemoral biomechanics, which gives surgeons a way to avoid anterior notching when downsizing."
+        },
+        {
+          "type": "evidence",
+          "kind": "expert-opinion",
+          "source": "Geometry of the sizing guides (explanatory reasoning, not page-cited)",
+          "text": "Direction of effect when the bone is between sizes. PR: the posterior surface of the component lands on the original posterior condylar surface, so posterior offset and flexion gap are unchanged and the size difference goes to the front. AR: the anterior flange is flush with the cortex, so the size difference goes to the back; a larger component sits further back (offset increased, flexion gap tighter) and a smaller one further forward (offset reduced, flexion gap looser)."
+        },
+        {
+          "type": "pending",
+          "note": "Page citations from Campbell's Operative Orthopaedics 14th ed., Chapter 7 (femoral sizing and the two referencing systems) are not yet added. Add them from the book and the CORA course notes, then review the whole topic."
+        }
+      ]
+    }
+  ]
+}

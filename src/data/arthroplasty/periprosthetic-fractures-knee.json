@@ -97,7 +97,8 @@
           "topicIds": [
             "primary-tka",
             "revision-tka",
-            "periprosthetic-fractures-hip"
+            "periprosthetic-fractures-hip",
+            "femoral-referencing"
           ]
         }
       ]

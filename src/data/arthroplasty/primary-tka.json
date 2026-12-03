@@ -698,6 +698,12 @@
           "title": "Referencing in one line"
         },
         {
+          "type": "link",
+          "label": "Femoral sizing: anterior vs posterior referencing",
+          "url": "#/t/femoral-referencing",
+          "note": "Full explanation with figures, and what happens when the bone falls between sizes."
+        },
+        {
           "type": "warning",
           "text": "A hypoplastic lateral condyle (valgus knee) makes the posterior condylar axis internally rotated — use the TEA or Whiteside line. Internal rotation of either component causes patellar maltracking [ref:campbell-knee|p.440].",
           "title": "Femoral rotation"

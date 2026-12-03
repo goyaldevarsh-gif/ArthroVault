@@ -114,7 +114,8 @@
           "topicIds": [
             "primary-tka",
             "knee-alignment",
-            "failed-tka"
+            "failed-tka",
+            "femoral-referencing"
           ]
         }
       ]

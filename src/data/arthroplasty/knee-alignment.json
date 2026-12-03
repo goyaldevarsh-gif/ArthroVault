@@ -74,7 +74,8 @@
           "topicIds": [
             "primary-tka",
             "gap-balancing",
-            "revision-tka"
+            "revision-tka",
+            "femoral-referencing"
           ]
         }
       ]

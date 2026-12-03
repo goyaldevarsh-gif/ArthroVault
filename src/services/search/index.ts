@@ -56,7 +56,10 @@ const SYNONYMS: Record<string, string[]> = {
   ppf: ['periprosthetic', 'fracture'],
   rcr: ['rotator cuff'],
   cuff: ['rotator'],
-  kl: ['kellgren', 'lawrence']
+  kl: ['kellgren', 'lawrence'],
+  referencing: ['femoral sizing', 'notching', 'posterior condylar offset'],
+  notching: ['referencing', 'anterior femoral'],
+  pco: ['posterior condylar offset']
 };
 
 export const expandQuery = (q: string) => {

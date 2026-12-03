@@ -250,7 +250,65 @@ def vancouver():
     body+=note(150,444,'Right femur after THA (schematic)',size=10)
     return svg(440,452,body,'Schematic of the Vancouver classification of periprosthetic femoral fractures after hip replacement: types A, B and C relative to the stem')
 
-JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('vancouver',vancouver,'0 0 440 452'),('glenoid-track',glenoid_track,'0 0 420 262'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350')]
+
+# ---------- femoral referencing (lateral view of the distal femur, anterior on the left) ----------
+def _sag(tech,e,anchor=True):
+    """Distal femur, cuts and femoral component in the lateral view. tech 'PR' or 'AR'; e = implant size minus bone AP size in mm."""
+    k=6; x0=190; D=50; xP=x0+D*k; yd=250; ti=48
+    xa = x0-e*k if tech=='PR' else x0
+    xp = xP if tech=='PR' else xP+e*k
+    xc = xp-ti
+    pts=lambda L:' '.join(f'{x:.1f},{y:.1f}' for x,y in L)
+    s='<path d="M190,16 L190,120 Q138,150 138,200 L138,262 Q138,312 190,312 L430,312 Q490,312 490,262 L490,200 Q490,176 430,168 L418,150 L418,16 Z" fill="#FAF6EC" stroke="#B9A57A" stroke-width="2" stroke-dasharray="6 5"/>'
+    s+=f'<polygon points="{pts([(x0,16),(418,16),(418,150),(xc,172),(xc,yd),(xa,yd),(xa,120),(x0,120)])}" fill="url(#bone)" stroke="{INK}" stroke-width="2.5"/>'
+    s+=f'<line x1="{x0-ti}" y1="96" x2="{x0-ti}" y2="320" stroke="{LEAD}" stroke-width="1.5" stroke-dasharray="3 5"/>'
+    s+=f'<line x1="{xP}" y1="160" x2="{xP}" y2="320" stroke="{LEAD}" stroke-width="1.5" stroke-dasharray="3 5"/>'
+    s+=f'<polygon points="{pts([(xa-ti,112),(xa,112),(xa,yd),(xc,yd),(xc,172),(xp,172),(xp,yd+ti),(xa-ti,yd+ti)])}" fill="url(#metal)" stroke="{INK}" stroke-width="2.5"/>'
+    if tech=='PR':
+        if anchor: s+=f'<rect x="{xP-5}" y="190" width="10" height="72" rx="3" fill="#14B8A6"/>'
+        if e<-0.25: s+=f'<rect x="{x0}" y="108" width="{xa-x0:.1f}" height="44" fill="#D9534F" opacity=".9"/>'
+        if e>0.25: s+=f'<rect x="{xa-ti:.1f}" y="112" width="{x0-xa:.1f}" height="{yd+ti-112}" fill="#E5A34C" opacity=".85"/>'
+    else:
+        if anchor: s+=f'<rect x="{x0-5}" y="30" width="10" height="84" rx="3" fill="#14B8A6"/>'
+        if e>0.25: s+=f'<rect x="{xP}" y="172" width="{xp-xP:.1f}" height="126" fill="#E5A34C" opacity=".85"/>'
+        if e<-0.25: s+=f'<rect x="{xp:.1f}" y="172" width="{xP-xp:.1f}" height="126" fill="#D9534F" opacity=".85"/>'
+    return s,x0,xP,xc
+
+def femoral_cuts():
+    g,x0,xP,xc=_sag('PR',0)
+    t=lambda x,y,txt,a='start',c=LBL,sz=16,w=700: ('' if PLAIN else f'<text x="{x}" y="{y}" font-family="Inter,system-ui,sans-serif" font-size="{sz}" font-weight="{w}" fill="{c}" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" text-anchor="{a}">{txt}</text>')
+    if not PLAIN:
+        g+=t(12,30,'ANTERIOR','start',LEAD,13,600)+t(628,30,'POSTERIOR','end',LEAD,13,600)
+        g+=t(200,52,'Anterior cortex line')
+        g+=f'<line x1="12" y1="176" x2="{x0}" y2="176" stroke="{INK}" stroke-width="1.5"/><circle cx="{x0}" cy="176" r="3.5" fill="{INK}"/>'+t(12,166,'Anterior cut')
+        g+=t(268,238,'Distal cut')
+        g+=f'<line x1="628" y1="206" x2="{xc}" y2="206" stroke="{INK}" stroke-width="1.5"/><circle cx="{xc}" cy="206" r="3.5" fill="{INK}"/>'+t(628,196,'Posterior cut','end')
+        g+=t(xP+14,266,'Native posterior','start',LEAD,14,600)+t(xP+14,284,'condyle surface','start',LEAD,14,600)
+        g+=f'<path d="M{x0} 340 L{xP} 340 M{x0} 334 L{x0} 346 M{xP} 334 L{xP} 346" stroke="{INK}" stroke-width="2" fill="none"/>'
+        g+=t((x0+xP)//2,330,'D = AP size read by the sizer','middle')
+    body=f'<g transform="scale(.85)">{g}</g>'
+    return svg(560,310,body,'Schematic lateral view of the distal femur with a femoral component, showing the anterior, distal and posterior cuts and the anteroposterior dimension read by the sizer')
+
+def femoral_referencing():
+    f='font-family="Inter,system-ui,sans-serif"'
+    panels=[('PR',3,'Posterior referencing, larger size','Anterior flange proud: patellofemoral overstuffing','Flexion gap and posterior offset unchanged'),
+            ('PR',-3,'Posterior referencing, smaller size','Anterior cut below the cortex: notch','Flexion gap and posterior offset unchanged'),
+            ('AR',3,'Anterior referencing, larger size','Posterior condyle further back: flexion gap tighter','Posterior condylar offset increased'),
+            ('AR',-3,'Anterior referencing, smaller size','Posterior condyle further forward: flexion gap looser','Posterior condylar offset reduced')]
+    body=''
+    for i,(tech,e,title,l1,l2) in enumerate(panels):
+        px=10+(i%2)*335; py=12+(i//2)*254
+        g,_,_,_=_sag(tech,e)
+        body+=f'<rect x="{px}" y="{py}" width="325" height="242" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>'
+        body+=f'<g transform="translate({px+2},{py+26}) scale(.5)">{g}</g>'
+        if not PLAIN:
+            body+=f'<text x="{px+10}" y="{py+20}" {f} font-size="13" font-weight="700" fill="{LBL}">{title}</text>'
+            body+=f'<text x="{px+10}" y="{py+26+175+20}" {f} font-size="11.5" font-weight="600" fill="{LBL}">{l1}</text>'
+            body+=f'<text x="{px+10}" y="{py+26+175+37}" {f} font-size="11" fill="{LEAD}">{l2}</text>'
+    body+=note(340,520,'Size error 3 mm. Teal bar = surface the guide is anchored on (fixed). Lateral view, anterior on the left (schematic)',size=10)
+    return svg(680,530,body,'Schematic comparing posterior and anterior referencing in total knee arthroplasty when the femoral component is one size larger or smaller than the bone: anterior notch or patellofemoral overstuffing with posterior referencing, tighter or looser flexion gap with anterior referencing')
+
+JOBS=[('knee-anatomy',knee_anatomy,'130 8 186 350'),('tka',tka,'240 8 186 350'),('knee-portals',knee_portals,'0 0 360 392'),('vancouver',vancouver,'0 0 440 452'),('glenoid-track',glenoid_track,'0 0 420 262'),('meniscus-tears',meniscus_tears,'0 0 400 336'),('acl',acl,'130 8 186 350'),('tha',tha,'100 10 225 350'),('shoulder-arthroscopy',shoulder_scope,'52 10 275 350'),('femoral-cuts',femoral_cuts,'0 0 560 310'),('femoral-referencing',femoral_referencing,'0 0 680 530')]
 for name,fn,vb in JOBS:
     PLAIN=False; open(os.path.join(OUT,name+'.svg'),'w').write(fn())
     PLAIN=True; CROP['vb']=vb; open(os.path.join(OUT,name+'-thumb.svg'),'w').write(fn())
