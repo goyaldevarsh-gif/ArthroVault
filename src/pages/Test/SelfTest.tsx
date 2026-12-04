@@ -38,6 +38,8 @@ function record(id: string, right: boolean) {
 }
 
 // ---- Picture quiz built from the book figures and their own captions ----
+// Figures whose printed book text could not be cropped away would give the answer, so they are left out.
+const QUIZ_SKIP = new Set(['figures/book/campbell-hip-3-141.webp', 'figures/book/campbell-hip-3-166.webp']);
 const cleanCap = (c: string) =>
   c.replace(/\[ref:[^\]]+\]/g, '').replace(/^(Campbell\s+)?Fig(ure)?\.?\s*[\w.-]+\.?\s*/i, '').replace(/\*\*/g, '').trim();
 
@@ -46,7 +48,7 @@ function imageQuestions(): Mcq[] {
   allTopics.forEach((t) =>
     t.sections.forEach((s) =>
       s.blocks.forEach((b) => {
-        if (b.type === 'image' && b.kind === 'book' && b.src) {
+        if (b.type === 'image' && b.kind === 'book' && b.src && !QUIZ_SKIP.has(b.src)) {
           const cap = cleanCap(b.caption);
           if (cap.length > 12 && cap.length < 160) pool.push({ topicId: t.id, cat: t.category, src: b.src, cap, raw: b.caption });
         }
