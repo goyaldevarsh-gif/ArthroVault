@@ -104,8 +104,25 @@ for (const { p, e } of library) {
   (e.relatedTopicIds ?? []).forEach((id) => topicIds.has(id) || errors.push(`${w}: related topic "${id}" does not exist`));
 }
 
+
+// Cases: citations must resolve against the references of the topics they draw on.
+const topicById = new Map(topics.map(({ t }) => [t.id, t]));
+const cases = files('cases').map((p) => ({ p, c: read(p) }));
+for (const { p, c } of cases) {
+  const where = `cases/${c.id}`;
+  if (!c.id || !c.title || !c.vignette || !c.flow) errors.push(`${where}: needs id, title, vignette and flow`);
+  const known = new Set((c.refTopics ?? []).flatMap((id) => {
+    const t = topicById.get(id);
+    if (!t) errors.push(`${where}: refTopics has unknown topic ${id}`);
+    return t ? t.references.map((r) => r.id) : [];
+  }));
+  for (const id of refIdsIn(c)) if (!known.has(id)) errors.push(`${where}: cites [ref:${id}] but no refTopic lists it`);
+  for (const id of c.topicIds ?? []) if (!topicIds.has(id)) errors.push(`${where}: links unknown topic ${id}`);
+}
+
 const written = topics.length;
 console.log(`Topics with content: ${written} of ${catalogIds.size} in the catalog`);
+console.log(`Cases: ${cases.length}`);
 console.log(`Classifications: ${classifications.length} · Literature: ${literature.length} · Library: ${library.length}`);
 warnings.forEach((m) => console.warn('warn  ' + m));
 errors.forEach((m) => console.error('error ' + m));

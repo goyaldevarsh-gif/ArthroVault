@@ -1,0 +1,67 @@
+{
+  "id": "acute-twisting-knee",
+  "title": "Twisting injury, pop and swelling within hours",
+  "joint": "knee",
+  "tags": [
+    "ACL",
+    "meniscus"
+  ],
+  "refTopics": [
+    "acl-reconstruction",
+    "partial-meniscectomy"
+  ],
+  "vignette": "A 22-year-old footballer twisted his knee without contact, heard a pop and the knee swelled within hours. Two days later he walks with a limp.",
+  "ask": "How do you confirm the diagnosis and decide on surgery?",
+  "flow": {
+    "label": "Acute non-contact twist with a pop and rapid swelling",
+    "tone": "decision",
+    "note": "Typical ACL history; examine early, before swelling limits the tests [ref:aana-knee|p.342].",
+    "branches": [
+      {
+        "label": "Examine",
+        "node": {
+          "label": "Lachman (most sensitive), pivot shift (most specific), anterior drawer",
+          "tone": "action",
+          "note": "≥5 mm more translation than the other knee = complete tear [ref:aana-knee|p.342].",
+          "branches": [
+            {
+              "label": "Image",
+              "node": {
+                "label": "X-ray (Segond, tibial spine), then MRI",
+                "tone": "action",
+                "note": "MRI shows bone bruises and meniscal or chondral injury [ref:aana-knee|p.342-343].",
+                "branches": [
+                  {
+                    "label": "Young, active, wants pivoting sport, or instability",
+                    "node": {
+                      "label": "ACL reconstruction",
+                      "tone": "stop",
+                      "note": "Indications: functional instability, acute tear in a young athlete, multiligament injury [ref:aana-knee|p.342]."
+                    }
+                  },
+                  {
+                    "label": "Low demand, no instability",
+                    "node": {
+                      "label": "Rehabilitation first; not every tear needs early surgery",
+                      "tone": "stop",
+                      "note": "See the evidence on timing in the ACL topic."
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "Lachman for sensitivity, pivot shift for specificity [ref:aana-knee|p.342].",
+    "Look for the Segond fracture on the AP film [ref:aana-knee|p.342]."
+  ],
+  "topicIds": [
+    "acl-reconstruction",
+    "knee-clinical-examination",
+    "meniscus-repair"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "stiff-tka-6-weeks",
+  "title": "Stiff knee 6 weeks after TKA",
+  "joint": "knee",
+  "tags": [
+    "TKA",
+    "stiffness",
+    "MUA"
+  ],
+  "refTopics": [
+    "stiff-tka"
+  ],
+  "vignette": "A 58-year-old man, 6 weeks after TKA, bends to only 75°. He is doing physio but says it hurts too much. The wound is healed.",
+  "ask": "What do you check, and when do you manipulate?",
+  "flow": {
+    "label": "Flexion under 90° at about 6 weeks",
+    "tone": "decision",
+    "branches": [
+      {
+        "label": "First exclude",
+        "node": {
+          "label": "Infection and component problems",
+          "tone": "action",
+          "note": "CRP, ESR, aspiration if needed [ref:campbell-knee|p.460]. Technical causes: gap imbalance, malposition, anterior tibial slope, overstuffed patellofemoral joint [ref:mamarelis-2015].",
+          "branches": [
+            {
+              "label": "Infection or malposition found",
+              "node": {
+                "label": "Treat that, not the stiffness",
+                "tone": "stop",
+                "note": "Malalignment, a raised joint line and infection are absolute contraindications to MUA [ref:mamarelis-2015]."
+              }
+            },
+            {
+              "label": "Nothing found",
+              "node": {
+                "label": "Intensify physio and pain control",
+                "tone": "action",
+                "note": "Pain-limited stiffness: clinic ROM is much less than under relaxation [ref:yapici-2026]. [ref:cora-notes]",
+                "branches": [
+                  {
+                    "label": "Still stiff",
+                    "node": {
+                      "label": "MUA, best before about 12 weeks",
+                      "tone": "action",
+                      "note": "Early MUA gained 36.5° vs 17° when done late in one cohort; other studies found no timing difference [ref:mamarelis-2015]. Avoid if the anterior femur was notched [ref:campbell-knee|p.468].",
+                      "branches": [
+                        {
+                          "label": "Late, or MUA fails",
+                          "node": {
+                            "label": "Arthrolysis (arthroscopic or open); revision only for a cause",
+                            "tone": "stop",
+                            "note": "Revision TKA did worst for stiffness in a 40-study review [ref:haffar-2022]."
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "Normal stairs need about 100–110° [ref:yapici-2026].",
+    "Check for a notched femur before you manipulate [ref:campbell-knee|p.468].",
+    "Manipulate early rather than late [ref:mamarelis-2015]."
+  ],
+  "topicIds": [
+    "stiff-tka",
+    "failed-tka"
+  ]
+}

@@ -1,7 +1,8 @@
-import { Bell, ChevronRight, Clock, Hammer, Search, Sparkles } from 'lucide-react';
+import { Bell, ChevronRight, Clock, Hammer, Search, Sparkles, Stethoscope } from 'lucide-react';
 
 const TOOLS = [
-  { to: '/ot', title: 'OT cards', sub: 'Night before OT', Icon: Hammer }
+  { to: '/ot', title: 'OT cards', sub: 'Night before OT', Icon: Hammer },
+  { to: '/cases', title: 'OPD cases', sub: 'Decide step by step', Icon: Stethoscope }
 ];
 import { Link, useNavigate } from 'react-router-dom';
 import { LogoLockup } from '../../components/common/Logo';

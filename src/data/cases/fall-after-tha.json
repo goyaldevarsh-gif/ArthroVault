@@ -1,0 +1,70 @@
+{
+  "id": "fall-after-tha",
+  "title": "Fall 8 years after THA, thigh pain",
+  "joint": "hip",
+  "tags": [
+    "THA",
+    "periprosthetic fracture",
+    "Vancouver"
+  ],
+  "refTopics": [
+    "periprosthetic-fractures-hip"
+  ],
+  "vignette": "A 78-year-old woman with a cemented THA from 8 years ago slips at home. She cannot bear weight. X-ray shows a spiral fracture around the stem.",
+  "ask": "Fix it or revise it?",
+  "flow": {
+    "label": "Fracture around the stem: is the stem fixed?",
+    "tone": "decision",
+    "note": "Look for loosening and osteolysis on the films; about half of B1 labels are really loose stems, so test the stem in theatre [ref:hip-notes].",
+    "branches": [
+      {
+        "label": "Trochanteric region only (A)",
+        "node": {
+          "label": "Usually non-operative, protected weight bearing",
+          "tone": "action",
+          "note": "Fix a significantly displaced greater trochanter [ref:campbell-hip|p.264]."
+        }
+      },
+      {
+        "label": "Around the stem, stem fixed (B1)",
+        "node": {
+          "label": "ORIF, keep the stem",
+          "tone": "action",
+          "note": "Locking or cable plate ± strut; cerclage or screws alone often fail [ref:campbell-hip|p.264]."
+        }
+      },
+      {
+        "label": "Around the stem, stem loose (B2)",
+        "node": {
+          "label": "Revise to a long cementless stem",
+          "tone": "action",
+          "note": "Bypass the fracture; add cerclage or strut grafts [ref:campbell-hip|p.264]."
+        }
+      },
+      {
+        "label": "Loose stem, poor bone (B3)",
+        "node": {
+          "label": "Reconstruct bone stock",
+          "tone": "action",
+          "note": "APC, proximal femoral replacement or a fluted tapered stem [ref:campbell-hip|p.265]."
+        }
+      },
+      {
+        "label": "Well below the stem (C)",
+        "node": {
+          "label": "ORIF, leave the stem",
+          "tone": "action",
+          "note": "Avoid a stress riser between plate and stem [ref:campbell-hip|p.265]."
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "The key question is stem fixation, not the fracture pattern [ref:campbell-hip|p.264].",
+    "Keep a revision stem ready for every \"B1\" [ref:hip-notes]."
+  ],
+  "topicIds": [
+    "periprosthetic-fractures-hip",
+    "revision-tha"
+  ]
+}

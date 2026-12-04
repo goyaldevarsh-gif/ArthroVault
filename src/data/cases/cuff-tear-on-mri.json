@@ -1,0 +1,51 @@
+{
+  "id": "cuff-tear-on-mri",
+  "title": "Shoulder pain with a cuff tear on MRI",
+  "joint": "shoulder",
+  "tags": [
+    "rotator cuff"
+  ],
+  "refTopics": [
+    "rotator-cuff-repair"
+  ],
+  "vignette": "A 68-year-old diabetic smoker has 8 months of shoulder pain. MRI shows a retracted supraspinatus tear with Goutallier grade 3 fatty change.",
+  "ask": "Repair or not?",
+  "flow": {
+    "label": "Symptomatic cuff tear",
+    "tone": "decision",
+    "branches": [
+      {
+        "label": "Acute tear after injury",
+        "node": {
+          "label": "Repair is indicated",
+          "tone": "stop",
+          "note": "[ref:aana-shoulder|p.49-50]"
+        }
+      },
+      {
+        "label": "Reducible tear, still symptomatic after physio",
+        "node": {
+          "label": "Repair is indicated",
+          "tone": "stop",
+          "note": "Conservative care: physio, NSAIDs, ± subacromial steroid [ref:aana-shoulder|p.49-50]."
+        }
+      },
+      {
+        "label": "Chronic, fatty infiltration > Goutallier II, age >65, smoker, diabetic",
+        "node": {
+          "label": "Controversial: weigh the re-tear risk",
+          "tone": "decision",
+          "note": "These factors make healing less likely [ref:aana-shoulder|p.50]. Repair only if it reaches the footprint without high tension [ref:aana-shoulder|p.53]."
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "Re-tear is the commonest problem after repair [ref:aana-shoulder|p.57].",
+    "High-tension repairs fail early [ref:aana-shoulder|p.53]."
+  ],
+  "topicIds": [
+    "rotator-cuff-repair",
+    "shoulder-imaging"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "first-dislocation-athlete",
+  "title": "Young athlete, recurrent shoulder dislocation",
+  "joint": "shoulder",
+  "tags": [
+    "instability",
+    "Bankart",
+    "Latarjet"
+  ],
+  "refTopics": [
+    "bankart-repair",
+    "shoulder-instability"
+  ],
+  "vignette": "A 19-year-old competitive rugby player has had three anterior dislocations this season. CT shows some anterior glenoid bone loss and a Hill-Sachs lesion.",
+  "ask": "Arthroscopic Bankart or a bone procedure?",
+  "flow": {
+    "label": "Recurrent anterior instability",
+    "tone": "decision",
+    "branches": [
+      {
+        "label": "Score the risk",
+        "node": {
+          "label": "ISIS: age ≤20, competitive and contact sport, hyperlaxity, Hill-Sachs and glenoid contour on X-ray",
+          "tone": "action",
+          "note": "Score over 6: recurrence 70% after arthroscopic Bankart; open bone block advised [ref:aana-shoulder|p.40].",
+          "branches": [
+            {
+              "label": "Measure the bone",
+              "node": {
+                "label": "Glenoid loss % and glenoid track on 3D CT",
+                "tone": "action",
+                "note": "GT = 0.83D − d; HSI = HS + BB; off-track if HSI > GT [ref:aana-shoulder|p.109].",
+                "branches": [
+                  {
+                    "label": "<25% loss, on-track",
+                    "node": {
+                      "label": "Arthroscopic Bankart",
+                      "tone": "stop",
+                      "note": "[ref:aana-shoulder|p.111]"
+                    }
+                  },
+                  {
+                    "label": "<25% loss, off-track",
+                    "node": {
+                      "label": "Bankart + remplissage",
+                      "tone": "stop",
+                      "note": "[ref:aana-shoulder|p.111]"
+                    }
+                  },
+                  {
+                    "label": "≥25% loss",
+                    "node": {
+                      "label": "Latarjet (± humeral-side procedure)",
+                      "tone": "stop",
+                      "note": "[ref:aana-shoulder|p.111] Combine with tissue quality, demands and laxity, not one number [ref:aana-shoulder|p.200]."
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "Young age, contact sport and bone loss drive recurrence [ref:aana-shoulder|p.26].",
+    "Use the glenoid track, not glenoid loss alone [ref:aana-shoulder|p.109]."
+  ],
+  "topicIds": [
+    "shoulder-instability",
+    "bankart-repair",
+    "shoulder-imaging"
+  ]
+}

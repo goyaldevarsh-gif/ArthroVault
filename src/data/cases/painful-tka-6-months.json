@@ -1,0 +1,104 @@
+{
+  "id": "painful-tka-6-months",
+  "title": "Painful TKA at 6 months",
+  "joint": "knee",
+  "tags": [
+    "TKA",
+    "PJI",
+    "loosening"
+  ],
+  "refTopics": [
+    "failed-tka",
+    "pji",
+    "primary-tka"
+  ],
+  "vignette": "A 66-year-old woman had a primary TKA 6 months ago. The knee never felt right: pain on walking and at night, mild warmth, no wound problem. X-rays look \"fine\" at first glance.",
+  "ask": "What is your order of work-up?",
+  "flow": {
+    "label": "Painful TKA, any time after surgery",
+    "tone": "decision",
+    "branches": [
+      {
+        "label": "Start: think infection first",
+        "node": {
+          "label": "Serum CRP and ESR (with WBC and differential)",
+          "tone": "action",
+          "note": "Consider infection whenever a TKA becomes painful; pain is the leading symptom in over 90% of PJI [ref:zahar-2021]. CRP is more reliable than ESR or WBC [ref:campbell-knee|p.460].",
+          "branches": [
+            {
+              "label": "Raised, or suspicion stays high",
+              "node": {
+                "label": "Aspirate, at least 2 weeks off antibiotics",
+                "tone": "action",
+                "note": "Cell count, differential, culture; score with the 2018 criteria (≥6 infected) [ref:campbell-hip|p.273-274]. Early failure under 2 years is infection until proven otherwise [ref:campbell-knee|p.432].",
+                "branches": [
+                  {
+                    "label": "Infected",
+                    "node": {
+                      "label": "Go to PJI management",
+                      "tone": "stop",
+                      "note": "Timing, fixation, organism and soft tissue decide DAIR vs exchange [ref:campbell-hip|p.274-277]."
+                    }
+                  },
+                  {
+                    "label": "Not infected",
+                    "node": {
+                      "label": "Work up aseptic causes (next branch)",
+                      "tone": "action"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Normal, low suspicion",
+              "node": {
+                "label": "Look for an aseptic cause",
+                "tone": "action",
+                "note": "Loosening, malposition, instability, extensor mechanism problems, neurological or vascular causes, hip or spine disease, stress fracture; also anxiety, depression and high expectations [ref:anzola-2023].",
+                "branches": [
+                  {
+                    "label": "Read the films properly",
+                    "node": {
+                      "label": "Complete lucent line ≥2 mm at the cement interface = loosening; compare serial views taken the same way",
+                      "tone": "action",
+                      "note": "Fluoroscopy parallel to the implant can show subtle lucency; stress views for instability [ref:campbell-knee|p.471]. Then CT, MRI or SPECT/CT as needed [ref:anzola-2023].",
+                      "branches": [
+                        {
+                          "label": "Cause found",
+                          "node": {
+                            "label": "Treat the cause (revision if needed)",
+                            "tone": "stop",
+                            "note": "Use the lowest constraint that gives stability [ref:campbell-knee|p.471]."
+                          }
+                        },
+                        {
+                          "label": "No cause found",
+                          "node": {
+                            "label": "Do not revise for unexplained pain",
+                            "tone": "stop",
+                            "note": "Revision without an identified cause has poor outcomes [ref:anzola-2023]."
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "Infection first, every time [ref:zahar-2021].",
+    "Stop antibiotics 2 weeks before aspiration [ref:campbell-hip|p.273].",
+    "Never revise a knee for pain you cannot explain [ref:anzola-2023]."
+  ],
+  "topicIds": [
+    "failed-tka",
+    "pji",
+    "tka-imaging"
+  ]
+}

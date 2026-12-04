@@ -1,0 +1,54 @@
+{
+  "id": "wound-drainage-after-tka",
+  "title": "Fever and wound drainage 10 days after TKA",
+  "joint": "knee",
+  "tags": [
+    "PJI",
+    "DAIR"
+  ],
+  "refTopics": [
+    "pji"
+  ],
+  "vignette": "A 70-year-old diabetic, 10 days after TKA, has a red, warm knee with serous drainage from the wound and a low-grade fever. The implant was well fixed at surgery.",
+  "ask": "Wash out and keep the implant, or exchange?",
+  "flow": {
+    "label": "Suspected early infection after arthroplasty",
+    "tone": "decision",
+    "branches": [
+      {
+        "label": "Is it deep?",
+        "node": {
+          "label": "Aspirate the joint (not if it is clearly superficial to fascia)",
+          "tone": "action",
+          "note": "Acute cut-offs (<90 days): CRP 100 mg/L, synovial WBC 10,000, PMN 90% [ref:campbell-hip|p.273-274].",
+          "branches": [
+            {
+              "label": "Deep infection, under ~4 weeks, implant fixed",
+              "node": {
+                "label": "DAIR",
+                "tone": "action",
+                "note": "Debride, irrigate, exchange the polyethylene, ≥3 cultures, about 6 weeks IV antibiotics [ref:campbell-knee|p.462]."
+              }
+            },
+            {
+              "label": "Chronic, loose, or poor soft tissue",
+              "node": {
+                "label": "Remove everything: one- or two-stage",
+                "tone": "stop",
+                "note": "Two-stage for a septic host, unknown or resistant organism, sinus or poor soft tissue [ref:campbell-hip|p.276]."
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "takeaways": [
+    "Early (<4 weeks) + fixed implant = DAIR candidate [ref:campbell-knee|p.462].",
+    "A sinus to the joint is infection by definition [ref:campbell-hip|p.274].",
+    "DAIR fails in chronic insidious infection [ref:campbell-knee|p.462]."
+  ],
+  "topicIds": [
+    "pji"
+  ]
+}
