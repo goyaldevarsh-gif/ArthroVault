@@ -1,4 +1,5 @@
-import { ChevronRight, NotebookPen } from 'lucide-react';
+import { ChevronRight, Hammer, NotebookPen } from 'lucide-react';
+import { OT_IDS } from '../../data/ot';
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BookmarkButton } from '../../components/common/BookmarkButton';
@@ -81,6 +82,16 @@ export default function TopicOverview() {
                   Pearls and warnings from this topic <ChevronRight size={15} aria-hidden />
                 </Link>
               </section>
+            )}
+            {OT_IDS.has(t.id) && (
+              <Link to={`/ot/${t.id}`} className="mt-4 flex items-center gap-3 rounded-2xl border border-teal/30 bg-teal/5 p-3.5">
+                <span className="grid size-9 place-items-center rounded-xl bg-navy text-white"><Hammer size={18} aria-hidden /></span>
+                <span className="flex-1">
+                  <span className="block text-[15px] font-semibold leading-tight">OT card</span>
+                  <span className="block text-[12.5px] muted">Night before OT: plan, steps, sizing, pitfalls</span>
+                </span>
+                <ChevronRight size={18} className="muted" aria-hidden />
+              </Link>
             )}
             <nav aria-label="Topic sections" className="card divider mt-5 overflow-hidden" >
               {sections.map((s) => {

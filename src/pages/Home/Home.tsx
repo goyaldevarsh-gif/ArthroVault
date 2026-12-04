@@ -1,4 +1,8 @@
-import { Bell, ChevronRight, Clock, Search, Sparkles } from 'lucide-react';
+import { Bell, ChevronRight, Clock, Hammer, Search, Sparkles } from 'lucide-react';
+
+const TOOLS = [
+  { to: '/ot', title: 'OT cards', sub: 'Night before OT', Icon: Hammer }
+];
 import { Link, useNavigate } from 'react-router-dom';
 import { LogoLockup } from '../../components/common/Logo';
 import { useLiveQuery } from '../../hooks/useLiveQuery';
@@ -52,6 +56,15 @@ export default function Home() {
             <span className="mt-2.5 text-[15px] font-semibold leading-tight text-navy dark:text-white">{p.title}</span>
             <span className="mt-1 text-[12px] leading-snug muted">{p.subtitle}</span>
             <span className="mt-2.5 h-1 w-6 rounded-full bg-teal transition-all group-hover:w-10" aria-hidden />
+          </Link>
+        ))}
+      </nav>
+      <nav aria-label="Study tools" className="mt-3 grid grid-cols-3 gap-2">
+        {TOOLS.map(({ to, title, sub, Icon }) => (
+          <Link key={to} to={to} className="card flex flex-col items-center gap-1.5 p-3 text-center">
+            <span className="grid size-10 place-items-center rounded-xl bg-teal/15 text-teal-dark dark:text-teal"><Icon size={20} aria-hidden /></span>
+            <span className="text-[14px] font-semibold leading-tight">{title}</span>
+            <span className="text-[11.5px] leading-tight muted">{sub}</span>
           </Link>
         ))}
       </nav>

@@ -14,6 +14,7 @@ const PillarChapter = lazy(() => import('./pages/Pillar/PillarChapter'));
 const TopicOverview = lazy(() => import('./pages/Topic/TopicOverview'));
 const SectionReader = lazy(() => import('./pages/Topic/SectionReader'));
 const Quick = lazy(() => import('./pages/Quick/Quick'));
+const OtCards = lazy(() => import('./pages/Ot/OtCards'));
 const SearchPage = lazy(() => import('./pages/Search/SearchPage'));
 const Classifications = lazy(() => import('./pages/Classifications/Classifications'));
 const ClassificationDetail = lazy(() => import('./pages/Classifications/ClassificationDetail'));
@@ -82,6 +83,8 @@ export default function App() {
                   <Route path="/t/:topicId" element={<TopicOverview />} />
                   <Route path="/t/:topicId/:sectionId" element={<SectionReader />} />
                   <Route path="/quick/:id" element={<Quick />} />
+                  <Route path="/ot" element={<OtCards />} />
+                  <Route path="/ot/:id" element={<OtCards />} />
                   <Route path="/search" element={<SearchPage />} />
                   <Route path="/classifications" element={<Classifications />} />
                   <Route path="/classifications/:id" element={<ClassificationDetail />} />
