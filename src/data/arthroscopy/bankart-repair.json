@@ -186,10 +186,30 @@
         },
         {
           "type": "image",
-          "alt": "Example axillary view or CT of glenoid bone loss — licensed image to be added",
-          "caption": "Look for: axillary view or CT of glenoid bone loss",
-          "kind": "placeholder",
-          "search": "glenoid bone loss CT Bankart"
+          "src": "figures/book/aana-bony-bankart-13-1.webp",
+          "alt": "Fig 13-1. Axillary view showing a slightly displaced bony Bankart lesion (arrows).",
+          "caption": "Fig 13-1. Axillary view showing a slightly displaced bony Bankart lesion (arrows). [ref:aana-shoulder|p.150]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-bony-bankart-13-2.webp",
+          "alt": "Fig 13-2. Axial MRI showing a bony Bankart lesion (arrowhead).",
+          "caption": "Fig 13-2. Axial MRI showing a bony Bankart lesion (arrowhead). [ref:aana-shoulder|p.150]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-bony-bankart-13-3.webp",
+          "alt": "Fig 13-3. 3D CT with the humeral head digitally subtracted: shows the size and position of the glenoid fragment precisely.",
+          "caption": "Fig 13-3. 3D CT with the humeral head digitally subtracted: shows the size and position of the glenoid fragment precisely. [ref:aana-shoulder|p.150]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=glenoid+bone+loss+CT+Bankart",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

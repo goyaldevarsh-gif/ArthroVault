@@ -131,10 +131,16 @@
         },
         {
           "type": "image",
-          "alt": "Example axial MRI showing a thickened LHBT with fluid in the groove — licensed image to be added",
-          "caption": "Look for: axial MRI showing a thickened LHBT with fluid in the groove",
-          "kind": "placeholder",
-          "search": "long head of biceps tendinopathy MRI"
+          "src": "figures/book/aana-biceps-14-3.webp",
+          "alt": "Fig 14-3. Non-contrast MRI: (A) coronal, fluid at the anterior bursa and bicipital groove; (B) axial, thickened LHBT with increased signal.",
+          "caption": "Fig 14-3. Non-contrast MRI: (A) coronal, fluid at the anterior bursa and bicipital groove; (B) axial, thickened LHBT with increased signal. [ref:aana-shoulder|p.168]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=long+head+of+biceps+tendinopathy+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

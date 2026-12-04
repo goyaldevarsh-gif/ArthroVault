@@ -163,10 +163,16 @@
         },
         {
           "type": "image",
-          "alt": "Example MRI of an ACL tear — licensed image to be added",
-          "caption": "Look for: MRI of an ACL tear",
-          "kind": "placeholder",
-          "search": "anterior cruciate ligament tear MRI"
+          "src": "figures/book/aana-acl-23-1.webp",
+          "alt": "Fig 23-1. Sagittal MRI of a proximal ACL avulsion. Long arrow: oedema and disorganised fibres proximally. Short arrow: intact distal ligament. The oblique fibres are hard to see in one slice without oblique sequences.",
+          "caption": "Fig 23-1. Sagittal MRI of a proximal ACL avulsion. Long arrow: oedema and disorganised fibres proximally. Short arrow: intact distal ligament. The oblique fibres are hard to see in one slice without oblique sequences. [ref:aana-knee|p.316]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=anterior+cruciate+ligament+tear+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

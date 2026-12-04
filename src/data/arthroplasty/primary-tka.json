@@ -311,10 +311,16 @@
         },
         {
           "type": "image",
-          "alt": "Example standing AP, lateral and skyline views — licensed image to be added",
-          "caption": "Look for: standing AP, lateral and skyline views",
-          "kind": "placeholder",
-          "search": "total knee arthroplasty radiograph"
+          "src": "figures/book/campbell-knee-7-33.webp",
+          "alt": "Campbell Fig 7.33. Knee Society radiographic evaluation",
+          "caption": "Campbell Fig 7.33. Knee Society radiographic evaluation: what to measure on TKA films. AP view: femoral angle (α), tibial angle (β) and total valgus angle (Ω). Lateral view: femoral flexion (γ) and tibial angle (σ, the slope). Then record the depth in mm of any radiolucent line in each numbered zone: femur 7 zones (lateral), tibia 7 zones (AP) and 3 zones (lateral), patella zones on the skyline. [ref:campbell-knee|p.433]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "See real cases on Radiopaedia: standing AP, lateral and skyline views",
+          "url": "https://radiopaedia.org/search?lang=us&q=total+knee+arthroplasty+radiograph",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         },
         {
           "type": "bullets",

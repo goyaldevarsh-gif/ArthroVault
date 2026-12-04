@@ -103,11 +103,10 @@
           ]
         },
         {
-          "type": "image",
-          "alt": "Example coronal MRI with meniscal extrusion — licensed image to be added",
-          "caption": "Look for: coronal MRI with meniscal extrusion",
-          "kind": "placeholder",
-          "search": "meniscal root tear MRI extrusion"
+          "type": "link",
+          "label": "See real cases on Radiopaedia: coronal MRI with meniscal extrusion",
+          "url": "https://radiopaedia.org/search?lang=us&q=meniscal+root+tear+MRI+extrusion",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

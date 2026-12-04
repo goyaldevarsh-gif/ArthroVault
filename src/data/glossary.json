@@ -1,30 +1,189 @@
 [
-  {
-    "id": "hodgkinson",
-    "term": "Hodgkinson",
-    "match": ["Hodgkinson"],
-    "meaning": "Radiolucent lines around a cemented cup: lucency of 2 mm or more in all three DeLee–Charnley zones, or a change in cup position, means the cup is loose. In Hodgkinson's series, lucency in 3 zones was loose in 94%, in 2 zones 71% and in 1 zone 7%. So the extent of the line matters more than its width.",
-    "source": "Campbell hip, p.280-281"
-  },
-  {
-    "id": "kohler",
-    "term": "Köhler line (ilioischial line)",
-    "match": ["Kohler(?:'s)? line", "Köhler(?:'s)? line", "ilioischial line", "ilioischial \\(Kohler\\) line"],
-    "meaning": "A line on the AP pelvis along the inner edge of the pelvis (the ilioischial line). It tells you where the medial wall of the acetabulum is: if the femoral head lies medial to this line, it is protrusio. In the Paprosky acetabular grades, 'Kohler's line intact' means the medial wall is still there; 'not intact' means it is lost.",
-    "source": "Campbell hip, Fig 3.81 and Paprosky table; see Paprosky acetabular classification"
-  },
-  {
-    "id": "albert",
-    "term": "Albert (limb rotation)",
-    "match": ["Albert"],
-    "meaning": "On a follow-up AP pelvis, a rotated leg can make the stem look as though it has moved. About 10 degrees of rotation can fake migration, so compare films taken in the same standard limb position.",
-    "source": "Campbell hip, p.278"
-  },
-  {
-    "id": "khanuja",
-    "term": "Khanuja stem types",
-    "match": ["Khanuja"],
-    "meaning": "Groups femoral stems by where they fix in the femur: types 1, 2 and 6 fix in the metaphysis; type 3 at the metaphyseal-diaphyseal junction; type 4 in the diaphysis; type 5 is modular.",
-    "source": "Campbell hip and course notes (hip master)"
-  }
+ {
+  "id": "hodgkinson",
+  "term": "Hodgkinson",
+  "match": [
+   "Hodgkinson"
+  ],
+  "meaning": "Radiolucent lines around a cemented cup: lucency of 2 mm or more in all three DeLee–Charnley zones, or a change in cup position, means the cup is loose. In Hodgkinson's series, lucency in 3 zones was loose in 94%, in 2 zones 71% and in 1 zone 7%. So the extent of the line matters more than its width.",
+  "source": "Campbell hip, p.280-281"
+ },
+ {
+  "id": "kohler",
+  "term": "Köhler line (ilioischial line)",
+  "match": [
+   "Kohler(?:'s)? line",
+   "Köhler(?:'s)? line",
+   "ilioischial line",
+   "ilioischial \\(Kohler\\) line"
+  ],
+  "meaning": "A line on the AP pelvis along the inner edge of the pelvis (the ilioischial line). It tells you where the medial wall of the acetabulum is: if the femoral head lies medial to this line, it is protrusio. In the Paprosky acetabular grades, 'Kohler's line intact' means the medial wall is still there; 'not intact' means it is lost.",
+  "source": "Campbell hip, Fig 3.81 and Paprosky table; see Paprosky acetabular classification"
+ },
+ {
+  "id": "albert",
+  "term": "Albert (limb rotation)",
+  "match": [
+   "Albert"
+  ],
+  "meaning": "On a follow-up AP pelvis, a rotated leg can make the stem look as though it has moved. About 10 degrees of rotation can fake migration, so compare films taken in the same standard limb position.",
+  "source": "Campbell hip, p.278"
+ },
+ {
+  "id": "khanuja",
+  "term": "Khanuja stem types",
+  "match": [
+   "Khanuja"
+  ],
+  "meaning": "Groups femoral stems by where they fix in the femur: types 1, 2 and 6 fix in the metaphysis; type 3 at the metaphyseal-diaphyseal junction; type 4 in the diaphysis; type 5 is modular.",
+  "source": "Campbell hip and course notes (hip master)"
+ },
+ {
+  "id": "hill-sachs",
+  "term": "Hill-Sachs lesion",
+  "match": [
+   "Hill-Sachs lesion",
+   "Hill-Sachs"
+  ],
+  "meaning": "An impaction fracture of the posterior superior humeral head caused by a traumatic anterior dislocation. Seen in up to 67% of first-time anterior dislocations and over 80% of recurrent instability. Whether it matters depends on its size and position relative to the glenoid track.",
+  "source": "AANA Shoulder, p.107-109"
+ },
+ {
+  "id": "glenoid-track",
+  "term": "Glenoid track",
+  "match": [
+   "glenoid track",
+   "Glenoid track"
+  ],
+  "meaning": "The strip of the posterior humeral head that touches the glenoid as the arm moves into abduction and external rotation. GT = 0.83 × D (normal inferior glenoid diameter) − d (glenoid bone loss). Hill-Sachs interval HSI = Hill-Sachs width + bone bridge. HSI > GT = off-track (engaging); HSI < GT = on-track.",
+  "source": "AANA Shoulder, p.109"
+ },
+ {
+  "id": "di-giacomo",
+  "term": "Di Giacomo algorithm",
+  "match": [
+   "Di Giacomo"
+  ],
+  "meaning": "Treatment groups for anterior instability with bone loss: glenoid loss <25% on-track = Bankart; <25% off-track = Bankart + remplissage; ≥25% on-track = Latarjet; ≥25% off-track = Latarjet ± humeral-side procedure.",
+  "source": "AANA Shoulder, Table 10-2, p.111"
+ },
+ {
+  "id": "remplissage",
+  "term": "Remplissage",
+  "match": [
+   "remplissage",
+   "Remplissage"
+  ],
+  "meaning": "French for \"to fill\". Arthroscopic infraspinatus tenodesis and posterior capsulodesis into the Hill-Sachs defect (Wolf and Pollack, 2004), which makes the lesion extra-articular so it cannot engage.",
+  "source": "AANA Shoulder, p.107"
+ },
+ {
+  "id": "latarjet",
+  "term": "Latarjet",
+  "match": [
+   "Latarjet"
+  ],
+  "meaning": "Coracoid transfer to the anterior glenoid rim fixed with 2 screws. Triple block effect: capsulolabral repair, a larger glenoid arc so the Hill-Sachs does not engage, and (most important) the sling of the conjoined tendon and subscapularis in abduction and external rotation.",
+  "source": "AANA Shoulder, p.199-200"
+ },
+ {
+  "id": "isis",
+  "term": "ISIS",
+  "match": [
+   "ISIS",
+   "instability severity index",
+   "Instability severity index"
+  ],
+  "meaning": "Instability Severity Index Score (Balg and Boileau), 10 points: age, level and type of sport, hyperlaxity, Hill-Sachs on AP in external rotation, loss of glenoid contour. ≤3 = 5% recurrence after arthroscopic Bankart; >6 = 70%, so an open bone block was recommended; 4–6 is a grey zone.",
+  "source": "AANA Shoulder, p.40"
+ },
+ {
+  "id": "cooper-zones",
+  "term": "Cooper zones",
+  "match": [
+   "red-red",
+   "red-white",
+   "white-white",
+   "Cooper",
+   "Red-red",
+   "Red-white",
+   "White-white"
+  ],
+  "meaning": "Cooper divided the meniscus into 3 zones by blood supply from the peripheral capillary plexus: red-red (outer), red-white (middle), white-white (inner). Healing was thought to follow blood supply, so repair was once limited to red-red tears.",
+  "source": "AANA Knee, p.89-90"
+ },
+ {
+  "id": "j-sign",
+  "term": "J sign",
+  "match": [
+   "J sign"
+  ],
+  "meaning": "The patella traces an inverted letter J as the knee actively extends from 90° to 0°: it slides laterally in terminal extension. A severe J sign (3–4 quadrants of lateral translation) suggests instability too severe for arthroscopic reefing alone.",
+  "source": "AANA Knee, p.146-147"
+ },
+ {
+  "id": "caton-deschamps",
+  "term": "Caton-Deschamps ratio",
+  "match": [
+   "Caton-Deschamps"
+  ],
+  "meaning": "Patellar height on the lateral X-ray: distance from the anterosuperior angle of the tibia to the inferior pole of the patellar articular surface, divided by the length of the patellar articular surface. Above 1.2 = patella alta (consider distalisation osteotomy).",
+  "source": "AANA Knee, p.148-149"
+ },
+ {
+  "id": "segond",
+  "term": "Segond fracture",
+  "match": [
+   "Segond"
+  ],
+  "meaning": "A lateral tibial rim avulsion (meniscotibial ligament), considered pathognomonic of an ACL injury. Look for it on the AP radiograph.",
+  "source": "AANA Knee, p.360-361"
+ },
+ {
+  "id": "lachman",
+  "term": "Lachman test",
+  "match": [
+   "Lachman"
+  ],
+  "meaning": "Knee at about 30° flexion, femur steadied, tibia pulled forward. The most sensitive clinical test for ACL tear; ≥5 mm more translation than the other side = complete tear.",
+  "source": "AANA Knee, p.342"
+ },
+ {
+  "id": "pivot-shift",
+  "term": "Pivot shift",
+  "match": [
+   "pivot shift",
+   "pivot-shift",
+   "Pivot shift"
+  ],
+  "meaning": "Valgus and internal rotation as the knee moves from extension into flexion: the subluxed lateral tibial plateau reduces with a clunk. Highest specificity for complete ACL tear; most reliable under anaesthesia.",
+  "source": "AANA Knee, p.342"
+ },
+ {
+  "id": "gillquist",
+  "term": "Gillquist view",
+  "match": [
+   "Gillquist"
+  ],
+  "meaning": "Passing the arthroscope through the intercondylar notch (between PCL and medial femoral condyle) to see the posteromedial compartment; a 70° scope gives the best view.",
+  "source": "AANA Knee, p.32; Atlas of Knee Arthroscopy, p.14"
+ },
+ {
+  "id": "wasielewski",
+  "term": "Wasielewski quadrants",
+  "match": [
+   "Wasielewski"
+  ],
+  "meaning": "Four acetabular screw zones. Posterosuperior = safe (best bone; sciatic notch vessels and nerve beyond it, so palpate the drill tip); posteroinferior = short screws only (sciatic nerve, inferior gluteal and pudendal vessels); anterosuperior (external iliac artery and vein) and anteroinferior (obturator nerve and vessels) = danger.",
+  "source": "Campbell hip, p.256"
+ },
+ {
+  "id": "mcauley-instability",
+  "term": "McAuley instability patterns",
+  "match": [
+   "McAuley"
+  ],
+  "meaning": "Unstable TKA types (McAuley, Engh, Ammeen): anteroposterior (flexion space) → convert to PS; varus-valgus (extension space) → constrained condylar if soft tissue can be balanced, else linked; global → linked implant.",
+  "source": "Campbell knee, p.471"
+ }
 ]

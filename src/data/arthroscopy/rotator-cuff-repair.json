@@ -126,10 +126,16 @@
         },
         {
           "type": "image",
-          "alt": "Example MRI of a supraspinatus tear — licensed image to be added",
-          "caption": "Look for: MRI of a supraspinatus tear",
-          "kind": "placeholder",
-          "search": "supraspinatus tear MRI"
+          "src": "figures/book/aana-subscap-19-2.webp",
+          "alt": "Fig 19-2. Axial MRI of a left shoulder: retracted subscapularis tear (large arrow), empty bicipital groove (white arrow), biceps dislocated medially into the joint (curved arrow).",
+          "caption": "Fig 19-2. Axial MRI of a left shoulder: retracted subscapularis tear (large arrow), empty bicipital groove (white arrow), biceps dislocated medially into the joint (curved arrow). [ref:aana-shoulder|p.236]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=supraspinatus+tear+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

@@ -79,11 +79,10 @@
           ]
         },
         {
-          "type": "image",
-          "alt": "Example MRI of a SLAP tear — licensed image to be added",
-          "caption": "Look for: MRI of a SLAP tear",
-          "kind": "placeholder",
-          "search": "SLAP tear MRI"
+          "type": "link",
+          "label": "See real cases on Radiopaedia: MRI of a SLAP tear",
+          "url": "https://radiopaedia.org/search?lang=us&q=SLAP+tear+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         },
         {
           "type": "image",

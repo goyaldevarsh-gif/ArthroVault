@@ -178,10 +178,23 @@
         },
         {
           "type": "image",
-          "alt": "Example Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion — licensed images to be added",
-          "caption": "Look for: Bernageau view, 3D CT en face glenoid and MRI of a Bankart lesion",
-          "kind": "placeholder",
-          "search": "Bankart lesion MRI"
+          "src": "figures/book/aana-instability-17-1.webp",
+          "alt": "Fig 17-1. Bernageau views: chronic anterior glenoid bone loss in the left shoulder compared with the other side.",
+          "caption": "Fig 17-1. Bernageau views: chronic anterior glenoid bone loss in the left shoulder compared with the other side. [ref:aana-shoulder|p.201]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-instability-17-2.webp",
+          "alt": "Fig 17-2. The same lesion on AP radiographs (external and neutral rotation): the anterior sclerotic rim of the inferior glenoid is missing, showing chronic anterior rim erosion.",
+          "caption": "Fig 17-2. The same lesion on AP radiographs (external and neutral rotation): the anterior sclerotic rim of the inferior glenoid is missing, showing chronic anterior rim erosion. [ref:aana-shoulder|p.201]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=Bankart+lesion+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

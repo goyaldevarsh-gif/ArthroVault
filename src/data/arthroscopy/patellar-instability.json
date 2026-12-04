@@ -217,10 +217,23 @@
         },
         {
           "type": "image",
-          "alt": "Example axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1) — licensed image to be added",
-          "caption": "Look for: axial MRI after lateral patellar dislocation showing MPFL injury and an osteochondral loose fragment (AANA Fig. 12-1)",
-          "kind": "placeholder",
-          "search": "lateral patellar dislocation MRI MPFL"
+          "src": "figures/book/aana-patella-12-1.webp",
+          "alt": "Fig 12-1. Axial MRI after a lateral patellar dislocation: osteochondral loose fragment (star), MPFL injury (arrow) and a large effusion.",
+          "caption": "Fig 12-1. Axial MRI after a lateral patellar dislocation: osteochondral loose fragment (star), MPFL injury (arrow) and a large effusion. [ref:aana-knee|p.163]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/aana-patella-11-1.webp",
+          "alt": "Fig 11-1. Lateral X-ray signs of severe trochlear dysplasia: crossing sign (yellow arrow), supratrochlear spur (orange arrow) and double contour of the anterior cortex (blue arrow).",
+          "caption": "Fig 11-1. Lateral X-ray signs of severe trochlear dysplasia: crossing sign (yellow arrow), supratrochlear spur (orange arrow) and double contour of the anterior cortex (blue arrow). [ref:aana-knee|p.148]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=lateral+patellar+dislocation+MRI+MPFL",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

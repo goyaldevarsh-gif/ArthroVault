@@ -139,11 +139,10 @@
           ]
         },
         {
-          "type": "image",
-          "alt": "Example standing PA flexion view and Merchant view — licensed image to be added",
-          "caption": "Look for: standing PA flexion view and Merchant view",
-          "kind": "placeholder",
-          "search": "Rosenberg view knee radiograph"
+          "type": "link",
+          "label": "See real cases on Radiopaedia: standing PA flexion view and Merchant view",
+          "url": "https://radiopaedia.org/search?lang=us&q=Rosenberg+view+knee+radiograph",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         }
       ]
     },

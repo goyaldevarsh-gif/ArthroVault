@@ -224,10 +224,10 @@
         },
         {
           "type": "image",
-          "src": "illustrations/tka.svg",
-          "alt": "TKA AP schematic",
-          "caption": "Schematic of TKA components. Use it to locate the bone-cement interfaces when reading lucent lines (illustrative, not a patient image).",
-          "kind": "illustrative"
+          "src": "figures/book/campbell-knee-7-33.webp",
+          "alt": "Campbell Fig 7.33. Knee Society radiographic evaluation",
+          "caption": "Campbell Fig 7.33. Knee Society radiographic evaluation: what to measure on TKA films. AP view: femoral angle (α), tibial angle (β) and total valgus angle (Ω). Lateral view: femoral flexion (γ) and tibial angle (σ, the slope). Then record the depth in mm of any radiolucent line in each numbered zone: femur 7 zones (lateral), tibia 7 zones (AP) and 3 zones (lateral), patella zones on the skyline. [ref:campbell-knee|p.433]",
+          "kind": "book"
         }
       ]
     },

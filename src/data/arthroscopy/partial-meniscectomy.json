@@ -218,10 +218,16 @@
         },
         {
           "type": "image",
-          "alt": "Example MRI of a meniscal tear (coronal and sagittal) — licensed image to be added",
-          "caption": "Look for: MRI of a meniscal tear (coronal and sagittal)",
-          "kind": "placeholder",
-          "search": "meniscal tear MRI"
+          "src": "figures/book/aana-meniscectomy-6-2.webp",
+          "alt": "Fig 6-2. (A) Sagittal and (B) coronal MRI of a complex, degenerative medial meniscal tear.",
+          "caption": "Fig 6-2. (A) Sagittal and (B) coronal MRI of a complex, degenerative medial meniscal tear. [ref:aana-knee|p.79]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=meniscal+tear+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         },
         {
           "type": "image",

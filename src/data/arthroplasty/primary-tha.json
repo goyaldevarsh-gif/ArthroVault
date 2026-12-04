@@ -322,11 +322,10 @@
           "title": "Imaging"
         },
         {
-          "type": "image",
-          "alt": "Example templated AP pelvis — licensed image to be added",
-          "caption": "Look for: templated AP pelvis",
-          "kind": "placeholder",
-          "search": "hip arthroplasty templating AP pelvis"
+          "type": "link",
+          "label": "See real cases on Radiopaedia: templated AP pelvis",
+          "url": "https://radiopaedia.org/search?lang=us&q=hip+arthroplasty+templating+AP+pelvis",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         },
         {
           "type": "steps",

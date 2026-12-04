@@ -119,10 +119,16 @@
         },
         {
           "type": "image",
-          "alt": "Example MRI of a meniscal tear — licensed image to be added",
-          "caption": "Look for: MRI of a meniscal tear",
-          "kind": "placeholder",
-          "search": "meniscal tear MRI"
+          "src": "figures/book/aana-meniscus-repair-7-1.webp",
+          "alt": "Fig 7-1. Axial proton-density MRI: (A) full-thickness radial tear of the anterior horn of the lateral meniscus in a 29-year-old athlete; (B) healing 9 months after radial repair.",
+          "caption": "Fig 7-1. Axial proton-density MRI: (A) full-thickness radial tear of the anterior horn of the lateral meniscus in a 29-year-old athlete; (B) healing 9 months after radial repair. [ref:aana-knee|p.90]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "More real cases on Radiopaedia",
+          "url": "https://radiopaedia.org/search?lang=us&q=meniscal+tear+MRI",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         },
         {
           "type": "image",

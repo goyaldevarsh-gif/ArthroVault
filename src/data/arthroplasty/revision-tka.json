@@ -101,10 +101,17 @@
         },
         {
           "type": "image",
-          "alt": "Example loose tibial component radiograph — licensed image to be added",
-          "caption": "Look for: loose tibial component radiograph",
-          "kind": "placeholder",
-          "search": "aseptic loosening tibial component knee arthroplasty"
+          "src": "figures/book/campbell-knee-7-85.webp",
+          "alt": "Campbell Fig 7.85. Loose cemented tibial component",
+          "caption": "Campbell Fig 7.85. Lucency along the entire bone-cement interface of the tibial component, with deformity and subsidence: a loose tibial component. [ref:campbell-knee|p.471]",
+          "kind": "book"
+        },
+        {
+          "type": "image",
+          "src": "figures/book/campbell-knee-7-86.webp",
+          "alt": "Campbell Fig 7.86. Loose uncemented femoral component",
+          "caption": "Campbell Fig 7.86. Loose uncemented femoral component that has subsided into an extended position relative to the distal femur. [ref:campbell-knee|p.471]",
+          "kind": "book"
         },
         {
           "type": "link",

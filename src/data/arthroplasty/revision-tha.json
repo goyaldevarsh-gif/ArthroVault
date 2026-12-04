@@ -123,10 +123,16 @@
         },
         {
           "type": "image",
-          "alt": "Example loose cemented stem radiograph — licensed image to be added",
-          "caption": "Look for: loose cemented stem radiograph",
-          "kind": "placeholder",
-          "search": "loose cemented femoral stem hip arthroplasty"
+          "src": "figures/book/campbell-hip-3-134.webp",
+          "alt": "Campbell Fig 3.134. Gruen zones (femur, 7) and DeLee-Charnley zones (acetabulum).",
+          "caption": "Campbell Fig 3.134. Left: the seven Gruen zones around the femoral stem (1 at the top lateral edge, running down the lateral side to 3, zone 4 at the tip, then up the medial side 5 to 7, with 7 at the top medial edge). Right: the three DeLee–Charnley zones of the acetabulum. Tap the underlined names in the text for a quick explanation. [ref:campbell-hip]",
+          "kind": "book"
+        },
+        {
+          "type": "link",
+          "label": "See real cases on Radiopaedia: loose cemented stem radiograph",
+          "url": "https://radiopaedia.org/search?lang=us&q=loose+cemented+femoral+stem+hip+arthroplasty",
+          "note": "Online only. Radiopaedia cases are CC BY-NC-SA 3.0; credit the contributor on each case."
         },
         {
           "type": "bullets",
