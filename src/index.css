@@ -26,6 +26,7 @@
     @apply bg-bg text-ink font-sans antialiased dark:bg-[#0B1C26] dark:text-slate-100;
     font-feature-settings: 'cv11', 'ss01';
   }
+  html.dark body { background-image: linear-gradient(180deg, #0E2733 0%, #0B1C26 260px); }
   :focus-visible { @apply outline-none ring-2 ring-teal ring-offset-2 ring-offset-bg dark:ring-offset-[#0B1C26]; }
   button { -webkit-tap-highlight-color: transparent; }
 }

@@ -179,7 +179,7 @@ export function BlockView({ block: b }: { block: Block }) {
               </thead>
               <tbody className="bg-white dark:bg-[#12303D]">
                 {b.rows.map((r, i) => (
-                  <tr key={i} className="border-t border-slate-100 align-top odd:bg-white even:bg-slate-50/70 dark:border-white/5 dark:even:bg-white/[0.03]">
+                  <tr key={i} className="border-t border-slate-100 align-top odd:bg-white even:bg-slate-50/70 dark:border-white/5 dark:odd:bg-transparent dark:even:bg-white/[0.03]">
                     {r.map((c, j) => (
                       <td key={j} className={`px-3 py-2 leading-snug ${j === 0 ? 'font-semibold text-navy dark:text-teal' : ''}`}><RichText text={c} /></td>
                     ))}
