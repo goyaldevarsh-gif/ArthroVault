@@ -15,7 +15,13 @@ export default {
       },
       fontFamily: { sans: ['Inter Variable', 'Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] },
       boxShadow: { card: '0 1px 2px rgba(16,42,67,0.06), 0 2px 8px rgba(16,42,67,0.05)' },
-      borderRadius: { xl2: '1.125rem' }
+      borderRadius: { xl2: '1.125rem' },
+      keyframes: {
+        pop: { '0%': { transform: 'scale(1)' }, '40%': { transform: 'scale(1.03)' }, '100%': { transform: 'scale(1)' } },
+        shake: { '0%,100%': { transform: 'translateX(0)' }, '25%': { transform: 'translateX(-5px)' }, '75%': { transform: 'translateX(5px)' } },
+        rise: { '0%': { opacity: '0', transform: 'translateY(6px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+      },
+      animation: { pop: 'pop 0.35s ease-out', shake: 'shake 0.3s ease-in-out 2', rise: 'rise 0.3s ease-out both' }
     }
   },
   plugins: []

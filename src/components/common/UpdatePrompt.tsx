@@ -38,6 +38,9 @@ async function checkLiveBuild(reg: ServiceWorkerRegistration | undefined, onUpda
 /** Keeps the installed app on the latest version and tells the user when it is updating. */
 export function UpdatePrompt() {
   const [updating, setUpdating] = useState(false);
+  const [toldBefore] = useState(() => {
+    try { return !!localStorage.getItem('av-offline-told'); } catch { return false; }
+  });
   const {
     needRefresh: [needRefresh, setNeedRefresh],
     offlineReady: [offlineReady, setOfflineReady],
@@ -58,10 +61,12 @@ export function UpdatePrompt() {
   // The offline-ready note is informational: hide it after a few seconds.
   useEffect(() => {
     if (!offlineReady || needRefresh) return;
+    // Say it once per device, not on every launch.
+    try { localStorage.setItem('av-offline-told', '1'); } catch { /* ignore */ }
     const t = setTimeout(() => setOfflineReady(false), 3000);
     return () => clearTimeout(t);
   }, [offlineReady, needRefresh, setOfflineReady]);
-  if (!updating && !needRefresh && !offlineReady) return null;
+  if (!updating && !needRefresh && (!offlineReady || toldBefore)) return null;
   return (
     <div role="status" className="fixed inset-x-3 bottom-[calc(80px+env(safe-area-inset-bottom))] z-40 mx-auto max-w-md lg:bottom-6">
       <div className="flex items-center gap-3 rounded-2xl bg-navy-2 px-4 py-3 text-white shadow-lg">

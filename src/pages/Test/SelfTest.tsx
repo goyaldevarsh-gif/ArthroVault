@@ -1,16 +1,10 @@
-import { Brain, CheckCircle2, ChevronRight, Image as ImageIcon, RotateCcw, XCircle } from 'lucide-react';
+import { Brain, ChevronRight, Image as ImageIcon, RotateCcw } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { makeRefCtx, RefContext } from '../../components/content/RefContext';
-import { RichText } from '../../components/content/RichText';
 import { Page, PageHeader } from '../../components/layout/PageHeader';
-import mcqJson from '../../data/quiz/mcq.json';
-import { allTopics, getTopic } from '../../data/registry';
-import { figureSrc } from '../../utils/figures';
-import { assetUrl } from '../../utils/format';
+import { McqCard } from '../../components/quiz/McqCard';
+import { isDue, loadSrs, MCQ, saveSrs, type Mcq } from '../../data/quiz';
+import { allTopics } from '../../data/registry';
 
-type Mcq = { id: string; area: string; topicId: string; q: string; options: string[]; answer: number; why: string; img?: string };
-const MCQ = mcqJson as Mcq[];
 
 const AREAS: { id: string; title: string }[] = [
   { id: 'hip', title: 'Hip arthroplasty' },
@@ -18,24 +12,6 @@ const AREAS: { id: string; title: string }[] = [
   { id: 'knee-arthroscopy', title: 'Knee arthroscopy' },
   { id: 'shoulder', title: 'Shoulder arthroscopy' }
 ];
-
-// ---- Spaced revision (Leitner boxes), kept on this device only ----
-const SRS_KEY = 'av-srs';
-const INTERVAL_DAYS = [0, 1, 3, 7, 16, 35];
-type Srs = Record<string, { box: number; due: number }>;
-const loadSrs = (): Srs => {
-  try { return JSON.parse(localStorage.getItem(SRS_KEY) ?? '{}'); } catch { return {}; }
-};
-const saveSrs = (s: Srs) => {
-  try { localStorage.setItem(SRS_KEY, JSON.stringify(s)); } catch { /* ignore */ }
-};
-const isDue = (s: Srs, id: string) => !s[id] || s[id].due <= Date.now();
-function record(id: string, right: boolean) {
-  const s = loadSrs();
-  const box = right ? Math.min((s[id]?.box ?? 0) + 1, INTERVAL_DAYS.length - 1) : 0;
-  s[id] = { box, due: Date.now() + INTERVAL_DAYS[box] * 86400000 };
-  saveSrs(s);
-}
 
 // ---- Picture quiz built from the book figures and their own captions ----
 // Figures whose printed book text could not be cropped away would give the answer, so they are left out.
@@ -96,51 +72,20 @@ function Session({ questions, onExit }: { questions: Mcq[]; onExit: () => void }
       </div>
     );
   const x = questions[i];
-  const t = getTopic(x.topicId);
   const answered = picked !== null;
-  const choose = (k: number) => {
-    if (answered) return;
-    setPicked(k);
-    const right = k === x.answer;
-    if (right) setScore((s) => s + 1);
-    record(x.id, right);
-  };
   return (
-    <RefContext.Provider value={makeRefCtx(t?.references ?? [])}>
+    <>
       <div className="mb-3 flex items-center gap-3">
         <div className="h-2 flex-1 rounded-full bg-slate-100 dark:bg-white/10"><div className="h-2 rounded-full bg-teal transition-all" style={{ width: `${(i / questions.length) * 100}%` }} /></div>
         <span className="text-[13px] font-semibold muted">{i + 1}/{questions.length}</span>
       </div>
-      <section className="card p-4">
-        {x.img && <img src={assetUrl(figureSrc(x.img))} alt="Quiz figure" className="mb-3 max-h-[300px] w-full rounded-xl bg-white object-contain" />}
-        <p className="text-[17px] font-bold leading-snug text-navy dark:text-white">{x.q}</p>
-        <div className="mt-3 space-y-2">
-          {x.options.map((o, k) => {
-            const state = !answered ? '' : k === x.answer ? 'border-success bg-success/10' : k === picked ? 'border-danger bg-danger/10' : 'opacity-60';
-            return (
-              <button key={k} type="button" onClick={() => choose(k)} disabled={answered} className={`flex w-full items-start gap-2.5 rounded-xl border border-slate-200 px-3 py-2.5 text-left text-[15px] leading-snug dark:border-white/10 ${state}`}>
-                <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-slate-100 text-[12px] font-bold dark:bg-white/10">{String.fromCharCode(65 + k)}</span>
-                <span className="flex-1">{o}</span>
-                {answered && k === x.answer && <CheckCircle2 size={18} className="shrink-0 text-success" aria-hidden />}
-                {answered && k === picked && k !== x.answer && <XCircle size={18} className="shrink-0 text-danger" aria-hidden />}
-              </button>
-            );
-          })}
-        </div>
-        {answered && (
-          <div className="mt-3 rounded-xl bg-slate-50 p-3 dark:bg-white/5">
-            <p className="text-[12px] font-bold uppercase tracking-wider" style={{ color: picked === x.answer ? '#1BA39C' : '#E5484D' }}>{picked === x.answer ? 'Correct' : 'Not quite'}</p>
-            <p className="mt-1 text-[14.5px] leading-relaxed"><RichText text={x.why} /></p>
-            {t && <Link to={`/t/${t.id}`} className="mt-2 inline-flex items-center gap-1 text-[13.5px] font-semibold text-teal-dark dark:text-teal">Read: {t.shortTitle} <ChevronRight size={14} aria-hidden /></Link>}
-          </div>
-        )}
-      </section>
+      <McqCard key={x.id} x={x} picked={picked} onPick={(k) => { setPicked(k); if (k === x.answer) setScore((s) => s + 1); }} />
       {answered && (
         <button type="button" onClick={() => { setI(i + 1); setPicked(null); }} className="btn-primary mt-3 w-full">
           {i + 1 < questions.length ? 'Next question' : 'See score'}
         </button>
       )}
-    </RefContext.Provider>
+    </>
   );
 }
 

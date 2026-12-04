@@ -1,10 +1,12 @@
 import { ArrowLeft, ChevronLeft, ChevronRight, List, NotebookPen } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { SectionBody } from '../../components/content/SectionBody';
+import { touchStreak } from '../../services/progress';
+import { topicAccent } from '../../utils/accent';
 import { BookmarkButton } from '../../components/common/BookmarkButton';
 import { ShareButton } from '../../components/common/ShareButton';
 import { PendingNotice } from '../../components/common/StatusBadge';
-import { Blocks } from '../../components/content/BlockRenderer';
 import { makeRefCtx, RefContext } from '../../components/content/RefContext';
 import { ReferenceList } from '../../components/content/ReferenceList';
 import { SECTION_ICON } from '../../components/content/sectionIcons';
@@ -17,6 +19,8 @@ import { citedRefIds, sortedSections } from '../../utils/topic';
 export default function SectionReader() {
   const { topicId = '', sectionId = '' } = useParams();
   const nav = useNavigate();
+  const [params] = useSearchParams();
+  const focus = params.get('b') !== null ? Number(params.get('b')) : undefined;
   const t = getTopic(topicId);
   const tabsRef = useRef<HTMLDivElement>(null);
   const sections = t ? sortedSections(t) : [];
@@ -30,6 +34,7 @@ export default function SectionReader() {
   );
 
   useEffect(() => {
+    if (t && s) touchStreak();
     if (t && s) addRecent({ key: `topic:${t.id}`, title: t.title, subtitle: `${cap(t.category)} · ${s.title}`, path: `/t/${t.id}/${s.id}` });
     tabsRef.current?.querySelector('[aria-current="page"]')?.scrollIntoView({ inline: 'center', block: 'nearest' });
   }, [t, s]);
@@ -82,11 +87,11 @@ export default function SectionReader() {
 
         <article className="min-w-0 max-w-3xl flex-1 pb-28">
           <div className="mb-4 flex items-center gap-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-teal-light text-navy dark:bg-teal/15 dark:text-teal"><Icon size={19} /></span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: `${topicAccent(t)}1A`, color: topicAccent(t) }}><Icon size={19} /></span>
             <h2 className="text-[21px] font-bold tracking-tight text-navy dark:text-white">{s.title}</h2>
           </div>
 
-          {s.status === 'under-development' && s.blocks.length === 0 ? <PendingNotice /> : <Blocks blocks={s.blocks} />}
+          {s.status === 'under-development' && s.blocks.length === 0 ? <PendingNotice /> : <SectionBody key={s.id} blocks={s.blocks} accent={topicAccent(t)} focus={focus} />}
 
           {refs.length > 0 && (
             <section className="mt-8" aria-labelledby="refs-h">

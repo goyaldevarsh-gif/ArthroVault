@@ -6,6 +6,8 @@ import { SECTION_ICON } from '../../components/content/sectionIcons';
 import { Page, PageHeader } from '../../components/layout/PageHeader';
 import { chapters, getPillar, pillarTopics } from '../../data/registry';
 import { assetUrl } from '../../utils/format';
+import { useProgress } from '../../services/progress';
+import { ACCENT } from '../../utils/accent';
 import { chapterContent, PILLAR_ART } from '../../utils/pillar';
 
 export default function Pillar() {
@@ -26,6 +28,7 @@ export default function Pillar() {
       /* ignore */
     }
   };
+  const { revised } = useProgress();
   if (!p) return <Navigate to="/" replace />;
   const topics = pillarTopics(p);
   const withContent = topics.filter((t) => t.contentStatus !== 'under-development');
@@ -39,22 +42,33 @@ export default function Pillar() {
   topicGroups.forEach((g) => g.topics.forEach((t) => grouped.add(t.id)));
   const leftovers = topics.filter((t) => !grouped.has(t.id));
   if (leftovers.length || topicGroups.length === 0) topicGroups.push({ title: topicGroups.length ? 'More topics' : 'Topics', blurb: '', topics: leftovers });
+  const done = withContent.filter((t) => revised[t.id]).length;
+  const accent = ACCENT[p.id] ?? '#14B8A6';
+  const R = 26;
+  const C = 2 * Math.PI * R;
   const chap = chapters.map((c) => ({ c, n: chapterContent(p, c).count }));
 
   return (
     <>
       <PageHeader title={p.title} subtitle={p.subtitle} back="/" />
       <Page wide>
-        <section className="flex items-center gap-4 rounded-3xl bg-gradient-to-br from-navy to-navy-2 p-5 text-white">
-          <span className="block h-20 w-32 shrink-0 overflow-hidden rounded-2xl bg-white">
+        <section className="flex items-center gap-3 rounded-3xl border-b-4 bg-gradient-to-br from-navy to-navy-2 p-4 text-white" style={{ borderBottomColor: accent }}>
+          <span className="block h-16 w-24 shrink-0 overflow-hidden rounded-2xl bg-white">
             <img src={assetUrl(PILLAR_ART[p.icon])} alt="" aria-hidden className="h-full w-full object-cover" />
           </span>
           <div className="min-w-0">
-            <h2 className="text-[20px] font-bold leading-tight">{p.title}</h2>
+            <h2 className="text-[18px] font-bold leading-tight">{p.title}</h2>
             <p className="mt-0.5 text-[13px] text-white/70">{p.subtitle}</p>
             <p className="mt-2 text-[12px] font-semibold uppercase tracking-wider text-teal-light/90">
-              {withContent.length} topics with content · {rest.length} in development
+              {withContent.length} topics{rest.length ? ` · ${rest.length} in development` : ''}
             </p>
+          </div>
+          <div className="relative ml-auto grid shrink-0 place-items-center" aria-label={`${done} of ${withContent.length} topics revised`}>
+            <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden>
+              <circle cx="32" cy="32" r={R} fill="none" stroke="rgba(255,255,255,0.15)" strokeWidth="6" />
+              <circle cx="32" cy="32" r={R} fill="none" stroke={accent} strokeWidth="6" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - done / Math.max(withContent.length, 1))} transform="rotate(-90 32 32)" style={{ transition: 'stroke-dashoffset .6s' }} />
+            </svg>
+            <span className="absolute text-center leading-none"><span className="block text-[16px] font-bold">{done}</span><span className="text-[9.5px] text-white/60">revised</span></span>
           </div>
         </section>
 
