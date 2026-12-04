@@ -11,7 +11,8 @@ import { makeRefCtx, RefContext } from '../../components/content/RefContext';
 import { SECTION_ICON } from '../../components/content/sectionIcons';
 import { Page, PageHeader } from '../../components/layout/PageHeader';
 import { allTopics, getTopic } from '../../data/registry';
-import { addRecent } from '../../services/database/db';
+import { addRecent, db } from '../../services/database/db';
+import { useLiveQuery } from '../../hooks/useLiveQuery';
 import { assetUrl, cap, formatDate } from '../../utils/format';
 import { sortedSections, topicIllustration } from '../../utils/topic';
 import { FileQuestion } from 'lucide-react';
@@ -19,6 +20,7 @@ import { FileQuestion } from 'lucide-react';
 export default function TopicOverview() {
   const { topicId = '' } = useParams();
   const t = getTopic(topicId);
+  const { data: notes } = useLiveQuery(() => db.notes.where('linkId').equals(topicId).toArray(), [topicId], []);
 
   useEffect(() => {
     if (t) addRecent({ key: `topic:${t.id}`, title: t.title, subtitle: `${cap(t.category)} · ${t.group}`, path: `/t/${t.id}` });
@@ -114,6 +116,19 @@ export default function TopicOverview() {
           </>
         )}
 
+        {notes.length > 0 && (
+          <section className="mt-5" aria-label="Your notes">
+            <h3 className="mb-2 px-1 text-[13px] font-bold uppercase tracking-wider text-teal-dark dark:text-teal">Your notes on this topic</h3>
+            <div className="card divide-y divide-slate-100 dark:divide-white/5">
+              {notes.map((n) => (
+                <Link key={n.id} to={`/notes/${n.id}`} className="block px-4 py-3">
+                  <span className="block text-[15px] font-semibold leading-snug">{n.title || 'Untitled note'}</span>
+                  <span className="mt-0.5 line-clamp-2 block text-[13.5px] muted">{n.body}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
         <Link to={`/notes/new?kind=topic&id=${t.id}`} className="btn-ghost mt-5 w-full border border-slate-200 dark:border-white/10">
           <NotebookPen size={18} /> Add a personal note to this topic
         </Link>

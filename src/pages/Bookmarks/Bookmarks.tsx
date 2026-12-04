@@ -6,7 +6,7 @@ import { Page, PageHeader } from '../../components/layout/PageHeader';
 import { useLiveQuery } from '../../hooks/useLiveQuery';
 import { db } from '../../services/database/db';
 
-const KIND_LABEL = { topic: 'Topic', section: 'Section', classification: 'Classification', literature: 'Paper / guideline', library: 'Library' };
+const KIND_LABEL = { topic: 'Topic', section: 'Section', classification: 'Classification', literature: 'Paper / guideline', library: 'Library', case: 'OPD case', ot: 'OT card' };
 
 export default function Bookmarks() {
   const [q, setQ] = useState('');

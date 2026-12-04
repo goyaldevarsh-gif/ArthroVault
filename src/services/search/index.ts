@@ -1,5 +1,8 @@
 import MiniSearch, { type SearchResult } from 'minisearch';
 import { allTopics, classifications, library, literature } from '../../data/registry';
+import { cases } from '../../data/cases';
+import { OT_IDS } from '../../data/ot';
+import type { FlowNode } from '../../types/content';
 import type { Block, Topic } from '../../types/content';
 import { cap } from '../../utils/format';
 
@@ -15,7 +18,10 @@ export type ResultType =
   | 'Consensus'
   | 'Anatomy'
   | 'Implant'
-  | 'Portal';
+  | 'Portal'
+  | 'Case'
+  | 'OT card'
+  | 'Tool';
 
 export interface SearchDoc {
   id: string;
@@ -91,11 +97,21 @@ const blockText = (b: Block): string => {
     case 'evidence':
       return `${b.source} ${b.text}`;
     case 'flowchart':
-      return b.title;
+      return `${b.title} ${flowText(b.root)}`;
+    case 'explain':
+      return `${b.title ?? ''} ${b.text} ${(b.points ?? []).join(' ')}`;
+    case 'gapExplorer':
+      return `gap balancing explorer tight loose ${Object.values(b.cells).map((c) => c.fix).join(' ')}`;
+    case 'glenoidTrack':
+      return `glenoid track calculator on-track off-track Hill-Sachs interval ${b.groups.join(' ')}`;
+    case 'scoreCalc':
+      return `${b.title} score calculator ${b.items.map((i) => i.label).join(' ')}`;
     default:
       return '';
   }
 };
+
+const flowText = (n: FlowNode): string => `${n.label} ${n.note ?? ''} ${(n.branches ?? []).map((br) => `${br.label} ${flowText(br.node)}`).join(' ')}`;
 
 const clean = (s: string) => s.replace(/\[ref:[^\]]+\]/g, '').replace(/\*\*/g, '');
 
@@ -167,6 +183,29 @@ function buildDocs(): SearchDoc[] {
       });
     }
   }
+  for (const c of cases)
+    docs.push({
+      id: `case:${c.id}`,
+      type: 'Case',
+      title: c.title,
+      context: `OPD case · ${cap(c.joint)}`,
+      path: `/cases/${c.id}`,
+      text: clean(`${c.vignette} ${c.ask} ${flowText(c.flow)} ${c.takeaways.join(' ')}`),
+      tags: `${c.tags.join(' ')} case scenario`,
+      boost: 2
+    });
+  for (const t of allTopics)
+    if (OT_IDS.has(t.id))
+      docs.push({
+        id: `ot:${t.id}`,
+        type: 'OT card',
+        title: `OT card: ${t.shortTitle}`,
+        context: 'Night before OT',
+        path: `/ot/${t.id}`,
+        text: `${t.title} operation steps pitfalls sizing`,
+        tags: `${t.tags.join(' ')} ot card operation surgery`,
+        boost: 1.5
+      });
   for (const c of classifications)
     docs.push({
       id: `class:${c.id}`,

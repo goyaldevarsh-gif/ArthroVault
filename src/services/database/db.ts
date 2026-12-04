@@ -1,6 +1,6 @@
 import Dexie, { type Table } from 'dexie';
 
-export type SavedKind = 'topic' | 'section' | 'classification' | 'literature' | 'library';
+export type SavedKind = 'topic' | 'section' | 'classification' | 'literature' | 'library' | 'case' | 'ot';
 
 export interface Bookmark {
   key: string; // `${kind}:${id}` or `${kind}:${id}#${sectionId}`

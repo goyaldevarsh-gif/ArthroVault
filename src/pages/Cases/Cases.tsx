@@ -1,6 +1,7 @@
 import { ChevronRight, Lightbulb, Stethoscope } from 'lucide-react';
 import { useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
+import { BookmarkButton } from '../../components/common/BookmarkButton';
 import { Blocks } from '../../components/content/BlockRenderer';
 import { Flowchart } from '../../components/content/Flowchart';
 import { makeRefCtx, RefContext } from '../../components/content/RefContext';
@@ -64,7 +65,7 @@ export default function Cases() {
     if (!c) return <Navigate to="/cases" replace />;
     return (
       <>
-        <PageHeader title={c.title} subtitle="Case" back="/cases" />
+        <PageHeader title={c.title} subtitle="Case" back="/cases" actions={<BookmarkButton kind="case" targetId={c.id} title={c.title} subtitle="OPD case" path={`/cases/${c.id}`} />} />
         <Page><CaseView key={c.id} c={c} /></Page>
       </>
     );

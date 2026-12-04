@@ -13,7 +13,9 @@ const TYPE_CLS: Partial<Record<ResultType, string>> = {
   Complication: 'bg-danger/10 text-danger',
   Guideline: 'bg-success/10 text-success',
   Paper: 'bg-success/10 text-success',
-  Consensus: 'bg-success/10 text-success'
+  Consensus: 'bg-success/10 text-success',
+  Case: 'bg-amber-100 text-amber-800 dark:bg-amber-300/15 dark:text-amber-300',
+  'OT card': 'bg-indigo-100 text-indigo-800 dark:bg-indigo-400/15 dark:text-indigo-300'
 };
 
 export default function SearchPage() {

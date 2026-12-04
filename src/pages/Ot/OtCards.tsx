@@ -1,6 +1,7 @@
 import { AlertTriangle, ChevronDown, ChevronRight, ClipboardList, Hammer, Layers, ListOrdered, Route as RouteIcon, ShieldAlert } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
+import { BookmarkButton } from '../../components/common/BookmarkButton';
 import { Blocks } from '../../components/content/BlockRenderer';
 import { makeRefCtx, RefContext } from '../../components/content/RefContext';
 import { RichText } from '../../components/content/RichText';
@@ -211,7 +212,7 @@ export default function OtCards() {
     if (!t || t.contentStatus === 'under-development') return <Navigate to="/ot" replace />;
     return (
       <>
-        <PageHeader title={t.shortTitle} subtitle="OT card" back="/ot" />
+        <PageHeader title={t.shortTitle} subtitle="OT card" back="/ot" actions={<BookmarkButton kind="ot" targetId={t.id} title={`OT card: ${t.shortTitle}`} subtitle="OT card" path={`/ot/${t.id}`} />} />
         <Page>
           <OtCard t={t} />
         </Page>
