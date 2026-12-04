@@ -16,6 +16,7 @@ const SectionReader = lazy(() => import('./pages/Topic/SectionReader'));
 const Quick = lazy(() => import('./pages/Quick/Quick'));
 const OtCards = lazy(() => import('./pages/Ot/OtCards'));
 const Cases = lazy(() => import('./pages/Cases/Cases'));
+const SelfTest = lazy(() => import('./pages/Test/SelfTest'));
 const SearchPage = lazy(() => import('./pages/Search/SearchPage'));
 const Classifications = lazy(() => import('./pages/Classifications/Classifications'));
 const ClassificationDetail = lazy(() => import('./pages/Classifications/ClassificationDetail'));
@@ -88,6 +89,7 @@ export default function App() {
                   <Route path="/ot/:id" element={<OtCards />} />
                   <Route path="/cases" element={<Cases />} />
                   <Route path="/cases/:id" element={<Cases />} />
+                  <Route path="/test" element={<SelfTest />} />
                   <Route path="/search" element={<SearchPage />} />
                   <Route path="/classifications" element={<Classifications />} />
                   <Route path="/classifications/:id" element={<ClassificationDetail />} />

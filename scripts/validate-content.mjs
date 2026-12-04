@@ -120,9 +120,25 @@ for (const { p, c } of cases) {
   for (const id of c.topicIds ?? []) if (!topicIds.has(id)) errors.push(`${where}: links unknown topic ${id}`);
 }
 
+// Quiz: every question needs a valid answer and its citations must resolve against its topic.
+const mcqPath = join(root, 'quiz', 'mcq.json');
+const mcq = existsSync(mcqPath) ? read(mcqPath) : [];
+const seenQ = new Set();
+for (const x of mcq) {
+  const where = `quiz/${x.id}`;
+  if (seenQ.has(x.id)) errors.push(`${where}: duplicate id`);
+  seenQ.add(x.id);
+  const t = topicById.get(x.topicId);
+  if (!t) { errors.push(`${where}: unknown topic ${x.topicId}`); continue; }
+  if (!Array.isArray(x.options) || x.options.length < 2 || !(x.answer >= 0 && x.answer < x.options.length)) errors.push(`${where}: bad options or answer`);
+  if (!refIdsIn(x).length) errors.push(`${where}: explanation has no citation`);
+  const known = new Set(t.references.map((r) => r.id));
+  for (const id of refIdsIn(x)) if (!known.has(id)) errors.push(`${where}: cites [ref:${id}] not in ${t.id}`);
+}
+
 const written = topics.length;
 console.log(`Topics with content: ${written} of ${catalogIds.size} in the catalog`);
-console.log(`Cases: ${cases.length}`);
+console.log(`Cases: ${cases.length} · Quiz questions: ${mcq.length}`);
 console.log(`Classifications: ${classifications.length} · Literature: ${literature.length} · Library: ${library.length}`);
 warnings.forEach((m) => console.warn('warn  ' + m));
 errors.forEach((m) => console.error('error ' + m));

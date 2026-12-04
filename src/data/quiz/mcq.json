@@ -1,0 +1,744 @@
+[
+ {
+  "id": "q001",
+  "area": "hip",
+  "topicId": "primary-tha",
+  "q": "Campbell's usual target for acetabular cup position in primary THA is:",
+  "options": [
+   "25–30° inclination, 0–5° anteversion",
+   "40–45° inclination, 15–20° anteversion",
+   "55–60° inclination, 25–30° anteversion",
+   "45° inclination, 0° anteversion"
+  ],
+  "answer": 1,
+  "why": "About 40–45° inclination and 15–20° anteversion, adjusted for spinopelvic mobility [ref:campbell-hip|p.210-212/260]."
+ },
+ {
+  "id": "q002",
+  "area": "hip",
+  "topicId": "primary-tha",
+  "q": "A 79-year-old with a Dorr C femur needs THA. Registry data in Campbell favour:",
+  "options": [
+   "Short cementless stem",
+   "Resurfacing",
+   "Cemented stem",
+   "Modular neck stem"
+  ],
+  "answer": 2,
+  "why": "Over 75 years or Dorr C bone, registries favour a cemented stem because of fewer periprosthetic fractures [ref:campbell-hip|p.186]."
+ },
+ {
+  "id": "q003",
+  "area": "hip",
+  "topicId": "primary-tha",
+  "q": "In THA, the rule for restoring hip mechanics is:",
+  "options": [
+   "Length first, then offset",
+   "Offset first, then length",
+   "Lengthen the leg to gain stability",
+   "Medialise the cup to gain length"
+  ],
+  "answer": 1,
+  "why": "Offset first, then length. Never lengthen the leg to buy stability [ref:hip-notes]."
+ },
+ {
+  "id": "q004",
+  "area": "hip",
+  "topicId": "primary-tha",
+  "q": "A patient referred for THA has mainly buttock pain. First think of:",
+  "options": [
+   "Greater trochanteric bursitis",
+   "Spine and SI joint",
+   "Iliopsoas tendinitis",
+   "Femoroacetabular impingement"
+  ],
+  "answer": 1,
+  "why": "Groin pain = hip; buttock pain = look at the spine and SI joint first [ref:campbell-hip|p.202]."
+ },
+ {
+  "id": "q005",
+  "area": "hip",
+  "topicId": "periprosthetic-fractures-hip",
+  "q": "Vancouver B2 fracture (stem loose, bone stock adequate) is treated by:",
+  "options": [
+   "ORIF with cerclage wires alone",
+   "Locking plate, stem retained",
+   "Revision to a long cementless stem",
+   "Non-operative, protected weight bearing"
+  ],
+  "answer": 2,
+  "why": "B2: revise to a long cementless stem that bypasses the fracture, with cerclage or struts [ref:campbell-hip|p.264]."
+ },
+ {
+  "id": "q006",
+  "area": "hip",
+  "topicId": "periprosthetic-fractures-hip",
+  "q": "For a Vancouver B1 fracture, which fixation often fails?",
+  "options": [
+   "Locking plate",
+   "Cable-plate with allograft strut",
+   "Cerclage or isolated screws alone",
+   "Locking plate plus strut"
+  ],
+  "answer": 2,
+  "why": "Cerclage, bands or isolated screws alone have high failure for B1; use rigid plate fixation ± strut [ref:campbell-hip|p.264]."
+ },
+ {
+  "id": "q007",
+  "area": "hip",
+  "topicId": "periprosthetic-fractures-hip",
+  "q": "Vancouver B3 (loose stem, poor bone) options include all EXCEPT:",
+  "options": [
+   "Allograft-prosthesis composite",
+   "Proximal femoral replacement",
+   "Distally fluted tapered stem",
+   "ORIF leaving the stem in place"
+  ],
+  "answer": 3,
+  "why": "B3 needs bone-stock reconstruction: APC, proximal femoral replacement or a fluted tapered stem [ref:campbell-hip|p.265]."
+ },
+ {
+  "id": "q008",
+  "area": "hip",
+  "topicId": "periprosthetic-fractures-hip",
+  "q": "Intraoperative femoral fracture rate in primary THA in the Mayo Clinic registry was about:",
+  "options": [
+   "0.1%",
+   "1.7%",
+   "8%",
+   "12%"
+  ],
+  "answer": 1,
+  "why": "1.7% of primary THA and 12% of revisions [ref:campbell-hip|p.263]."
+ },
+ {
+  "id": "q009",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "Current infection rate after primary THA quoted in Campbell is about:",
+  "options": [
+   "0.1%",
+   "1–2%",
+   "5–7%",
+   "10%"
+  ],
+  "answer": 1,
+  "why": "About 1–2% [ref:campbell-hip|p.270]."
+ },
+ {
+  "id": "q010",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "Before aspirating a suspected PJI, antibiotics should be stopped for at least:",
+  "options": [
+   "24 hours",
+   "3 days",
+   "2 weeks",
+   "6 weeks"
+  ],
+  "answer": 2,
+  "why": "At least 2 weeks before aspiration [ref:campbell-hip|p.273][ref:campbell-knee|p.460]."
+ },
+ {
+  "id": "q011",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "Using the 2018 criteria reproduced in Campbell, a minor-criteria score that means 'infected' is:",
+  "options": [
+   "≥2",
+   "≥3",
+   "≥6",
+   "≥10"
+  ],
+  "answer": 2,
+  "why": "Total ≥6 infected, 3–5 inconclusive, <3 not infected [ref:campbell-hip|p.274]."
+ },
+ {
+  "id": "q012",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "Which alone is diagnostic of PJI?",
+  "options": [
+   "CRP > 10 mg/L",
+   "Single positive culture",
+   "Sinus tract communicating with the joint",
+   "Raised D-dimer"
+  ],
+  "answer": 2,
+  "why": "A sinus tract to the joint (or two positive cultures of the same organism) is a major criterion [ref:campbell-hip|p.274]."
+ },
+ {
+  "id": "q013",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "Acute (<90 days) PJI cut-off for synovial WBC in Campbell is:",
+  "options": [
+   "1,500 cells/µL",
+   "3,000 cells/µL",
+   "10,000 cells/µL",
+   "50,000 cells/µL"
+  ],
+  "answer": 2,
+  "why": "Acute: synovial WBC 10,000 and PMN 90%; chronic: 3,000 and 70% [ref:campbell-hip|p.274]."
+ },
+ {
+  "id": "q014",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "Tsukayama type 1 (early postoperative) infection presents within:",
+  "options": [
+   "1 week",
+   "1 month",
+   "3 months",
+   "2 years"
+  ],
+  "answer": 1,
+  "why": "Type 1 early postoperative: under 1 month [ref:campbell-hip|p.271]."
+ },
+ {
+  "id": "q015",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "One-stage exchange for PJI is reasonable when:",
+  "options": [
+   "Organism unknown",
+   "Sinus tract present",
+   "Known organism, effective antibiotics, no sinus, no sepsis",
+   "Patient septic"
+  ],
+  "answer": 2,
+  "why": "One-stage needs a known organism, effective antibiotics, no sinus and no sepsis [ref:campbell-hip|p.276]."
+ },
+ {
+  "id": "q016",
+  "area": "hip",
+  "topicId": "pji",
+  "q": "After a failed two-stage revision, a repeat two-stage succeeds in about:",
+  "options": [
+   "90%",
+   "75%",
+   "36–40%",
+   "10%"
+  ],
+  "answer": 2,
+  "why": "Only 36–40% [ref:campbell-hip|p.277]."
+ },
+ {
+  "id": "q017",
+  "area": "knee-arthroplasty",
+  "topicId": "primary-tka",
+  "q": "About what share of TKA patients remain dissatisfied, per the course notes?",
+  "options": [
+   "1–2%",
+   "5%",
+   "15–20%",
+   "40%"
+  ],
+  "answer": 2,
+  "why": "Roughly 15–20% remain dissatisfied and 10–20% have persistent pain [ref:cora-notes]."
+ },
+ {
+  "id": "q018",
+  "area": "knee-arthroplasty",
+  "topicId": "revision-tka",
+  "q": "In Sharkey's series quoted by Campbell, the commonest reason for TKA revision was:",
+  "options": [
+   "Infection",
+   "Instability",
+   "Loosening",
+   "Arthrofibrosis"
+  ],
+  "answer": 2,
+  "why": "Loosening 39.9%, infection 27.4%, instability 7.5% [ref:campbell-knee|p.432]."
+ },
+ {
+  "id": "q019",
+  "area": "knee-arthroplasty",
+  "topicId": "revision-tka",
+  "q": "A TKA failing within 2 years is, until proven otherwise:",
+  "options": [
+   "Aseptic loosening",
+   "Infection",
+   "Polyethylene wear",
+   "Patellar maltracking"
+  ],
+  "answer": 1,
+  "why": "Early revision (<2 years) is infection until proven otherwise [ref:campbell-knee|p.432]."
+ },
+ {
+  "id": "q020",
+  "area": "knee-arthroplasty",
+  "topicId": "gap-balancing",
+  "q": "Which cut changes BOTH flexion and extension gaps equally?",
+  "options": [
+   "Distal femoral cut",
+   "Posterior condylar cut",
+   "Proximal tibial cut",
+   "Anterior chamfer"
+  ],
+  "answer": 2,
+  "why": "The tibial cut is shared by both gaps; the distal femur affects extension only [ref:cora-notes][ref:campbell-knee]."
+ },
+ {
+  "id": "q021",
+  "area": "knee-arthroplasty",
+  "topicId": "gap-balancing",
+  "q": "Extension gap tight, flexion gap balanced. The fix is:",
+  "options": [
+   "Thicker insert",
+   "Downsize the femur",
+   "Resect more distal femur or release posterior capsule",
+   "Recut the tibia"
+  ],
+  "answer": 2,
+  "why": "Only extension is tight: act on the distal femur or posterior structures [ref:campbell-knee|p.439-441]."
+ },
+ {
+  "id": "q022",
+  "area": "knee-arthroplasty",
+  "topicId": "primary-tka",
+  "q": "Before any soft-tissue release in TKA you should:",
+  "options": [
+   "Release the MCL",
+   "Remove peripheral osteophytes",
+   "Cut the PCL",
+   "Pie-crust the ITB"
+  ],
+  "answer": 1,
+  "why": "Remove all peripheral osteophytes first; this alone may correct a coronal deformity [ref:campbell-knee|p.444]."
+ },
+ {
+  "id": "q023",
+  "area": "knee-arthroplasty",
+  "topicId": "knee-alignment",
+  "q": "The normal anatomic femorotibial axis is about:",
+  "options": [
+   "0°",
+   "3° varus",
+   "6° ± 2° valgus",
+   "12° valgus"
+  ],
+  "answer": 2,
+  "why": "About 6° ± 2° valgus [ref:campbell-knee|p.416]."
+ },
+ {
+  "id": "q024",
+  "area": "knee-arthroplasty",
+  "topicId": "failed-tka",
+  "q": "On a cemented TKA, which radiographic sign suggests aseptic loosening?",
+  "options": [
+   "Incomplete lucency < 2 mm",
+   "Complete lucent line ≥ 2 mm at the bone-cement interface",
+   "Patellar tilt",
+   "Lateral tibial overhang"
+  ],
+  "answer": 1,
+  "why": "A complete radiolucent line of 2 mm or more suggests loosening; incomplete thin lines are common [ref:campbell-knee|p.471]."
+ },
+ {
+  "id": "q025",
+  "area": "knee-arthroplasty",
+  "topicId": "failed-tka",
+  "q": "Anteroposterior (flexion-space) instability after CR TKA is usually treated by:",
+  "options": [
+   "Thicker CR insert always",
+   "Convert to posterior-stabilised",
+   "Linked hinge",
+   "Arthrodesis"
+  ],
+  "answer": 1,
+  "why": "Convert to PS; a CR insert exchange only if the PCL is intact and flexion space balanced [ref:campbell-knee|p.471]."
+ },
+ {
+  "id": "q026",
+  "area": "knee-arthroplasty",
+  "topicId": "failed-tka",
+  "q": "Global instability with soft tissues that cannot be balanced needs:",
+  "options": [
+   "CR insert",
+   "PS insert",
+   "Constrained condylar",
+   "Linked implant"
+  ],
+  "answer": 3,
+  "why": "Linked implant [ref:campbell-knee|p.471]."
+ },
+ {
+  "id": "q027",
+  "area": "knee-arthroplasty",
+  "topicId": "periprosthetic-fractures-knee",
+  "q": "Supracondylar femoral fracture above TKA occurs in about:",
+  "options": [
+   "0.3–2%",
+   "5–8%",
+   "10%",
+   "20%"
+  ],
+  "answer": 0,
+  "why": "0.3% to 2% [ref:campbell-knee|p.468]."
+ },
+ {
+  "id": "q028",
+  "area": "knee-arthroplasty",
+  "topicId": "uka",
+  "q": "Which is a requirement for UKA?",
+  "options": [
+   "Deficient ACL",
+   "Tricompartmental arthritis",
+   "Intact ACL and correctable deformity",
+   "Fixed varus over 15°"
+  ],
+  "answer": 2,
+  "why": "Intact ACL, single-compartment arthritis, correctable deformity and reasonable weight [ref:campbell-knee|p.454]."
+ },
+ {
+  "id": "q029",
+  "area": "knee-arthroplasty",
+  "topicId": "uka",
+  "q": "Strictly applied, what share of arthroplasty patients have no contraindication to UKA?",
+  "options": [
+   "About 6%",
+   "About 25%",
+   "About 50%",
+   "About 80%"
+  ],
+  "answer": 0,
+  "why": "Only about 6% [ref:campbell-knee|p.426]."
+ },
+ {
+  "id": "q030",
+  "area": "knee-arthroplasty",
+  "topicId": "revision-tka",
+  "q": "Good or excellent results at 5 years after revision TKA are reported in:",
+  "options": [
+   "90–95%",
+   "46–74%",
+   "20–30%",
+   "Under 10%"
+  ],
+  "answer": 1,
+  "why": "Only 46–74% [ref:campbell-knee|p.476]."
+ },
+ {
+  "id": "q031",
+  "area": "knee-arthroplasty",
+  "topicId": "primary-tka",
+  "q": "Correcting a severe valgus knee with fixed flexion deformity puts which nerve at risk?",
+  "options": [
+   "Tibial",
+   "Saphenous",
+   "Common peroneal",
+   "Femoral"
+  ],
+  "answer": 2,
+  "why": "Peroneal nerve palsy; the nerve lies within 1.5 cm of the posterolateral corner [ref:campbell-knee|p.445]."
+ },
+ {
+  "id": "q032",
+  "area": "knee-arthroplasty",
+  "topicId": "stiff-tka",
+  "q": "Roughly how much knee flexion is needed for stairs and rising from a chair?",
+  "options": [
+   "65°",
+   "80°",
+   "100–110°",
+   "Over 130°"
+  ],
+  "answer": 2,
+  "why": "About 100–110° for stairs and rising; 65° for level walking [ref:yapici-2026]."
+ },
+ {
+  "id": "q033",
+  "area": "knee-arthroplasty",
+  "topicId": "stiff-tka",
+  "q": "Which is an ABSOLUTE contraindication to MUA after TKA in the editorial?",
+  "options": [
+   "Osteoporosis",
+   "Failed earlier MUA",
+   "Component malalignment",
+   "Low-demand patient"
+  ],
+  "answer": 2,
+  "why": "Absolute: raised joint line, malalignment, infection, unfit for anaesthesia; the others are relative [ref:mamarelis-2015]."
+ },
+ {
+  "id": "q034",
+  "area": "knee-arthroscopy",
+  "topicId": "acl-reconstruction",
+  "q": "Most sensitive and most specific clinical tests for ACL tear are respectively:",
+  "options": [
+   "Drawer and Lachman",
+   "Lachman and pivot shift",
+   "Pivot shift and Lachman",
+   "McMurray and drawer"
+  ],
+  "answer": 1,
+  "why": "Lachman is most sensitive; pivot shift has the highest specificity [ref:aana-knee|p.342]."
+ },
+ {
+  "id": "q035",
+  "area": "knee-arthroscopy",
+  "topicId": "acl-reconstruction",
+  "q": "Hamstring ACL grafts of what diameter fail more often?",
+  "options": [
+   "≤ 8 mm",
+   "≥ 9 mm",
+   "≥ 10 mm",
+   "Diameter does not matter"
+  ],
+  "answer": 0,
+  "why": "Grafts of 8 mm or less fail more: augment a small graft [ref:aana-knee|p.324/341]."
+ },
+ {
+  "id": "q036",
+  "area": "knee-arthroscopy",
+  "topicId": "acl-reconstruction",
+  "q": "ACL graft should be tensioned and fixed with the knee in:",
+  "options": [
+   "90° flexion",
+   "45° flexion",
+   "30° flexion",
+   "Full extension"
+  ],
+  "answer": 3,
+  "why": "Full extension, to protect extension [ref:aana-knee|p.349/351]."
+ },
+ {
+  "id": "q037",
+  "area": "knee-arthroscopy",
+  "topicId": "acl-reconstruction",
+  "q": "Which radiographic sign suggests an ACL tear?",
+  "options": [
+   "Pellegrini-Stieda",
+   "Segond fracture",
+   "Fairbank changes",
+   "Double PCL sign on X-ray"
+  ],
+  "answer": 1,
+  "why": "Look for a Segond fracture or tibial spine avulsion [ref:aana-knee|p.342]."
+ },
+ {
+  "id": "q038",
+  "area": "knee-arthroscopy",
+  "topicId": "partial-meniscectomy",
+  "q": "McMurray test with an audible clunk has specificity of about:",
+  "options": [
+   "15%",
+   "50%",
+   "80%",
+   "97%"
+  ],
+  "answer": 0,
+  "why": "Sensitivity 98% but specificity only 15% [ref:aana-knee|p.78]."
+ },
+ {
+  "id": "q039",
+  "area": "knee-arthroscopy",
+  "topicId": "partial-meniscectomy",
+  "q": "MRI accuracy is lower for lateral meniscal tears mainly because of:",
+  "options": [
+   "Discoid meniscus",
+   "Popliteal hiatus",
+   "Wrisberg ligament",
+   "Magic angle"
+  ],
+  "answer": 1,
+  "why": "Somewhat lower for the lateral meniscus because of the popliteal hiatus [ref:aana-knee|p.79]."
+ },
+ {
+  "id": "q040",
+  "area": "knee-arthroscopy",
+  "topicId": "partial-meniscectomy",
+  "q": "Which is NOT an indication for partial meniscectomy per the chapter?",
+  "options": [
+   "Mechanical symptoms",
+   "Persistent pain despite conservative care",
+   "Stable incomplete tear < 1.5 cm",
+   "Failed previous repair"
+  ],
+  "answer": 2,
+  "why": "A stable tear < 1.5 cm and incomplete is controversial or not indicated [ref:aana-knee|p.78]."
+ },
+ {
+  "id": "q041",
+  "area": "knee-arthroscopy",
+  "topicId": "meniscal-root-repair",
+  "q": "A meniscal root tear behaves like:",
+  "options": [
+   "A stable flap",
+   "A meniscectomised knee (extrusion)",
+   "A discoid meniscus",
+   "A bucket handle"
+  ],
+  "answer": 1,
+  "why": "Hoop stress is lost, the meniscus extrudes and the knee behaves like a meniscectomised knee [ref:aana-knee|p.103]."
+ },
+ {
+  "id": "q042",
+  "area": "knee-arthroscopy",
+  "topicId": "pcl-reconstruction",
+  "q": "The anterolateral bundle of the PCL is tight in:",
+  "options": [
+   "Extension",
+   "Flexion",
+   "Hyperextension only",
+   "External rotation only"
+  ],
+  "answer": 1,
+  "why": "Anterolateral tight in flexion; posteromedial tight in extension [ref:aana-knee|p.415-416]."
+ },
+ {
+  "id": "q043",
+  "area": "knee-arthroscopy",
+  "topicId": "patellar-instability",
+  "q": "Arthroscopic MPFL reefing for mild to moderate instability reports success of:",
+  "options": [
+   "About 50%",
+   "About 70%",
+   "Over 90%",
+   "Under 30%"
+  ],
+  "answer": 2,
+  "why": "Success rates above 90% with few complications [ref:aana-knee|p.145]."
+ },
+ {
+  "id": "q044",
+  "area": "knee-arthroscopy",
+  "topicId": "patellar-instability",
+  "q": "MPFL graft reconstruction is advised after at least how many documented instability events?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "why": "At least 2 documented events with excess lateral laxity on examination [ref:aana-knee|p.171]."
+ },
+ {
+  "id": "q045",
+  "area": "shoulder",
+  "topicId": "shoulder-instability",
+  "q": "Glenoid track (Di Giacomo) is calculated as:",
+  "options": [
+   "0.5D + d",
+   "0.83D − d",
+   "D − 0.83d",
+   "HS + BB"
+  ],
+  "answer": 1,
+  "why": "GT = 0.83D − d [ref:aana-shoulder|p.109]."
+ },
+ {
+  "id": "q046",
+  "area": "shoulder",
+  "topicId": "shoulder-instability",
+  "q": "A Hill-Sachs lesion is off-track when:",
+  "options": [
+   "HSI < GT",
+   "HSI > GT",
+   "Glenoid loss < 10%",
+   "HS width > 5 mm"
+  ],
+  "answer": 1,
+  "why": "Off-track (engaging) if HSI > GT [ref:aana-shoulder|p.109]."
+ },
+ {
+  "id": "q047",
+  "area": "shoulder",
+  "topicId": "shoulder-instability",
+  "q": "Glenoid loss < 25% with an off-track Hill-Sachs: treatment per Di Giacomo:",
+  "options": [
+   "Bankart alone",
+   "Bankart + remplissage",
+   "Latarjet",
+   "Humeral head replacement"
+  ],
+  "answer": 1,
+  "why": "Group 2: arthroscopic Bankart repair plus remplissage [ref:aana-shoulder|p.111]."
+ },
+ {
+  "id": "q048",
+  "area": "shoulder",
+  "topicId": "bankart-repair",
+  "q": "ISIS score over 6 predicted recurrence after arthroscopic Bankart of:",
+  "options": [
+   "5%",
+   "14.5%",
+   "35%",
+   "70%"
+  ],
+  "answer": 3,
+  "why": "Score > 6: 70% recurrence; open bone block recommended [ref:aana-shoulder|p.40]."
+ },
+ {
+  "id": "q049",
+  "area": "shoulder",
+  "topicId": "bankart-repair",
+  "q": "Anterior hyperlaxity in the ISIS context is external rotation with the arm at the side of more than:",
+  "options": [
+   "45°",
+   "65°",
+   "85°",
+   "110°"
+  ],
+  "answer": 2,
+  "why": "ER > 85° with the shoulder adducted [ref:aana-shoulder|p.39]."
+ },
+ {
+  "id": "q050",
+  "area": "shoulder",
+  "topicId": "bankart-repair",
+  "q": "In the Mohtadi RCT quoted in AANA, failure after arthroscopic vs open stabilisation was:",
+  "options": [
+   "11% vs 22%",
+   "22% vs 11%",
+   "5% vs 5%",
+   "40% vs 20%"
+  ],
+  "answer": 1,
+  "why": "22% arthroscopic vs 11% open [ref:aana-shoulder|p.14]."
+ },
+ {
+  "id": "q051",
+  "area": "shoulder",
+  "topicId": "rotator-cuff-repair",
+  "q": "Cuff repair is controversial when fatty infiltration exceeds Goutallier grade:",
+  "options": [
+   "0",
+   "I",
+   "II",
+   "IV only"
+  ],
+  "answer": 2,
+  "why": "Beyond Goutallier II [ref:aana-shoulder|p.50]."
+ },
+ {
+  "id": "q052",
+  "area": "shoulder",
+  "topicId": "rotator-cuff-repair",
+  "q": "The commonest problem after rotator cuff repair is:",
+  "options": [
+   "Infection",
+   "Stiffness",
+   "Re-tear",
+   "Nerve injury"
+  ],
+  "answer": 2,
+  "why": "Re-tear [ref:aana-shoulder|p.49-50/57]."
+ },
+ {
+  "id": "q053",
+  "area": "shoulder",
+  "topicId": "rotator-cuff-repair",
+  "q": "Early vs delayed mobilisation after cuff repair (meta-analysis of 13 RCTs): early motion:",
+  "options": [
+   "Doubled re-tear",
+   "Did not increase re-tear",
+   "Caused more stiffness",
+   "Was abandoned"
+  ],
+  "answer": 1,
+  "why": "Early motion did not increase the re-tear rate [ref:hu-2023-mobilization]."
+ }
+]
